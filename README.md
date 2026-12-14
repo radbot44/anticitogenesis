@@ -2,7 +2,7 @@
 
 **Autonomous forensic detection, MediaWiki revision-history bisection, and adversarial Red-Team ledgers for Wikipedia circular reporting (*citogenesis*).**
 
-- **Live Observatory:** [https://anticitogenesis.jjcallah.workers.dev](https://anticitogenesis.jjcallah.workers.dev)
+- **Live Observatory:** [https://acg.callahan.here](https://acg.callahan.here)
 - **Licensing:** Software, Astro components, validators & Python forensics scripts are licensed under **GPL-3.0-only** (`LICENSE`); original forensic prose and structured JSON ledgers/packs (`src/content/**`, `public/ledgers/**`, `public/packs/**`) are licensed under **CC BY 4.0** (with brief Wikipedia `oldid` revision excerpts attributed under CC BY-SA 4.0).
 
 Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWiki revision-bisection engine (`research-system/anticitogenesis_harness.py`) with blind Red-Team archival verification, dual-tier static Astro ledgers (`src/content/cases/` monographs + block-sharded `public/packs/pack-XXXXX.json` ledgers), one-click Wikipedia Talk-page proof slips (`?view=talk-slip`), and a zero-touch Google Drive `.citopack.zip` outbox workflow.
@@ -29,9 +29,8 @@ npm run build            # Run pre-build Astro schema gate & compile static site
 
 ## Zero-Touch Google Drive Outbox Setup (`.citopack.zip`)
 
-`.github/workflows/anticitogenesis-drive-outbox.yml` polls your Google Drive `outbox` folder every 5 minutes for `*.citopack.zip` bundles (and exits cleanly with status `0` if repository secrets are not yet configured). To enable unattended auto-publishing, add these repository secrets in GitHub (**Settings -> Secrets and variables -> Actions**):
+`.github/workflows/anticitogenesis-drive-outbox.yml` polls the Google Drive `anticitogenesis/outbox` folder every 5 minutes for `*.citopack.zip` bundles, validates schemas/fingerprints/zero-PII invariants, commits directly to `main` (triggering Cloudflare Workers Builds onto `acg.callahan.here`), and moves bundles into `processed/` (or `failed/`).
 
-- `GOOGLE_SERVICE_ACCOUNT_JSON`: Service account JSON key granted Editor access to the `anticitogenesis/outbox` Drive folder.
-- `ANTICITOGENESIS_OUTBOX_FOLDER_ID`: Folder ID of `anticitogenesis/outbox`.
-- `ANTICITOGENESIS_PROCESSED_FOLDER_ID`: *(optional)* Drive folder ID for ingested bundles.
-- `ANTICITOGENESIS_FAILED_FOLDER_ID`: *(optional)* Drive folder ID for quarantined bundles failing schema gates.
+To activate unattended auto-publishing:
+1. Share the `anticitogenesis` Google Drive workspace folder as **Editor** with your service account (`dragnet-gemini@dragnet-etymology.iam.gserviceaccount.com`).
+2. Add **`GOOGLE_SERVICE_ACCOUNT_JSON`** in GitHub (**Settings -> Secrets and variables -> Actions**). Canonical folder IDs for `outbox`, `processed`, and `failed` are pre-configured with optional secret overrides (`ANTICITOGENESIS_OUTBOX_FOLDER_ID`, `ANTICITOGENESIS_PROCESSED_FOLDER_ID`, `ANTICITOGENESIS_FAILED_FOLDER_ID`).

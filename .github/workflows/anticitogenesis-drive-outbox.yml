@@ -21,41 +21,40 @@ jobs:
   ingest-drive-outbox:
     name: Ingest Verified *.citopack.zip Bundles from Google Drive
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     env:
       PYTHONUNBUFFERED: '1'
-      ANTICITOGENESIS_OUTBOX_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_OUTBOX_FOLDER_ID }}
-      ANTICITOGENESIS_PROCESSED_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_PROCESSED_FOLDER_ID }}
-      ANTICITOGENESIS_FAILED_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_FAILED_FOLDER_ID }}
       GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      ANTICITOGENESIS_OUTBOX_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_OUTBOX_FOLDER_ID || '1StiPozAgHvYKwevKVWxan9ClYeuL-8ID' }}
+      ANTICITOGENESIS_PROCESSED_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_PROCESSED_FOLDER_ID || '1Qw451P9wIwdawU1pIdxZRPcmTEjYaChd' }}
+      ANTICITOGENESIS_FAILED_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_FAILED_FOLDER_ID || '1W5Xtv-2O-7vspD2Li6SNDQnY4Yydgbqw' }}
     steps:
+      - name: Skip notice when GOOGLE_SERVICE_ACCOUNT_JSON is not yet configured
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON == ''
+        run: echo "GOOGLE_SERVICE_ACCOUNT_JSON secret not yet configured; exiting cleanly."
+
       - name: Checkout repository (main)
-        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != ''
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
 
-      - name: Skip notice when Drive secrets are not yet configured
-        if: env.GOOGLE_SERVICE_ACCOUNT_JSON == '' || env.ANTICITOGENESIS_OUTBOX_FOLDER_ID == ''
-        run: echo "Drive outbox secrets not yet configured; exiting cleanly."
-
       - name: Set up Python 3.12
-        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != ''
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Set up Node.js 22
-        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != ''
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Install dependencies & poll Drive outbox
-        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+      - name: Poll Drive outbox, validate schemas/fingerprints, and auto-commit
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != ''
         run: |
-          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
           pip install --quiet google-api-python-client google-auth
           python3 scripts/poll_drive_outbox.py \
             --max-jobs "${{ inputs.max_jobs || '25' }}" \
