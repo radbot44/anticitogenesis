@@ -5,9 +5,9 @@ type: dataset
 authors:
   - family-names: Callahan
     given-names: Joshua
-version: 1.1.1
+version: 1.2.0
 date-released: "2026-12-14"
 license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
-url: "https://acg.callahan.here"
+url: "https://atcg.callahan.here"
 repository-code: "https://github.com/radbot44/anticitogenesis"

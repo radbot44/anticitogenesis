@@ -1,0 +1,25 @@
+---
+import { sha256ToSequence } from '../utils/sequencing';
+
+interface Props {
+  sha256: string;
+  bars?: number;
+}
+
+const {
+  sha256,
+  bars = 48,
+} = Astro.props;
+
+const tokens = sha256ToSequence(sha256, bars);
+---
+<div
+  class="nt-strip"
+  role="img"
+  aria-label="Claim SHA-256 fingerprint strip"
+  title={`Claim fingerprint (${sha256.slice(0, 12)}…)`}
+>
+  {tokens.map((t) => (
+    <span class={`nt-bar nt-${t.base.toLowerCase()}`}></span>
+  ))}
+</div>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#080C12"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#0E141F" stroke="#212C3F" stroke-width="2"/>
+  <g transform="translate(96, 92) scale(1.22)">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B1019" stroke="#223047" stroke-width="2"/>
+  <path d="M 31.27 11.01 A 21.0 21.0 0 1 1 15.01 19.66" stroke="#4A607E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3.4 3.6"/>
+  <polygon points="17.60,16.10 17.18,22.96 11.19,18.61" fill="#F87171"/>
+  <g transform="rotate(32 32 32)">
+    <line x1="26.64" y1="23.60" x2="37.36" y2="23.60" stroke="#4ADE80" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="27.05" y1="28.10" x2="36.95" y2="28.10" stroke="#F87171" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="27.05" y1="35.90" x2="36.95" y2="35.90" stroke="#60A5FA" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="26.64" y1="40.40" x2="37.36" y2="40.40" stroke="#FACC15" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M 31.38,18.80 L 32.60,19.59 L 33.79,20.37 L 34.91,21.16 L 35.93,21.94 L 36.80,22.73 L 37.49,23.51 L 37.98,24.30 L 38.25,25.09 L 38.29,25.87 L 38.09,26.66 L 37.67,27.44 L 37.03,28.23 L 36.21,29.01 L 35.24,29.80" stroke="#93A5BE" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 28.76,34.20 L 27.79,34.99 L 26.97,35.77 L 26.33,36.56 L 25.91,37.34 L 25.71,38.13 L 25.75,38.91 L 26.02,39.70 L 26.51,40.49 L 27.20,41.27 L 28.07,42.06 L 29.09,42.84 L 30.21,43.63 L 31.40,44.41 L 32.62,45.20" stroke="#93A5BE" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 32.62,18.80 L 31.16,19.74 L 29.75,20.69 L 28.46,21.63 L 27.36,22.57 L 26.51,23.51 L 25.95,24.46 L 25.71,25.40 L 25.80,26.34 L 26.23,27.29 L 26.97,28.23 L 27.97,29.17 L 29.19,30.11 L 30.56,31.06 L 32.00,32.00 L 33.44,32.94 L 34.81,33.89 L 36.03,34.83 L 37.03,35.77 L 37.77,36.71 L 38.20,37.66 L 38.29,38.60 L 38.05,39.54 L 37.49,40.49 L 36.64,41.43 L 35.54,42.37 L 34.25,43.31 L 32.84,44.26 L 31.38,45.20" stroke="#ECF2FA" stroke-width="2.75" stroke-linecap="round"/>
+  </g>
+  </g>
+  <text x="194" y="131" font-family="Inter, -apple-system, sans-serif" font-size="35" font-weight="750" fill="#ECF2FA"><tspan fill="#4ADE80">A</tspan>n<tspan fill="#F87171">t</tspan>i<tspan fill="#60A5FA">c</tspan>ito<tspan fill="#FACC15">g</tspan>enesis</text>
+  <text x="196" y="158" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.6" fill="#8E9EB5">ATCG.CALLAHAN.HERE</text>
+  <text x="96" y="258" font-family="Inter, -apple-system, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.4" fill="#ECF2FA">Every claim has an ancestor.</text>
+  <text x="96" y="312" font-family="Inter, -apple-system, sans-serif" font-size="24" fill="#9AA9C0">Catching circular facts on Wikipedia, down to the edit that started them.</text>
+  <rect x="96.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="122.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="148.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="174.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="200.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="226.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="252.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="278.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="304.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="330.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="356.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="382.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="408.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="434.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="460.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="486.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="512.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="538.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="564.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="590.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="616.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="642.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="668.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="694.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="720.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="746.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="772.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="798.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="824.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="850.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="876.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="902.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <rect x="928.0" y="360" width="16" height="34" rx="4" fill="#FACC15"/>
+  <rect x="954.0" y="360" width="16" height="34" rx="4" fill="#4ADE80"/>
+  <rect x="980.0" y="360" width="16" height="34" rx="4" fill="#F87171"/>
+  <rect x="1006.0" y="360" width="16" height="34" rx="4" fill="#60A5FA"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="600">
+    <circle cx="106" cy="472" r="7.5" fill="#4ADE80"/>
+    <text x="124" y="478" fill="#4ADE80">T0 Insertion</text>
+    <circle cx="326" cy="472" r="7.5" fill="#60A5FA"/>
+    <text x="344" y="478" fill="#60A5FA">T1 Replication</text>
+    <circle cx="566" cy="472" r="7.5" fill="#FACC15"/>
+    <text x="584" y="478" fill="#FACC15">Mutation</text>
+    <circle cx="756" cy="472" r="7.5" fill="#F87171"/>
+    <text x="774" y="478" fill="#F87171">T2 Reinfection</text>
+  </g>
+</svg>

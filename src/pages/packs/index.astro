@@ -1,25 +1,26 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { humanizeVerdict } from '../../utils/sequencing';
 import catalog from '../../../public/packs/catalog.min.json';
 ---
-<BaseLayout title="Block-Sharded Pack Ledger">
+<BaseLayout title="All Checked Claims">
   <section class="hero" style="padding-bottom:1.5rem;">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-      <span class="badge badge-sky">TIER-2 SHARDED REPOSITORY · 10000+ NAMESPACE</span>
-      <a href="/packs/catalog.min.json" class="mono">Raw catalog.min.json &nearr;</a>
+      <span class="badge badge-c">PUBLIC AUDIT LOG · {catalog.total_entries} CLAIMS CHECKED</span>
+      <a href="/packs/catalog.min.json" class="mono">Download JSON &nearr;</a>
     </div>
-    <h1>Audited Pack Claims &amp; Negative Controls</h1>
+    <h1>Every Claim We&rsquo;ve Checked</h1>
     <p>
-      Every audited temporal inversion—both positive circular-reporting loops and falsified <code>Trap A–F</code> negative controls—is permanently fingerprinted in 100-item shards (<code>public/packs/pack-XXXXX.json</code>) so automated harvesters never re-audit known ground.
+      We log our dead ends alongside the real catches. Whenever an older Wikipedia claim turns out to be backed by real historical sources—just paired with a lazy modern link—we record it here too so nobody wastes time re-investigating it.
     </p>
 
     <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;margin-top:1.25rem;">
       <input
         id="pack-search"
         type="search"
-        placeholder="Search article, CITO-ID, publisher, cohort, or claim…"
+        placeholder="Filter by Wikipedia article, publisher, ID, or claim…"
         aria-label="Search pack entries"
-        style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:0.48rem 0.85rem;font-size:0.88rem;min-width:280px;flex:1;max-width:420px;"
+        style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:0.48rem 0.85rem;font-size:0.88rem;min-width:280px;flex:1;max-width:440px;"
       />
       <span id="visible-count" class="mono" style="color:var(--muted);">
         Showing {catalog.total_entries} of {catalog.total_entries}
@@ -27,11 +28,11 @@ import catalog from '../../../public/packs/catalog.min.json';
     </div>
 
     <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.85rem;" id="filter-bar">
-      <button class="btn active" data-filter="ALL">All ({catalog.total_entries})</button>
-      <button class="btn" data-filter="CIRCULAR">Circular / Citogenesis ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
-      <button class="btn" data-filter="OPEN_ECHO">Stage-1 Open Echoes ({catalog.counts.stage_1_open_echo})</button>
-      <button class="btn" data-filter="TRAP_F">Trap F Ref Hygiene ({catalog.counts.trap_f_hygiene_flags})</button>
-      <button class="btn" data-filter="NEG">Falsified Negative Controls ({catalog.counts.negative_controls})</button>
+      <button class="btn active" data-filter="ALL">All Checked ({catalog.total_entries})</button>
+      <button class="btn" data-filter="CIRCULAR">Confirmed Loops ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
+      <button class="btn" data-filter="OPEN_ECHO">Open Echoes ({catalog.counts.stage_1_open_echo})</button>
+      <button class="btn" data-filter="TRAP_F">Mismatched Footnotes ({catalog.counts.trap_f_hygiene_flags})</button>
+      <button class="btn" data-filter="NEG">Checked &amp; Legit ({catalog.counts.negative_controls})</button>
     </div>
   </section>
 
@@ -42,9 +43,9 @@ import catalog from '../../../public/packs/catalog.min.json';
           <tr>
             <th>ID</th>
             <th>Wikipedia Article</th>
-            <th>T0 &rarr; T1 &rarr; T2</th>
-            <th>Verdict</th>
-            <th>Claim &amp; Red-Team Audit Summary</th>
+            <th>Timeline</th>
+            <th>Finding</th>
+            <th>Claim &amp; What We Found</th>
           </tr>
         </thead>
         <tbody>
@@ -56,29 +57,35 @@ import catalog from '../../../public/packs/catalog.min.json';
                 : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
                   ? 'TRAP_F'
                   : 'NEG';
+            const badgeClass = e.verdict === 'CERTIFIED_CITOGENESIS'
+              ? 'badge-a'
+              : e.verdict === 'CIRCULAR_TEXTUAL_ECHO' || e.verdict === 'STAGE_1_OPEN_ECHO'
+                ? 'badge-g'
+                : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
+                  ? 'badge-t'
+                  : 'badge-muted';
             const wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(e.wikipedia_article.replace(/ /g, '_'))}`;
             return (
               <tr data-group={group}>
-                <td class="mono">
+                <td class="mono" style="white-space:nowrap;">
                   {e.monograph_slug ? <a href={`/cases/${e.monograph_slug}/`}>{e.cito_id}</a> : e.cito_id}
                 </td>
                 <td>
-                  <a href={wikiUrl} rel="noopener noreferrer"><strong>{e.wikipedia_article}</strong></a><br />
-                  <span class="mono" style="color:var(--muted);">{e.cohort}</span>
+                  <a href={wikiUrl} rel="noopener noreferrer"><strong>{e.wikipedia_article}</strong></a>
                 </td>
-                <td class="mono">
-                  T0: <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
-                  T1: <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date}</a> ({e.lag_years}y · {e.t1_publisher})<br />
-                  T2: <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a>
+                <td class="mono" style="white-space:nowrap;font-size:0.8rem;">
+                  <span style="color:var(--base-a);">T0</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
+                  <span style="color:var(--base-c);">T1</span> <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date}</a> ({e.lag_years}y)<br />
+                  <span style="color:var(--base-t);">T2</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a>
                 </td>
                 <td>
-                  <span class={`badge ${group === 'CIRCULAR' ? 'badge-crimson' : group === 'OPEN_ECHO' || group === 'TRAP_F' ? 'badge-amber' : 'badge-muted'}`}>
-                    {e.verdict}
+                  <span class={`badge ${badgeClass}`}>
+                    {humanizeVerdict(e.verdict)}
                   </span>
                 </td>
                 <td>
-                  <div style="margin-bottom:0.3rem;">“{e.claim_text}”</div>
-                  <div style="color:var(--muted);font-size:0.84rem;">{e.summary}</div>
+                  <div style="margin-bottom:0.28rem;">“{e.claim_text}”</div>
+                  <div style="color:var(--muted);font-size:0.83rem;">{e.summary} <span class="mono">({e.t1_publisher})</span></div>
                 </td>
               </tr>
             );

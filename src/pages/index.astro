@@ -1,61 +1,130 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { humanizeVerdict } from '../utils/sequencing';
 import catalog from '../../public/packs/catalog.min.json';
 
-const cases = (await getCollection('cases')).sort((a, b) => a.data.caseId.localeCompare(b.data.caseId));
+const rawCases = (await getCollection('cases')).sort((a, b) => a.data.caseId.localeCompare(b.data.caseId));
+const cases = rawCases.map((entry) => {
+  const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
+  const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
+  const tl = ledger.timeline;
+  return {
+    entry,
+    ledger,
+    t0Year: tl.t0_origin.timestamp.slice(0, 4),
+    t1Year: tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4),
+    t2Year: tl.t2_launder_attachment.timestamp.slice(0, 4),
+    publisher: tl.t1_external_source.publisher_or_work,
+  };
+});
+
 const circularTotal = catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo;
-const maxLag = Math.max(...cases.map((c) => c.data.lagYears), 0);
+const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
 ---
-<BaseLayout title="Observatory">
+<BaseLayout title="Wikipedia Circular Citation Tracker">
   <section class="hero">
-    <span class="badge badge-amber">LIVE FORENSIC OBSERVATORY · v1.0.0</span>
-    <h1>Tracing Wikipedia Circular Reporting Back to the Exact Birth Revision.</h1>
+    <span class="badge badge-a">OPEN WIKIPEDIA CITATION AUDIT</span>
+    <h1>Every claim has an ancestor.</h1>
     <p>
-      Every case in Anticitogenesis pairs binary-searched MediaWiki revision diffs (<code>T0</code> unsourced insertion &rarr; <code>T1</code> external echo &rarr; <code>T2</code> circular footnote) with adversarial pre-<code>T0</code> archival sweeps that separate genuine citogenesis from lazy modern citations.
+      Someone drops an unsourced claim into Wikipedia. Years later, a blog, book, or reporter repeats it as fact—and someone else cites that piece right back onto Wikipedia as &ldquo;proof.&rdquo; We track those circular loops down to the exact edit that started them, and publish ready-to-post receipts so editors can clean them up.
     </p>
 
+    <div class="base-legend" aria-label="How a circular citation loop forms">
+      <div class="base-pill">
+        <span class="base-code base-code-a">A</span>
+        <div class="base-meta">
+          <strong>Insertion (T0)</strong>
+          <span>Someone adds an unsourced claim to Wikipedia.</span>
+        </div>
+      </div>
+      <div class="base-pill">
+        <span class="base-code base-code-c">C</span>
+        <div class="base-meta">
+          <strong>Replication (T1)</strong>
+          <span>An outside writer or outlet copies it as fact.</span>
+        </div>
+      </div>
+      <div class="base-pill">
+        <span class="base-code base-code-g">G</span>
+        <div class="base-meta">
+          <strong>Mutation</strong>
+          <span>Details warp or exaggerate along the way.</span>
+        </div>
+      </div>
+      <div class="base-pill">
+        <span class="base-code base-code-t">T</span>
+        <div class="base-meta">
+          <strong>Reinfection (T2)</strong>
+          <span>That outside article gets cited back on Wikipedia.</span>
+        </div>
+      </div>
+    </div>
+
     <div class="kpi-grid">
-      <div class="kpi-card">
+      <div class="kpi-card kpi-a">
         <div class="kpi-val">{cases.length}</div>
-        <div class="kpi-lbl">Published Monographs</div>
+        <div class="kpi-lbl">Published Cases</div>
       </div>
-      <div class="kpi-card">
+      <div class="kpi-card kpi-t">
         <div class="kpi-val">{circularTotal}</div>
-        <div class="kpi-lbl">Verified Circular Loops</div>
+        <div class="kpi-lbl">Circular Loops Caught</div>
       </div>
-      <div class="kpi-card">
+      <div class="kpi-card kpi-g">
         <div class="kpi-val">{maxLag.toFixed(2)}y</div>
-        <div class="kpi-lbl">Longest Unsourced Dormancy</div>
+        <div class="kpi-lbl">Longest Time Unsourced</div>
       </div>
-      <div class="kpi-card">
+      <div class="kpi-card kpi-c">
         <div class="kpi-val">{catalog.total_entries}</div>
-        <div class="kpi-lbl">Audited Pack Claims</div>
+        <div class="kpi-lbl">Total Claims Checked</div>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <h2>Verified Case Monographs</h2>
-    <div class="card-grid">
-      {cases.map((c) => (
-        <article class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
-            <span class={`badge ${c.data.verdict === 'CERTIFIED_CITOGENESIS' ? 'badge-crimson' : 'badge-amber'}`}>
-              {c.data.verdict}
-            </span>
-            <span class="mono" style="color:var(--muted);">{c.data.caseId} · {c.data.lagYears}y lag</span>
-          </div>
-          <h3 style="margin:0.15rem 0;font-size:1.15rem;">
-            <a href={`/cases/${c.data.ledgerSlug}/`}>{c.data.title}</a>
-          </h3>
-          <p style="margin:0;color:var(--muted);font-size:0.93rem;">{c.data.summary}</p>
-          <div style="margin-top:auto;padding-top:0.5rem;display:flex;gap:1rem;font-size:0.86rem;">
-            <a href={`/cases/${c.data.ledgerSlug}/`}>Read Forensic File &rarr;</a>
-            <a href={`/cases/${c.data.ledgerSlug}/?view=talk-slip`} style="color:var(--muted);">Talk-Page Slip</a>
-          </div>
-        </article>
-      ))}
+    <div class="section-head">
+      <h2>Verified Circular Cases</h2>
+      <span class="mono" style="color:var(--muted);">Click any case for the full diff trail &amp; Talk-page fix</span>
+    </div>
+
+    <div class="case-grid">
+      {cases.map(({ entry, ledger, t0Year, t1Year, t2Year, publisher }) => {
+        const isCertified = entry.data.verdict === 'CERTIFIED_CITOGENESIS';
+        return (
+          <article class="case-card">
+            <div class="case-card-top">
+              <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
+                {humanizeVerdict(entry.data.verdict)}
+              </span>
+              <span class="mono" style="color:var(--muted);font-size:0.78rem;">
+                {entry.data.caseId}
+              </span>
+            </div>
+
+            <h3 class="case-card-title">
+              <a href={`/cases/${entry.data.ledgerSlug}/`}>{entry.data.title}</a>
+            </h3>
+
+            <div class="year-trail" title={`Inserted ${t0Year}, echoed by ${publisher} in ${t1Year}, cited back ${t2Year}`}>
+              <span class="yt-node"><i class="yt-dot yt-a"></i>{t0Year}</span>
+              <span class="yt-arrow">&rarr;</span>
+              <span class="yt-node"><i class="yt-dot yt-c"></i>{t1Year}</span>
+              <span class="yt-arrow">&rarr;</span>
+              <span class="yt-node"><i class="yt-dot yt-t"></i>{t2Year}</span>
+              <span class="yt-lag">{entry.data.lagYears.toFixed(1)}y unsourced</span>
+            </div>
+
+            <p class="case-card-summary">{entry.data.summary}</p>
+
+            <div class="case-card-foot">
+              <a href={`/cases/${entry.data.ledgerSlug}/`}>See the receipts &rarr;</a>
+              <a href={`/cases/${entry.data.ledgerSlug}/?view=talk-slip`} class="mono" style="color:var(--muted);font-size:0.78rem;">Talk-page fix</a>
+            </div>
+          </article>
+        );
+      })}
     </div>
   </section>
 </BaseLayout>

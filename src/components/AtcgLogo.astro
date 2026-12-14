@@ -1,0 +1,22 @@
+---
+interface Props {
+  showSub?: boolean;
+}
+const { showSub = true } = Astro.props;
+---
+<span class="atcg-lockup">
+  <img src="/logo-mark.svg" width="34" height="34" alt="" class="atcg-mark" decoding="async" />
+  <span class="atcg-word-wrap">
+    <span class="atcg-word" aria-label="Anticitogenesis">
+      <span class="b-a">A</span>n<span class="b-t">t</span>i<span class="b-c">c</span>ito<span class="b-g">g</span>enesis
+    </span>
+    {showSub && (
+      <span class="atcg-sub">
+        <span class="atcg-ticks" aria-hidden="true">
+          <i class="tk-a"></i><i class="tk-t"></i><i class="tk-c"></i><i class="tk-g"></i>
+        </span>
+        <span>atcg.callahan.here</span>
+      </span>
+    )}
+  </span>
+</span>

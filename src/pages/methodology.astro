@@ -1,37 +1,37 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
-<BaseLayout title="Methodology & Trap A-F Rules">
-  <section class="hero" style="padding-bottom:1.5rem;">
-    <span class="badge badge-muted">FORENSIC PROTOCOL · v1.0.0</span>
-    <h1>How Anticitogenesis Separates Real Loops from Citation Noise</h1>
+<BaseLayout title="How It Works">
+  <section class="hero" style="padding-bottom:1.6rem;">
+    <span class="badge badge-g">HOW WE VERIFY LOOPS</span>
+    <h1>Cold Hard Diffs, Zero Guesswork</h1>
     <p>
-      Most temporal inversions on Wikipedia (<code>T0 &lt; T1</code>) are lazy modern citations of older true facts or metadata artifacts—not hoaxes. Anticitogenesis enforces five deterministic pre-LLM guards and a mandatory blind Red-Team archival sweep.
+      Just because a Wikipedia sentence is from 2008 and its footnote is from 2021 doesn&rsquo;t mean Wikipedia invented it. Nine times out of ten, the fact was already true and an editor just grabbed a newer link. Before we publish a case, it has to survive four false-alarm filters.
     </p>
   </section>
 
   <section class="section">
-    <h2>The Six Falsification Traps (<code>Traps A–F</code>)</h2>
+    <h2>What We Rule Out First</h2>
     <div class="card-grid">
       <div class="card">
-        <span class="badge badge-muted">TRAP A · BLIND RED-TEAM SWEEP</span>
-        <h3 style="margin:0.2rem 0;">Lazy Modern Citation of Pre-T0 Fact</h3>
-        <p style="margin:0;color:var(--muted);font-size:0.92rem;">Fact was real in pre-<code>T0</code> books, journals, or newspapers; a later cleanup editor lazily grabbed a newer explainer. Any independent pre-<code>T0</code> primary hit blocks <code>CERTIFIED_CITOGENESIS</code>.</p>
+        <span class="badge badge-a">1 · OLD BOOKS &amp; ARCHIVES</span>
+        <h3 style="margin:0.15rem 0;">Was it already in print before T0?</h3>
+        <p style="margin:0;color:var(--muted);font-size:0.91rem;">We dig through newspapers, print books, journals, and foreign-language sources published <em>before</em> the Wikipedia edit. If the exact fact existed first, it&rsquo;s not citogenesis.</p>
       </div>
       <div class="card">
-        <span class="badge badge-muted">TRAP B · CHRONOLOGY GUARD</span>
-        <h3 style="margin:0.2rem 0;">Live Event / Broadcast Lag</h3>
-        <p style="margin:0;color:var(--muted);font-size:0.92rem;"><code>T0</code> summarized a contemporaneous event or broadcast the week it happened, and <code>T1</code> is a later retrospective.</p>
+        <span class="badge badge-c">2 · FAKE &ldquo;UPDATED&rdquo; DATES</span>
+        <h3 style="margin:0.15rem 0;">Did a website just refresh its timestamp?</h3>
+        <p style="margin:0;color:var(--muted);font-size:0.91rem;">News sites and blogs constantly slap today&rsquo;s date onto 15-year-old pages, and archive bots inject crawl dates. We check Wayback snapshots and page metadata to find the real publication day.</p>
       </div>
       <div class="card">
-        <span class="badge badge-muted">TRAP C1–C3 · DETERMINISTIC PYTHON</span>
-        <h3 style="margin:0.2rem 0;">CMS Re-Dates, Evergreen /about &amp; IABot Dates</h3>
-        <p style="margin:0;color:var(--muted);font-size:0.92rem;">Auto-rejects URLs attached before their stated refresh date (<code>T2 &lt; T1 - 31d</code>), undated institutional <code>/about</code> pages, and <code>#IABot</code> <code>&#123;&#123;Webarchive|date=...&#125;&#125;</code> timestamps.</p>
+        <span class="badge badge-g">3 · VERBATIM FINGERPRINTS</span>
+        <h3 style="margin:0.15rem 0;">Did the outside writer actually copy Wikipedia?</h3>
+        <p style="margin:0;color:var(--muted);font-size:0.91rem;">The smoking gun is when an outside article repeats Wikipedia&rsquo;s exact phrasing, awkward translation quirks, or math typos from the day before it was published.</p>
       </div>
       <div class="card">
-        <span class="badge badge-muted">TRAP E–F · MARKUP GUARDS</span>
-        <h3 style="margin:0.2rem 0;">Boilerplate Collisions &amp; Tail-Clause Refs</h3>
-        <p style="margin:0;color:var(--muted);font-size:0.92rem;">Requires unique high-IDF 6-word bisection anchors per article (<code>Trap E</code>) and flags semicolon-joined sentences where <code>T1</code> only backs the final clause (<code>Trap F</code>).</p>
+        <span class="badge badge-t">4 · DRIFTED FOOTNOTES</span>
+        <h3 style="margin:0.15rem 0;">Does the link even say what Wikipedia claims?</h3>
+        <p style="margin:0;color:var(--muted);font-size:0.91rem;">Sometimes an outside source is completely innocent—an editor just tacked its footnote onto a compound sentence where half the claim isn&rsquo;t in the article at all. We flag those separately.</p>
       </div>
     </div>
   </section>

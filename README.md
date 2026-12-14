@@ -2,7 +2,7 @@
 
 **Autonomous forensic detection, MediaWiki revision-history bisection, and adversarial Red-Team ledgers for Wikipedia circular reporting (*citogenesis*).**
 
-- **Live Observatory:** [https://acg.callahan.here](https://acg.callahan.here)
+- **Live Observatory:** [https://atcg.callahan.here](https://atcg.callahan.here)
 - **Licensing:** Software, Astro components, validators & Python forensics scripts are licensed under **GPL-3.0-only** (`LICENSE`); original forensic prose and structured JSON ledgers/packs (`src/content/**`, `public/ledgers/**`, `public/packs/**`) are licensed under **CC BY 4.0** (with brief Wikipedia `oldid` revision excerpts attributed under CC BY-SA 4.0).
 
 Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWiki revision-bisection engine (`research-system/anticitogenesis_harness.py`) with blind Red-Team archival verification, dual-tier static Astro ledgers (`src/content/cases/` monographs + block-sharded `public/packs/pack-XXXXX.json` ledgers), one-click Wikipedia Talk-page proof slips (`?view=talk-slip`), and a zero-touch Google Drive `.citopack.zip` outbox workflow.
@@ -29,7 +29,7 @@ npm run build            # Run pre-build Astro schema gate & compile static site
 
 ## Zero-Touch Google Drive Outbox Setup (`.citopack.zip`)
 
-`.github/workflows/anticitogenesis-drive-outbox.yml` polls the Google Drive `anticitogenesis/outbox` folder every 5 minutes for `*.citopack.zip` bundles, validates schemas/fingerprints/zero-PII invariants, commits directly to `main` (triggering Cloudflare Workers Builds onto `acg.callahan.here`), and moves bundles into `processed/` (or `failed/`).
+`.github/workflows/anticitogenesis-drive-outbox.yml` polls the Google Drive `anticitogenesis/outbox` folder every 5 minutes for `*.citopack.zip` bundles, validates schemas/fingerprints/zero-PII invariants, commits directly to `main` (triggering Cloudflare Workers Builds onto `atcg.callahan.here`), and moves bundles into `processed/` (or `failed/`).
 
 To activate unattended auto-publishing:
 1. Share the `anticitogenesis` Google Drive workspace folder as **Editor** with your service account (`dragnet-gemini@dragnet-etymology.iam.gserviceaccount.com`).

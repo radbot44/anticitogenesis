@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Machine-readable sharded pack catalog:
-# https://acg.callahan.here/packs/catalog.min.json
+# https://atcg.callahan.here/packs/catalog.min.json

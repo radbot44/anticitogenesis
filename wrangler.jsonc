@@ -7,7 +7,7 @@
     "not_found_handling": "404-page"
   },
   "vars": {
-    "SITE_ORIGIN": "https://acg.callahan.here",
+    "SITE_ORIGIN": "https://atcg.callahan.here",
     "GITHUB_REPO": "radbot44/anticitogenesis",
     "GITHUB_BASE_BRANCH": "main"
   }
