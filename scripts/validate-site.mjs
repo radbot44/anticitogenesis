@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Pre-build Astro schema, temporal-invariant, and PII-sanitization gate.
+ * Pre-build Astro schema, YAML-frontmatter, temporal-invariant, and PII-sanitization gate.
  */
 
 import fs from 'node:fs';
@@ -12,6 +12,91 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 const FORBIDDEN_PII_KEYS = new Set(['t0_user', 't2_user', 'ip_address', 'editor_username']);
+const REQUIRED_FM_KEYS = [
+  'title',
+  'subtitle',
+  'caseId',
+  'citoId',
+  'ledgerSlug',
+  'wikipediaArticle',
+  'verdict',
+  'lagYears',
+  'pubDate',
+  'summary',
+];
+
+let jsYamlLoad = null;
+try {
+  const mod = await import('js-yaml');
+  jsYamlLoad = mod.load || mod.default?.load || null;
+} catch {
+  // Zero-dependency fallback used when node_modules is not installed (e.g. fast outbox poller)
+}
+
+function validateFrontmatterBlock(fm, mdFile, errors) {
+  if (jsYamlLoad) {
+    try {
+      const parsed = jsYamlLoad(fm);
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+        errors.push(`Monograph ${mdFile}: YAML frontmatter did not parse to an object`);
+        return null;
+      }
+      for (const reqKey of REQUIRED_FM_KEYS) {
+        if (!(reqKey in parsed)) {
+          errors.push(`Monograph ${mdFile}: missing required frontmatter key '${reqKey}'`);
+        }
+      }
+    } catch (err) {
+      errors.push(`Monograph ${mdFile}: invalid YAML frontmatter (${err.message})`);
+      return null;
+    }
+  }
+
+  // Always run strict zero-dependency line-level quote & key validation too
+  const seenKeys = new Set();
+  const lines = fm.split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i].trim();
+    if (!raw || raw.startsWith('#')) continue;
+    const m = lines[i].match(/^([A-Za-z0-9_]+):\s*(.*)$/);
+    if (!m) {
+      errors.push(`Monograph ${mdFile}: malformed frontmatter line ${i + 2}: '${lines[i]}'`);
+      continue;
+    }
+    const [, key, valRaw] = m;
+    seenKeys.add(key);
+    const val = valRaw.trim();
+    if (val.startsWith('"')) {
+      if (!val.endsWith('"') || val.length < 2) {
+        errors.push(`Monograph ${mdFile}: unclosed double-quoted YAML value on '${key}'`);
+        continue;
+      }
+      try {
+        JSON.parse(val);
+      } catch (err) {
+        errors.push(`Monograph ${mdFile}: unescaped quote or invalid escape in frontmatter '${key}' (${err.message})`);
+      }
+    } else if (val.startsWith("'")) {
+      if (!val.endsWith("'") || val.length < 2) {
+        errors.push(`Monograph ${mdFile}: unclosed single-quoted YAML value on '${key}'`);
+      } else {
+        const inner = val.slice(1, -1).replace(/''/g, '');
+        if (inner.includes("'")) {
+          errors.push(`Monograph ${mdFile}: unescaped single quote in frontmatter '${key}'`);
+        }
+      }
+    } else if (val.includes(': ')) {
+      errors.push(`Monograph ${mdFile}: unquoted colon ': ' in frontmatter '${key}'`);
+    }
+  }
+
+  for (const reqKey of REQUIRED_FM_KEYS) {
+    if (!seenKeys.has(reqKey)) {
+      errors.push(`Monograph ${mdFile}: missing required frontmatter key '${reqKey}'`);
+    }
+  }
+  return seenKeys;
+}
 
 function scanForPiiKeys(obj, ctx, errors) {
   if (!obj || typeof obj !== 'object') return;
@@ -43,12 +128,14 @@ export function validateSite(rootDir = ROOT) {
   for (const mdFile of caseMdFiles) {
     const slug = mdFile.replace(/\.md$/, '');
     const mdText = fs.readFileSync(path.join(casesDir, mdFile), 'utf-8');
-    const fmMatch = mdText.match(/^---\n([\s\S]*?)\n---/);
+    const fmMatch = mdText.match(/^---\r?\n([\s\S]*?)\r?\n---/);
     if (!fmMatch) {
       errors.push(`Monograph ${mdFile}: missing YAML frontmatter`);
       continue;
     }
     const fm = fmMatch[1];
+    validateFrontmatterBlock(fm, mdFile, errors);
+
     const ledgerMatch = fm.match(/^ledgerSlug:\s*["']?([a-z0-9-]+)["']?\s*$/m);
     const ledgerSlug = ledgerMatch ? ledgerMatch[1] : '';
     if (ledgerSlug !== slug) {

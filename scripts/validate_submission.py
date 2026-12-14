@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-CI Python validation & workspace-sanitization check across all JSON ledgers, packs, and Markdown monographs.
+CI Python validation, YAML frontmatter check, & workspace-sanitization check
+across all JSON ledgers, packs, and Markdown monographs.
 """
 
 import glob
@@ -9,6 +10,11 @@ import os
 import re
 import sys
 
+try:
+    import yaml
+except ImportError:
+    yaml = None
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 FORBIDDEN_PATTERNS = [
     re.compile(r"/working_dir/"),
@@ -16,6 +22,35 @@ FORBIDDEN_PATTERNS = [
     re.compile(r'"t0_user"\s*:'),
     re.compile(r'"t2_user"\s*:'),
 ]
+
+
+def check_frontmatter(raw: str, rel: str, errors: list[str]):
+    m = re.match(r"^---\r?\n([\s\S]*?)\r?\n---", raw)
+    if not m:
+        errors.append(f"{rel}: missing YAML frontmatter delimiter block")
+        return
+    fm = m.group(1)
+    if yaml is not None:
+        try:
+            parsed = yaml.safe_load(fm)
+            if not isinstance(parsed, dict):
+                errors.append(f"{rel}: frontmatter did not parse to a YAML mapping")
+        except Exception as exc:
+            errors.append(f"{rel}: invalid YAML frontmatter ({exc})")
+    for idx, line in enumerate(fm.splitlines(), 2):
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        km = re.match(r"^([A-Za-z0-9_]+):\s*(.*)$", line)
+        if not km:
+            errors.append(f"{rel}:{idx}: malformed frontmatter line")
+            continue
+        val = km.group(2).strip()
+        if val.startswith('"'):
+            try:
+                json.loads(val)
+            except Exception as exc:
+                errors.append(f"{rel}:{idx}: unescaped quote in double-quoted YAML scalar ({exc})")
 
 
 def main() -> int:
@@ -39,9 +74,11 @@ def main() -> int:
             if pat.search(raw):
                 errors.append(f"{rel}: matched forbidden PII or sandbox path pattern '{pat.pattern}'")
 
-    for fp in sorted(glob.glob(os.path.join(ROOT, "src", "content", "cases", "*.md"))):
+    md_files = sorted(glob.glob(os.path.join(ROOT, "src", "content", "cases", "*.md")))
+    for fp in md_files:
         rel = os.path.relpath(fp, ROOT)
         raw = open(fp, "r", encoding="utf-8").read()
+        check_frontmatter(raw, rel, errors)
         for pat in FORBIDDEN_PATTERNS:
             if pat.search(raw):
                 errors.append(f"{rel}: matched forbidden PII or sandbox path pattern '{pat.pattern}'")
@@ -52,7 +89,10 @@ def main() -> int:
             print(f"  - {err}", file=sys.stderr)
         return 1
 
-    print(f"[validate_submission.py] OK — verified {len(json_files)} JSON artifacts and zero PII/path leaks.")
+    print(
+        f"[validate_submission.py] OK — verified {len(json_files)} JSON artifacts, "
+        f"{len(md_files)} Markdown frontmatter blocks, and zero PII/path leaks."
+    )
     return 0
 
 

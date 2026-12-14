@@ -55,7 +55,7 @@ jobs:
       - name: Poll Drive outbox, validate schemas/fingerprints, and auto-commit
         if: env.GOOGLE_SERVICE_ACCOUNT_JSON != ''
         run: |
-          pip install --quiet google-api-python-client google-auth
+          pip install --quiet google-api-python-client google-auth pyyaml
           python3 scripts/poll_drive_outbox.py \
             --max-jobs "${{ inputs.max_jobs || '25' }}" \
             --repo-dir "${GITHUB_WORKSPACE}"

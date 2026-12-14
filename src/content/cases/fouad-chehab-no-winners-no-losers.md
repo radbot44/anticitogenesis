@@ -9,7 +9,7 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 15.72
 pubDate: 2026-12-14
 author: "Joshua Callahan"
-summary: "In Lebanese historiography, 'no victor and no vanquished' (la ghalib wa-la maghlub) was opposition leader Saeb Salam's mid-October 1958 unity-cabinet formula—not an inaugural line by President Fouad Chehab. Yet after English Wikipedia invented the direct quote 'On taking office, Chehab declared: "The revolution has no winners and no losers"' in 2004–2005, The961 copied 71 of 75 consecutive words from the paragraph in November 2019 and was cited back onto Wikipedia in August 2025."
+summary: "In Lebanese historiography, 'no victor and no vanquished' (la ghalib wa-la maghlub) was opposition leader Saeb Salam's mid-October 1958 unity-cabinet formula—not an inaugural line by President Fouad Chehab. Yet after English Wikipedia invented the direct quote 'On taking office, Chehab declared: \"The revolution has no winners and no losers\"' in 2004–2005, The961 copied 71 of 75 consecutive words from the paragraph in November 2019 and was cited back onto Wikipedia in August 2025."
 ---
 
 ## Forensic Overview

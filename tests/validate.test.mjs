@@ -36,3 +36,19 @@ test('validator rejects T1 <= T0 temporal violation and leaked PII keys', () => 
   assert.ok(res.errors.some((e) => e.includes('violates T0')));
   fs.rmSync(tmp, { recursive: true, force: true });
 });
+
+test('validator rejects unescaped double quotes in Markdown YAML frontmatter', () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'anticito-yaml-test-'));
+  fs.cpSync(path.resolve('./src'), path.join(tmp, 'src'), { recursive: true });
+  fs.cpSync(path.resolve('./public'), path.join(tmp, 'public'), { recursive: true });
+
+  const mdFp = path.join(tmp, 'src', 'content', 'cases', 'kfar-hounah.md');
+  const orig = fs.readFileSync(mdFp, 'utf-8');
+  const broken = orig.replace(/^summary:\s*".*"$/m, 'summary: "Broken quote: "The revolution has no winners" inside YAML"');
+  fs.writeFileSync(mdFp, broken);
+
+  const res = validateSite(tmp);
+  assert.equal(res.ok, false);
+  assert.ok(res.errors.some((e) => e.includes('YAML') || e.includes('unescaped quote')));
+  fs.rmSync(tmp, { recursive: true, force: true });
+});

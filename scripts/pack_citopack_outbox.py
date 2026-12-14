@@ -52,6 +52,21 @@ def scan_existing_cases(ledgers_dir: str):
     return max_case + 1, slug_to_case_id
 
 
+def sanitize_frontmatter_line(line: str) -> str:
+    m = re.match(r'^([A-Za-z0-9_]+):\s*"(.*)"\s*(\r?\n?)$', line)
+    if not m:
+        return line
+    key, inner, nl = m.group(1), m.group(2), m.group(3) or "\n"
+    try:
+        json.loads(f'"{inner}"')
+        return line
+    except Exception:
+        # Repair unescaped inner double quotes while preserving already-escaped \"
+        placeholder = "\x00ESCAPED_QUOTE\x00"
+        repaired = inner.replace('\\"', placeholder).replace('"', '\\"').replace(placeholder, '\\"')
+        return f'{key}: "{repaired}"{nl}'
+
+
 def sync_markdown_frontmatter(md_path: str, case_id: str | None, cito_id: str | None):
     lines = open(md_path, "r", encoding="utf-8").read().splitlines(keepends=True)
     out = []
@@ -66,6 +81,8 @@ def sync_markdown_frontmatter(md_path: str, case_id: str | None, cito_id: str | 
                 line = f'caseId: "{case_id}"\n'
             elif cito_id and line.startswith("citoId:"):
                 line = f'citoId: "{cito_id}"\n'
+            else:
+                line = sanitize_frontmatter_line(line)
         out.append(line)
     open(md_path, "w", encoding="utf-8").write("".join(out))
 
