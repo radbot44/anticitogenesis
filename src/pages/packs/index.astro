@@ -4,12 +4,29 @@ import catalog from '../../../public/packs/catalog.min.json';
 ---
 <BaseLayout title="Block-Sharded Pack Ledger">
   <section class="hero" style="padding-bottom:1.5rem;">
-    <span class="badge badge-sky">TIER-2 SHARDED REPOSITORY · 10000+ NAMESPACE</span>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+      <span class="badge badge-sky">TIER-2 SHARDED REPOSITORY · 10000+ NAMESPACE</span>
+      <a href="/packs/catalog.min.json" class="mono">Raw catalog.min.json &nearr;</a>
+    </div>
     <h1>Audited Pack Claims &amp; Negative Controls</h1>
     <p>
       Every audited temporal inversion—both positive circular-reporting loops and falsified <code>Trap A–F</code> negative controls—is permanently fingerprinted in 100-item shards (<code>public/packs/pack-XXXXX.json</code>) so automated harvesters never re-audit known ground.
     </p>
-    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:1.25rem;" id="filter-bar">
+
+    <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;margin-top:1.25rem;">
+      <input
+        id="pack-search"
+        type="search"
+        placeholder="Search article, CITO-ID, publisher, cohort, or claim…"
+        aria-label="Search pack entries"
+        style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:0.48rem 0.85rem;font-size:0.88rem;min-width:280px;flex:1;max-width:420px;"
+      />
+      <span id="visible-count" class="mono" style="color:var(--muted);">
+        Showing {catalog.total_entries} of {catalog.total_entries}
+      </span>
+    </div>
+
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.85rem;" id="filter-bar">
       <button class="btn active" data-filter="ALL">All ({catalog.total_entries})</button>
       <button class="btn" data-filter="CIRCULAR">Circular / Citogenesis ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
       <button class="btn" data-filter="OPEN_ECHO">Stage-1 Open Echoes ({catalog.counts.stage_1_open_echo})</button>
@@ -39,15 +56,19 @@ import catalog from '../../../public/packs/catalog.min.json';
                 : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
                   ? 'TRAP_F'
                   : 'NEG';
+            const wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(e.wikipedia_article.replace(/ /g, '_'))}`;
             return (
               <tr data-group={group}>
                 <td class="mono">
                   {e.monograph_slug ? <a href={`/cases/${e.monograph_slug}/`}>{e.cito_id}</a> : e.cito_id}
                 </td>
-                <td><strong>{e.wikipedia_article}</strong><br /><span class="mono" style="color:var(--muted);">{e.cohort}</span></td>
+                <td>
+                  <a href={wikiUrl} rel="noopener noreferrer"><strong>{e.wikipedia_article}</strong></a><br />
+                  <span class="mono" style="color:var(--muted);">{e.cohort}</span>
+                </td>
                 <td class="mono">
                   T0: <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
-                  T1: {e.t1_verified_date} ({e.lag_years}y)<br />
+                  T1: <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date}</a> ({e.lag_years}y · {e.t1_publisher})<br />
                   T2: <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a>
                 </td>
                 <td>
@@ -69,16 +90,33 @@ import catalog from '../../../public/packs/catalog.min.json';
 
   <script is:inline>
     const btns = document.querySelectorAll('#filter-bar button');
-    const rows = document.querySelectorAll('#pack-table tbody tr');
+    const searchInput = document.getElementById('pack-search');
+    const countEl = document.getElementById('visible-count');
+    const rows = Array.from(document.querySelectorAll('#pack-table tbody tr'));
+    const total = rows.length;
+    let activeGroup = 'ALL';
+
+    function applyFilters() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let shown = 0;
+      for (const r of rows) {
+        const matchGroup = activeGroup === 'ALL' || r.getAttribute('data-group') === activeGroup;
+        const matchText = !q || (r.textContent || '').toLowerCase().includes(q);
+        const vis = matchGroup && matchText;
+        r.hidden = !vis;
+        if (vis) shown++;
+      }
+      if (countEl) countEl.textContent = `Showing ${shown} of ${total}`;
+    }
+
     btns.forEach((btn) => {
       btn.addEventListener('click', () => {
         btns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        const f = btn.getAttribute('data-filter');
-        rows.forEach((r) => {
-          r.hidden = f !== 'ALL' && r.getAttribute('data-group') !== f;
-        });
+        activeGroup = btn.getAttribute('data-filter') || 'ALL';
+        applyFilters();
       });
     });
+    searchInput?.addEventListener('input', applyFilters);
   </script>
 </BaseLayout>

@@ -18,6 +18,7 @@ const { Content } = await render(entry);
 const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
 const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
 const tl = ledger.timeline;
+const wikiArticleUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(ledger.wikipedia_article.replace(/ /g, '_'))}`;
 
 const talkSlipWikitext = `== Circular source notice (${ledger.case_id}: ${ledger.verdict}) ==
 Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
@@ -29,7 +30,7 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
 
 '''Red-Team Prior-Art Summary''': ${ledger.red_team_audit.summary} Per [[WP:CIRCULAR]], this reference derives downstream from Wikipedia's earlier unsourced text and should be replaced with independent pre-${tl.t0_origin.timestamp.slice(0, 4)} scholarship or removed.`;
 ---
-<BaseLayout title={entry.data.title} description={entry.data.summary}>
+<BaseLayout title={entry.data.title} description={entry.data.summary} ogType="article">
   <section class="hero" style="padding-bottom:1.5rem;">
     <div style="display:flex;gap:0.6rem;align-items:center;flex-wrap:wrap;">
       <span class={`badge ${ledger.verdict === 'CERTIFIED_CITOGENESIS' ? 'badge-crimson' : 'badge-amber'}`}>
@@ -37,7 +38,10 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
       </span>
       <span class="badge badge-muted">{ledger.case_id}</span>
       <span class="badge badge-sky">{tl.lag_years_t0_to_t1}y T0&rarr;T1 Lag</span>
-      <a href={`/ledgers/${ledger.slug}.json`} class="mono" style="margin-left:auto;">Raw JSON Ledger &nearr;</a>
+      <div style="margin-left:auto;display:flex;gap:1rem;flex-wrap:wrap;" class="mono">
+        <a href={wikiArticleUrl} rel="noopener noreferrer">Wikipedia: {ledger.wikipedia_article} &nearr;</a>
+        <a href={`/ledgers/${ledger.slug}.json`}>Raw JSON Ledger &nearr;</a>
+      </div>
     </div>
     <h1>{entry.data.title}</h1>
     <p>{entry.data.subtitle}</p>
@@ -67,7 +71,7 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
       {(tl.intermediate_bridges || []).map((b: any) => (
         <div class="step">
           <div class="mono" style="color:var(--accent);">
-            INTERMEDIATE BRIDGE · {b.date} · <a href={b.url} rel="noopener noreferrer">{b.source}</a>
+            INTERMEDIATE BRIDGE · {b.date} · <a href={b.url} rel="noopener noreferrer">{b.source} &nearr;</a>
           </div>
           <div class="quote-box">{b.verbatim_quote}</div>
         </div>
@@ -75,10 +79,10 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
 
       <div class="step step-t1">
         <div class="mono" style="color:var(--accent);">
-          T1 · EXTERNAL ECHO (+{tl.lag_years_t0_to_t1} yrs) · {tl.t1_external_source.verified_true_pub_date_iso} · {tl.t1_external_source.publisher_or_work} (Echo: {tl.t1_external_source.lexical_echo_level})
+          T1 · EXTERNAL ECHO (+{tl.lag_years_t0_to_t1} yrs) · {tl.t1_external_source.verified_true_pub_date_iso} · <a href={tl.t1_external_source.url} rel="noopener noreferrer">{tl.t1_external_source.publisher_or_work}: “{tl.t1_external_source.title}” &nearr;</a> (Echo: {tl.t1_external_source.lexical_echo_level})
         </div>
-        <div style="font-size:0.88rem;color:var(--muted);margin-top:0.3rem;">
-          Live on Wikipedia at T1-1d (<code>oldid={tl.t1_minus_1d_snapshot.revid}</code>): <code>{tl.t1_minus_1d_snapshot.verbatim_clause}</code>
+        <div style="font-size:0.88rem;color:var(--muted);margin-top:0.35rem;">
+          Live on Wikipedia at T1-1d (<a href={`https://en.wikipedia.org/w/index.php?oldid=${tl.t1_minus_1d_snapshot.revid}`} rel="noopener noreferrer">oldid={tl.t1_minus_1d_snapshot.revid}</a>): <code>{tl.t1_minus_1d_snapshot.verbatim_clause}</code>
         </div>
         <div class="quote-box">{tl.t1_external_source.verbatim_echo_quote}</div>
       </div>
@@ -91,6 +95,23 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
           {tl.t2_launder_attachment.secondary_propagation_note || `Wired T1 back onto ${ledger.wikipedia_article} as <ref>.`}
         </p>
       </div>
+    </div>
+
+    <div class="card" style="margin-top:1.25rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+        <span class="badge badge-muted">BLIND RED-TEAM AUDIT · {ledger.red_team_audit.review_id}</span>
+        <span class="mono" style="color:var(--muted);">SHA-256: {ledger.sha256_fingerprint.slice(0, 16)}…</span>
+      </div>
+      <p style="margin:0;font-size:0.93rem;">{ledger.red_team_audit.summary}</p>
+      {(ledger.red_team_audit.prior_art_citations || []).length > 0 && (
+        <ul style="margin:0.35rem 0 0;padding-left:1.2rem;font-size:0.88rem;color:var(--muted);">
+          {ledger.red_team_audit.prior_art_citations.map((p: any) => (
+            <li>
+              <strong>{p.date}</strong> — <a href={p.url} rel="noopener noreferrer">{p.title} &nearr;</a>: {p.note}
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   </section>
 

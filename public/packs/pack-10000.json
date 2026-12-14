@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10000",
   "block_start": 10000,
-  "updated_at": "2026-12-14T16:45:00Z",
+  "updated_at": "2026-12-14T17:15:00Z",
   "entries": [
     {
       "cito_id": "CITO-10000",
@@ -108,7 +108,7 @@
       "t1_stated_date": "2023-09-06",
       "t1_verified_date": "2023-09-06",
       "t1_publisher": "The Daily Telegraph (Sydney)",
-      "t1_url": "https://doi.org/10.1080/09523360903169925",
+      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=1177072448&diff=prev",
       "t2_date": "2023-09-25",
       "t2_revid": 1177072448,
       "lag_years": 11.79,
@@ -117,7 +117,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control (Trap A): 'Subbies' rugby union vernacular attested since 1985 Briars Sporting Club Annual Report and Horton (2009 IJHS); 2023 match report used uncontaminated local shorthand.",
-      "sha256_fingerprint": "f76c57cf4c69b06e72a8a5b9f11e633c556aef748440e33a561f2420c93be3fe"
+      "sha256_fingerprint": "8bf7d3592fcf479b136334e0a9bbe199ef2c36bee6c179e929f0926ed49c48f4"
     },
     {
       "cito_id": "CITO-10005",
@@ -131,7 +131,7 @@
       "t1_stated_date": "2022-12-02",
       "t1_verified_date": "2022-12-02",
       "t1_publisher": "Atlas Obscura",
-      "t1_url": "https://doi.org/10.1666/10-020.1",
+      "t1_url": "https://www.atlasobscura.com/articles/whatcheeria-iowa-predator",
       "t2_date": "2022-12-06",
       "t2_revid": 1125918953,
       "lag_years": 11.52,
@@ -140,7 +140,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control (Trap A): Holotype paper Lombard & Bolt (1995) and Bolt & Lombard (2010) explicitly name Whatcheeria deltae after Delta Quarry near Delta, Iowa.",
-      "sha256_fingerprint": "6172b0beddd48c05089079fd22ce06cc71e5a3ac43f2d69083f6ef8f3ca38e9e"
+      "sha256_fingerprint": "f14c84be3c687433c3db90728426ea62b10e333afb66b3dbc7d258887c7d50ca"
     },
     {
       "cito_id": "CITO-10006",
@@ -154,7 +154,7 @@
       "t1_stated_date": "2018-05-04",
       "t1_verified_date": "2018-05-04",
       "t1_publisher": "Culture Trip",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=957983555&diff=prev",
+      "t1_url": "https://theculturetrip.com/asia/japan/articles/the-creation-of-sonic-the-hedgehog/",
       "t2_date": "2020-05-21",
       "t2_revid": 957983555,
       "lag_years": 6.7,
@@ -163,7 +163,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control (Trap A): Sonic as Sega's 1991 killer app is attested in Evans, Hagiu & Schmalensee (MIT Press, 2006); Culture Trip (2018) did not copy Wikipedia's 'three-year-old Genesis' phrasing.",
-      "sha256_fingerprint": "4c401793b450141bd6093e70e9998528afa3b89c5b49d5b159aac62a9e1657db"
+      "sha256_fingerprint": "af12b8940ea9c1d6dc0208d0c8e9142f4c70772ac159dfcb8f2a7fe4467d58f3"
     },
     {
       "cito_id": "CITO-10007",
@@ -177,7 +177,7 @@
       "t1_stated_date": "2022-06-01",
       "t1_verified_date": "2022-06-01",
       "t1_publisher": "Open Archaeology",
-      "t1_url": "https://doi.org/10.1515/opar-2020-0204",
+      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=1173279844&diff=prev",
       "t2_date": "2023-09-01",
       "t2_revid": 1173279844,
       "lag_years": 3.71,
@@ -186,7 +186,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control (Trap A): 'Neolithic package' is ubiquitous pre-1994 archaeological terminology (Czerniak 1994; Cilingiroglu 2005); Nowak (2022) shows zero echo of Wikipedia's surrounding list.",
-      "sha256_fingerprint": "46e840ccf87082fddc6ceddecb41f8037d724d3f6c9a0ee0bff39b22f5a831af"
+      "sha256_fingerprint": "c3c7456b728d45c0547c377ef95cff0556b61a4f2fb05794329eef0ce2c7c576"
     },
     {
       "cito_id": "CITO-10008",
@@ -200,7 +200,7 @@
       "t1_stated_date": "2019-03-04",
       "t1_verified_date": "2015-09-01",
       "t1_publisher": "ThoughtCo",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=847250191&diff=prev",
+      "t1_url": "https://web.archive.org/web/20180414051946/https://www.thoughtco.com/jerry-lee-lewis-setting-his-pianos-on-fire-on-stage-2523388",
       "t2_date": "2018-06-23",
       "t2_revid": 847250191,
       "lag_years": 2.9,
@@ -209,7 +209,7 @@
       "verification_status": "auto_filtered_deterministic",
       "verdict": "TRAP_C1_CMS_REDATE",
       "summary": "Negative control (Trap C1): Caught deterministically by T2 < T1 invariant (URL attached 2018-06-23, 254 days before ThoughtCo's March 2019 CMS timestamp refresh).",
-      "sha256_fingerprint": "06c47215a26bd33b8216d7ad6fda57e48d3c7254a912a2c1bf45bfc49f2cf6ad"
+      "sha256_fingerprint": "f8fc4b2465c22b8a70c1f0739c77468e73ae683e6a21580ee334886208f43eab"
     },
     {
       "cito_id": "CITO-10009",
@@ -223,7 +223,7 @@
       "t1_stated_date": "2021-09-14",
       "t1_verified_date": "2007-08-30",
       "t1_publisher": "Anglican Church Grammar School (/about-churchie)",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=1077042877&diff=prev",
+      "t1_url": "https://www.churchie.com.au/about-churchie",
       "t2_date": "2022-03-14",
       "t2_revid": 1077042877,
       "lag_years": 8.71,
@@ -232,7 +232,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C2_EVERGREEN_ACCESS_DATE",
       "summary": "Negative control (Trap C2): Citoid scraped CMS modified_time (14 Sept 2021) from an undated evergreen /about-churchie page archived since Aug 2007; 'Churchie' attested in Cole (1986).",
-      "sha256_fingerprint": "b8994ff5c38ae53819af50bcd4754883ef9e7a0173d47734601b76adba922815"
+      "sha256_fingerprint": "43d1547c909d1d06679ffe90e805015344506c88e046be56a4ec8257c5004bdd"
     },
     {
       "cito_id": "CITO-10010",
@@ -246,7 +246,7 @@
       "t1_stated_date": "2021-01-23",
       "t1_verified_date": "2015-01-20",
       "t1_publisher": "Culture Trip (Wayback wrapper)",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=888955010&diff=prev",
+      "t1_url": "https://web.archive.org/web/20210123184908/https://theculturetrip.com/middle-east/israel/articles/the-street-art-of-tel-aviv-s-florentin-neighborhood/",
       "t2_date": "2018-04-06",
       "t2_revid": 835167317,
       "lag_years": -4.17,
@@ -255,7 +255,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C3_WAYBACK_DATE_POISON",
       "summary": "Negative control (Trap C3): IABot {{Webarchive|date=2021-01-23}} snapshot date masked a Jan 2015 Culture Trip ref attached in April 2018; claim was sourced since T0 to Jan 2010 Jerusalem Post.",
-      "sha256_fingerprint": "a8198c35cab5d5745998f8f61523893a4d2ff4819dc7e42e5daf7a131dc41302"
+      "sha256_fingerprint": "56d88133b2613eb85031f58df67c60bf4a547735dcb981a709c7ccd41493a4c4"
     },
     {
       "cito_id": "CITO-10011",
@@ -269,7 +269,7 @@
       "t1_stated_date": "2024-10-19",
       "t1_verified_date": "2024-10-19",
       "t1_publisher": "Comic Book Resources (CBR)",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=1323412836&diff=prev",
+      "t1_url": "https://www.cbr.com/agatha-all-along-ralph-bohner-killed-sparky/",
       "t2_date": "2025-11-21",
       "t2_revid": 1323412836,
       "lag_years": 3.24,
@@ -278,7 +278,7 @@
       "verification_status": "auto_filtered_deterministic",
       "verdict": "TRAP_E_ANCHOR_COLLISION",
       "summary": "Negative control (Trap E): Generic template substring collided with earlier Alioth bullet on same list page; eliminated deterministically via select_unique_high_idf_anchor().",
-      "sha256_fingerprint": "e30b4114e59afb2a0c758d01e4ec49ed17e2e6805984cf1cd7c5fc178347782f"
+      "sha256_fingerprint": "9510d6f3e93ce47b68e62b8ecb4b16271acf416d6c0d131c4dd5f0332f20c4c2"
     }
   ]
 }

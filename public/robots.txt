@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Machine-readable sharded pack catalog:
+# https://anticitogenesis.jjcallah.workers.dev/packs/catalog.min.json

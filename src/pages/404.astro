@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="404 — Record Not Found">
+  <section class="hero" style="border-bottom:none;padding:4rem 0;">
+    <span class="badge badge-crimson">HTTP 404 · UNATTESTED ROUTE</span>
+    <h1>No Forensic Case or Pack Exists at This Path.</h1>
+    <p>
+      The requested URL does not match an active case monograph, sharded pack ledger, or raw JSON artifact.
+    </p>
+    <div style="margin-top:1.5rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+      <a href="/" class="btn" style="text-decoration:none;">Browse Verified Cases &rarr;</a>
+      <a href="/packs/" class="btn" style="text-decoration:none;">Explore Pack Ledgers</a>
+    </div>
+  </section>
+</BaseLayout>

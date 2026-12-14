@@ -1,22 +1,41 @@
 ---
 import '../styles/global.css';
-import { SITE_TITLE, REPO_URL } from '../consts';
+import { SITE_TITLE, SITE_ORIGIN, REPO_URL } from '../consts';
 
 interface Props {
   title: string;
   description?: string;
+  ogType?: 'website' | 'article';
 }
 
-const { title, description = 'Forensic chain-of-custody ledgers for Wikipedia circular reporting (citogenesis).' } = Astro.props;
+const {
+  title,
+  description = 'Forensic chain-of-custody ledgers and MediaWiki revision-history bisection for Wikipedia circular reporting (citogenesis).',
+  ogType = 'website',
+} = Astro.props;
+
 const pathname = Astro.url.pathname;
+const siteBase = (Astro.site ? Astro.site.toString() : SITE_ORIGIN).replace(/\/$/, '');
+const canonicalUrl = `${siteBase}${pathname}`;
+const fullTitle = `${title} — ${SITE_TITLE}`;
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} — {SITE_TITLE}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE_TITLE} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
   </head>
   <body>
     <header class="topbar">
@@ -31,9 +50,9 @@ const pathname = Astro.url.pathname;
           <span>Anticitogenesis</span>
         </a>
         <nav class="navlinks">
-          <a href="/" class={pathname === '/' ? 'active' : ''}>Cases</a>
+          <a href="/" class={pathname === '/' || pathname.startsWith('/cases') ? 'active' : ''}>Cases</a>
           <a href="/packs/" class={pathname.startsWith('/packs') ? 'active' : ''}>Ledger Packs</a>
-          <a href="/methodology/" class={pathname.startsWith('/methodology') ? 'active' : ''}>Methodology & Traps</a>
+          <a href="/methodology/" class={pathname.startsWith('/methodology') ? 'active' : ''}>Methodology &amp; Traps</a>
           <a href={REPO_URL} rel="noopener noreferrer">GitHub</a>
         </nav>
       </div>
@@ -43,7 +62,7 @@ const pathname = Astro.url.pathname;
     </main>
     <footer class="site-footer">
       <div class="wrap">
-        Anticitogenesis v1.0.0 — Dual-pass MediaWiki revision bisection &amp; blind Red-Team archival verification. Prose &amp; ledgers CC BY 4.0; code MIT.
+        Anticitogenesis v1.0.0 — Dual-pass MediaWiki revision bisection &amp; blind Red-Team archival verification. Code licensed under <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener noreferrer">GPL-3.0</a>; research prose &amp; JSON ledgers under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>.
       </div>
     </footer>
   </body>

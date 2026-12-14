@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 import { validateSite } from './scripts/validate-site.mjs';
 
-const siteUrl = process.env.SITE_URL || 'https://github.com/radbot44/anticitogenesis';
+const siteUrl = process.env.SITE_URL || 'https://anticitogenesis.jjcallah.workers.dev';
 
 function anticitogenesisBuildGate() {
   return {
