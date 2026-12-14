@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0018",
+  "slug": "radio-radio-miskel-spillman-appositive",
+  "wikipedia_article": "Radio Radio",
+  "pageid": 3774251,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Originally, the Sex Pistols had been invited to perform on the December 17, 1977 broadcast (hosted by Miskel Spillman, an elderly woman who won SNL's \"Anybody Can Host\" contest), but problems with the Pistols' various criminal records made getting visas in time difficult, and so the invitation was extended to Costello and The Attractions, who were touring Canada and the U.S. at the time.",
+  "core_anchor": "Miskel Spillman, an elderly woman who won SNL",
+  "timeline": {
+    "t0_origin": {
+      "revid": 287783412,
+      "parentid": 286016653,
+      "timestamp": "2009-05-04T04:41:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=287783412&diff=prev",
+      "edit_comment": "unsourced insertion of Miskel Spillman elderly-woman contest appositive and UK import background",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Originally, the [[Sex Pistols]] had been invited to perform on the [[December 17]], [[1977]] broadcast (hosted by [[Miskel Spillman]], an elderly woman who won ''SNL'''s \"Anybody Can Host\" contest), but problems with the Pistols' various criminal records made getting visas in time difficult, and so the invitation was extended to Costello and The Attractions, who were touring [[Canada]] and the U.S. at the time."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 566177329,
+      "timestamp": "2013-07-28T18:11:39Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Originally, the [[Sex Pistols]] had been invited to perform on the December 17, 1977 broadcast (hosted by [[Miskel Spillman]], an elderly woman who won ''SNL'''s \"Anybody Can Host\" contest), but problems with the Pistols' various criminal records made getting visas in time difficult, and so the invitation was extended to Costello and The Attractions, who were touring [[Canada]] and the U.S. at the time."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-09-16",
+      "verified_true_pub_date_iso": "2013-09-16",
+      "url": "https://www.avclub.com/with-radio-radio-an-angry-young-man-turned-snl-on-i-1798240595",
+      "title": "With \"Radio, Radio,\" an Angry Young Man turned SNL on its ear",
+      "publisher_or_work": "The A.V. Club",
+      "verbatim_echo_quote": "The host that night was Miskel Spillman, an elderly woman who had won SNL's \"Anyone Can Host\" contest... The group then launches into \"Radio, Radio,\" a sharp critique of the commercialization broadcasts of live music, and the control that record labels wield over artists.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 956568171,
+      "timestamp": "2020-05-14T02:41:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=956568171&diff=prev",
+      "edit_comment": "attached A.V. Club reference (<ref name='av club'>) to Miskel Spillman / Sex Pistols sentence",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "While rewriting Wikipedia's lead ('concerning the commercialization of radio broadcasts and the power wielded by the recording studios'), The A.V. Club accidentally deleted 'of radio' to produce the ungrammatical scar 'the commercialization broadcasts... wield' alongside the 11-word Miskel Spillman appositive."
+    },
+    "lag_years_t0_to_t1": 4.37,
+    "launder_delay_days_t1_to_t2": 2432
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0018-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 830",
+    "reviewed_at": "2026-12-14T20:30:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1986-01-01",
+    "prior_art_citations": [
+      "Doug Hill & Jeff Weingrad, Saturday Night: A Backstage History of Saturday Night Live (Beech Tree Books, 1986) & Tom Shales & James Andrew Miller, Live From New York (Little, Brown, 2002) \u2014 document the Dec 17, 1977 Miskel Spillman episode, Sex Pistols visa cancellation, and Elvis Costello's 'Radio Radio' switch."
+    ],
+    "summary": "Although the December 17, 1977 SNL episode history is famous (Hill & Weingrad 1986; Shales & Miller 2002), zero pre-2013 books or web pages outside Wikipedia contain the 11-word appositive 'Miskel Spillman, an elderly woman who [had] won SNL's... contest'. Furthermore, The A.V. Club (`2013-09-16`) betrays hasty line-by-line paraphrasing of revid=566177329 via an ungrammatical deletion scar ('the commercialization broadcasts of live music, and the control that record labels wield' <- Wikipedia's 'the commercialization of radio broadcasts and the power wielded by the recording studios'), before being cited back on 2020-05-14 (oldid=956568171)."
+  },
+  "sha256_fingerprint": "7266916221ac369af144d35307807a33610cebdfc01dcaad332102afb8747e92"
+}

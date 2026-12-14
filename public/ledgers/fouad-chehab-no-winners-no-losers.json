@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0011",
+  "slug": "fouad-chehab-no-winners-no-losers",
+  "wikipedia_article": "Fouad Chehab",
+  "pageid": 471482,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "On taking office, Chehab declared, \"The revolution has no winners and no losers\".",
+  "core_anchor": "The revolution has no winners and no losers",
+  "timeline": {
+    "t0_origin": {
+      "revid": 2408791,
+      "parentid": 0,
+      "timestamp": "2004-02-16T04:03:26Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=2408791",
+      "edit_comment": "initial creation of Fouad Chehab article (recast into direct inaugural quote in oldid=14228780 on 2005-04-14)",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Chehab was widely hailed as a force for stability and healing between pro and anti-government forces when he was elected president after resignation of Kamil Chamoun, famously proclaiming that the \"revolution has no winners and no losers\"."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 923699947,
+      "timestamp": "2019-10-30T06:43:58Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Widely trusted by the Muslims for his impartiality, and now supported by the Americans, Chehab was chosen as the consensus candidate to succeed Chamoun as President to restore peace to the country. On taking office, Chehab declared: ''\"The revolution has no winners and no losers\"''. Following a path of moderation and cooperating closely with the various [[religion in Lebanon|religious groups]], and with both secular and religious forces, Chehab was able to cool tensions and bring stability back to the nation."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-11-07",
+      "verified_true_pub_date_iso": "2019-11-07",
+      "url": "https://www.the961.com/fouad-chehab-remains-an-immortal-symbol-of-lebanese-pride/",
+      "title": "Fouad Chehab Remains an Immortal Symbol of Lebanese Pride",
+      "publisher_or_work": "The961",
+      "verbatim_echo_quote": "Widely trusted by the Muslims for his impartiality, Chehab was chosen as the consensus candidate to succeed Chamoun as President of Lebanon to restore peace to the country. On taking office, Chehab declared: \"The revolution has no winners and no losers.\" Following a path of moderation and cooperating closely with the various religious groups, and with both secular and religious forces, Chehab was able to mitigate tensions and bring stability back to the nation.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1308086015,
+      "timestamp": "2025-08-27T11:47:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1308086015&diff=prev",
+      "edit_comment": "cited The961 article back onto Chehab inaugural quote",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "The961 copied 71 of 75 consecutive words from Wikipedia's three-sentence Presidency block (and misread 'Chehab offered to resign' in 1960 as 'Chehab resigned' in the next paragraph); citing The961 in Aug 2025 authenticated Wikipedia's own 2004 speaker misattribution."
+    },
+    "lag_years_t0_to_t1": 15.72,
+    "launder_delay_days_t1_to_t2": 2120
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0011-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 820",
+    "reviewed_at": "2026-12-14T20:24:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Fawwaz Traboulsi, A History of Modern Lebanon (Pluto Press, 2007) & Irene Gendzier, Notes from the Minefield (Columbia University Press, 1997) \u2014 'la ghalib wa-la maghlub' ('no victor, no vanquished') was proclaimed by Sunni opposition leader Saeb Salam in mid-October 1958 upon forming Rashid Karami's four-man unity cabinet, NOT by Fouad Chehab on taking office.",
+      "Lebanese Presidency Archives, Constitutional Oath Speech (Khitab al-Qasam) of President Fouad Chehab to Parliament (1958-09-23) \u2014 contains no 'revolution has no winners and no losers' declaration."
+    ],
+    "summary": "Zero pre-2004 historical sources attribute 'The revolution has no winners and no losers' to Fouad Chehab's September 23, 1958 inaugural address: the famous Arabic formula 'la ghalib wa-la maghlub' ('no victor and no vanquished') was coined weeks later in mid-October 1958 by opposition leader Saeb Salam to end the Kataeb counter-strike. The961 (2019-11-07) copied 71 of 75 consecutive words directly from English Wikipedia (revid=923699947) and was cited back on 2025-08-27 (oldid=1308086015)."
+  },
+  "sha256_fingerprint": "a22ff5fa05f18c63576465495a6c4a1c61126667e350b7e000e77c951529184c"
+}

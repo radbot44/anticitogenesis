@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0015",
+  "slug": "kawa-no-nagare-greatest-japanese-song",
+  "wikipedia_article": "Kawa no Nagare no Y\u014d ni",
+  "pageid": 6532554,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "It was voted the greatest Japanese song of all time during a national poll in 1997 by NHK, with more than 10 million votes.",
+  "core_anchor": "voted the greatest Japanese song of all time",
+  "timeline": {
+    "t0_origin": {
+      "revid": 241839426,
+      "parentid": 236048008,
+      "timestamp": "2008-09-29T19:35:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=241839426&diff=prev",
+      "edit_comment": "unsourced superlative + 10-million-vote mistranslation of NHK's 1997 BS20-seiki Nihon no Uta program title",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "It was voted the greatest Japanese song of all time during a national poll in [[1997]] by [[NHK]], with more than 10 million votes."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1028097900,
+      "timestamp": "2021-06-11T20:44:31Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "It was voted the greatest Japanese song of all time during a national poll in 1997 by [[NHK]], with more than 10 million votes."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-02-07",
+      "verified_true_pub_date_iso": "2022-02-07",
+      "url": "https://www.tokyoweekender.com/art_and_culture/spotlight-hibari-misora/",
+      "title": "Spotlight: Hibari Misora - The Queen of Enka",
+      "publisher_or_work": "Tokyo Weekender",
+      "verbatim_echo_quote": "Eight years after her death, it was voted the greatest Japanese song of all time in a national poll by NHK.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1186643078,
+      "timestamp": "2023-11-24T15:39:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1186643078&diff=prev",
+      "edit_comment": "inserted Tokyo Weekender citation mid-sentence after 'by [[NHK]],'",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Tokyo Weekender lifted the 15-word English superlative and embedded the exact single YouTube video ID (d_Ns_B23LT0) listed in en.wikipedia's External links; pasting <ref name='TokyoWeekender'/> mid-sentence at T2 left the erroneous tail clause 'with more than 10 million votes' (a 23x mistranslation of NHK's broadcast title vs. the song's actual 437,518 votes) sitting live."
+    },
+    "lag_years_t0_to_t1": 13.36,
+    "launder_delay_days_t1_to_t2": 655
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0015-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 820",
+    "reviewed_at": "2026-12-14T20:24:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1997-05-01",
+    "prior_art_citations": [
+      "NHK BS-2 broadcast records, 1000-man-nin Tohyo BS 20-seiki Nihon no Uta ('10-Million-Person Vote: BS 20th-Century Japanese Songs', 1997) \u2014 'Kawa no Nagare no Yo ni' finished #1 with 437,518 votes (43-man 7518-hyo), ahead of 'Ii Hi Tabidachi' (432,345 votes); '10 million' referred to the overall national poll campaign title, not votes for Misora's single."
+    ],
+    "summary": "Misora's 1989 single genuinely placed #1 in NHK BS-2's 1997 '20th-Century Japanese Songs' survey, but with 437,518 votes\u2014not 'more than 10 million votes' (a 2008 Wikipedia mistranslation of the broadcast title '1000-man-nin Tohyo'). Zero pre-2008 English sources use the exact phrase 'voted the greatest Japanese song of all time [during/in] a national poll... by NHK'. Tokyo Weekender (2022-02-07) lifted that wording alongside the exact YouTube video ID d_Ns_B23LT0 from en.wikipedia's External links, and was cited back on 2023-11-24 (oldid=1186643078)."
+  },
+  "sha256_fingerprint": "d5892e2cc4902940de9fc9b5c6f401649de60df201b2b1cfcccc10b70265f192"
+}

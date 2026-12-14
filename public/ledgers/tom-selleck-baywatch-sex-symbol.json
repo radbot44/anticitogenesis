@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0012",
+  "slug": "tom-selleck-baywatch-sex-symbol",
+  "wikipedia_article": "Tom Selleck",
+  "pageid": 277451,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "Selleck was offered the lead role of Mitch Buchannon in Baywatch, but turned down the role because he did not want to be seen as a sex symbol. The role eventually went to David Hasselhoff.",
+  "core_anchor": "offered the lead role of Mitch Buchannon in Baywatch",
+  "timeline": {
+    "t0_origin": {
+      "revid": 413057025,
+      "parentid": 412504925,
+      "timestamp": "2011-02-10T05:30:18Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=413057025&diff=prev",
+      "edit_comment": "unsourced comma-spliced fan edit ('the role was eventually cast as David Hasselhoff')",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Selleck was offered the lead role of Mitch Buchannon in Baywatch but turned down the role because he did not want to be seen as a sex symbol, the role was eventually cast as David Hasselhoff."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 937223883,
+      "timestamp": "2020-01-23T18:20:59Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Selleck was offered the lead role of Mitch Buchannon in ''[[Baywatch]]'', but turned down the role because he did not want to be seen as a sex symbol. The role eventually went to [[David Hasselhoff]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-01-29",
+      "verified_true_pub_date_iso": "2020-01-29",
+      "url": "https://www.mentalfloss.com/entertainment/tv/tom-selleck-facts",
+      "title": "8 Facts About Tom Selleck",
+      "publisher_or_work": "Mental Floss",
+      "verbatim_echo_quote": "Selleck passed on the role of Mitch Buchannon, which eventually went to David Hasselhoff.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1059971842,
+      "timestamp": "2021-12-12T19:17:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1059971842&diff=prev",
+      "edit_comment": "attached Mental Floss URL to end of two-sentence Baywatch block",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Mental Floss lifted 7 of its 8 items from revid=937223883 while omitting 'because he did not want to be seen as a sex symbol'; attaching Mental Floss at T2 laundered both the fabricated Baywatch offer and the omitted sex-symbol motive, which then spread to CheatSheet (2022), TV Guide, and El Pais (2025)."
+    },
+    "lag_years_t0_to_t1": 8.97,
+    "launder_delay_days_t1_to_t2": 683
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0012-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 830",
+    "reviewed_at": "2026-12-14T20:30:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "David Hasselhoff, Don't Hassle the Hoff (St. Martin's Press, 2006) & Tom Selleck, You Never Know: A Memoir (Morrow, 2024) \u2014 0 mentions of any Baywatch / Mitch Buchannon offer to Selleck.",
+      "Wayback Machine snapshots of IMDb Baywatch Trivia (tt0096542/trivia on 2009-08-31) and IMDb Tom Selleck Bio/Trivia (nm0000633/bio on 2010-07-25, 2011-10-07, and 2015-04-18) \u2014 0 occurrences of Baywatch or Mitch Buchannon prior to post-Wikipedia propagation."
+    ],
+    "summary": "Exhaustive pre-2011 trade press, newspaper, memoir, and Wayback IMDb sweeps confirm zero pre-T0 evidence that Tom Selleck was ever offered Mitch Buchannon on Baywatch (which NBC's Brandon Tartikoff and creators Berk, Schwartz, and Bonann developed around Knight Rider star David Hasselhoff). Seven of Mental Floss's eight birthday facts map directly onto revid=937223883, preserving the exact tail phrase 'eventually went to David Hasselhoff', and true T2 (oldid=1059971842, 2021-12-12) cited Mental Floss back onto Tom Selleck."
+  },
+  "sha256_fingerprint": "ea891371a25c9b61a4abaa316f815acf6e18ac52768da81e06d532e27471f71e"
+}

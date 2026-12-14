@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0013",
+  "slug": "pied-piper-hamelin-bettys-art-blog",
+  "wikipedia_article": "Pied Piper of Hamelin",
+  "pageid": 142758,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "It features the colourful figure of the Pied Piper and several figures of children dressed in white.",
+  "core_anchor": "figure of the Pied Piper and several figures of children dressed in white",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1368443,
+      "parentid": 1368329,
+      "timestamp": "2003-08-30T19:30:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1368443&diff=prev",
+      "edit_comment": "unsourced 2003 addition describing Hans Dobbertin stained-glass window reconstruction",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Based on the surviving descriptions a modern reconstruction of the window has been created by [[Hans Dobbertin]]. It features the colorfull figure of the Pied Piper and several figures of children dressed in white."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1001659032,
+      "timestamp": "2021-01-20T18:08:27Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Based on the surviving descriptions, a modern reconstruction of the window has been created by historian Hans Dobbertin. It features the colorful figure of the Pied Piper and several figures of children dressed in white."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-02-06",
+      "verified_true_pub_date_iso": "2021-02-06",
+      "url": "https://www.guobetty.com/blog/2021/2/6/pied-piper-of-hamelin",
+      "title": "Pied Piper of Hamelin",
+      "publisher_or_work": "Betty's Art (guobetty.com)",
+      "verbatim_echo_quote": "According to my research from the internet, the earliest mention of the story seems to have been on a stained-glass window placed in the Church of Hamelin c. 1300. The window was destroyed in 1660 but based on the surviving descriptions, a modern reconstruction of the window has been created by historian Hans Dobbertin. It features the colorful figure of the Pied Piper and several figures of children dressed in white.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1283856848,
+      "timestamp": "2025-04-04T01:40:11Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1283856848&diff=prev",
+      "edit_comment": "replaced failed Marktkirche verification tag with guobetty.com blog URL",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{Failed verification|date=July 2024}} after 21.60 years by citing a personal art portfolio post that literally opens 'According to my research from the internet,' copies 123 consecutive words from Wikipedia, and hyperlinks en.wikipedia.org/wiki/Pied_Piper_of_Hamelin."
+    },
+    "lag_years_t0_to_t1": 17.44,
+    "launder_delay_days_t1_to_t2": 1518
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0013-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 810",
+    "reviewed_at": "2026-12-14T20:25:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1970-01-01",
+    "prior_art_citations": [
+      "Hans Dobbertin, Quellensammlung zur Hamelner Rattenfangersage (Gottingen: Schwartz, 1970) \u2014 Dobbertin's graphic reconstruction (executed in stained glass in 1984 by Klaus Zimmer for the Marktkirche St. Nicolai, Hamelin) visually depicts a multicolored Piper and white-clad child figures."
+    ],
+    "summary": "While Dobbertin's 1970 reconstruction (and Klaus Zimmer's 1984 Marktkirche window) genuinely depicts a multicolored Piper and children in white garments, the German parish page cited on Wikipedia prior to 2025 did not state those visual details in text and was flagged {{Failed verification|date=July 2024}}. Rather than citing Dobbertin (1970), revid=1283856848 (2025-04-04) cleared the tag by citing guobetty.com (2021-02-06), which pasted 123 consecutive words verbatim from revid=1001659032 after writing 'According to my research from the internet,'."
+  },
+  "sha256_fingerprint": "b1cdab5d690f0cc02ad472beec4848853519c4ff884d2ce75f464a61e79fd35e"
+}

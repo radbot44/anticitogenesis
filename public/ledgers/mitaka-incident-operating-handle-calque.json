@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0014",
+  "slug": "mitaka-incident-operating-handle-calque",
+  "wikipedia_article": "Mitaka incident",
+  "pageid": 5466492,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The Mitaka incident was an incident that took place on July 15, 1949, when an unmanned 63 series train with its operating handle tied down drove into Mitaka Station on the Chuo Line, killing six people and injuring 20.",
+  "core_anchor": "with its operating handle tied down drove into Mitaka Station",
+  "timeline": {
+    "t0_origin": {
+      "revid": 205101321,
+      "parentid": 191851598,
+      "timestamp": "2008-04-12T10:17:56Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=205101321&diff=prev",
+      "edit_comment": "unsourced translation calquing Japanese unten handoru as 'with its operating handle tied down'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The {{nihongo|'''Mitaka incident'''|\u4e09\u9df9\u4e8b\u4ef6|Mitaka jiken}} was an incident that took place on [[July 15]] [[1949]] when an unmanned [[runaway train]] with its operating handle tied down drove into [[Mitaka Station]] on the [[Ch\u016b\u014d Main Line|Ch\u016b\u014d Line]] in [[Tokyo]], [[Japan]] killed 6 people and injured 20."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 832547125,
+      "timestamp": "2018-03-26T17:19:25Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The {{nihongo|'''Mitaka incident'''|\u4e09\u9df9\u4e8b\u4ef6|Mitaka jiken}} was an incident that took place on July 15, 1949, when an unmanned [[63 series]] train with its operating handle tied down drove into [[Mitaka Station]] on the [[Ch\u016b\u014d Main Line|Ch\u016b\u014d Line]] in Tokyo, Japan, killing 6 people and injuring 20."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-05-02",
+      "verified_true_pub_date_iso": "2018-05-02",
+      "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/the-three-big-rail-mysteries-that-defined-japans-summer-of-1949/",
+      "title": "The Three Big Rail Mysteries that Defined Japan's Summer of 1949",
+      "publisher_or_work": "Tokyo Weekender",
+      "verbatim_echo_quote": "On the evening of July 15, an unmanned 63 series train, with its operating handle tied down, drove into Mitaka Station, killing six people and injuring 20.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 957562178,
+      "timestamp": "2020-05-19T13:12:53Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=957562178&diff=prev",
+      "edit_comment": "attached Tokyo Weekender ref (<ref name='TBM'>) to lead and History sections",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Tokyo Weekender scraped all three sister Wikipedia articles (Mitaka incident, Shimoyama incident, Matsukawa derailment), reproducing Mitaka's garbled 1955 court-acquittal timeline and misreading Matsukawa's 'JNR Class C51 steam locomotive (C51 133)' as 'a C511 steam locomotive'."
+    },
+    "lag_years_t0_to_t1": 10.05,
+    "launder_delay_days_t1_to_t2": 748
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0014-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 820",
+    "reviewed_at": "2026-12-14T20:24:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1972-01-01",
+    "prior_art_citations": [
+      "Chalmers Johnson, Conspiracy at Matsukawa (University of California Press, 1972) \u2014 describes the July 15, 1949 Mitaka runaway 63-series train ('Its controls had been tied down', 6 killed, 20 injured) without using the non-idiomatic kanji calque 'operating handle'."
+    ],
+    "summary": "While the July 15, 1949 runaway JNR 63-series crash at Mitaka Station is authentic postwar history (with the driver's master controller, unten handoru, tied with cord), standard English railway terminology never calls an EMU master controller an 'operating handle'. Zero pre-2008 English sources contain 'operating handle tied down'\u2014minted unsourced on en.wikipedia at T0 (oldid=205101321), copied across 19 consecutive words by Tokyo Weekender (2018-05-02), and cited back three times on Mitaka incident at T2 (oldid=957562178)."
+  },
+  "sha256_fingerprint": "8e2e1abd622b6a025343d6c7351f50e77ff7c406fc0c14e381d4f2733195db71"
+}

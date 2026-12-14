@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0016",
+  "slug": "hohenzollern-castle-family-memorial",
+  "wikipedia_article": "Hohenzollern Castle",
+  "pageid": 4102332,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The third, and current, castle was built between 1846 and 1867 as a family memorial by Hohenzollern scion King Frederick William IV of Prussia.",
+  "core_anchor": "was built between 1846 and 1867 as a family memorial",
+  "timeline": {
+    "t0_origin": {
+      "revid": 669027278,
+      "parentid": 669024559,
+      "timestamp": "2015-06-28T11:20:36Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=669027278&diff=prev",
+      "edit_comment": "fused 'between 1846 and 1867 as a family memorial{{cn}}' in lead (building on unsourced 2007 body phrase in oldid=109033336)",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The final castle was built between 1846 and 1867 as a family memorial{{cn}} by [[Frederick William IV of Prussia|King Frederick William IV of Prussia]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1002103047,
+      "timestamp": "2021-01-22T21:46:01Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The third, and current, castle was built between 1846 and 1867 as a family memorial{{citation needed|date=June 2015}} by Hohenzollern [[Lineal descendant|scion]] [[Frederick William IV of Prussia|King Frederick William IV of Prussia]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-03-22",
+      "verified_true_pub_date_iso": "2021-03-22",
+      "url": "https://allthatsinteresting.com/hohenzollern-castle",
+      "title": "Experience The Grand Beauty of Germany's Hohenzollern Castle, A Mystical Fortress In The Clouds",
+      "publisher_or_work": "All That's Interesting",
+      "verbatim_echo_quote": "The present structure was built between 1846 and 1867 as a family memorial. ... Then, Hohenzollern scion Crown-Prince Frederick William IV of Prussia built the castle that currently stands on Hohenzollern Burg.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1103220362,
+      "timestamp": "2022-08-08T21:31:32Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1103220362&diff=prev",
+      "edit_comment": "replaced {{citation needed|date=June 2015}} with All That's Interesting ref",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Although All That's Interesting hyperlinked burg-hohenzollern.com/castle-history.html (which dates construction 1850-1867 and uses 'ancestral seat', never 'family memorial' or 'scion'), its text and caption copied Wikipedia's exact {{citation needed}}-tagged lead sentence."
+    },
+    "lag_years_t0_to_t1": 5.73,
+    "launder_delay_days_t1_to_t2": 504
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0016-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 810",
+    "reviewed_at": "2026-12-14T20:25:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1984-01-01",
+    "prior_art_citations": [
+      "Herbert Gers, Hohenzollern Castle, 5th ed. (Hechingen: Administration of Hohenzollern Castle, 1984) & German ADAC/art-history guidebooks ('1850-67 als monumentales Familiendenkmal wiederaufbauen')."
+    ],
+    "summary": "German art-historical guidebooks genuinely characterize the third Burg Hohenzollern (constructed 1850-1867 after Stuler's 1846 plans) as a dynastic Familiendenkmal ('family memorial'). However, neither de:Burg Hohenzollern nor the official castle website linked by All That's Interesting contains '1846 and 1867', 'family memorial', or 'Hohenzollern scion'\u2014proving All That's Interesting (2021-03-22) lifted the exact 9-word sequence 'was built between 1846 and 1867 as a family memorial' and 10 consecutive history beats directly from revid=1002103047 before clearing {{citation needed|date=June 2015}} at T2 (oldid=1103220362)."
+  },
+  "sha256_fingerprint": "82bb4699478b71e970f5db753cd99af6dabb6f0c78e980da017f2e708e7d96cc"
+}

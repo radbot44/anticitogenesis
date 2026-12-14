@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0017",
+  "slug": "lou-gramm-one-dream-footnote-drift",
+  "wikipedia_article": "Lou Gramm",
+  "pageid": 1331214,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Also in 1991, Gramm contributed the song \"One Dream\" to the movie Highlander II: The Quickening.",
+  "core_anchor": "One Dream\" to the movie Highlander II: The Quickening",
+  "timeline": {
+    "t0_origin": {
+      "revid": 666562930,
+      "parentid": 664644739,
+      "timestamp": "2015-06-12T01:21:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=666562930&diff=prev",
+      "edit_comment": "unsourced addition of 1991 Highlander II soundtrack song 'One Dream'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Also in 1991, Gramm contributed the song \"One Dream\" to the movie [[Highlander II : The Quickening]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 971548071,
+      "timestamp": "2020-08-06T20:46:42Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Gramm went on to form the short-lived band [[Shadow King (band)|Shadow King]], which put out one self-titled album on Atlantic in October 1991. Also in 1991, Gramm contributed the song \"One Dream\" to the movie ''[[Highlander II: The Quickening]]''.{{cn|date=August 2019}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-08-11",
+      "verified_true_pub_date_iso": "2020-08-11",
+      "url": "https://www.grunge.com/235631/the-real-reason-singer-lou-gramm-quit-foreigner/",
+      "title": "The Real Reason Singer Lou Gramm Quit Foreigner",
+      "publisher_or_work": "Grunge",
+      "verbatim_echo_quote": "Gramm went on to form the short-lived act Shadow King shortly thereafter, which only released a self-titled album in October 1991. In that same year, Gramm also penned the song \"One Dream\" for the release of Highlander II: The Quickening.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1004271662,
+      "timestamp": "2021-02-01T20:53:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1004271662&diff=prev",
+      "edit_comment": "cleared {{cn|date=August 2019}} by citing Grunge article",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Five days after revid=971548071, Grunge rewrote five consecutive sentences from Lou Gramm's 1990s section\u2014even misattaching Wikipedia's 1999 Las Vegas Sun hyperlink onto Wikipedia's unsourced sentence about 1995's Mr. Moonlight ('saw relative success in Europe despite a lackluster release in the United States')."
+    },
+    "lag_years_t0_to_t1": 5.17,
+    "launder_delay_days_t1_to_t2": 174
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0017-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 810",
+    "reviewed_at": "2026-12-14T20:25:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1991-11-01",
+    "prior_art_citations": [
+      "Highlander II: The Quickening closing film credits (1991) & Original Motion Picture Soundtrack CD (WEA 73657, Track 2: 'One Dream', written by Lou Gramm & Bruce Turgon, performed by The Lou Gramm Band)."
+    ],
+    "summary": "'One Dream' is a real 1991 soundtrack recording by Lou Gramm and Bruce Turgon (`WEA 73657`). However, Grunge (`2020-08-11`) unmistakably scraped Wikipedia (`revid=971548071`) sentence-by-sentence\u2014cloning 'Gramm went on to form the short-lived [band -> act] Shadow King... self-titled album in October 1991' + 'One Dream' / Highlander II + the 1992 LA riots reunion, and accidentally drifting Wikipedia's Las Vegas Sun footnote from sentence 4 onto Wikipedia's unsourced sentence 5 (Mr. Moonlight's European vs. U.S. release)\u2014before being cited back on 2021-02-01 (oldid=1004271662) to delete {{cn|date=August 2019}}."
+  },
+  "sha256_fingerprint": "5fd97439b9db97fe2bfab64ab6afc210287eb55220106d1f1fbd2e3cf6f6f36f"
+}
