@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0007",
+  "slug": "race-film-1100-theaters",
+  "wikipedia_article": "Race film",
+  "pageid": 4328725,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "During the height of their popularity, race films were shown in as many as 1,100 theaters around the country.",
+  "core_anchor": "race films were shown in as many as 1,100 theaters",
+  "timeline": {
+    "t0_origin": {
+      "revid": 42939159,
+      "parentid": 0,
+      "timestamp": "2006-03-09T07:49:28Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=42939159",
+      "edit_comment": "initial page creation of Race film ('1100 theaters'; comma inserted in oldid=150875057 on 2007-08-13)",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "During the height of their popularity, race films were shown in as many as 1100 theaters around the country."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 881267629,
+      "timestamp": "2019-02-01T13:34:37Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "During the height of their popularity, race films were shown in as many as 1,100 theaters around the country."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-02-06",
+      "verified_true_pub_date_iso": "2019-02-06",
+      "url": "https://www.messynessychic.com/2019/02/06/race-movies-and-the-black-owned-studios-that-thrived-next-to-hollywood/",
+      "title": "Race Movies and the Black-Owned Studios that Thrived Next to Hollywood",
+      "publisher_or_work": "Messy Nessy Chic",
+      "verbatim_echo_quote": "During the height of their popularity, race films were shown in as many as 1,100 theaters around the country as an antidote to racism and stereotypes in the entertainment industry.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1000747262,
+      "timestamp": "2021-01-16T14:32:19Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1000747262&diff=prev",
+      "edit_comment": "cited Messy Nessy Chic /2020/02/06/ republication slug to replace {{citation needed|date=November 2020}}",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Messy Nessy Chic bumped its 2019-02-06 article on 2020-02-06 under a secondary /2020/02/06/ URL (which now 301-redirects back to /2019/02/06/); in Nov 2020 Wikipedia tagged its own 2006 sentence {{citation needed}}, and in Jan 2021 an editor cleared that tag by citing Messy Nessy Chic's verbatim copy of the sentence."
+    },
+    "lag_years_t0_to_t1": 12.92,
+    "launder_delay_days_t1_to_t2": 710
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0007-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 500",
+    "reviewed_at": "2026-12-14T18:31:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1977-01-01",
+    "prior_art_citations": [
+      "Thomas Cripps, Slow Fade to Black (Oxford University Press, 1977) & Making Movies Black (1993); Douglas Gomery, Shared Pleasures (1992) — Film Daily Year Book 'Negro Theaters' tallies grew from 410 (1943) and 600 (1947) to roughly 'over 1,000 theaters' by 1949-1950."
+    ],
+    "summary": "While postwar Black-audience movie theater counts genuinely topped ~1,000 venues around 1949-1950 (making 'as many as 1,100 theaters' a plausible upper-bound rounding rather than a fabricated statistic), zero pre-2006 print or scholarly sources contain the 17-word sentence minted at Wikipedia page creation (oldid=42939159). Messy Nessy Chic (2019-02-06) copied all 17 words character-for-character alongside six other sentences from revid=881267629, and was cited back on 2021-01-16 (oldid=1000747262) to delete {{citation needed|date=November 2020}}."
+  },
+  "sha256_fingerprint": "b3be7d9a2655117b4707ab3195f04a4a08d88609295badd390b96109a7e45f15"
+}

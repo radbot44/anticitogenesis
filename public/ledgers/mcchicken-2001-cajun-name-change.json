@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0004",
+  "slug": "mcchicken-2001-cajun-name-change",
+  "wikipedia_article": "McChicken",
+  "pageid": 975147,
+  "cohort": "S2_ETYMOLOGY_NAME",
+  "claim_text": "The name was changed back to just McChicken around 2001, alongside the change to a milder, softer chicken patty.",
+  "core_anchor": "changed back to just McChicken around 2001",
+  "timeline": {
+    "t0_origin": {
+      "revid": 868849731,
+      "parentid": 864938752,
+      "timestamp": "2018-11-14T21:11:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=868849731&diff=prev",
+      "edit_comment": "unsourced year mutation 'around 2000' -> 'around 2001' under existing {{citation needed}}",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "When the McChicken was reintroduced to McDonald's menu in mid-to-late 1997 as a smaller sandwich, it was initially marketed as the Cajun (Style) McChicken. The name was changed back to just McChicken around 2001, alongside the change to a milder, softer chicken patty.{{citation needed|date=August 2012}}"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1244890506,
+      "timestamp": "2024-09-09T20:01:06Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "When the McChicken was reintroduced to McDonald's menu in mid-to-late 1997 as a smaller burger, it was initially marketed as the Cajun (Style) McChicken. The name was changed back to just McChicken around 2001, alongside the change to a milder, softer chicken patty.{{citation needed|date=August 2012}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-01-21",
+      "verified_true_pub_date_iso": "2025-01-21",
+      "url": "https://www.chowhound.com/1760908/mcdonalds-mcchicken-vs-mccrispy-difference/",
+      "title": "McDonald's McChicken Vs McCrispy: What's The Difference?",
+      "publisher_or_work": "Chowhound",
+      "verbatim_echo_quote": "Because of its wavering support, it left the McDonald's menu and returned multiple times (while also going through a name change in 2001 from its original title: the Cajun-style McChicken).",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1312348701,
+      "timestamp": "2025-09-20T04:20:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1312348701&diff=prev",
+      "edit_comment": "replaced 13-year-old {{citation needed|date=August 2012}} with Chowhound ref",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared a 13-year-old {{citation needed|date=August 2012}} tag using a 2025 Chowhound explainer that garbled Wikipedia's own unsourced 'Cajun (Style) McChicken' / 'around 2001' text and does not even mention the 'milder, softer chicken patty' clause."
+    },
+    "lag_years_t0_to_t1": 6.19,
+    "launder_delay_days_t1_to_t2": 242
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0004-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 700",
+    "reviewed_at": "2026-12-14T18:32:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "McDonald's 1980 annual product rollout & trade coverage (Nation's Restaurant News / Advertising Age, 1980) — sandwich debuted nationally in 1980 under the name 'McChicken', never 'Cajun-style McChicken'.",
+      "MediaWiki revision archaeology (oldid=21811397 on 2005-08-25 -> oldid=252100766 on 2008-11-16 -> oldid=667324631 on 2015-06-17 -> oldid=868849731 on 2018-11-14) — documents step-by-step unsourced accretion and the 2018 'around 2000' -> 'around 2001' mutation."
+    ],
+    "summary": "Every element of the sentence evolved via unsourced Wikipedia edits between 2005 and 2018 (with pre-2018 Fandom mirrors still preserving the older 'around 2000' wording). In January 2025 Chowhound misread Wikipedia's parenthetical 'initially marketed as the Cajun (Style) McChicken... changed back to just McChicken around 2001' into the false statement that McChicken underwent 'a name change in 2001 from its original title: the Cajun-style McChicken'; eight months later (oldid=1312348701) Wikipedia cited Chowhound to delete {{citation needed|date=August 2012}}."
+  },
+  "sha256_fingerprint": "1c1321e4ff9bf29842b7eb14b3708472fa8ecda5affbc28b491f3d51d30138eb"
+}

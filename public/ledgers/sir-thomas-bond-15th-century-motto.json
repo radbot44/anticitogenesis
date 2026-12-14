@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0010",
+  "slug": "sir-thomas-bond-15th-century-motto",
+  "wikipedia_article": "Sir Thomas Bond, 1st Baronet",
+  "pageid": 22798702,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "His family motto Orbis non sufficit is shown as Bond's family motto in the film On Her Majesty's Secret Service, and also became the title for the Bond film The World Is Not Enough.",
+  "core_anchor": "family motto Orbis non sufficit",
+  "timeline": {
+    "t0_origin": {
+      "revid": 495108085,
+      "parentid": 472013737,
+      "timestamp": "2012-05-30T10:36:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=495108085&diff=prev",
+      "edit_comment": "inserted unsourced Latin motto 'Orbis non sufficit' onto 2010 James Bond legacy claim (revid=356429810)",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "However, he may be best known today as the supposed ancestor of the fictional spy [[James Bond]]. His family motto ''\"Orbis non sufficit\"'', became the title for a Bond movie, ''[[The World Is Not Enough]]''."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1056555206,
+      "timestamp": "2021-11-22T13:10:29Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "His family motto ''Orbis non sufficit'' is shown as Bond's family motto in the film ''[[On Her Majesty's Secret Service (film)|On Her Majesty's Secret Service]]'', and also became the title for the Bond film ''[[The World Is Not Enough]]''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-01-05",
+      "verified_true_pub_date_iso": "2022-01-05",
+      "url": "https://faroutmagazine.co.uk/how-james-bond-film-the-world-is-not-enough-got-its-name/",
+      "title": "Where James Bond got the title 'The World is Not Enough'",
+      "publisher_or_work": "Far Out Magazine",
+      "verbatim_echo_quote": "The phrase originated from Sir Thomas Bond, 1st Baronet, a 15th-century landowner, who was used by Fleming as an ancient ancestor of the modern-day Bond.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1170195162,
+      "timestamp": "2023-08-13T17:29:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1170195162&diff=prev",
+      "edit_comment": "cited Far Out Magazine article back onto Sir Thomas Bond, 1st Baronet",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Far Out Magazine lifted Wikipedia's exact page title and opening noun ('Sir Thomas Bond, 1st Baronet... landowner') while botching 1620-1685 (17th century) backward into 'a 15th-century landowner'."
+    },
+    "lag_years_t0_to_t1": 9.6,
+    "launder_delay_days_t1_to_t2": 585
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0010-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 700",
+    "reviewed_at": "2026-12-14T18:32:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1963-04-01",
+    "prior_art_citations": [
+      "Bernard Burke, The General Armory of England, Scotland, Ireland, and Wales (1842/1884, p. 98) — arms of Bond baronets of Peckham (created 1658) with motto 'Orbis non sufficit'.",
+      "Ian Fleming, On Her Majesty's Secret Service (Jonathan Cape, 1963, Ch. 6 'Sable Basilisk') — College of Arms herald links 007 to 'Sir Thomas Bond, Baronet of Peckham... Comptroller of the household of the Queen Mother' and 'Orbis non sufficit'."
+    ],
+    "summary": "Ian Fleming genuinely used Sir Thomas Bond of Peckham (c. 1620-1685) and the Peckham baronetcy's motto Orbis non sufficit in his 1963 novel On Her Majesty's Secret Service (and the 1969 film displays the arms of the 3rd Baronet, 'Died 1734'). However, neither Fleming nor the 1969 film uses the exact string 'Sir Thomas Bond, 1st Baronet... landowner'—which Far Out Magazine (2022-01-05) scraped directly from Wikipedia's lead sentence while misconverting '1620-1685' backward into 'a 15th-century landowner', before being cited back onto Sir Thomas Bond, 1st Baronet on 2023-08-13 (oldid=1170195162)."
+  },
+  "sha256_fingerprint": "cc75f2e6acb2d992be07fe48a4e9f0896be83744f8773c50f7d46e7b9dd1881b"
+}

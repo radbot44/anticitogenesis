@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0008",
+  "slug": "hermann-von-teschenberg-wikipedia-credit",
+  "wikipedia_article": "Hermann von Teschenberg",
+  "pageid": 38267428,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "He was also a transvestite and photographed several times wearing women's clothing for the Committee magazine.",
+  "core_anchor": "photographed several times wearing women's clothing for the Committee magazine",
+  "timeline": {
+    "t0_origin": {
+      "revid": 533776806,
+      "parentid": 0,
+      "timestamp": "2013-01-19T01:01:38Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=533776806",
+      "edit_comment": "initial creation of English Wikipedia Hermann von Teschenberg stub without inline footnotes",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "He was also a [[transvestite]] and photographed several times wearing women's clothing for the Committee magazine."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 839168153,
+      "timestamp": "2018-05-01T18:25:47Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "He was also a [[Transvestism|transvestite]] and photographed several times wearing women's clothing for the Committee magazine."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-05-30",
+      "verified_true_pub_date_iso": "2019-05-28",
+      "url": "https://www.messynessychic.com/2019/05/28/meet-the-winners-of-drag-race-100-years-ago/",
+      "title": "Meet the Winners of Drag Race 100 Years Ago",
+      "publisher_or_work": "Messy Nessy Chic",
+      "verbatim_echo_quote": "At least he could count on Hermann von Teschenberg, a female transvestite, pal of Oscar Wilde, and staple of the ball scene to always turn out a full look: [Caption:] Hermann von Teschenberg in and out traditional female clothing Wikipedia",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1221930079,
+      "timestamp": "2024-05-02T21:06:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1221930079&diff=prev",
+      "edit_comment": "added inline Messy Nessy Chic footnote to previously unfootnoted stub",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Messy Nessy Chic literally embeds <a href='https://en.wikipedia.org/wiki/Hermann_von_Teschenberg'>Wikipedia</a> in the caption right below Teschenberg's portraits and never mentions the Scientific-Humanitarian Committee magazine (a compound Trap F defect)."
+    },
+    "lag_years_t0_to_t1": 6.35,
+    "launder_delay_days_t1_to_t2": 1801
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0008-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 500",
+    "reviewed_at": "2026-12-14T18:31:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1905-01-01",
+    "prior_art_citations": [
+      "Magnus Hirschfeld, Geschlechtsubergange (1905, serialized in Jahrbuch fur sexuelle Zwischenstufen) & obituary in Jahrbuch 12 (1912).",
+      "Charlotte Wolff, Magnus Hirschfeld: A Portrait of a Pioneer in Sexology (1986, pp. 104-105); Bernd-Ulrich Hergemoller, Mann fur Mann: Biographisches Lexikon (1998; 2nd ed. LIT Verlag, 2010, p. 1166 — listed in the T0 Further Reading/Bibliography)."
+    ],
+    "summary": "Teschenberg's female-dress portraits in Hirschfeld's Jahrbuch fur sexuelle Zwischenstufen are authentic 1905 primary history (and Hergemoller 2010 p. 1166 was already listed at the bottom of the T0 stub). However, Messy Nessy Chic (2019-05-28) openly derived its blurb and composite portrait directly from en.wikipedia—literally linking <a href='https://en.wikipedia.org/wiki/Hermann_von_Teschenberg'>Wikipedia</a> as its caption credit—and omitted the 'Committee magazine' detail entirely, making the 2024 T2 footnote an explicit self-linked WP:CIRCULAR loop."
+  },
+  "sha256_fingerprint": "87c8e1bf69a53c216de631259e4addef5f2808b07a3dbb1d6f474ddd780c6248"
+}

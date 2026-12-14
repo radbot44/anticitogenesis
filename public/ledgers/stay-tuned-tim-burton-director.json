@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0005",
+  "slug": "stay-tuned-tim-burton-director",
+  "wikipedia_article": "Stay Tuned (film)",
+  "pageid": 1673495,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "Tim Burton was originally chosen to be the director on account of his art and style, but left to direct Batman Returns.",
+  "core_anchor": "Tim Burton was originally chosen to be the director",
+  "timeline": {
+    "t0_origin": {
+      "revid": 619369181,
+      "parentid": 614691483,
+      "timestamp": "2014-08-01T01:37:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=619369181&diff=prev",
+      "edit_comment": "unsourced lead-paragraph insertion with broken grammar ('due do it's art and style')",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Originally, [[Tim Burton]] was going to direct it due do it's art and style that were in his other films. But left to direct ''[[Batman Returns]]''."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 826634064,
+      "timestamp": "2018-02-20T05:32:04Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "[[Tim Burton]] was originally chosen to be the director on account of his art and style, but left to direct ''[[Batman Returns]]''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-02-22",
+      "verified_true_pub_date_iso": "2018-02-22",
+      "url": "https://www.denofgeek.com/movies/looking-back-at-stay-tuned/",
+      "title": "Looking back at Stay Tuned",
+      "publisher_or_work": "Den of Geek",
+      "verbatim_echo_quote": "Production company Morgan Creek (funded by Warner Bros) had eyes on Tim Burton to direct... When they invited him to helm Stay Tuned he said that only a Batman sequel, over which he had full creative control, would lure him back.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 850936394,
+      "timestamp": "2018-07-18T23:37:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=850936394&diff=prev",
+      "edit_comment": "attached Den of Geek citation with inverted date/accessdate parameters",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "The T2 citation swapped date ('July 18, 2018') and accessdate ('February 22, 2018'); that exact inverted-date footnote was subsequently copied onto Wikipedia's 'Tim Burton's unrealized projects' list."
+    },
+    "lag_years_t0_to_t1": 3.56,
+    "launder_delay_days_t1_to_t2": 146
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0005-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 600",
+    "reviewed_at": "2026-12-14T18:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "AFI Catalog of Feature Films, Stay Tuned (1992) (Film ID 59399, indexing Daily Variety 1990-04-24 & 1991-07-30 and Los Angeles Times 1990-05-08 & 1994-06-14) — 0 mentions of Tim Burton; confirms independent Morgan Creek bought the spec script on 1990-04-20 and Warner Bros. did not sign on as domestic distributor until July 1991, months after Peter Hyams was hired.",
+      "Robin Brunet, 'Stay Tuned', Cinefantastique Vol. 23, No. 1 (August 1992, pp. 14-15) — Morgan Creek SVP Larry Katz explicitly names their spring 1990 director shortlist: 'Dante, Zemeckis, Joe Johnston' (omitting Burton).",
+      "Marc Shapiro, Starlog #181 (Aug 1992, pp. 77-80) & #182 (Sept 1992, pp. 46-49) and Joseph McBride, Variety (1992-08-17) — 0 mentions of Tim Burton."
+    ],
+    "summary": "Contemporary 1990-1992 trade records actively falsify the claim and Den of Geek's embellished Warner Bros. narrative: independent Morgan Creek purchased Stay Tuned on April 20, 1990 (while Burton was filming Edward Scissorhands for Fox), shortlisted Joe Dante, Robert Zemeckis, and Joe Johnston (Cinefantastique Aug 1992), and hired Peter Hyams in spring 1991—months before Warner Bros. acquired domestic distribution rights in July 1991."
+  },
+  "sha256_fingerprint": "384b706e08b639b312ce09e11b8168b990775c4d07d051fbba7e06efa4c54146"
+}

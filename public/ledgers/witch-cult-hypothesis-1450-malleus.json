@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0006",
+  "slug": "witch-cult-hypothesis-1450-malleus",
+  "wikipedia_article": "Witch-cult hypothesis",
+  "pageid": 20198419,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "This idea of an organized witch-cult originates in the second half of the 15th century, notoriously expounded in the 1486 Malleus Maleficarum.",
+  "core_anchor": "idea of an organized witch-cult originates in the second half of the 15th century",
+  "timeline": {
+    "t0_origin": {
+      "revid": 251749735,
+      "parentid": 251748700,
+      "timestamp": "2008-11-14T11:38:48Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=251749735&diff=prev",
+      "edit_comment": "/* Tartarotti */ added unsourced Early Modern precedents section",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "This idea of an organized witch-cult originates in the second half of the 15th century, notoriously expounded in the 1486 ''[[Malleus Maleficarum]]''."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1088620322,
+      "timestamp": "2022-05-19T04:32:30Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "This idea of an organized witch-cult originates in the second half of the 15th century, notoriously expounded in the 1486 ''[[Malleus Maleficarum]]''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-05-23",
+      "verified_true_pub_date_iso": "2022-05-23",
+      "url": "https://www.historicmysteries.com/history/witch-cult-hypothesis/24415/",
+      "title": "\"Thou Shalt Not Suffer a Witch to Live\": The Witch-Cult Hypothesis",
+      "publisher_or_work": "Historic Mysteries",
+      "verbatim_echo_quote": "The idea of a cult of witches began in 1450 when a Catholic clergyman wrote a book called Malleus Maleficarum.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1265491731,
+      "timestamp": "2024-12-27T05:33:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1265491731&diff=prev",
+      "edit_comment": "/* Early modern precedents */ added ref",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached a bare Historic Mysteries URL (formatted into {{cite web}} by bots) that had misconverted Wikipedia's 'second half of the 15th century... 1486 Malleus Maleficarum' into a 36-year chronological error ('began in 1450 when a Catholic clergyman wrote a book called Malleus Maleficarum')."
+    },
+    "lag_years_t0_to_t1": 13.52,
+    "launder_delay_days_t1_to_t2": 949
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0006-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 500",
+    "reviewed_at": "2026-12-14T18:31:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Norman Cohn, Europe's Inner Demons (1975) & Richard Kieckhefer, 'Mythologies of Witchcraft in the Fifteenth Century', Magic, Ritual, and Witchcraft 1:1 (2006) — the demonological Sabbat/sect emerged in the FIRST half of the 15th century (1428-1438 Valais/Dauphine trials, Errores Gazariorum, Nider's Formicarius), NOT the second half.",
+      "Wolfgang Behringer & Christopher S. Mackay, The Hammer of Witches (Cambridge University Press, 2009) — Heinrich Kramer's 1486 Malleus Maleficarum famously downplayed/omitted the organized collective Witches' Sabbat rather than expounding an organized witch-cult."
+    ],
+    "summary": "Wikipedia's unsourced 2008 sentence committed a double historiographical error—dating the organized Satanic witch-sect concept to the 'second half of the 15th century' (rather than the 1430s Alpine treatises) and attributing it to the 1486 Malleus Maleficarum (which rejects/omits Sabbat assemblies). On 2022-05-23 Historic Mysteries scraped that exact sentence under 'The Witch-Cult Hypothesis', mechanically converting 'second half of the 15th century' + 'Malleus Maleficarum' into 'began in 1450 when a Catholic clergyman wrote a book called Malleus Maleficarum', and on 2024-12-27 (oldid=1265491731) Wikipedia cited Historic Mysteries back to verify its 2008 claim."
+  },
+  "sha256_fingerprint": "5e08bcdec678e9071be07c86f41371189dd98fc6da09115529afdcf8579186bb"
+}

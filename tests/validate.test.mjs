@@ -9,13 +9,13 @@ import { validateSite } from '../scripts/validate-site.mjs';
 test('live repository passes full pack and site pre-build validation', () => {
   const packRes = validatePacks({ writeCatalog: false });
   assert.equal(packRes.ok, true, `Pack errors: ${packRes.errors.join('; ')}`);
-  assert.equal(packRes.catalog.total_entries, 12);
-  assert.equal(packRes.catalog.counts.certified_citogenesis, 1);
-  assert.equal(packRes.catalog.counts.circular_textual_echo, 1);
+  assert.ok(packRes.catalog.total_entries >= 28, `Expected >= 28 pack entries, got ${packRes.catalog.total_entries}`);
+  assert.ok(packRes.catalog.counts.certified_citogenesis >= 5, `Expected >= 5 certified citogenesis, got ${packRes.catalog.counts.certified_citogenesis}`);
+  assert.ok(packRes.catalog.counts.circular_textual_echo >= 5, `Expected >= 5 circular echoes, got ${packRes.catalog.counts.circular_textual_echo}`);
 
   const siteRes = validateSite();
   assert.equal(siteRes.ok, true, `Site errors: ${siteRes.errors.join('; ')}`);
-  assert.equal(siteRes.stats.monographs, 2);
+  assert.ok(siteRes.stats.monographs >= 10, `Expected >= 10 published monographs, got ${siteRes.stats.monographs}`);
 });
 
 test('validator rejects T1 <= T0 temporal violation and leaked PII keys', () => {

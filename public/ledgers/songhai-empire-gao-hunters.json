@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0003",
+  "slug": "songhai-empire-gao-hunters",
+  "wikipedia_article": "Songhai Empire",
+  "pageid": 588220,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The Gao were hunters and specialized in hunting river animals such as crocodiles and hippopotamus.",
+  "core_anchor": "Gao were hunters and specialized in hunting river animals",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1015814842,
+      "parentid": 1015751647,
+      "timestamp": "2021-04-03T18:35:01Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1015814842&diff=prev",
+      "edit_comment": "spelling cleanup mutating 'Gow' ethnonym to 'Gao'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Another group of people that moved into the area to live off of the Niger's resources were the Gao people. The Gao were hunters and specialized in hunting river animals such as [[crocodile]] and [[hippopotamus]].{{citation needed|date=January 2017}}"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1151676512,
+      "timestamp": "2023-04-25T14:40:53Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Another group of people that moved into the area to live off of Niger's resources were the Gao people. The Gao were hunters and specialized in hunting river animals such as [[crocodile]] and [[hippopotamus]].{{citation needed|date=January 2017}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-04-26",
+      "verified_true_pub_date_iso": "2023-04-26",
+      "url": "https://www.historicmysteries.com/history/songhai/32758/",
+      "title": "Songhai: The African Empire that Grew Greater than the Mali",
+      "publisher_or_work": "Historic Mysteries",
+      "verbatim_echo_quote": "The Gao people joined them in this area and specialized in hunting animals that lived in the river such as the hippopotamus and the crocodile.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1343557284,
+      "timestamp": "2026-03-15T02:03:56Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1343557284&diff=prev",
+      "edit_comment": "/* Early inhabitants */ citation added",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Replaced {{Citation needed|date=October 2024}} (originally tagged January 2017) with Historic Mysteries (2023), laundering Wikipedia's own 2021 'Gow' -> 'Gao' spelling corruption; the phantom 'Gao people' hunter caste also spread downstream to TheCollector (2023-11-24)."
+    },
+    "lag_years_t0_to_t1": 2.06,
+    "launder_delay_days_t1_to_t2": 1054
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0003-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 500",
+    "reviewed_at": "2026-12-14T18:31:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Jean Rouch, Les Songhay (Presses Universitaires de France, 1954) — distinguishes Sorko river harpooners from Gow land hunters; Gao is the Niger Bend capital city, not a hunter caste.",
+      "Paul Stoller, Embodying Colonial Memories (Routledge, 1995) & John Hunwick, Timbuktu and the Songhay Empire (Brill, 1999/2003).",
+      "David C. Conrad, Empires of Medieval West Africa: Ghana, Mali, and Songhay (Chelsea House, 2005/2009, p. 49) — source of Wikipedia's 2014 sentence using the spelling 'Gow', never 'Gao'."
+    ],
+    "summary": "Zero pre-April-2021 historical or ethnographic sources ever refer to a river-hunting caste called 'the Gao people'. In 2014 an editor copied David C. Conrad (2005, p. 49) unsourced with the ethnonym 'Gow'; on 2021-04-03 (oldid=1015814842) a typo-cleanup pass mutated 'Gow' into the city name 'Gao'. Historic Mysteries (2023-04-26) paraphrased Wikipedia sequentially—reproducing the 'Gao people' mutation—and was cited back on 2026-03-15 (oldid=1343557284) to remove {{citation needed}}."
+  },
+  "sha256_fingerprint": "7d2323a900bea767f908451364ea64793739d082bf2e9aff48272d5d07cbfc23"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0009",
+  "slug": "hosono-house-tatami-translation-echo",
+  "wikipedia_article": "Hosono House",
+  "pageid": 42110866,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Hosono wanted to emulate The Band's Music from Big Pink and James Taylor's One Man Dog.",
+  "core_anchor": "emulate The Band's Music from Big Pink and James Taylor's One Man Dog",
+  "timeline": {
+    "t0_origin": {
+      "revid": 598133739,
+      "parentid": 0,
+      "timestamp": "2014-03-04T17:39:21Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=598133739",
+      "edit_comment": "initial creation of English Wikipedia Hosono House article translated from ja.wikipedia without inline citations",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Hosono wanted to emulate [[The Band]]'s ''[[Music from Big Pink]]'' and [[James Taylor]]'s ''[[One Man Dog]]'' with this album, recording equipment technology had evolved enough for domestic recordings of good quality be feasible, and going to the center of the city to reach a recording studio was somewhat inconvenient."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1243783135,
+      "timestamp": "2024-09-03T12:12:21Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Hosono wanted to emulate [[The Band]]'s ''[[Music from Big Pink]]'' and [[James Taylor]]'s ''[[One Man Dog]]''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-04-01",
+      "verified_true_pub_date_iso": "2025-04-01",
+      "url": "https://faroutmagazine.co.uk/hosono-house-album-that-launched-a-lo-fi-revolution/",
+      "title": "The album that sparked a lo-fi revolution",
+      "publisher_or_work": "Far Out Magazine",
+      "verbatim_echo_quote": "Haruomi corraled his Caramel Mama backing band to cut 1973’s Hosono House, a debut LP born from his love of The Band’s Music from Big Pink and James Taylor’s One Man Dog. ... each instrument was captured during afternoon sessions in his 144-square-foot bedroom unprocessed from the small space’s amplifiers, lending the record its unique sonic character.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1362910862,
+      "timestamp": "2026-07-06T23:34:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1362910862&diff=prev",
+      "edit_comment": "added Far Out Magazine inline reference to unsourced 2014 recording history",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Far Out Magazine reproduced three English-Wikipedia-unique translation mutations ('8 tatami mats' -> '144-square-foot bedroom', mistranslating 'not direct line-in from amplifiers' into 'unprocessed from the small space's amplifiers', and lowercase 'Bon Voyage co'), proving direct scraping of en.wikipedia."
+    },
+    "lag_years_t0_to_t1": 11.08,
+    "launder_delay_days_t1_to_t2": 461
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0009-01",
+    "auditor_role": "Blind Red-Team Auditor Shard 700",
+    "reviewed_at": "2026-12-14T18:32:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2012-10-03",
+    "prior_art_citations": [
+      "Masakazu Kitanaka, liner notes to Haruomi Hosono, HOSONO HOUSE (Bellwood 40th Anniversary Collection CD reissue, King Records KICS-2561, 2012-10-03), cited on Japanese Wikipedia ja:HOSONO HOUSE (oldid=50484343, 2014-01-25)."
+    ],
+    "summary": "Cross-lingual revision forensics reveals that while Hosono's dual inspiration from Music from Big Pink and One Man Dog genuinely derives from Masakazu Kitanaka's October 2012 Bellwood CD liner notes (via ja.wikipedia), the March 2014 English Wikipedia translator dropped the KICS-2561 footnote and introduced three distinct English translation artifacts ('144-square-foot bedroom' for 8 tatami mats, 'recorded unprocessed from the amplifiers' garbling the Japanese negation of line-in recording, and 'Bon Voyage co.'). Far Out Magazine (2025-04-01) reproduced all three English-Wikipedia-only mutations before being cited back onto en.wikipedia on 2026-07-06 (oldid=1362910862)."
+  },
+  "sha256_fingerprint": "c3488193dea866205feccbb3669496a9cdb63e5c13d74141878825678617a85b"
+}
