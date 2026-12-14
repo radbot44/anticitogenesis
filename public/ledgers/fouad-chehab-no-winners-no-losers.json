@@ -43,7 +43,15 @@
       "secondary_propagation_note": "The961 copied 71 of 75 consecutive words from Wikipedia's three-sentence Presidency block (and misread 'Chehab offered to resign' in 1960 as 'Chehab resigned' in the next paragraph); citing The961 in Aug 2025 authenticated Wikipedia's own 2004 speaker misattribution."
     },
     "lag_years_t0_to_t1": 15.72,
-    "launder_delay_days_t1_to_t2": 2120
+    "launder_delay_days_t1_to_t2": 2120,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391539935,
+      "parentid": 1375974533,
+      "timestamp": "2026-12-14T22:20:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391539935&diff=prev",
+      "note": "Removed misattributed 'no winners and no losers' inaugural quote and circular November 2019 The961 reference per WP:CIRCULAR."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
@@ -54,8 +62,8 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "Fawwaz Traboulsi, A History of Modern Lebanon (Pluto Press, 2007) & Irene Gendzier, Notes from the Minefield (Columbia University Press, 1997) \u2014 'la ghalib wa-la maghlub' ('no victor, no vanquished') was proclaimed by Sunni opposition leader Saeb Salam in mid-October 1958 upon forming Rashid Karami's four-man unity cabinet, NOT by Fouad Chehab on taking office.",
-      "Lebanese Presidency Archives, Constitutional Oath Speech (Khitab al-Qasam) of President Fouad Chehab to Parliament (1958-09-23) \u2014 contains no 'revolution has no winners and no losers' declaration."
+      "Fawwaz Traboulsi, A History of Modern Lebanon (Pluto Press, 2007) & Irene Gendzier, Notes from the Minefield (Columbia University Press, 1997) — 'la ghalib wa-la maghlub' ('no victor, no vanquished') was proclaimed by Sunni opposition leader Saeb Salam in mid-October 1958 upon forming Rashid Karami's four-man unity cabinet, NOT by Fouad Chehab on taking office.",
+      "Lebanese Presidency Archives, Constitutional Oath Speech (Khitab al-Qasam) of President Fouad Chehab to Parliament (1958-09-23) — contains no 'revolution has no winners and no losers' declaration."
     ],
     "summary": "Zero pre-2004 historical sources attribute 'The revolution has no winners and no losers' to Fouad Chehab's September 23, 1958 inaugural address: the famous Arabic formula 'la ghalib wa-la maghlub' ('no victor and no vanquished') was coined weeks later in mid-October 1958 by opposition leader Saeb Salam to end the Kataeb counter-strike. The961 (2019-11-07) copied 71 of 75 consecutive words directly from English Wikipedia (revid=923699947) and was cited back on 2025-08-27 (oldid=1308086015)."
   },

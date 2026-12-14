@@ -43,7 +43,15 @@
       "secondary_propagation_note": "The T2 citation swapped date ('July 18, 2018') and accessdate ('February 22, 2018'); that exact inverted-date footnote was subsequently copied onto Wikipedia's 'Tim Burton's unrealized projects' list."
     },
     "lag_years_t0_to_t1": 3.56,
-    "launder_delay_days_t1_to_t2": 146
+    "launder_delay_days_t1_to_t2": 146,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391539804,
+      "parentid": 1381007833,
+      "timestamp": "2026-12-14T22:18:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391539804&diff=prev",
+      "note": "Removed unsourced July 2014 Tim Burton director rumor and circular February 2018 Den of Geek footnote per WP:CIRCULAR."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",

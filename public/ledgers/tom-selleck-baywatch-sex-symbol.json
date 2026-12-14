@@ -43,7 +43,15 @@
       "secondary_propagation_note": "Mental Floss lifted 7 of its 8 items from revid=937223883 while omitting 'because he did not want to be seen as a sex symbol'; attaching Mental Floss at T2 laundered both the fabricated Baywatch offer and the omitted sex-symbol motive, which then spread to CheatSheet (2022), TV Guide, and El Pais (2025)."
     },
     "lag_years_t0_to_t1": 8.97,
-    "launder_delay_days_t1_to_t2": 683
+    "launder_delay_days_t1_to_t2": 683,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391539716,
+      "parentid": 1389985357,
+      "timestamp": "2026-12-14T22:17:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391539716&diff=prev",
+      "note": "Removed unsourced 2011 Baywatch casting rumor and circular 2020 Mental Floss citation per WP:CIRCULAR and WP:BLP."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
@@ -54,8 +62,8 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "David Hasselhoff, Don't Hassle the Hoff (St. Martin's Press, 2006) & Tom Selleck, You Never Know: A Memoir (Morrow, 2024) \u2014 0 mentions of any Baywatch / Mitch Buchannon offer to Selleck.",
-      "Wayback Machine snapshots of IMDb Baywatch Trivia (tt0096542/trivia on 2009-08-31) and IMDb Tom Selleck Bio/Trivia (nm0000633/bio on 2010-07-25, 2011-10-07, and 2015-04-18) \u2014 0 occurrences of Baywatch or Mitch Buchannon prior to post-Wikipedia propagation."
+      "David Hasselhoff, Don't Hassle the Hoff (St. Martin's Press, 2006) & Tom Selleck, You Never Know: A Memoir (Morrow, 2024) — 0 mentions of any Baywatch / Mitch Buchannon offer to Selleck.",
+      "Wayback Machine snapshots of IMDb Baywatch Trivia (tt0096542/trivia on 2009-08-31) and IMDb Tom Selleck Bio/Trivia (nm0000633/bio on 2010-07-25, 2011-10-07, and 2015-04-18) — 0 occurrences of Baywatch or Mitch Buchannon prior to post-Wikipedia propagation."
     ],
     "summary": "Exhaustive pre-2011 trade press, newspaper, memoir, and Wayback IMDb sweeps confirm zero pre-T0 evidence that Tom Selleck was ever offered Mitch Buchannon on Baywatch (which NBC's Brandon Tartikoff and creators Berk, Schwartz, and Bonann developed around Knight Rider star David Hasselhoff). Seven of Mental Floss's eight birthday facts map directly onto revid=937223883, preserving the exact tail phrase 'eventually went to David Hasselhoff', and true T2 (oldid=1059971842, 2021-12-12) cited Mental Floss back onto Tom Selleck."
   },

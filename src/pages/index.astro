@@ -18,9 +18,12 @@ const cases = rawCases.map((entry) => {
     t1Year: tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4),
     t2Year: tl.t2_launder_attachment.timestamp.slice(0, 4),
     publisher: tl.t1_external_source.publisher_or_work,
+    t3: tl.t3_remediation ?? null,
   };
 });
 
+const fixedCount = cases.filter((c) => Boolean(c.t3)).length;
+const stillLiveCount = cases.length - fixedCount;
 const circularTotal = catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo;
 const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
 ---
@@ -65,8 +68,8 @@ const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
 
     <div class="kpi-grid">
       <div class="kpi-card kpi-a">
-        <div class="kpi-val">{cases.length}</div>
-        <div class="kpi-lbl">Published Cases</div>
+        <div class="kpi-val">{fixedCount} <span style="font-size:1rem;color:var(--muted);font-weight:500;">/ {cases.length}</span></div>
+        <div class="kpi-lbl">Fixed on Wikipedia</div>
       </div>
       <div class="kpi-card kpi-t">
         <div class="kpi-val">{circularTotal}</div>
@@ -86,19 +89,52 @@ const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
   <section class="section">
     <div class="section-head">
       <h2>Verified Circular Cases</h2>
-      <span class="mono" style="color:var(--muted);">Click any case for the full diff trail &amp; Talk-page fix</span>
+      <span id="case-visible-count" class="mono" style="color:var(--muted);">
+        Showing {cases.length} of {cases.length} cases ({fixedCount} fixed, {stillLiveCount} still live)
+      </span>
     </div>
 
-    <div class="case-grid">
-      {cases.map(({ entry, ledger, t0Year, t1Year, t2Year, publisher }) => {
+    <div class="home-controls">
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap;" id="case-filter-bar">
+        <button class="btn active" type="button" data-cfilter="ALL">All ({cases.length})</button>
+        <button class="btn" type="button" data-cfilter="LIVE">Still Live on Wikipedia ({stillLiveCount})</button>
+        <button class="btn" type="button" data-cfilter="FIXED">Fixed on Wikipedia ({fixedCount})</button>
+        <button class="btn" type="button" data-cfilter="CERTIFIED">Certified Citogenesis</button>
+        <button class="btn" type="button" data-cfilter="ECHO">Circular Echoes</button>
+      </div>
+      <input
+        id="case-search"
+        class="home-search"
+        type="search"
+        placeholder="Search article, publisher, or claim…"
+        aria-label="Search published cases"
+      />
+    </div>
+
+    <div class="case-grid" id="case-grid">
+      {cases.map(({ entry, ledger, t0Year, t1Year, t2Year, publisher, t3 }) => {
         const isCertified = entry.data.verdict === 'CERTIFIED_CITOGENESIS';
+        const isFixed = Boolean(t3);
         return (
-          <article class="case-card">
+          <article
+            class="case-card"
+            data-status={isFixed ? 'FIXED' : 'LIVE'}
+            data-verdict={isCertified ? 'CERTIFIED' : 'ECHO'}
+          >
             <div class="case-card-top">
-              <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
-                {humanizeVerdict(entry.data.verdict)}
-              </span>
-              <span class="mono" style="color:var(--muted);font-size:0.78rem;">
+              <div style="display:flex;gap:0.4rem;align-items:center;flex-wrap:wrap;">
+                <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
+                  {humanizeVerdict(entry.data.verdict)}
+                </span>
+                {isFixed ? (
+                  <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed" title={`Cleaned up on Wikipedia in oldid=${t3.revid}`}>
+                    &#10003; Fixed
+                  </a>
+                ) : (
+                  <span class="status-live">Live on Wiki</span>
+                )}
+              </div>
+              <span class="mono" style="color:var(--muted);font-size:0.77rem;">
                 {entry.data.caseId}
               </span>
             </div>
@@ -120,11 +156,54 @@ const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
 
             <div class="case-card-foot">
               <a href={`/cases/${entry.data.ledgerSlug}/`}>See the receipts &rarr;</a>
-              <a href={`/cases/${entry.data.ledgerSlug}/?view=talk-slip`} class="mono" style="color:var(--muted);font-size:0.78rem;">Talk-page fix</a>
+              {isFixed ? (
+                <a href={t3.diff_url} rel="noopener noreferrer" class="mono" style="color:var(--base-a);font-size:0.78rem;">Cleanup diff &nearr;</a>
+              ) : (
+                <a href={`/cases/${entry.data.ledgerSlug}/?view=talk-slip`} class="mono" style="color:var(--muted);font-size:0.78rem;">Talk-page fix</a>
+              )}
             </div>
           </article>
         );
       })}
     </div>
   </section>
+
+  <script is:inline>
+    const fBtns = document.querySelectorAll('#case-filter-bar button');
+    const cSearch = document.getElementById('case-search');
+    const cCount = document.getElementById('case-visible-count');
+    const cards = Array.from(document.querySelectorAll('#case-grid .case-card'));
+    const totalCases = cards.length;
+    let activeFilter = 'ALL';
+
+    function filterCases() {
+      const q = (cSearch?.value || '').trim().toLowerCase();
+      let shown = 0;
+      for (const card of cards) {
+        const st = card.getAttribute('data-status');
+        const vd = card.getAttribute('data-verdict');
+        const matchFilter =
+          activeFilter === 'ALL' ||
+          (activeFilter === 'LIVE' && st === 'LIVE') ||
+          (activeFilter === 'FIXED' && st === 'FIXED') ||
+          (activeFilter === 'CERTIFIED' && vd === 'CERTIFIED') ||
+          (activeFilter === 'ECHO' && vd === 'ECHO');
+        const matchText = !q || (card.textContent || '').toLowerCase().includes(q);
+        const vis = matchFilter && matchText;
+        card.hidden = !vis;
+        if (vis) shown++;
+      }
+      if (cCount) cCount.textContent = `Showing ${shown} of ${totalCases} cases`;
+    }
+
+    fBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        fBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.getAttribute('data-cfilter') || 'ALL';
+        filterCases();
+      });
+    });
+    cSearch?.addEventListener('input', filterCases);
+  </script>
 </BaseLayout>

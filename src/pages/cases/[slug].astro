@@ -25,6 +25,7 @@ const tl = ledger.timeline;
 const wikiArticleUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(ledger.wikipedia_article.replace(/ /g, '_'))}`;
 const isCertified = ledger.verdict === 'CERTIFIED_CITOGENESIS';
 const bridgeYear = tl.intermediate_bridges?.[0]?.date?.slice(0, 4) ?? null;
+const t3 = tl.t3_remediation ?? null;
 
 const talkSlipWikitext = `== Circular source notice (${ledger.case_id}: ${ledger.verdict}) ==
 Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
@@ -43,6 +44,13 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
         {humanizeVerdict(ledger.verdict)}
       </span>
       <span class="badge badge-muted">{ledger.case_id} · {entry.data.citoId}</span>
+      {t3 ? (
+        <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed">
+          &#10003; Fixed on Wikipedia ({t3.timestamp.slice(0, 10)}) &nearr;
+        </a>
+      ) : (
+        <span class="status-live">Still Live on Wikipedia</span>
+      )}
       <div style="margin-left:auto;display:flex;gap:1rem;flex-wrap:wrap;" class="mono">
         <a href={wikiArticleUrl} rel="noopener noreferrer">Wikipedia: {ledger.wikipedia_article} &nearr;</a>
         <a href={`/ledgers/${ledger.slug}.json`}>Raw JSON &nearr;</a>
@@ -132,6 +140,17 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
           {tl.t2_launder_attachment.secondary_propagation_note || `Attached ${tl.t1_external_source.publisher_or_work} back onto ${ledger.wikipedia_article} as the footnote.`}
         </p>
       </div>
+
+      {t3 && (
+        <div class="step step-t3">
+          <div class="mono" style="color:var(--base-a);">
+            &#10003; T3 · FIXED ON WIKIPEDIA · {t3.timestamp.slice(0, 10)} · <a href={t3.diff_url} rel="noopener noreferrer">oldid={t3.revid}</a>
+          </div>
+          <p style="margin:0.45rem 0 0;font-size:0.92rem;color:var(--text);">
+            {t3.note}
+          </p>
+        </div>
+      )}
     </div>
 
     <div class="card" style="margin-top:1.2rem;">

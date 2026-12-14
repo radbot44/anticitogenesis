@@ -43,7 +43,15 @@
       "secondary_propagation_note": "Cleared {{Failed verification|date=July 2024}} after 21.60 years by citing a personal art portfolio post that literally opens 'According to my research from the internet,' copies 123 consecutive words from Wikipedia, and hyperlinks en.wikipedia.org/wiki/Pied_Piper_of_Hamelin."
     },
     "lag_years_t0_to_t1": 17.44,
-    "launder_delay_days_t1_to_t2": 1518
+    "launder_delay_days_t1_to_t2": 1518,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391540060,
+      "parentid": 1391242288,
+      "timestamp": "2026-12-14T22:21:11Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391540060&diff=prev",
+      "note": "Replaced circular guobetty.com personal blog citation with Hans Dobbertin's 1970 monograph Quellensammlung zur Hamelner Rattenfängersage."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -54,7 +62,7 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1970-01-01",
     "prior_art_citations": [
-      "Hans Dobbertin, Quellensammlung zur Hamelner Rattenfangersage (Gottingen: Schwartz, 1970) \u2014 Dobbertin's graphic reconstruction (executed in stained glass in 1984 by Klaus Zimmer for the Marktkirche St. Nicolai, Hamelin) visually depicts a multicolored Piper and white-clad child figures."
+      "Hans Dobbertin, Quellensammlung zur Hamelner Rattenfangersage (Gottingen: Schwartz, 1970) — Dobbertin's graphic reconstruction (executed in stained glass in 1984 by Klaus Zimmer for the Marktkirche St. Nicolai, Hamelin) visually depicts a multicolored Piper and white-clad child figures."
     ],
     "summary": "While Dobbertin's 1970 reconstruction (and Klaus Zimmer's 1984 Marktkirche window) genuinely depicts a multicolored Piper and children in white garments, the German parish page cited on Wikipedia prior to 2025 did not state those visual details in text and was flagged {{Failed verification|date=July 2024}}. Rather than citing Dobbertin (1970), revid=1283856848 (2025-04-04) cleared the tag by citing guobetty.com (2021-02-06), which pasted 123 consecutive words verbatim from revid=1001659032 after writing 'According to my research from the internet,'."
   },

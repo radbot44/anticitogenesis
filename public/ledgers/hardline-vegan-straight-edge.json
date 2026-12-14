@@ -52,7 +52,15 @@
       "secondary_propagation_note": "Removed an 8-year-old {{citation needed|date=June 2013}} tag 43 days after the blog interview went online, even though the interview neither predates 2005 nor supports 'by the mid-1980s'."
     },
     "lag_years_t0_to_t1": 15.86,
-    "launder_delay_days_t1_to_t2": 43
+    "launder_delay_days_t1_to_t2": 43,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391540160,
+      "parentid": 1383005969,
+      "timestamp": "2026-12-14T22:22:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391540160&diff=prev",
+      "note": "Removed unsourced October 2005 'vegan straight edge' coining claim and circular September 2021 blog interview footnote per WP:CIRCULAR."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",

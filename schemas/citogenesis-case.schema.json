@@ -229,6 +229,41 @@
             "integer",
             "null"
           ]
+        },
+        "t3_remediation": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "status",
+            "revid",
+            "timestamp",
+            "diff_url"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "FIXED_ON_WIKIPEDIA"
+              ]
+            },
+            "revid": {
+              "type": "integer"
+            },
+            "parentid": {
+              "type": "integer"
+            },
+            "timestamp": {
+              "type": "string"
+            },
+            "diff_url": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
         }
       }
     },

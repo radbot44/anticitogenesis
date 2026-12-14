@@ -74,11 +74,25 @@ def main() -> int:
         .execute()
     )
     files = res.get("files", [])
+    repo_dir = os.path.abspath(args.repo_dir)
+    # Sync any newly cleaned-up Wikipedia articles (zero PII) even when outbox is empty
+    subprocess.run([sys.executable, "scripts/sync_wikipedia_fixes.py"], cwd=repo_dir, check=False)
+
     if not files:
-        print("[poll_drive_outbox] No queued *.citopack.zip bundles in Drive outbox.")
+        diff_fix = subprocess.run(["git", "status", "--porcelain", "public/ledgers"], cwd=repo_dir, capture_output=True, text=True)
+        if diff_fix.stdout.strip():
+            subprocess.run([sys.executable, "scripts/validate_submission.py"], cwd=repo_dir, check=True)
+            subprocess.run(["node", "scripts/validate-site.mjs"], cwd=repo_dir, check=True)
+            subprocess.run(["git", "config", "user.name", "anticitogenesis-bot"], cwd=repo_dir, check=True)
+            subprocess.run(["git", "config", "user.email", "actions@users.noreply.github.com"], cwd=repo_dir, check=True)
+            subprocess.run(["git", "add", "public/ledgers"], cwd=repo_dir, check=True)
+            subprocess.run(["git", "commit", "-m", "chore(fixes): mark newly cleaned-up Wikipedia articles as FIXED_ON_WIKIPEDIA"], cwd=repo_dir, check=True)
+            subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=repo_dir, check=True)
+            subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=repo_dir, check=True)
+        else:
+            print("[poll_drive_outbox] No queued *.citopack.zip bundles in Drive outbox.")
         return 0
 
-    repo_dir = os.path.abspath(args.repo_dir)
     ingested = []
 
     for fmeta in files:
