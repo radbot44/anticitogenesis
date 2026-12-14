@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "anticitogenesis",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "vars": {
+    "GITHUB_REPO": "radbot44/anticitogenesis",
+    "GITHUB_BASE_BRANCH": "main"
+  }
+}

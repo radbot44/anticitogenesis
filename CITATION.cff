@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Anticitogenesis: Forensic Ledgers & Adversarial Verification of Wikipedia Circular Reporting"
+message: "If you use Anticitogenesis ledgers, schemas, or bisection tools in research, please cite this repository."
+type: dataset
+authors:
+  - family-names: Callahan
+    given-names: Joshua
+version: 1.0.0
+date-released: "2026-12-14"
+license: CC-BY-4.0
+repository-code: "https://github.com/radbot44/anticitogenesis"

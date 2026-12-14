@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0001",
+  "slug": "hardline-vegan-straight-edge",
+  "wikipedia_article": "Hardline (subculture)",
+  "pageid": 393968,
+  "cohort": "S2_ETYMOLOGY_NAME",
+  "claim_text": "Rat had allegedly coined the term \"vegan straight edge\" by the mid-1980s.",
+  "core_anchor": "coined the term vegan straight edge",
+  "timeline": {
+    "t0_origin": {
+      "revid": 26340845,
+      "parentid": 26235949,
+      "timestamp": "2005-10-24T07:04:25Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=26340845&diff=prev",
+      "edit_comment": "Massive overhaul from one who was there",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Unknown to most, Rat had coined the term \"vegan straight edge\" by the mid-1980s."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2017-01-09",
+        "source": "DIY Conspiracy — 'Statement: An Interview With the Godfather of Vegan Straight Edge'",
+        "url": "https://diyconspiracy.net/statement-tracing-the-roots-of-vegan-straight-edge/",
+        "verbatim_quote": "Ha, well, if you read about Hardline on Wikipedia, it states that I came up with the term Vegan Straight Edge. I've recently spoken to Sean Muttaqi (Vegan Reich) about this, and he confirms that it was me! Despite being drug/alcohol-free for well over 30 years, my memory is terrible. ... I've never called myself straight edge.",
+        "note": "Subject Patrick 'Rat' Poole explicitly attributes the coining claim to having read the unsourced Hardline Wikipedia article."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1029651128,
+      "timestamp": "2021-06-21T07:16:14Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Rat had allegedly coined the term \"vegan straight edge\" by the mid-1980s.{{citation needed|date=June 2013}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-09-04",
+      "verified_true_pub_date_iso": "2021-09-04",
+      "url": "https://oldmansmettle.com/2021/09/04/rat-of-the-apostles-statement-and-hardline-vegan-sxe-band-unborn-on-the-old-days-new-projects-going-from-one-extreme-to-another-and-bidding-farewell-to-england/",
+      "title": "Rat of THE APOSTLES, UNBORN and hardline vegan sXe band STATEMENT on the old days, new projects, going from one extreme to another, and bidding farewell to England",
+      "publisher_or_work": "Old Man's Mettle",
+      "verbatim_echo_quote": "Sean has said that I coined the term \"vegan straight edge\", but, as I've said, my memory is so bad I've had to ask him several times to confirm that.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1050423384,
+      "timestamp": "2021-10-17T18:47:04Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1050423384&diff=prev",
+      "edit_comment": "/* History */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Removed an 8-year-old {{citation needed|date=June 2013}} tag 43 days after the blog interview went online, even though the interview neither predates 2005 nor supports 'by the mid-1980s'."
+    },
+    "lag_years_t0_to_t1": 15.86,
+    "launder_delay_days_t1_to_t2": 43
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0001-01",
+    "auditor_role": "Blind Red-Team Auditor Shard A",
+    "reviewed_at": "2026-12-14T07:17:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-October-2005 print, zine, or web sources credit Patrick 'Rat' Poole with coining 'vegan straight edge' in the mid-1980s (Statement's Prepare For Battle 7\" EP appeared c. 1988-1990 and Poole never identified as straight edge). Poole explicitly stated in Jan 2017 that he first saw the claim on Wikipedia's Hardline page."
+  },
+  "sha256_fingerprint": "cc28f772db4eef9aeb50aa5f3b5dc3ea079333cadb8304da939f44997bdd4611"
+}

@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anticitogenesis Case Monograph Ledger Schema (v1.0.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "slug",
+    "wikipedia_article",
+    "pageid",
+    "cohort",
+    "claim_text",
+    "core_anchor",
+    "timeline",
+    "verification_status",
+    "verdict",
+    "red_team_audit",
+    "sha256_fingerprint"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^CASE-\\d{4,5}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "wikipedia_article": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pageid": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cohort": {
+      "type": "string"
+    },
+    "claim_text": {
+      "type": "string",
+      "minLength": 10
+    },
+    "core_anchor": {
+      "type": "string",
+      "minLength": 4
+    },
+    "timeline": {
+      "type": "object",
+      "required": [
+        "t0_origin",
+        "t1_minus_1d_snapshot",
+        "t1_external_source",
+        "t2_launder_attachment",
+        "lag_years_t0_to_t1"
+      ],
+      "properties": {
+        "t0_origin": {
+          "type": "object",
+          "required": [
+            "revid",
+            "timestamp",
+            "diff_url",
+            "unsourced_at_birth",
+            "verbatim_clause"
+          ],
+          "properties": {
+            "revid": {
+              "type": "integer"
+            },
+            "parentid": {
+              "type": "integer"
+            },
+            "timestamp": {
+              "type": "string"
+            },
+            "diff_url": {
+              "type": "string"
+            },
+            "edit_comment": {
+              "type": "string"
+            },
+            "created_with_article": {
+              "type": "boolean"
+            },
+            "unsourced_at_birth": {
+              "type": "boolean"
+            },
+            "verbatim_clause": {
+              "type": "string"
+            }
+          }
+        },
+        "intermediate_bridges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "source",
+              "url",
+              "verbatim_quote"
+            ],
+            "properties": {
+              "date": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "verbatim_quote": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "t1_minus_1d_snapshot": {
+          "type": "object",
+          "required": [
+            "revid",
+            "timestamp",
+            "had_citation_needed_tag",
+            "unsourced",
+            "verbatim_clause"
+          ],
+          "properties": {
+            "revid": {
+              "type": "integer"
+            },
+            "timestamp": {
+              "type": "string"
+            },
+            "had_citation_needed_tag": {
+              "type": "boolean"
+            },
+            "unsourced": {
+              "type": "boolean"
+            },
+            "verbatim_clause": {
+              "type": "string"
+            }
+          }
+        },
+        "t1_external_source": {
+          "type": "object",
+          "required": [
+            "stated_pub_date_iso",
+            "verified_true_pub_date_iso",
+            "url",
+            "title",
+            "publisher_or_work",
+            "verbatim_echo_quote",
+            "lexical_echo_level"
+          ],
+          "properties": {
+            "stated_pub_date_iso": {
+              "type": "string"
+            },
+            "verified_true_pub_date_iso": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "publisher_or_work": {
+              "type": "string"
+            },
+            "verbatim_echo_quote": {
+              "type": "string"
+            },
+            "lexical_echo_level": {
+              "type": "string",
+              "enum": [
+                "HIGH",
+                "MEDIUM",
+                "LOW",
+                "NONE"
+              ]
+            }
+          }
+        },
+        "t2_launder_attachment": {
+          "type": "object",
+          "required": [
+            "revid",
+            "timestamp",
+            "diff_url",
+            "cleared_citation_needed_tag"
+          ],
+          "properties": {
+            "revid": {
+              "type": "integer"
+            },
+            "timestamp": {
+              "type": "string"
+            },
+            "diff_url": {
+              "type": "string"
+            },
+            "edit_comment": {
+              "type": "string"
+            },
+            "cleared_citation_needed_tag": {
+              "type": "boolean"
+            },
+            "secondary_propagation_note": {
+              "type": "string"
+            }
+          }
+        },
+        "lag_years_t0_to_t1": {
+          "type": "number"
+        },
+        "launder_delay_days_t1_to_t2": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "independently_agent_reviewed",
+        "human_verified"
+      ]
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "CERTIFIED_CITOGENESIS",
+        "CIRCULAR_TEXTUAL_ECHO"
+      ]
+    },
+    "red_team_audit": {
+      "type": "object",
+      "required": [
+        "review_id",
+        "auditor_role",
+        "reviewed_at",
+        "pre_t0_prior_art_found",
+        "prior_art_citations",
+        "summary"
+      ],
+      "properties": {
+        "review_id": {
+          "type": "string"
+        },
+        "auditor_role": {
+          "type": "string"
+        },
+        "reviewed_at": {
+          "type": "string"
+        },
+        "pre_t0_prior_art_found": {
+          "type": "boolean"
+        },
+        "earliest_prior_art_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prior_art_citations": {
+          "type": "array"
+        },
+        "summary": {
+          "type": "string"
+        }
+      }
+    },
+    "sha256_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import catalog from '../../../public/packs/catalog.min.json';
+---
+<BaseLayout title="Block-Sharded Pack Ledger">
+  <section class="hero" style="padding-bottom:1.5rem;">
+    <span class="badge badge-sky">TIER-2 SHARDED REPOSITORY · 10000+ NAMESPACE</span>
+    <h1>Audited Pack Claims &amp; Negative Controls</h1>
+    <p>
+      Every audited temporal inversion—both positive circular-reporting loops and falsified <code>Trap A–F</code> negative controls—is permanently fingerprinted in 100-item shards (<code>public/packs/pack-XXXXX.json</code>) so automated harvesters never re-audit known ground.
+    </p>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:1.25rem;" id="filter-bar">
+      <button class="btn active" data-filter="ALL">All ({catalog.total_entries})</button>
+      <button class="btn" data-filter="CIRCULAR">Circular / Citogenesis ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
+      <button class="btn" data-filter="OPEN_ECHO">Stage-1 Open Echoes ({catalog.counts.stage_1_open_echo})</button>
+      <button class="btn" data-filter="TRAP_F">Trap F Ref Hygiene ({catalog.counts.trap_f_hygiene_flags})</button>
+      <button class="btn" data-filter="NEG">Falsified Negative Controls ({catalog.counts.negative_controls})</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div style="overflow-x:auto;">
+      <table class="ledger-table" id="pack-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Wikipedia Article</th>
+            <th>T0 &rarr; T1 &rarr; T2</th>
+            <th>Verdict</th>
+            <th>Claim &amp; Red-Team Audit Summary</th>
+          </tr>
+        </thead>
+        <tbody>
+          {catalog.entries.map((e) => {
+            const group = (e.verdict === 'CERTIFIED_CITOGENESIS' || e.verdict === 'CIRCULAR_TEXTUAL_ECHO')
+              ? 'CIRCULAR'
+              : e.verdict === 'STAGE_1_OPEN_ECHO'
+                ? 'OPEN_ECHO'
+                : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
+                  ? 'TRAP_F'
+                  : 'NEG';
+            return (
+              <tr data-group={group}>
+                <td class="mono">
+                  {e.monograph_slug ? <a href={`/cases/${e.monograph_slug}/`}>{e.cito_id}</a> : e.cito_id}
+                </td>
+                <td><strong>{e.wikipedia_article}</strong><br /><span class="mono" style="color:var(--muted);">{e.cohort}</span></td>
+                <td class="mono">
+                  T0: <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
+                  T1: {e.t1_verified_date} ({e.lag_years}y)<br />
+                  T2: <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a>
+                </td>
+                <td>
+                  <span class={`badge ${group === 'CIRCULAR' ? 'badge-crimson' : group === 'OPEN_ECHO' || group === 'TRAP_F' ? 'badge-amber' : 'badge-muted'}`}>
+                    {e.verdict}
+                  </span>
+                </td>
+                <td>
+                  <div style="margin-bottom:0.3rem;">“{e.claim_text}”</div>
+                  <div style="color:var(--muted);font-size:0.84rem;">{e.summary}</div>
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script is:inline>
+    const btns = document.querySelectorAll('#filter-bar button');
+    const rows = document.querySelectorAll('#pack-table tbody tr');
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.getAttribute('data-filter');
+        rows.forEach((r) => {
+          r.hidden = f !== 'ALL' && r.getAttribute('data-group') !== f;
+        });
+      });
+    });
+  </script>
+</BaseLayout>

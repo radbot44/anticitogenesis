@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0002",
+  "slug": "kfar-hounah",
+  "wikipedia_article": "Kfar Hounah",
+  "pageid": 64239332,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "The name of this town comes from the Aramaic 'Kfar Ahoneh', which means \"young brothers' village\" according to local legend.",
+  "core_anchor": "according to local legend",
+  "timeline": {
+    "t0_origin": {
+      "revid": 961886597,
+      "parentid": 0,
+      "timestamp": "2020-06-10T23:04:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=961886597",
+      "edit_comment": "Kfarhouna",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The name of this town comes from the [[Aramaic]] and [[Phoenician language|Pheonician]] 'Kfar Ahoni', which means \"young brothers' village\" according to local legend."
+    },
+    "intermediate_bridges": [],
+    "t1_minus_1d_snapshot": {
+      "revid": 1042817775,
+      "timestamp": "2021-09-06T22:59:35Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The name of this town comes from the [[Aramaic]] and [[Phoenician language|Pheonician]] 'Kfar Ahoni', which means \"young brothers' village\" according to local legend."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-09-07",
+      "verified_true_pub_date_iso": "2021-09-07",
+      "url": "https://www.the961.com/reasons-for-roadtrip-to-kfarhouna-lebanon/",
+      "title": "23 Reasons To Take A Roadtrip To Kfarhouna In Lebanon",
+      "publisher_or_work": "The961",
+      "verbatim_echo_quote": "A hidden gem to explore, the ancient village of Kfarhouna in Jezzine goes back to the Phoenician times, hence its Aramaic name, originally Kfar Ahoni, meaning The Village of Young Siblings. Kfarhouna, also called Kfar Hoûné, is located some 80 km from Beirut at 1100-1300 meters above sea level.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1237568073,
+      "timestamp": "2024-07-30T12:21:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1237568073&diff=prev",
+      "edit_comment": "/* Etymology */ Added citation",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Three minutes after citing The961 on == Etymology ==, the same editor imported The961's circular Phoenician-Aramaic conflation back into == History == (oldid=1237568527: 'The history of the village begins in the Phoenician period, which might explain the Aramaic name.')."
+    },
+    "lag_years_t0_to_t1": 1.24,
+    "launder_delay_days_t1_to_t2": 1057
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0002-01",
+    "auditor_role": "Blind Red-Team Auditor Shard A",
+    "reviewed_at": "2026-12-14T07:17:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1956",
+    "prior_art_citations": [
+      {
+        "date": "1956 / 1999-05-28",
+        "title": "Anis Frayha (1956), Mu'jam asma' al-mudun wa-al-qura al-Lubnaniyah; As-Safir 'Villages of Jezzine' (1999)",
+        "url": "https://archive.assafir.com/ssr/995489.html",
+        "note": "Attests Syriac root kfar ahune ('village of the young brothers'), WITHOUT 'Kfar Ahoni', WITHOUT Phoenician/Aramaic conflation, and WITHOUT 'according to local legend'."
+      },
+      {
+        "date": "2020-04-06",
+        "title": "The961 — 'The Syriac Roots of The Names of Lebanese Cities' (Pre-T0 Baseline Control)",
+        "url": "https://the961.com/en-lb/syriac-names-of-lebanese-cities",
+        "note": "Proves The961's pre-T0 house gloss had ONLY Syriac 'ahouné'—zero mention of Phoenician or 'Kfar Ahoni' prior to Wikipedia's June 2020 stub."
+      }
+    ],
+    "summary": "Double-pass bidirectional circular echo: The961's Sept 7, 2021 listicle fused its own 2020 gloss with the live Sept 6, 2021 unsourced Wikipedia stub's 'Kfar Ahoni' spelling, 'Phoenician + Aramaic' non-sequitur, and 80 km / 1100m figures; in July 2024 that listicle was cited back as Wikipedia's sole Etymology source and re-imported into History."
+  },
+  "sha256_fingerprint": "8d69f20d73ababb1cb608cbe5bcd4c8343a553d819211eff5d0e5983763bcd9c"
+}

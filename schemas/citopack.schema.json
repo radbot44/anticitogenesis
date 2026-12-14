@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anticitogenesis Block-Sharded Pack Schema (v1.0.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "pack_id",
+    "block_start",
+    "updated_at",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "pack_id": {
+      "type": "string",
+      "pattern": "^pack-\\d{5}$"
+    },
+    "block_start": {
+      "type": "integer",
+      "minimum": 10000
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "required": [
+          "cito_id",
+          "wikipedia_article",
+          "pageid",
+          "cohort",
+          "claim_text",
+          "t0_date",
+          "t0_revid",
+          "t1_stated_date",
+          "t1_verified_date",
+          "t1_publisher",
+          "t1_url",
+          "t2_date",
+          "t2_revid",
+          "lag_years",
+          "had_cn_tag",
+          "lexical_echo_level",
+          "verification_status",
+          "verdict",
+          "summary",
+          "sha256_fingerprint"
+        ]
+      }
+    }
+  }
+}

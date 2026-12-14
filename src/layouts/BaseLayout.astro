@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+import { SITE_TITLE, REPO_URL } from '../consts';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'Forensic chain-of-custody ledgers for Wikipedia circular reporting (citogenesis).' } = Astro.props;
+const pathname = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — {SITE_TITLE}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a href="/" class="brand">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3 A9 9 0 1 1 3 12" />
+            <path d="M3 7 V12 H8" />
+            <path d="M9 9 L15 15" />
+            <path d="M15 9 L9 15" />
+          </svg>
+          <span>Anticitogenesis</span>
+        </a>
+        <nav class="navlinks">
+          <a href="/" class={pathname === '/' ? 'active' : ''}>Cases</a>
+          <a href="/packs/" class={pathname.startsWith('/packs') ? 'active' : ''}>Ledger Packs</a>
+          <a href="/methodology/" class={pathname.startsWith('/methodology') ? 'active' : ''}>Methodology & Traps</a>
+          <a href={REPO_URL} rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        Anticitogenesis v1.0.0 — Dual-pass MediaWiki revision bisection &amp; blind Red-Team archival verification. Prose &amp; ledgers CC BY 4.0; code MIT.
+      </div>
+    </footer>
+  </body>
+</html>

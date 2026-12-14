@@ -1,0 +1,62 @@
+name: Poll Anticitogenesis Google Drive Outbox & Auto-Publish Citopacks
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      max_jobs:
+        description: 'Maximum *.citopack.zip bundles to ingest in this run'
+        required: false
+        default: '25'
+
+concurrency:
+  group: anticitogenesis-drive-outbox-poller
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ingest-drive-outbox:
+    name: Ingest Verified *.citopack.zip Bundles from Google Drive
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: '1'
+      ANTICITOGENESIS_OUTBOX_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_OUTBOX_FOLDER_ID }}
+      ANTICITOGENESIS_PROCESSED_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_PROCESSED_FOLDER_ID }}
+      ANTICITOGENESIS_FAILED_FOLDER_ID: ${{ secrets.ANTICITOGENESIS_FAILED_FOLDER_ID }}
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+    steps:
+      - name: Checkout repository (main)
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Skip notice when Drive secrets are not yet configured
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON == '' || env.ANTICITOGENESIS_OUTBOX_FOLDER_ID == ''
+        run: echo "Drive outbox secrets not yet configured; exiting cleanly."
+
+      - name: Set up Python 3.12
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js 22
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies & poll Drive outbox
+        if: env.GOOGLE_SERVICE_ACCOUNT_JSON != '' && env.ANTICITOGENESIS_OUTBOX_FOLDER_ID != ''
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+          pip install --quiet google-api-python-client google-auth
+          python3 scripts/poll_drive_outbox.py \
+            --max-jobs "${{ inputs.max_jobs || '25' }}" \
+            --repo-dir "${GITHUB_WORKSPACE}"

@@ -1,0 +1,10 @@
+dist/
+.astro/
+node_modules/
+.wrangler/
+.env
+.DS_Store
+scratch/
+downloads/
+**/__pycache__/
+.pytest_cache/

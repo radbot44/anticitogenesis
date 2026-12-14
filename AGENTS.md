@@ -1,0 +1,24 @@
+# Anticitogenesis — Autonomous Agent & Red-Team Protocol
+
+All Proposer and Blind Red-Team subagents operating on **Anticitogenesis** must enforce these invariants:
+
+1. **Strict Temporal Chain (`T0 < T1 <= T2`)**:
+   - `T0`: Exact MediaWiki `revid` (`oldid`) where the specific claim entered Wikipedia unsourced.
+   - `T1-1d`: Exact Wikipedia revision live immediately before `T1` publication (recording whether `{{citation needed}}` / `{{cn}}` / `{{fact}}` was active).
+   - `T1`: Verified original publication date of the external source (unwrapping `{{Webarchive}}` and checking earliest Wayback Machine captures + embedded `datePublished` metadata).
+   - `T2`: Exact MediaWiki `revid` where `T1` was wired back onto the claim as `<ref>`.
+
+2. **Mandatory Pre-LLM Deterministic Trap Filters (`Traps C1, C2, C3, E, F`)**:
+   - `TRAP_C1_CMS_REDATE`: Reject if `T2 < T1 - 31 days` (URL was pasted onto Wikipedia before its stated `T1` refresh date).
+   - `TRAP_C2_EVERGREEN_ACCESS_DATE`: Reject undated institutional `/about` pages where Citoid scraped CMS `modified_time` into CS1 `|date=`.
+   - `TRAP_C3_WAYBACK_DATE_POISON`: Strip `#IABot` `{{Webarchive|date=...}}` wrapper dates and unwrap `web.archive.org/web/YYYYMMDD/` URLs prior to `T2` bisection.
+   - `TRAP_E_ANCHOR_COLLISION`: Require single-occurrence high-IDF anchors (`select_unique_high_idf_anchor()`).
+   - `TRAP_F_PARTIAL_OR_DRIFTED_REF`: Flag compound sentences where `T1` only verifies a tail clause or where `T2 < T0` from paragraph merges.
+
+3. **Blind Red-Team `Trap A` Falsification**:
+   - Every clean temporal inversion must undergo an independent pre-`T0` archival sweep (books, newspapers, journals, DOIs, Usenet, Wayback snapshots strictly `< T0`) plus a verbatim lexical-echo comparison between `T1-1d` Wikipedia text and `T1` external text.
+   - Never promote a case to `CERTIFIED_CITOGENESIS` if any genuine pre-`T0` primary attestation of the specific claim exists. Use `CIRCULAR_TEXTUAL_ECHO` when pre-`T0` roots exist for a looser kernel but `T1` demonstrably plagiarized/echoed Wikipedia's unsourced framing and was cited back at `T2`.
+
+4. **Privacy & Workspace Hygiene**:
+   - Store only immutable MediaWiki `revid` / `parentid` IDs and ISO-8601 timestamps—never store Wikipedia editor usernames or IP addresses in repository ledgers.
+   - Keep VM scratch files in `./scratch` (never `/tmp`), delete scratch files after archiving to Google Drive or `.citopack.zip` outbox bundles, and **NEVER call `memory_save` for per-shard, batch, or per-case execution logs**.

@@ -1,0 +1,61 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import catalog from '../../public/packs/catalog.min.json';
+
+const cases = (await getCollection('cases')).sort((a, b) => a.data.caseId.localeCompare(b.data.caseId));
+const circularTotal = catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo;
+const maxLag = Math.max(...cases.map((c) => c.data.lagYears), 0);
+---
+<BaseLayout title="Observatory">
+  <section class="hero">
+    <span class="badge badge-amber">LIVE FORENSIC OBSERVATORY · v1.0.0</span>
+    <h1>Tracing Wikipedia Circular Reporting Back to the Exact Birth Revision.</h1>
+    <p>
+      Every case in Anticitogenesis pairs binary-searched MediaWiki revision diffs (<code>T0</code> unsourced insertion &rarr; <code>T1</code> external echo &rarr; <code>T2</code> circular footnote) with adversarial pre-<code>T0</code> archival sweeps that separate genuine citogenesis from lazy modern citations.
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val">{cases.length}</div>
+        <div class="kpi-lbl">Published Monographs</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">{circularTotal}</div>
+        <div class="kpi-lbl">Verified Circular Loops</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">{maxLag.toFixed(2)}y</div>
+        <div class="kpi-lbl">Longest Unsourced Dormancy</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">{catalog.total_entries}</div>
+        <div class="kpi-lbl">Audited Pack Claims</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Verified Case Monographs</h2>
+    <div class="card-grid">
+      {cases.map((c) => (
+        <article class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+            <span class={`badge ${c.data.verdict === 'CERTIFIED_CITOGENESIS' ? 'badge-crimson' : 'badge-amber'}`}>
+              {c.data.verdict}
+            </span>
+            <span class="mono" style="color:var(--muted);">{c.data.caseId} · {c.data.lagYears}y lag</span>
+          </div>
+          <h3 style="margin:0.15rem 0;font-size:1.15rem;">
+            <a href={`/cases/${c.data.ledgerSlug}/`}>{c.data.title}</a>
+          </h3>
+          <p style="margin:0;color:var(--muted);font-size:0.93rem;">{c.data.summary}</p>
+          <div style="margin-top:auto;padding-top:0.5rem;display:flex;gap:1rem;font-size:0.86rem;">
+            <a href={`/cases/${c.data.ledgerSlug}/`}>Read Forensic File &rarr;</a>
+            <a href={`/cases/${c.data.ledgerSlug}/?view=talk-slip`} style="color:var(--muted);">Talk-Page Slip</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
