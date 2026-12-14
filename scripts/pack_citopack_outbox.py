@@ -53,7 +53,7 @@ def scan_existing_cases(ledgers_dir: str):
 
 
 def sync_markdown_frontmatter(md_path: str, case_id: str | None, cito_id: str | None):
-    lines = open(md_path, "r", encoding="utf-8").splitlines(keepends=True)
+    lines = open(md_path, "r", encoding="utf-8").read().splitlines(keepends=True)
     out = []
     in_fm = False
     delim_count = 0
