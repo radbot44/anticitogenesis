@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0037",
+  "slug": "gottfried-knoche-embalming-mummies-echo",
+  "wikipedia_article": "Gottfried Knoche",
+  "pageid": 47535914,
+  "cohort": "S4_TRANSLATION_SCAR",
+  "claim_text": "He is best known for inventing an embalming fluid that was used to mummify dozens of corpses (including his own) at his laboratory in Venezuela.",
+  "core_anchor": "mummify]] dozens of corpses (including his own)",
+  "timeline": {
+    "t0_origin": {
+      "revid": 676269354,
+      "parentid": 0,
+      "timestamp": "2015-08-15T21:48:14Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=676269354&diff=prev",
+      "edit_comment": "New article, adapted from Spanish Wikipedia etc.",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "He is best-known for inventing an [[embalming fluid]] that was used to [[Mummification|mummify]] dozens of corpses (including his own) at his laboratory in Venezuela."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1084498469,
+      "timestamp": "2022-04-24T21:18:40Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "He is best known for inventing an [[embalming fluid]] that was used to [[Mummification|mummify]] dozens of corpses (including his own) at his laboratory in Venezuela."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-01-12",
+      "verified_true_pub_date_iso": "2023-01-12",
+      "url": "https://www.historicmysteries.com/history/gottfried-knoche/29942/",
+      "title": "Gottfried Knoche: The Master of a Lost Embalming Art",
+      "publisher_or_work": "Historic Mysteries",
+      "verbatim_echo_quote": "Knoche was a German doctor who invented a new type of embalming during the 19th century. He was such a big fan of it that he even had himself embalmed with it... Today Knoche's recipe has been lost to time and despite various medical students visiting his old family home, no complete formula has ever been found. It has been hypothesized that his special fluid was based on aluminum chloride...",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1211056656,
+      "timestamp": "2024-02-29T16:46:31Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1211056656&diff=prev",
+      "edit_comment": "cite source",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Remains live as Footnote [1] anchoring the opening paragraph of Gottfried Knoche at HEAD revid=1379886395."
+    },
+    "lag_years_t0_to_t1": 7.41,
+    "launder_delay_days_t1_to_t2": 413
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W4-B1-05",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2006-03-01",
+    "prior_art_citations": [
+      "Spanish Wikipedia es:Gottfried Knoche (created revid=8259268 on 2007-04-19) and Venezuelan folklore essays on Hacienda Buena Vista / El \u00c1vila mummies (March 2006), attesting Knoche's 19th-century embalming compound in La Guaira."
+    ],
+    "summary": "While Dr. Gottfried Knoche's Hacienda Buena Vista mummies are genuine Venezuelan historical lore attested in Spanish sources pre-2015, Historic Mysteries (2023-01-12) systematically paraphrased all seven consecutive English-Wikipedia translation beats from revid=1084498469 ('ravaged by a cholera epidemic... in his fight against', 'medical students visiting... no complete formula has ever been found... aluminum chloride', 'Amalie... death in 1926... increasingly reclusive... witch of Avila... talk to birds', 'embalmed dogs... mausoleum's eternal guardians') and even lifted Wikipedia's 'Doctor Knoche Blogspot' credit, before being cited back onto the unsourced 2015 lead sentence at T2 (revid=1211056656)."
+  },
+  "sha256_fingerprint": "0a4d6acdc81bed5fe73810afa175b38a59d0774e0d50813ed6fc6918f037d933"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0034",
+  "slug": "pop-tarts-go-tarts-2008-discontinuation",
+  "wikipedia_article": "Pop-Tarts",
+  "pageid": 576162,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Go-Tarts were another attempt at a snack-sized product, released in 2006. These were thicker, narrow, and wrapped individually (instead of in packages of two). Go-Tarts were discontinued in 2008.",
+  "core_anchor": "thicker, narrow, and wrapped individually",
+  "timeline": {
+    "t0_origin": {
+      "revid": 262241269,
+      "parentid": 262241144,
+      "timestamp": "2009-01-06T04:26:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=262241269&diff=prev",
+      "edit_comment": "/* History */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 2006, Pop-Tarts also introduced a version of the product known as Go-Tarts. These were similar to Pop-Tarts, but were thicker, narrow, and wrapped individually (instead of in packages of two). Go-Tarts were discontinued in 2008."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1248170890,
+      "timestamp": "2024-09-28T01:58:54Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "'''Go-Tarts''' were another attempt at a snack-sized product, released in 2006. These were thicker, narrow, and wrapped individually (instead of in packages of two). Go-Tarts were discontinued in 2008."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-09-30",
+      "verified_true_pub_date_iso": "2024-09-30",
+      "url": "https://www.mashed.com/1670724/discontinued-pop-tart-related-products-never-eat-again/",
+      "title": "Discontinued Pop-Tart Related Products We May Never Eat Again",
+      "publisher_or_work": "Mashed",
+      "verbatim_echo_quote": "shoppers across the nation miss this particular branch-off product, which resembled a thicker, longer version of a standard Pop-Tart that was similar in size and shape to a standard granola bar... the Go-Tarts had a relatively short run on the market, coming out in 2006 and then ultimately being discontinued in 2008. Though the reasons surrounding the product's quick demise are unknown...",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1369246842,
+      "timestamp": "2026-08-13T20:01:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1369246842&diff=prev",
+      "edit_comment": "Funnily enough I couldn't find any sources supporting the claim that Go-Tarts were discontinued specifically because of low sales.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Remains live at HEAD revid=1390924965 in Related products while 'due to low sales' sits tagged {{citation needed|date= May 2020}} immediately afterward."
+    },
+    "lag_years_t0_to_t1": 15.73,
+    "launder_delay_days_t1_to_t2": 682
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W4-B1-02",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2006-03-20",
+    "prior_art_citations": [
+      "Popdose, 'the great gross-off: kellogg's go-tarts edition' (2006-03-20), attesting Go-Tarts' spring 2006 retail launch.",
+      "Taquitos.net, 'Go-Tarts! Snack Bars Frosted Chocolate Fudge' (April 2006), describing individually pouched hot-dog-shaped bars without any 'thicker' or 'discontinued in 2008' attestation."
+    ],
+    "summary": "While Go-Tarts genuinely launched in spring 2006 as narrow individually pouched bars, zero pre-2009 prior art attests the 'thicker' mutation or 'discontinued in 2008' date added unsourced at revid=262241269 (2009-01-06). Published two days after revid=1248170890, Mashed (2024-09-30) lifted Wikipedia's '==Related products==' section title into its headline ('Discontinued Pop-Tart Related Products...'), echoed 'thicker', individual unwrapping, and 2006-2008 dates, and explicitly noted 'the reasons surrounding the product's quick demise are unknown' because Wikipedia's T1-1d revision gave no reason\u2014leading the T2 editor (revid=1369246842) to marvel that Mashed verified everything except 'low sales'."
+  },
+  "sha256_fingerprint": "ff0a9aa14298aa79d1962da4cc744f70eb65caf304f2dd42c67ab45a659c08e8"
+}

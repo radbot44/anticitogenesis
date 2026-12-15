@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0036",
+  "slug": "carver-langston-dc-neighborhood-eponyms",
+  "wikipedia_article": "Carver Langston",
+  "pageid": 4649681,
+  "cohort": "S2_ETYMOLOGY_NAME",
+  "claim_text": "Carver Langston is a cluster of two neighborhoods, Carver and Langston... The two neighborhoods are most often referred to as one, because they are two small triangular neighborhoods... Carver is named after George Washington Carver, a famous black inventor. Langston Terrace is named after John Mercer Langston...",
+  "core_anchor": "Carver is named after George Washington Carver",
+  "timeline": {
+    "t0_origin": {
+      "revid": 221020958,
+      "parentid": 205471416,
+      "timestamp": "2008-06-22T18:19:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=221020958&diff=prev",
+      "edit_comment": "history",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Carver is named after George Washington Carver, a famous Black inventor.  Langston Terrace is named after John Mercer Langston who served as the first Black American to serve in the United States Congress."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 773960133,
+      "timestamp": "2017-04-05T13:16:14Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The two neighborhoods are most often referred to as one, because they are two small triangular neighborhoods... Carver is named after [[George Washington Carver]], a famous black inventor.  Langston Terrace is named after [[John Mercer Langston]]..."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-06-21",
+      "verified_true_pub_date_iso": "2017-06-21",
+      "url": "https://www.mentalfloss.com/article/501905/how-8-washington-dc-neighborhoods-got-their-names",
+      "title": "How 8 Washington, D.C. Neighborhoods Got Their Names",
+      "publisher_or_work": "Mental Floss",
+      "verbatim_echo_quote": "Carver Langston doesn't just have two names: It's two neighborhoods that are too small to be referred to as individual neighborhoods. The first, Carver, was named after George Washington Carver, the African American inventor and botanist. The second, Langston, was named after John Mercer Langston...",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1321642911,
+      "timestamp": "2025-11-11T19:49:04Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1321642911&diff=prev",
+      "edit_comment": "+source #NOV25",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared the 16-year-old {{Unreferenced|date=December 2009}} banner during the November 2025 Unreferenced Articles Drive (#NOV25), leaving Mental Floss as the sole citation of the entire article at HEAD revid=1370583622."
+    },
+    "lag_years_t0_to_t1": 9.0,
+    "launder_delay_days_t1_to_t2": 3065
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W4-B1-04",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1978-12-04",
+    "prior_art_citations": [
+      "The Washington Post, 'Split Personality Housing Project' (1978-12-04), documenting the 1938 Langston Terrace Dwellings public housing project and 1945 Carver Terrace garden apartment complex across Maryland Avenue NE.",
+      "D.C. Office of Planning, Ward 5 Heritage Guide (2014-11-26) & Proposed Kingman Park Historic District Staff Report (2018-04-10), confirming the neighborhood hyphenates the two apartment developments Carver Terrace (1945-1950) and Langston Terrace Dwellings (1935-1938)."
+    ],
+    "summary": "Historically, D.C.'s Carver-Langston civic designation joins two specific mid-century residential complexes on Maryland Avenue NE: Langston Terrace Dwellings (1938) and Carver Terrace (1945). English Wikipedia's completely unreferenced stub (revid=47263504 in 2006 + revid=221020958 in 2008) omitted Carver Terrace and claimed the two neighborhoods are combined 'because they are two small triangular neighborhoods' named directly after George Washington Carver and John Mercer Langston. Mental Floss (2017-06-21) paraphrased that exact stub ('It's two neighborhoods that are too small to be referred to as individual neighborhoods...') and was wired back in #NOV25 (revid=1321642911) to clear {{Unreferenced|date=December 2009}}."
+  },
+  "sha256_fingerprint": "b2840737b78334a3fc863b1044a530d0c2d813cf7ede24ffa1c2ade3804bd8b7"
+}

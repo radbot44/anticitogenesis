@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0033",
+  "slug": "bowling-for-soup-the-refuge-persecuted",
+  "wikipedia_article": "Bowling for Soup",
+  "pageid": 937304,
+  "cohort": "S5_BIOGRAPHY_BLP",
+  "claim_text": "Burney's family owned a Wichita Falls coffeehouse called 'The Refuge' with a music stage and he played there with his first band, the Persecuted, where he and Reddick met bassist Erik Chandler and drummer Gary Wiseman in the early 1990s.",
+  "core_anchor": "first band \"The Persecuted\"",
+  "timeline": {
+    "t0_origin": {
+      "revid": 590950806,
+      "parentid": 590862542,
+      "timestamp": "2014-01-16T11:07:36Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=590950806&diff=prev",
+      "edit_comment": "/* 1986\u20132001: Early years */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Burney owned a Wichita Falls coffeehouse \"The Refuge,\" with a music stage and played there with his first band \"The Persecuted\", where he and Reddick met bassist Erik Chandler (born December 22, 1974) and drummer Gary Wiseman (born January 6, 1979) in the early 1990s (although Wiseman wouldn't come into the band until 1998)."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1139511574,
+      "timestamp": "2023-02-15T14:33:23Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Burney's family owned a Wichita Falls coffeehouse called \"The Refuge\" with a music stage and he played there with his first band the Persecuted, where he and Reddick met bassist Erik Chandler and drummer Gary Wiseman in the early 1990s (although Wiseman did not join the band until 1998).{{cn|date=November 2022}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-02-16",
+      "verified_true_pub_date_iso": "2023-02-16",
+      "url": "https://americansongwriter.com/behind-the-band-name-bowling-for-soup/",
+      "title": "Behind the Band Name: Bowling for Soup",
+      "publisher_or_work": "American Songwriter",
+      "verbatim_echo_quote": "They linked up with drummer Gary Wiseman at Burney's family's coffee shop and live music venue, The Refuge, where Burney would often perform with his first band. Prior to forming Bowling for Soup, the members were no strangers to eclectic band names, as they were part of a variety of other bands called the Persecuted, Folkadots, Slaw, and Terminal Seasons.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1291689854,
+      "timestamp": "2025-05-22T20:13:04Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1291689854&diff=prev",
+      "edit_comment": "/* Formation and early years (1994-1999) */  source",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Remains live at HEAD revid=1391306283 anchoring both the 'the Persecuted' / 'The Refuge' origin sentence and the 'playing such venues as the Refuge' sentence, alongside a fresh {{Citation needed|date=June 2025}} tag."
+    },
+    "lag_years_t0_to_t1": 9.08,
+    "launder_delay_days_t1_to_t2": 826
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W4-B3-01",
+    "auditor_role": "Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Two-stage smoking-gun Wikipedia invention. At T0 (revid=590950806, 2014-01-16), an unsourced edit claimed Chris Burney owned 'The Refuge' and fronted 'The Persecuted'. On 2016-05-28 (revid=722429972), an editor changed 'Burney owned' to 'Burney's family owned' purely from age arithmetic (edit comment: '- he would not have owned a coffee bar at the age of 21.'), contradicting Bowling for Soup's official band biographies which describe The Refuge as a church-affiliated coffeehouse where Burney booked shows. Twenty-five hours after T1-1d (revid=1139511574), American Songwriter (2023-02-16) reproduced 'Burney's family's coffee shop and live music venue, The Refuge', 'the Persecuted, Folkadots, Slaw, and Terminal Seasons', and Wikipedia's exact #IABot Wayback timestamp URL, before being cited back at T2 (revid=1291689854)."
+  },
+  "sha256_fingerprint": "6e065322842669f989fe3c567eccdb67aabfa209cd9bad0dc65e8854b81e4362"
+}

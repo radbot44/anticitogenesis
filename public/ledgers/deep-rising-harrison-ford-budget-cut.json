@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0039",
+  "slug": "deep-rising-harrison-ford-budget-cut",
+  "wikipedia_article": "Deep Rising",
+  "pageid": 2667958,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "Harrison Ford turned down the role of John Finnegan, which later went to Treat Williams, and the film's budget was later downsized.",
+  "core_anchor": "Harrison Ford]] turned down the role of John Finnegan",
+  "timeline": {
+    "t0_origin": {
+      "revid": 471195758,
+      "parentid": 462899236,
+      "timestamp": "2012-01-13T19:38:51Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=471195758&diff=prev",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "[[Harrison Ford]] turned down the role of John Finnegan, which later went to [[Treat Williams]], and the film's budget was later downsized."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 988894789,
+      "timestamp": "2020-11-15T22:03:20Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "[[Harrison Ford]] turned down the role of John Finnegan, which later went to [[Treat Williams]], and the film's budget was later downsized."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-11-24",
+      "verified_true_pub_date_iso": "2020-11-24",
+      "url": "https://collider.com/why-deep-rising-movie-is-good/",
+      "title": "Why Deep Rising, a Movie About a Haunted Cruise Ship, Is Great",
+      "publisher_or_work": "Collider",
+      "verbatim_echo_quote": "It had the working title Tentacle and Harrison Ford was courted for the lead role, which eventually went to Treat Williams \u2014 and you can understand why... After Ford turned Deep Rising down, the budget was tightened, and production began on June 12, 1996.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1114727781,
+      "timestamp": "2022-10-07T23:57:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1114727781&diff=prev",
+      "edit_comment": "fixed bare URLs and added refs",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Replaced user-editable IMDb Trivia URL and deleted {{Better source needed|reason=IMDB not a reliable source|date=December 2020}} using Collider (2020-11-24) and Eighties Kids (2021-11-12); remains live at HEAD revid=1382773933."
+    },
+    "lag_years_t0_to_t1": 8.86,
+    "launder_delay_days_t1_to_t2": 682
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W4-B2-03",
+    "auditor_role": "Blind Red-Team Auditor Batch 2",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2007-03-27",
+    "prior_art_citations": [
+      "Anonymous user-submitted IMDb Trivia item on tt0118956/trivia (absent in 2006-04-17 Wayback snapshot; first captured 2007-03-27), 'Harrison Ford turned down the role of Finnegan. The production's budget was then downsized.' (Zero reliable pre-2012 trade press, Cinefantastique, production notes, or director commentary attestation.)"
+    ],
+    "summary": "UGC-to-Wikipedia-to-Collider laundering loop. Zero reliable pre-2012 film trade or production sources (Hollywood Pictures 1998 production notes, Feb 1998 Cinefantastique feature, 1995-2011 Variety archives, or Stephen Sommers' 2018 Blu-ray commentary) attest Harrison Ford turning down Deep Rising or causing a budget cut. Imported onto Wikipedia on 2012-01-13 (revid=471195758) with only a deprecated user-editable IMDb Trivia URL, Wikipedia's five-beat Production paragraph (adding 'which later went to Treat Williams' and 'June 12, 1996') was paraphrased in exact sequence by Collider on 2020-11-24. After Wikipedia flagged the sentence with {{Better source needed|reason=IMDB not a reliable source|date=December 2020}}, T2 (revid=1114727781, 2022-10-07) swapped out IMDb for Collider to clear the warning tag."
+  },
+  "sha256_fingerprint": "bbe517c840856549afa7befbd17576090e1822050e848edbcd52a52641ca81d5"
+}

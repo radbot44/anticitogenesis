@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0038",
+  "slug": "mori-motonari-beggar-prince-moniker",
+  "wikipedia_article": "M\u014dri Motonari",
+  "pageid": 316313,
+  "cohort": "S1_NICKNAME",
+  "claim_text": "Motonari was known as the 'Beggar Prince' due to his relative lack of wealth and power at the start of his career.",
+  "core_anchor": "\"Beggar Prince\"",
+  "timeline": {
+    "t0_origin": {
+      "revid": 794660916,
+      "parentid": 794660802,
+      "timestamp": "2017-08-09T09:31:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=794660916&diff=prev",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "|nickname=Sh\u014djumaru (\u677e\u5bff\u4e38)<br>Sh\u014dnojir\u014d (\u5c11\u8f14\u6b21\u90ce)<br>\"Beggar Prince\" (\u4e5e\u98df\u82e5\u6bbf)"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1296595877,
+      "timestamp": "2025-06-21T00:22:33Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Motonari was called the \"'''Beggar Prince'''\"."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-06-30",
+      "verified_true_pub_date_iso": "2025-06-30",
+      "url": "https://www.tokyoweekender.com/art_and_culture/history/mori-motonari-japans-beggar-prince/",
+      "title": "Mori Motonari: Japan's Beggar Prince Who Conquered the Island of God",
+      "publisher_or_work": "Tokyo Weekender",
+      "verbatim_echo_quote": "After Motonari's older brother, Okimoto, took control of the family, Motonari was sent to the isolated mountaintop castle of Tajihi-Sarugake in Akitakata, where his simple life and lack of any political power earned him the nickname the 'Beggar Prince.'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1386454123,
+      "timestamp": "2026-11-18T17:11:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1386454123&diff=prev",
+      "edit_comment": "Added source and clarification for the \"Beggar Prince\" moniker.",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Deleted {{By whom|date=September 2026}} (added at revid=1376918050) from the lead paragraph; remains live at HEAD revid=1386454123."
+    },
+    "lag_years_t0_to_t1": 7.89,
+    "launder_delay_days_t1_to_t2": 506
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W4-B2-01",
+    "auditor_role": "Blind Red-Team Auditor Batch 2",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1996-01-01",
+    "prior_art_citations": [
+      "Nagai Noriko, Yamagiri: M\u014dri Motonari no Tsuma (Bungeishunj\u016b, 1996) and NHK Taiga drama M\u014dri Motonari (1997), popularizing the Japanese novelistic epithet \u4e5e\u98df\u82e5\u6bbf (kojiki wakatono, 'beggar young lord', not 'prince').",
+      "Japanese Wikipedia ja:\u6bdb\u5229\u5143\u5c31 (revid=65021935, 2017-08-05), where \u4e5e\u98df\u82e5\u6bbf was itself tagged {{\u8981\u51fa\u5178\u7bc4\u56f2|date=2017\u5e745\u6708}} ([citation needed, May 2017])."
+    ],
+    "summary": "Double cross-wiki laundering loop. On Japanese Wikipedia four days before English T0 (revid=65021935), the modern novel/TV-drama nickname \u4e5e\u98df\u82e5\u6bbf (kojiki wakatono, 'beggar young lord' of a minor kokujin branch castle) carried a May 2017 [citation needed] tag. On 2017-08-09 (revid=794660916 & 794660982), an English Wikipedia editor stripped the Japanese warning tag and coined the royal mistranslation 'Beggar Prince'\u2014a title absent from all pre-2017 English Sengoku scholarship (Sansom, Turnbull, Berry, Hall). Promoted to the lead in 2021, 'Beggar Prince' became Tokyo Weekender's headline on 2025-06-30 and was cited back on 2026-11-18 (revid=1386454123) to delete {{By whom|date=September 2026}}."
+  },
+  "sha256_fingerprint": "dc44de93d07054eaa548b9604bdc4c52e224f5d6f0187d348ca6a7e859aee89e"
+}

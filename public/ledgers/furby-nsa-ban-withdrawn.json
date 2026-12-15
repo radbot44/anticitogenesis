@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0032",
+  "slug": "furby-nsa-ban-withdrawn",
+  "wikipedia_article": "Furby",
+  "pageid": 207454,
+  "cohort": "S3_FOLKLORE_MYTH",
+  "claim_text": "The ban [by the National Security Agency on Furbies entering NSA property] was eventually withdrawn.",
+  "core_anchor": "The ban was eventually withdrawn",
+  "timeline": {
+    "t0_origin": {
+      "revid": 660900796,
+      "parentid": 637139276,
+      "timestamp": "2015-05-05T05:58:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=660900796&diff=prev",
+      "edit_comment": "/* Security concerns */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The ban was later withdrawn."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 951551988,
+      "timestamp": "2020-04-17T18:50:36Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The ban was eventually withdrawn.{{Citation needed|date=September 2017}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-06-04",
+      "verified_true_pub_date_iso": "2020-06-04",
+      "url": "https://www.grunge.com/215007/the-real-reason-the-nsa-once-banned-furbies/",
+      "title": "The Real Reason The NSA Once Banned Furbies",
+      "publisher_or_work": "Grunge",
+      "verbatim_echo_quote": "After several months and repeated assurances by Tiger Electronics that their product wasn't working for the Kremlin, the ban was lifted.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1117469694,
+      "timestamp": "2022-10-21T22:03:04Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1117469694&diff=prev",
+      "edit_comment": "/* Security concerns */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Subsequently echoed by The Independent (2023-08-23) and LiveNOW from FOX (2024-12-13); tagged {{Better source needed|date=October 2024}} at HEAD revid=1391434557 while retaining Grunge as sole citation."
+    },
+    "lag_years_t0_to_t1": 5.08,
+    "launder_delay_days_t1_to_t2": 870
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W4-B1-01",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T12:45:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Backward revision bisection placed true genesis seven days earlier than the May 12 copyedit (revid=662022401) at revid=660900796 (2015-05-05, 'The ban was later withdrawn.'). Declassified 1998-1999 NSA 'FURBIE ALERT' FOIA memos and 1999-2015 reporting confirm the directive enforced a standing ban on personal audio/electronic items in NSA spaces that was never rescinded. Grunge (2020-06-04) absorbed Wikipedia's unsourced Tiger Electronics rebuttal and withdrawal claim and was cited back at T2 (revid=1117469694) to clear {{Citation needed|date=September 2017}}."
+  },
+  "sha256_fingerprint": "d2b76f03a63b24f55413b903bc71bbdc0f405bc02aeb71d31faecae996081e0c"
+}
