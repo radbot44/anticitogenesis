@@ -52,7 +52,15 @@
       "secondary_propagation_note": "Attached specifically to verify 'selling only 12,000 copies' after an earlier sentence was sourced to a December 7, 1980 Los Angeles Times profile that mentions no 12,000-copy figure."
     },
     "lag_years_t0_to_t1": 8.75,
-    "launder_delay_days_t1_to_t2": 2955
+    "launder_delay_days_t1_to_t2": 2955,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391578485,
+      "parentid": 1390834931,
+      "timestamp": "2026-12-15T02:46:26Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578485&diff=prev",
+      "note": "Removed unsourced 2008 '12,000 copies' sales figure and circular Ultimate Classic Rock reference, sourcing Chestnut Street Incident's commercial failure to Heather Johnson (2007)."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",

@@ -43,7 +43,15 @@
       "secondary_propagation_note": "Deleted an explicit 'reason=Needs offline (literature) citation to prevent citogenesis' tag by attaching TheCollector (2024-01-05) alongside Alenka Divjak (Quaestus, June 2017); neither source mentioned phonology, which was later trimmed on 2026-02-08 (oldid=1337261032) while leaving TheCollector's circular citation intact."
     },
     "lag_years_t0_to_t1": 11.28,
-    "launder_delay_days_t1_to_t2": 107
+    "launder_delay_days_t1_to_t2": 107,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391578678,
+      "parentid": 1391351393,
+      "timestamp": "2026-12-15T02:47:31Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578678&diff=prev",
+      "note": "Removed circular January 2024 TheCollector citation that cleared the 2021 anti-citogenesis warning tag, sourcing directly to Lins (2017) and Divjak (2017)."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",

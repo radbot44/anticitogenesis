@@ -43,7 +43,15 @@
       "secondary_propagation_note": "Wired back onto Steve Vai while inflating the claim to 'wrote and recorded the Ozzmosis album... re-recorded with Zakk Wylde on guitar', and cross-cited onto Ozzmosis where Zakk Wylde later debunked the 'falling out' rumor on Loudwire's 'Wikipedia: Fact or Fiction?' (2016-02-11)."
     },
     "lag_years_t0_to_t1": 4.58,
-    "launder_delay_days_t1_to_t2": 1662
+    "launder_delay_days_t1_to_t2": 1662,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391578178,
+      "parentid": 1391061185,
+      "timestamp": "2026-12-15T02:44:49Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578178&diff=prev",
+      "note": "Replaced circular Ultimate Classic Rock Ozzmosis replacement claim with Steve Vai's primary February 2023 eonmusic interview and 1995 Ozzmosis liner notes."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",

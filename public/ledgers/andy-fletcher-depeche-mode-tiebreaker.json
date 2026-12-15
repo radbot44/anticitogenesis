@@ -43,7 +43,15 @@
       "secondary_propagation_note": "Cleared {{cn|date=May 2022}} just 81 seconds after oldid=1090108126 added the tag; Consequence echoed 'termed the \"tiebreaker\"' on the same day."
     },
     "lag_years_t0_to_t1": 8.88,
-    "launder_delay_days_t1_to_t2": 1
+    "launder_delay_days_t1_to_t2": 1,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391578390,
+      "parentid": 1390880808,
+      "timestamp": "2026-12-15T02:45:54Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578390&diff=prev",
+      "note": "Removed unattributed Wikipedia pseudo-quotes ('the tiebreaker' / 'brings the band together') and circular May 2022 Far Out Magazine obituary citation."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",

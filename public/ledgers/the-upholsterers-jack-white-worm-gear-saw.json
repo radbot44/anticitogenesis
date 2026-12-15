@@ -43,7 +43,15 @@
       "secondary_propagation_note": "Attached 25 minutes after contesting a Proposed Deletion banner (oldid=1305018727) to supply inline sourcing for the corrupted lead sentence."
     },
     "lag_years_t0_to_t1": 9.92,
-    "launder_delay_days_t1_to_t2": 957
+    "launder_delay_days_t1_to_t2": 957,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1391578065,
+      "parentid": 1313108641,
+      "timestamp": "2026-12-15T02:44:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578065&diff=prev",
+      "note": "Restored Brian Muldoon's worm gear saw credit per the 2000 SFTRI 611 7-inch vinyl sleeve and removed the circular Far Out Magazine reference."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
