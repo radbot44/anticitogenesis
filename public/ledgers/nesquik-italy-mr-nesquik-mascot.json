@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0031",
+  "slug": "nesquik-italy-mr-nesquik-mascot",
+  "wikipedia_article": "Nesquik",
+  "pageid": 38992849,
+  "cohort": "S7_ALIAS_LOCAL",
+  "claim_text": "In Italy, before the arrival of Quicky, the mascot was an anthropomorphized box of Nesquik called Mr. Nesquik.",
+  "core_anchor": "anthropomorphized box of Nesquik",
+  "timeline": {
+    "t0_origin": {
+      "revid": 548394816,
+      "parentid": 548362865,
+      "timestamp": "2013-04-02T22:44:51Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=548394816&diff=prev",
+      "edit_comment": "post-split transfer of unsourced regional mascot list onto Nesquik",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In [[Portugal]], the mascot was a kangaroo, Kangurik, which was replaced by Quiky in 1989/1990. In Italy, before the arrival of Quicky, the mascot was an anthropomorphized box of Nesquik called ''Mr.Nesquik''."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 972991093,
+      "timestamp": "2020-08-14T20:40:35Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "===Mr. Nesquick===\n\nIn Italy, before the arrival of Quicky, the mascot was an anthropomorphized box of Nesquik called ''Mr. Quickness''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-09-01",
+      "verified_true_pub_date_iso": "2020-09-01",
+      "url": "https://www.mashed.com/242285/the-untold-truth-of-nesquik/",
+      "title": "The Untold Truth Of Nesquik",
+      "publisher_or_work": "Mashed",
+      "verbatim_echo_quote": "In France and Greece, fans favored a large, fat yellow cartoon monster of indeterminate animal origin, known in French as Groquik (\"Fat Quik\") and Quik\u00e1ras (\"Big Quik\") in Greek. Portugal inexplicably opted for a Nesquik-swigging cartoon kangaroo named Cangurik. Italy kept things simple, if a little unimaginative, with an animated box of Nesquik named Mr. Nesquik.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1013789156,
+      "timestamp": "2021-03-23T13:24:51Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1013789156&diff=prev",
+      "edit_comment": "Mr. Nesquik",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Cited Mashed (with verbatim |quote=) to overwrite Wikipedia's 7-year '===Mr. Nesquick===' / 'Mr. Quickness' corruption back to 'Mr. Nesquik'."
+    },
+    "lag_years_t0_to_t1": 7.42,
+    "launder_delay_days_t1_to_t2": 203
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0031-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B1",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1985-01-01",
+    "prior_art_citations": [
+      "Nestl\u00e9 Italia 1985\u20131988 television commercials ('Mr Nesquik: il computer', 1985; 'Mr Nesquik: la band', 1986) and Topolino print comic advertisements featuring the animated yellow pack mascot Mister Nesquik / Mr. Nesquik."
+    ],
+    "summary": "Nestl\u00e9 Italy genuinely used an animated yellow Nesquik box named Mr. Nesquik (voiced as 'Mister Nesquik') in 1985\u20131988 Italian TV commercials and Topolino ads prior to Quicky's ~1990 debut, ruling out CERTIFIED_CITOGENESIS. Notably, however, Italian Wikipedia (it:Nesquik) did not mention the mascot in 2013, whereas English Wikipedia carried the unsourced four-country mascot block (first on Nesquik (mix) in 2010\u20132011 and on Nesquik at T0 oldid=548394816 on 2013-04-02) before a May 2013 vandal edit (oldid=555411005) corrupted the heading to '===Mr. Nesquick===' and body to 'Mr. Quickness'. Mashed (2020-09-01) walked English Wikipedia's exact four-country sequence (France + Greece 'fat yellow cartoon monster' Groquik ('Fat Quik') & Quik\u00e1ras ('Big Quik') -> Portugal Cangurik -> Italy 'box of Nesquik named Mr. Nesquik', verifying the heading against a YouTube commercial upload), and T2 (oldid=1013789156, 2021-03-23) cited Mashed back onto Wikipedia to repair the 2013 vandal corruption."
+  },
+  "sha256_fingerprint": "25960cda555988d80687951bdfa0d6e1780bca54f84d421784d73c7e363c1298"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0023",
+  "slug": "melonpan-pineapple-bun-flaking-comparison",
+  "wikipedia_article": "Melonpan",
+  "pageid": 2556981,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "By comparison, the Japanese style is lighter in weight and taste, slightly drier, and has a firmer outer layer (including top cookie crust) that resists flaking, unlike its Hong Kong counterpart, whose top cookie crust tends to flake easily.",
+  "core_anchor": "resists flaking, unlike its Hong Kong counterpart",
+  "timeline": {
+    "t0_origin": {
+      "revid": 252487935,
+      "parentid": 247118278,
+      "timestamp": "2008-11-18T02:13:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=252487935&diff=prev",
+      "edit_comment": "unsourced 4-axis sensory contrast between Japanese melonpan and Hong Kong pineapple bun",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "By comparison the Japanese style is lighter in weight and taste, slightly dryer and has a firmer outer layer (including top cookie crust) which resists to flaking unlike it's Hong Kong counter part which should be treated with care as the top cookie crust to flakes off easily."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1187933812,
+      "timestamp": "2023-12-02T10:34:15Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "By comparison, the Japanese style is lighter in weight and taste, slightly drier and has a firmer outer layer (including top cookie crust) which resists flaking, unlike its Hong Kong counterpart, whose top cookie crust tends to flake easily. The Hong Kong version is also moister, and is generally soft on the outside and inside, with a stronger butter flavour."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-03-30",
+      "verified_true_pub_date_iso": "2024-03-30",
+      "url": "https://www.tastingtable.com/1548403/japan-melonpan-vs-chinese-pineapple-bun/",
+      "title": "What Sets Japan's Sweet Melon Bread Apart From Chinese Pineapple Buns",
+      "publisher_or_work": "Tasting Table",
+      "verbatim_echo_quote": "The interior of Japanese sweet melon bread is drier and more robust with an airy softness when done right. It's noted for its delicious, crispy exterior defined by its rigid cookie-like crust. Chinese pineapple buns also employ an external layer, but it's more crumbly in nature. The same goes for the interior of the pastry, which is dense, moist, and flakes apart into little crumbs.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1381189406,
+      "timestamp": "2026-10-20T15:34:54Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1381189406&diff=prev",
+      "edit_comment": "Added citation for comparison to pineapple bun",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Wired back onto the 2008 lead comparison nearly 18 years after its unsourced insertion."
+    },
+    "lag_years_t0_to_t1": 15.36,
+    "launder_delay_days_t1_to_t2": 934
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0023-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B2",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-2008 culinary literature yields zero published comparisons contrasting Japanese melonpan and Hong Kong bo lo baau along this four-axis rubric. T0 (oldid=252487935, 2008-11-18) is unmistakably raw first-person original research written in broken English ('slightly dryer... resists to flaking unlike it's Hong Kong counter part... top cookie crust to flakes off easily... stronger butter pungent') and later copyedited into clean prose. Source decomposition of Tasting Table's 2024-03-30 explainer proves it was compiled entirely from open browser tabs without primary culinary reporting\u2014combining English Wikipedia's four sensory axes ('drier', 'airy softness', 'rigid cookie-like crust', 'moist, and flakes apart'), a machine-translated ja:\u30e1\u30ed\u30f3\u30d1\u30f3 'Korean melon' link plus Tokyo Weekender's 'meron-gata' gloss, and a 2020 Medium summary bullet that omitted yeast from pineapple buns (inducing Tasting Table to claim falsely that pineapple buns lack yeast)\u2014before being cited back at T2 (oldid=1381189406)."
+  },
+  "sha256_fingerprint": "67a15776c94d7bc2dbb2101131ec1e9846aab4bbc7c80f86e53d807d5684fba8"
+}

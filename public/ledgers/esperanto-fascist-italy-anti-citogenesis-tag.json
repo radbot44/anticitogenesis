@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0024",
+  "slug": "esperanto-fascist-italy-anti-citogenesis-tag",
+  "wikipedia_article": "Esperanto",
+  "pageid": 9248,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Fascist Italy allowed the use of Esperanto, finding its phonology similar to that of Italian and publishing some tourist material in the language.",
+  "core_anchor": "finding its phonology similar to that of Italian",
+  "timeline": {
+    "t0_origin": {
+      "revid": 514247310,
+      "parentid": 512674152,
+      "timestamp": "2012-09-24T01:29:38Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=514247310&diff=prev",
+      "edit_comment": "/* Responses of 20th-century totalitarian regimes to Esperanto */ NDEB. Italy",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "[[Fascist Italy]], however, allowed the use of Esperanto finding its phonology similar to that of Italian and publishing some [[Tourism in Italy|touristic material]] in the language."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1193502654,
+      "timestamp": "2024-01-04T04:08:04Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "[[Fascist Italy (1922\u20131943)|Fascist Italy]] allowed the use of Esperanto, finding its phonology similar to that of Italian and publishing some tourist material in the language.{{Citation needed|date=April 2021|reason=Needs offline (literature) citation to prevent citogenesis.}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-01-05",
+      "verified_true_pub_date_iso": "2024-01-05",
+      "url": "https://www.thecollector.com/esperanto-history/",
+      "title": "The History of Esperanto: A Modern Lingua Franca?",
+      "publisher_or_work": "TheCollector",
+      "verbatim_echo_quote": "The Esperanto movement was suppressed in Francoist Spain, Portugal, and Nazi Germany. In Fascist Italy, however, the attitude was surprisingly one of acceptance, and the country even promoted tourism in Esperanto.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1220093927,
+      "timestamp": "2024-04-21T19:42:45Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1220093927&diff=prev",
+      "edit_comment": "Citation hunt: added both offline (research article) and online citation to this part on Esperanto in fascist Italy.",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Deleted an explicit 'reason=Needs offline (literature) citation to prevent citogenesis' tag by attaching TheCollector (2024-01-05) alongside Alenka Divjak (Quaestus, June 2017); neither source mentioned phonology, which was later trimmed on 2026-02-08 (oldid=1337261032) while leaving TheCollector's circular citation intact."
+    },
+    "lag_years_t0_to_t1": 11.28,
+    "launder_delay_days_t1_to_t2": 107
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0024-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B1",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1934-01-01",
+    "prior_art_citations": [
+      "Enciklopedio de Esperanto (Budapest: Literatura Mondo, 1934), s.v. 'Italujo' and 'Turismo': documents Touring Club Italiano and ENIT Esperanto tourist brochures and Mussolini-era tolerance through the 1935 Rome Universal Congress.",
+      "Peter G. Forster, The Esperanto Movement (Mouton, 1982); Ulrich Lins, Die gef\u00e4hrliche Sprache (Bleicher, 1988); & Carlo Minnaja, L'esperanto in Italia (Il Poligrafo, 2007): attest Fascist Italy's conditional tolerance and tourist pamphlets, without claiming Mussolini tolerated Esperanto because of phonological similarity to Italian."
+    ],
+    "summary": "Pre-2012 Esperanto historiography (Enciklopedio de Esperanto 1934; Forster 1982; Lins 1988; Minnaja 2007) genuinely attests that Fascist Italy tolerated apolitical Esperanto into the mid-1930s and issued tourist pamphlets via ENIT and Touring Club Italiano\u2014ruling out CERTIFIED_CITOGENESIS on the tourism kernel (though zero pre-2012 sources support Wikipedia's phonology rationale). Paragraph-by-paragraph comparison proves TheCollector (2024-01-05) walked sequentially down English Wikipedia's Esperanto history section (1895 Borovko letter -> Boulogne-sur-Mer + COVID-19 suspension -> Neutral Moresnet -> Iranian League of Nations proposal -> Wikipedia's unique 'Yugoslavia and Korea' pairing -> 'In Fascist Italy, however... promoted tourism in Esperanto' -> Stalin studied Esperanto -> concentration-camp Italian excuse), before a Citation Hunt edit attached TheCollector at T2 (oldid=1220093927) to delete a literal anti-citogenesis warning tag."
+  },
+  "sha256_fingerprint": "7d4a08cabd0be4c4c1ac88856593cacc8f9274e1601a6d8dcdedb682490702ea"
+}

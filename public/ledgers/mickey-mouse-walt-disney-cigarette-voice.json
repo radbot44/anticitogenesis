@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0029",
+  "slug": "mickey-mouse-walt-disney-cigarette-voice",
+  "wikipedia_article": "Mickey Mouse",
+  "pageid": 20859,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "It is also speculated that his cigarette habit had damaged his voice over the years.",
+  "core_anchor": "cigarette habit had damaged his voice over the years",
+  "timeline": {
+    "t0_origin": {
+      "revid": 23246143,
+      "parentid": 23083034,
+      "timestamp": "2005-09-14T23:07:27Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=23246143&diff=prev",
+      "edit_comment": "The voice!",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "However, by 1947, Disney was becoming too busy with running the studio to do regular voicework (and it is speculated his [[cigarette]] habit had damaged his voice over the years), and after the ''Mickey and the Beanstalk'' section of ''[[Fun and Fancy Free]]'', Mickey's voice was handed over to veteran Disney musician and actor [[Jim MacDonald]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1042575856,
+      "timestamp": "2021-09-05T17:57:47Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "It is also speculated that his [[tobacco smoking|cigarette habit]] had damaged his voice over the years.{{citation needed|date=July 2019}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-09-07",
+      "verified_true_pub_date_iso": "2021-09-07",
+      "url": "https://www.grunge.com/597082/why-walt-disney-stopped-being-the-voice-of-mickey-mouse/",
+      "title": "Why Walt Disney Stopped Being The Voice Of Mickey Mouse",
+      "publisher_or_work": "Grunge",
+      "verbatim_echo_quote": "Behind The Voice Actors states that James McDonald became Mickey's regular voice actor in the 1950s, 1977 marked Wayne Allwine's first time in the role, and that Bret Iwan has starred as Mickey since Allwine's death in 2009. It also suggests another factor in Disney's decision to step away from voice work: his smoking seems to have given his voice a harsher, hoarse quality, hardly conducive to playing the adorably high-pitched mouse.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1071240975,
+      "timestamp": "2022-02-11T15:34:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1071240975&diff=prev",
+      "edit_comment": "/* Voice actors */ Added missing citation",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Two-hop circular chain: Wikipedia (2005-09-14 / oldid=509331102 on 2012-08-26) -> Behind The Voice Actors (2012-09-01) -> Grunge (2021-09-07) -> Wikipedia (2022-02-11)."
+    },
+    "lag_years_t0_to_t1": 15.98,
+    "launder_delay_days_t1_to_t2": 157
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0029-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B3",
+    "reviewed_at": "2026-12-14T21:15:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2004-05-07",
+    "prior_art_citations": [
+      "Walt Disney Treasures: Mickey Mouse in Living Color, Volume Two (Walt Disney Home Entertainment DVD commentary, May 18, 2004; reviewed on Animated Views, May 7, 2004, https://animatedviews.com/2004/walt-disney-treasures-mickey-mouse-in-living-color-volume-two/): notes Walt's smoking and age affecting his falsetto on Fun and Fancy Free, whereas Jimmy MacDonald and D23 attribute the 1946 handoff itself to Walt's studio workload."
+    ],
+    "summary": "Pre-2005 commentary on the May 2004 Walt Disney Treasures DVD set noted smoking and age affecting Walt Disney's late Mickey falsetto, ruling out CERTIFIED_CITOGENESIS. However, HTML link tracing inside Grunge (2021-09-07) proves a closed two-hop circular echo rather than independent archival research: Grunge explicitly attributes its voice-actor timeline and smoking claim to a September 1, 2012 Behind The Voice Actors page whose archived text is a clause-by-clause summary of Wikipedia's August 26, 2012 Mickey Mouse voice-actors paragraph (oldid=509331102, reproducing the exact sequence of studio workload + smoking -> MacDonald -> Wayne Allwine 1977-2009 -> Les Perkins in Down and Out with Donald Duck -> Bret Iwan). Five months later, T2 (oldid=1071240975) cited Grunge back onto Mickey Mouse to clear {{citation needed|date=July 2019}}."
+  },
+  "sha256_fingerprint": "f40a72733f1c0b72aebdfbab9d6e3d6d66531033d73cb90ef628cda135b62949"
+}

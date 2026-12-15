@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0019",
+  "slug": "the-upholsterers-jack-white-worm-gear-saw",
+  "wikipedia_article": "The Upholsterers",
+  "pageid": 9377648,
+  "cohort": "S5_BIOGRAPHY_BLP",
+  "claim_text": "Muldoon provided drums, while White played on guitar and created sounds with a worm gear saw.",
+  "core_anchor": "created sounds with a worm gear saw",
+  "timeline": {
+    "t0_origin": {
+      "revid": 534421656,
+      "parentid": 525338885,
+      "timestamp": "2013-01-23T01:49:30Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=534421656&diff=prev",
+      "edit_comment": "partial revert of earlier name-swap vandalism stranding worm gear saw credit on Jack White",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Muldoon provided [[drum]]s, while White played on [[guitar]] and created sounds with a worm gear saw."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1097007971,
+      "timestamp": "2022-07-08T03:08:45Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Muldoon provided [[drum]]s, while White played on [[guitar]] and created sounds with a worm gear saw."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-12-26",
+      "verified_true_pub_date_iso": "2022-12-26",
+      "url": "https://faroutmagazine.co.uk/revisit-jack-white-pre-fame-band/",
+      "title": "Revisit Jack White's pre-fame band, The Upholsterers",
+      "publisher_or_work": "Far Out Magazine",
+      "verbatim_echo_quote": "Muldoon played the drums in the duo, while White was tasked with making magic on the guitar. Staying true to his craft, White also used upholstery machinery such as the worm gear saw to enhance their sound.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1305022106,
+      "timestamp": "2025-08-09T15:46:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1305022106&diff=prev",
+      "edit_comment": "Your Furniture Was Always Dead ... I Was Just Afraid To Tell You",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached 25 minutes after contesting a Proposed Deletion banner (oldid=1305018727) to supply inline sourcing for the corrupted lead sentence."
+    },
+    "lag_years_t0_to_t1": 9.92,
+    "launder_delay_days_t1_to_t2": 957
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0019-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B1",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "The Upholsterers, Makers of High Grade Suites, 7-inch 45 RPM single (Sympathy for the Record Industry, SFTRI 611, 2000; Detroit Institute of Arts accession 2009.68): physical sleeve explicitly credits 'Brian Muldoon - Drums, Saw [Worm Gear Saw]' and 'Jack White - Vocals, Guitar, Piano, Mixed By'."
+    ],
+    "summary": "Open-and-shut CERTIFIED_CITOGENESIS born from a two-step Wikipedia vandal-revert bug and falsified by the physical 2000 7-inch vinyl credits. Wikipedia's original 2007 stub (oldid=106473614) through 2012-11-27 (oldid=525100700) accurately credited Brian Muldoon with drums and worm gear saw. On 2012-11-28 (oldid=525338885), an unsourced vandal edit swapped the two musicians' instruments; on 2013-01-23 (T0, oldid=534421656), a hasty repair swapped only the names 'Muldoon' and 'White', stranding 'and created sounds with a worm gear saw' on Jack White. Nearly a decade later, Far Out Magazine (2022-12-26) copied Wikipedia's inverted sentence and misidentified a heavy carpentry worm-drive framing saw as 'upholstery machinery such as the worm gear saw', before being cited back onto Wikipedia on 2025-08-09 (oldid=1305022106)."
+  },
+  "sha256_fingerprint": "d91720949c821429b61697eb25b67a206cba99d6c423b21c7c942f3ea7e89f59"
+}

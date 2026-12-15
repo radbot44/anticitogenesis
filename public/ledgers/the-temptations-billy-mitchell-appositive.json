@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0030",
+  "slug": "the-temptations-billy-mitchell-appositive",
+  "wikipedia_article": "The Temptations",
+  "pageid": 147645,
+  "cohort": "S2_ETYMOLOGY_NAME",
+  "claim_text": "On a suggestion from Miracle Records employee Billy Mitchell, songwriter Mickey Stevenson, and group members Otis Williams and Paul Williams, the Temptations became the group's new moniker.",
+  "core_anchor": "Miracle Records employee Billy Mitchell, songwriter",
+  "timeline": {
+    "t0_origin": {
+      "revid": 9433011,
+      "parentid": 9429810,
+      "timestamp": "2005-01-17T09:49:23Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=9433011&diff=prev",
+      "edit_comment": "first half of expansion",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Otis Williams and Miracle employee Billy Mitchell came up with the name '''The Temptations''' on the steps of Motown's [[Hitsville U.S.A.]] headquaters."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1159545945,
+      "timestamp": "2023-06-11T01:18:29Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "On a suggestion from Miracle Records employee Billy Mitchell, songwriter [[William \"Mickey\" Stevenson|Mickey Stevenson]], and group members Otis Williams and Paul Williams, the Temptations became the group's new moniker."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-06-14",
+      "verified_true_pub_date_iso": "2023-06-14",
+      "url": "https://americansongwriter.com/behind-the-iconic-band-name-the-temptations/",
+      "title": "Behind the Iconic Band Name: The Temptations",
+      "publisher_or_work": "American Songwriter",
+      "verbatim_echo_quote": "The group landed on the name the Temptations based on the suggestion of a few in their inner circle, including Miracle Records employee Billy Mitchell and songwriter Mickey Stevenson.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1160627237,
+      "timestamp": "2023-06-17T19:35:49Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1160627237&diff=prev",
+      "edit_comment": "ref added",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Wired back just 3 days after publication; even though American Songwriter truncated 'and group members Otis Williams and Paul Williams', T2 used it to footnote the entire four-person Wikipedia sentence."
+    },
+    "lag_years_t0_to_t1": 18.4,
+    "launder_delay_days_t1_to_t2": 3
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0030-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B3",
+    "reviewed_at": "2026-12-14T21:15:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1988-09-01",
+    "prior_art_citations": [
+      "Otis Williams & Patricia Romanowski, Temptations (G. P. Putnam's Sons, 1988; updated ed. Cooper Square Press, 2002): documents Miracle label employee Billy Mitchell and group members brainstorming 'The Temptations' on the Hitsville U.S.A. porch in 1961."
+    ],
+    "summary": "Otis Williams's 1988 autobiography genuinely credits Miracle employee Billy Mitchell and group members with brainstorming the name 'The Temptations' outside Hitsville U.S.A. in 1961, ruling out CERTIFIED_CITOGENESIS. However, American Songwriter (2023-06-14) demonstrably copied English Wikipedia's unsourced prose (minted across oldid=9433011 in Jan 2005, oldid=14047138 in May 2005, and oldid=261171880 in Dec 2008): it marched down Wikipedia's exact six pre-Motown names (Cavaliers -> Primes -> Siberians -> El Domingoes -> Distants -> Elgins), echoed lead wording ('selling tens of millions of albums', 'He owns the rights to the name today'), and copied the verbatim dual occupational appositives 'Miracle Records employee Billy Mitchell and songwriter Mickey Stevenson' (even though Stevenson's role in the 1961 signing was Motown A&R director). Three days later (oldid=1160627237), T2 cited American Songwriter back onto The Temptations."
+  },
+  "sha256_fingerprint": "079d91296a5fd00d22321e1a30ecf13c0fce0ddb4161c1468f11b304225bfdbb"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0026",
+  "slug": "pierre-jaquet-droz-40-cams-rom-echo",
+  "wikipedia_article": "Pierre Jaquet-Droz",
+  "pageid": 438014,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The Writer, a mechanical boy who writes with a quill pen upon paper with real ink, has an input device to set tabs, defining individual letters written by the boy, that form a programmable memory. It has 40 cams that represent the read-only program.",
+  "core_anchor": "40 cams that represent",
+  "timeline": {
+    "t0_origin": {
+      "revid": 2203027,
+      "parentid": 0,
+      "timestamp": "2004-01-21T19:30:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=2203027",
+      "edit_comment": "founding stub of Pierre Jaquet-Droz with unsourced '40 cams that represents the read only program'",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The Writer has an input device to set tabs that form a programmable memory, 40 cams that represents the read only program, and a quill pen for output. The work work of Pierre Jacquet-Droz predates that of [[Charles Babage]] by decades."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 822484007,
+      "timestamp": "2018-01-26T17:00:08Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "''The Writer'', a mechanical boy who writes with a [[quill pen]] upon paper with real ink, has an input device to set tabs, defining individual letters written by the boy, that form a programmable memory. 40 cams that represent the read-only programme."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-02-21",
+      "verified_true_pub_date_iso": "2018-02-21",
+      "url": "https://www.messynessychic.com/2018/02/21/the-boy-robot-of-1774/",
+      "title": "The Boy Robot of 1774",
+      "publisher_or_work": "Messy Nessy Chic",
+      "verbatim_echo_quote": "In order to write any words, letter by letter over four lines, it uses an extraordinary system of 40 rotating cams that essentially work like a Read-only (ROM) data storage, mainly still used to store firmware or application software on computers today.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1118831977,
+      "timestamp": "2022-10-29T04:43:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1118831977&diff=prev",
+      "edit_comment": "Added reference to Jaquet-Droz's mechanical people.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached Messy Nessy Chic (with newsletter query string) to the end of the entire 2004 paragraph, including the trailing Charles Babbage sentence that Messy Nessy Chic never mentions."
+    },
+    "lag_years_t0_to_t1": 14.09,
+    "launder_delay_days_t1_to_t2": 1710
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0026-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B2",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2000-10-08",
+    "prior_art_citations": [
+      "Julie S. Porter, 'The unofficial Jaquet-Droz Home Page' (Wayback Machine capture October 8, 2000, https://web.archive.org/web/20001008191436/http://www.delectra.com:80/jporter/jspMDA.html): 'a stack of 40 cams (some upper case letters are not present) represents the read only program... predates Charles Babage by about 50 years.'",
+      "Alfred Chapuis & Edmond Droz, Automata: A Historical and Technological Study (Neuch\u00e2tel: \u00c9ditions du Griffon, 1958): documents that The Writer actually uses three stacked sets of 40 steel cams (120 cams in total controlling X, Y, and Z pen-lift axes across 40 character signs) paired with a 40-slot programmable wheel."
+    ],
+    "summary": "Pre-T0 Wayback forensics revealed that Wikipedia's January 2004 founding stub (oldid=2203027) lifted its prose unattributed from hobbyist Julie S. Porter's October 2000 homepage\u2014even copying Porter's single-'b' typo 'Charles Babage' alongside her simplified '40 cams... represents the read only program' (in reality three stacked 40-cam sets = 120 cams), ruling out CERTIFIED_CITOGENESIS. However, Messy Nessy Chic (2018-02-21) demonstrably copied English Wikipedia rather than Porter or horological texts: it fused Pierre Jaquet-Droz (oldid=822484007, '40 cams that represent the read-only programme') directly with the lead sentence of English Wikipedia's Read-only memory article (oldid=826702639: 'mainly used to store firmware... or application software' -> 'mainly still used to store firmware or application software on computers today'), before being cited back onto Pierre Jaquet-Droz at T2 (oldid=1118831977)."
+  },
+  "sha256_fingerprint": "b015dd154f2b90d3423b3a92cbf5e11aa7a4817cb00ceb3b1c132100d4c6337b"
+}

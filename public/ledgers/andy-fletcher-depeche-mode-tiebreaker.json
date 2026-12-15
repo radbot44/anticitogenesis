@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0021",
+  "slug": "andy-fletcher-depeche-mode-tiebreaker",
+  "wikipedia_article": "Andy Fletcher (musician)",
+  "pageid": 1766006,
+  "cohort": "S5_BIOGRAPHY_BLP",
+  "claim_text": "He was also said to be the member who was \"the tiebreaker\" and the one that \"brings the band together\".",
+  "core_anchor": "member who was \"the tiebreaker\" and the one",
+  "timeline": {
+    "t0_origin": {
+      "revid": 563369565,
+      "parentid": 563368536,
+      "timestamp": "2013-07-08T12:44:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=563369565&diff=prev",
+      "edit_comment": "/* Role */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "He is also said to be the member that brings the band together and be the \"tiebreaker,\" as he was one of the main factors in helping build a compromise that settled the serious dispute between Gahan and Gore over songwriting duties for ''Playing the Angel.''"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1089995169,
+      "timestamp": "2022-05-26T19:29:24Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "He was also said to be the member who was \"the tiebreaker\" and the one that \"brings the band together\"."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-05-26",
+      "verified_true_pub_date_iso": "2022-05-26",
+      "url": "https://faroutmagazine.co.uk/depeche-mode-andy-died-aged-60-cause/",
+      "title": "Andy Fletcher, Depeche Mode founding member, has died aged 60",
+      "publisher_or_work": "Far Out Magazine",
+      "verbatim_echo_quote": "Without their own permanent manager for much of the group's career, Fletcher became the group's de facto spokesperson in recent years and was always said to have relished his role in bringing the band together, often acting as the \"tiebreaker\" during tense situations.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1090108259,
+      "timestamp": "2022-05-27T12:44:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1090108259&diff=prev",
+      "edit_comment": "/* Role */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{cn|date=May 2022}} just 81 seconds after oldid=1090108126 added the tag; Consequence echoed 'termed the \"tiebreaker\"' on the same day."
+    },
+    "lag_years_t0_to_t1": 8.88,
+    "launder_delay_days_t1_to_t2": 1
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "REV-0021-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B3",
+    "reviewed_at": "2026-12-14T21:15:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Jonathan Miller, Stripped: Depeche Mode (Omnibus Press, 2003/2008) & Steve Malins, Depeche Mode: A Biography (Andr\u00e9 Deutsch, 1999/2006): discuss Fletcher's mediating temperament and business duties without calling him 'the tiebreaker'."
+    ],
+    "summary": "Exhaustive pre-2013 checks across Depeche Mode biographies, 2005 Playing the Angel interviews, and Wayback CDX logs confirm zero pre-T0 attestations pairing Andy Fletcher with 'the tiebreaker' and 'brings the band together' (an apparent 2008 timestamp on depmode.com was falsified via Wayback CDX, which proved first capture in March 2018 as a Wikipedia mirror). Unsourced prose from 2006-04-07 (oldid=47375745) gained 'the \"tiebreaker\"' at T0 (oldid=563369565, 2013-07-08) and acquired quotation marks around both phrases on 2015-03-22 (oldid=653039559). Minutes after Fletcher's death announcement on 2022-05-26, Far Out Magazine paraphrased five consecutive sentences of Wikipedia's Role section\u2014preserving 'was always said', 'bringing the band together', and the quoted word '\"tiebreaker\"'\u2014and was cited back 17 hours later (oldid=1090108259) to strip a {{cn}} tag."
+  },
+  "sha256_fingerprint": "601ad596e0f2280bd1cbdd685624027281afacccbba386ec2533fb2c02a3adc4"
+}

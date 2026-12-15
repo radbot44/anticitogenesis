@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0025",
+  "slug": "zdzislaw-beksinski-burning-man-cross",
+  "wikipedia_article": "Zdzis\u0142aw Beksi\u0144ski",
+  "pageid": 1540903,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "A 'Beksi\u0144ski cross', in the characteristic T-shape frequently employed by the artist, was installed for Burning Man to honour the artist's memory.",
+  "core_anchor": "was installed for [[Burning Man]]",
+  "timeline": {
+    "t0_origin": {
+      "revid": 600533001,
+      "parentid": 591737771,
+      "timestamp": "2014-03-21T01:12:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=600533001&diff=prev",
+      "edit_comment": "/* Artistic legacy */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "A 'Beksi\u0144ski cross', in the characteristic T-shape frequently employed by the artist, was installed for [[Burning Man]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1021301435,
+      "timestamp": "2021-05-03T23:43:52Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "A 'Beksi\u0144ski cross', in the characteristic T-shape frequently employed by the artist, was installed for [[Burning Man]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-05-05",
+      "verified_true_pub_date_iso": "2021-05-05",
+      "url": "https://www.thecollector.com/zdzislaw-beksinski-the-dystopian-surrealist-painter-you-should-know/",
+      "title": "Zdzislaw Beksinski: The Dystopian Surrealist Painter You Should Know",
+      "publisher_or_work": "TheCollector",
+      "verbatim_echo_quote": "After his death, Burning Man erected a cross in his memory, and in 2006 a museum dedicated to him and his work opened in his hometown of Sanok, Poland.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1086996953,
+      "timestamp": "2022-05-09T17:50:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1086996953&diff=prev",
+      "edit_comment": "cleared {{fact}} tag with TheCollector and back-imported 'to honour the artist's memory'",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{fact|date=February 2022}} (added post-T1 at oldid=1070684868) and grafted TheCollector's invented memorial motive onto Wikipedia's 2008/2014 'Beksi\u0144ski cross / characteristic T-shape' wording\u2014phrases TheCollector itself never uses."
+    },
+    "lag_years_t0_to_t1": 7.13,
+    "launder_delay_days_t1_to_t2": 369
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0025-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B1",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2005-09-01",
+    "prior_art_citations": [
+      "Burning Man 2005 participant gallery photograph ID 24633 (Black Rock City, Nevada, September 2005): shows an unlisted temporary participant-built red T-shaped cross on the playa; absent from Burning Man Project's official 2005 Art Installations registry (https://history.burningman.org/brc-history/event-archives/2005-2/2005-art-installations/)."
+    ],
+    "summary": "Bidirectional CIRCULAR_TEXTUAL_ECHO over a 2005 visual kernel. In September 2008 (oldid=241227209), a Wikipedia editor linked a single Burning Man 2005 participant gallery photo (image=24633) to claim a T-shaped 'Beksi\u0144ski cross' 'stands in the Nevada desert'. At canonical T0 (oldid=600533001, 2014-03-21), that predicate was rewritten to 'was installed for Burning Man', and a June 2020 cleanup script (oldid=961764163) stripped the inline photo hyperlink, leaving an unreferenced sentence. Reading that bare Legacy paragraph in May 2021, TheCollector personified Burning Man as an organization ('After his death, Burning Man erected a cross in his memory') while simultaneously conflating Wikipedia's adjacent Sanok and 2006 Cz\u0119stochowa museum sentences ('in 2006 a museum dedicated to him... opened in his hometown of Sanok'). At T2 (oldid=1086996953, 2022-05-09), an editor stripped {{fact|date=February 2022}} by citing TheCollector and importing 'to honour the artist's memory' back onto Wikipedia."
+  },
+  "sha256_fingerprint": "b1c17f3dacd48120be89f558c549db338f058344f04e2795861c5745eb6e6f6a"
+}

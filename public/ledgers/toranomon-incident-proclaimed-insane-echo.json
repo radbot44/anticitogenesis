@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0027",
+  "slug": "toranomon-incident-proclaimed-insane-echo",
+  "wikipedia_article": "Toranomon incident",
+  "pageid": 7409476,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Although Nanba claimed that he was rational (a view agreed upon in the court records), he was proclaimed insane to the public, sentenced to death on 13 November 1924, and executed two days later.",
+  "core_anchor": "was proclaimed insane to the public",
+  "timeline": {
+    "t0_origin": {
+      "revid": 81012933,
+      "parentid": 0,
+      "timestamp": "2006-10-12T14:18:11Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=81012933",
+      "edit_comment": "founding stub of Toranomon incident",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Although Namba claimed that he was rational (a view agreed upon in the court records), he was proclaimed insane to the public, be nevertheless [[death sentence|sentenced to death]] on [[13 November]] [[1924]], and executed two days later."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1013423207,
+      "timestamp": "2021-03-21T15:16:37Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Although Nanba claimed that he was rational (a view agreed upon in the court records), he was proclaimed insane to the public, [[capital punishment|sentenced to death]] on 13 November 1924, and executed two days later."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-05-15",
+      "verified_true_pub_date_iso": "2021-05-15",
+      "url": "https://www.tokyoweekender.com/art_and_culture/history/assassination-plots-japan/",
+      "title": "TW's List of 7: Notorious Assassination Plots in Japan",
+      "publisher_or_work": "Tokyo Weekender",
+      "verbatim_echo_quote": "Nambu, a communist agitator and son of a Diet member, was angered by the murders of Japanese anarchists and Koreans during the panic of the Great Kanto Earthquake. Though he said he acted rationally, the 24-year-old was proclaimed insane to the public.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1123586720,
+      "timestamp": "2022-11-24T14:52:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1123586720&diff=prev",
+      "edit_comment": "added citation",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached Tokyo Weekender to the end of the entire compound sentence even though T1 omits '(a view agreed upon in the court records)', '13 November 1924', and 'executed two days later'."
+    },
+    "lag_years_t0_to_t1": 14.59,
+    "launder_delay_days_t1_to_t2": 558
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0027-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B2",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1973-10-01",
+    "prior_art_citations": [
+      "Richard H. Mitchell, 'Japan's Peace Preservation Law of 1925: Its Origins and Significance', Monumenta Nipponica 28(3), Autumn 1973, p. 334 (documents officials portraying Nanba as deranged despite his ideological court testimony).",
+      "Herbert P. Bix, Hirohito and the Making of Modern Japan (HarperCollins, 2000), pp. 140-142 (already cited on the surrounding paragraphs of Toranomon incident; details Nanba's November 13, 1924 death sentence, November 15 execution, and refusal to feign insanity)."
+    ],
+    "summary": "While the historical kernel is attested in Mitchell (1973) and Bix (2000, pp. 140-142), Tokyo Weekender (2021-05-15) demonstrably lifted English Wikipedia's exact words rather than consulting historical scholarship. Its 95-word blurb stitches together Toranomon incident (oldid=1013423207: exact 6-word string 'was proclaimed insane to the public', unattested pre-2006 outside Wikipedia, plus 'communist agitator' and 'son of a [member of the] Diet') and Daisuke Nanba (oldid=952982643: exact 16-word string 'angered by the murders of Japanese anarchists and Koreans during the panic of the Great Kanto Earthquake' and 'Long live the Communist Party of Japan'), misspells Nanba as 'Nambu', and walks directly into Toranomon incident's two See-also entries (Fumiko Kaneko and Pak Yol). Citing Tokyo Weekender back at T2 (oldid=1123586720) closed the textual echo while leaving the sentence's court-record and November 1924 execution clauses unverified."
+  },
+  "sha256_fingerprint": "8db2136bc91f333aff9a1d8d49c31bbb8c4a538395e9e1f8216baa8e09608c9c"
+}

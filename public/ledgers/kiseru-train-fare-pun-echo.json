@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0028",
+  "slug": "kiseru-train-fare-pun-echo",
+  "wikipedia_article": "Kiseru",
+  "pageid": 3192672,
+  "cohort": "S4_TRANSLATION_SCAR",
+  "claim_text": "This is likened to a kiseru as there is only metal at the ends, and nothing in the middle, a metaphor indicating that money (metal) only covers the beginning and end.",
+  "core_anchor": "only covers the beginning and end",
+  "timeline": {
+    "t0_origin": {
+      "revid": 606149255,
+      "parentid": 602506868,
+      "timestamp": "2014-04-28T08:15:27Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=606149255&diff=prev",
+      "edit_comment": "unsourced gloss of kiseru-josha metal/money railway fare-evasion pun",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "This is likened to a kiseru as there is only metal at the ends, and nothing in the middle, a metaphor indicating that money (metal) only covers the beginning and end."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 805203291,
+      "timestamp": "2017-10-13T19:27:45Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "This is likened to a kiseru as there is only metal at the ends, and nothing in the middle, a metaphor indicating that money (metal) only covers the beginning and end.{{fact|date=September 2017}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-02-01",
+      "verified_true_pub_date_iso": "2018-02-01",
+      "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/japan-train-fare-scams-on-the-rise/",
+      "title": "Japan Train Fare Scams on the Rise",
+      "publisher_or_work": "Tokyo Weekender",
+      "verbatim_echo_quote": "The word kiseru comes from the name of a traditional Japanese pipe that consists of metal pieces on both ends and wood in the middle. The name is supposed to metaphorically describe the practice of only paying for your train fare on both ends of your journey, much like metal only covers the two ends of a kiseru pipe.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 952081646,
+      "timestamp": "2020-04-20T13:40:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=952081646&diff=prev",
+      "edit_comment": "add missing ref",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{fact|date=September 2017}} using Tokyo Weekender, even though Tokyo Weekender lost the Japanese kane ('metal' / 'money') homophone pun and therefore fails to verify 'money (metal)'."
+    },
+    "lag_years_t0_to_t1": 3.76,
+    "launder_delay_days_t1_to_t2": 809
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "REV-0028-01",
+    "auditor_role": "Blind Red-Team Auditor Wave 3-B2",
+    "reviewed_at": "2026-12-14T21:10:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1955-01-01",
+    "prior_art_citations": [
+      "Shinmura Izuru (ed.), K\u014djien (Iwanami Shoten, 1st ed. 1955) & Nihon Kokugo Daijiten (Sh\u014dgakukan), s.v. 'kiseru-nori' / 'kiseru-j\u014dsha': documents the Japanese railway slang punning on kane (\u91d1 = 'metal' at the pipe mouthpiece and bowl with bamboo rau stem in between / 'money' paid only at entry and exit gates)."
+    ],
+    "summary": "Although kiseru-j\u014dsha is a genuine 20th-century Japanese pun attested in K\u014djien (1955), HTML link forensics on Tokyo Weekender (2018-02-01) falsify independent lexicographical reporting: in the immediately preceding paragraph, the writer links directly to English Wikipedia (en.wikipedia.org/wiki/HKT48) and to a December 6, 2017 Tokyo Reporter crime brief that contained zero pipe or metal etymology. Consulting English Wikipedia's Kiseru (oldid=805203291) to gloss the word, the writer took 'wood' from paragraph 2 (Japanese dictionaries specify a bamboo stem, \u7af9), hedged with 'is supposed to metaphorically describe' because paragraph 5 carried {{fact|date=September 2017}}, and flattened Wikipedia's 'money (metal) only covers the beginning and end' into 'much like metal only covers the two ends'\u2014completely losing the Japanese kane homophone before being cited back at T2 (oldid=952081646) to delete the {{fact}} tag."
+  },
+  "sha256_fingerprint": "6db6b17131d8fbb9669161ee68695d012c9a23dadfce56b25d4f02c083a0e703"
+}
