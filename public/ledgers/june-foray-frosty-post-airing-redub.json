@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0041",
+  "slug": "june-foray-frosty-post-airing-redub",
+  "wikipedia_article": "June Foray",
+  "pageid": 184918,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "June Foray voiced young Karen in the original 1969 television broadcast of Rankin/Bass's Frosty the Snowman before Rankin/Bass re-edited the special for later airings and re-dubbed Foray's speaking dialogue with an uncredited child actress.",
+  "core_anchor": "Foray's speaking parts re-dubbed with an uncredited voice",
+  "timeline": {
+    "t0_origin": {
+      "revid": 319609039,
+      "parentid": 317975124,
+      "timestamp": "2009-10-13T12:05:19Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=319609039&oldid=317975124",
+      "edit_comment": "/* Acting career */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Foray has also appeared in several [[Rankin/Bass]] TV specials in the 1960s and 1970s, most notably as the original voice of the young girl, Karen, in the TV special ''[[Frosty the Snowman (TV special)|Frosty the Snowman]]'' (though only her singing parts remain in current airings, after Rankin-Bass re-edited the special a few years after it debuted, with Foray's speaking parts re-dubbed with an uncredited voice)."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 816290076,
+      "timestamp": "2017-12-20T12:29:12Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "She also appeared in several [[Rankin/Bass]] TV specials in the 1960s and 1970s, voicing the young Karen and the teacher in the TV special ''[[Frosty the Snowman (film)|Frosty the Snowman]]'' (although only her Karen singing parts remained in later airings, after Rankin-Bass re-edited the special a few years after it debuted, with Foray's dialogue re-dubbed by an actress who was uncredited).{{citation needed|date=June 2012}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-12-22",
+      "verified_true_pub_date_iso": "2017-12-22",
+      "url": "https://www.mentalfloss.com/holidays/christmas/8-jolly-happy-facts-about-frosty-snowman",
+      "title": "8 Jolly Happy Facts About Frosty the Snowman",
+      "publisher_or_work": "Mental Floss",
+      "verbatim_echo_quote": "5. LEGENDARY VOICE ACTORS JUNE FORAY AND PAUL FREES WERE REPLACED AFTER THE ORIGINAL AIRING. The original film featured June Foray performing the voices of both the schoolteacher and young Karen, who accompanied Frosty to the North Pole... For reasons unknown (even to Foray herself), nearly all the children's voices\u2014including Karen's\u2014were redubbed by unidentified child actors for the 1970 airing.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 858906515,
+      "timestamp": "2018-09-10T12:34:43Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=858906515&oldid=858905912",
+      "edit_comment": "/* Acting career */ added reference",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Repeated across holiday retrospectives through December 2026 (including Parade, Pirates & Princesses, and lost-media blogs hunting for a non-existent 1969 June Foray broadcast audio track); remains live on English Wikipedia HEAD revid 1391307258."
+    },
+    "lag_years_t0_to_t1": 8.19,
+    "launder_delay_days_t1_to_t2": 262
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W5-B1-01",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T21:42:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Contra prior art: Rick Goldschmidt, The Enchanted World of Rankin/Bass (Tiger Mountain Press, 1997), quoting June Foray on her pre-broadcast Karen recording being replaced by another actress without claiming it ever aired.",
+      "Contra prior art: Rick Goldschmidt, Rhino Soundtrack CD announcement (rankinbass.com, June 2002), noting the 1970 MGM soundtrack LP preserved June Foray as Karen 'instead of the real little girl RANKIN/BASS later secured for the actual special.'"
+    ],
+    "summary": "Pre-T0 primary Rankin/Bass scholarship falsifies the post-1969 broadcast redubbing claim: June Foray recorded the pre-animation reference track for Karen (later issued on the 1970 MGM soundtrack LP SE-4732 and 2002 Rhino CD), which Rankin/Bass replaced in post-production with child actress Suzanne Davidson prior to the December 7, 1969 CBS television premiere. The post-premiere broadcast re-edit myth originated unsourced on Frosty the Snowman (TV special) at revid 254803444 (2008-11-29) alongside a fabricated yellow-and-orange checkerboard scarf edit, spread to June Foray at revid 319609039 (2009-10-13), carried a June 2012 [citation needed] tag for over five years, was echoed by Mental Floss on 2017-12-22 UTC, and was wired back at revid 858906515 (2018-09-10) to clear the tag."
+  },
+  "sha256_fingerprint": "217a84c136042dee57ae599d7dffa6763869257876ba7ef4ad259ffca48b6a1b"
+}

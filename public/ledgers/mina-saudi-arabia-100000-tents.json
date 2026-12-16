@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0042",
+  "slug": "mina-saudi-arabia-100000-tents",
+  "wikipedia_article": "Mina, Saudi Arabia",
+  "pageid": 3702159,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "Covering approximately 20 km\u00b2, Mina houses more than 100,000 air-conditioned tents constructed of Teflon-coated fiberglass providing temporary accommodation to up to 3 million Hajj pilgrims.",
+  "core_anchor": "100,000 air-conditioned tents",
+  "timeline": {
+    "t0_origin": {
+      "revid": 495597904,
+      "parentid": 495596701,
+      "timestamp": "2012-06-02T10:35:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=495597904&oldid=495596701",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Mina is best known for the role it plays during the annual [[Hajj]] pilgrimage. There are 100,000 air-conditioned tents which provide temporary accommodation to visiting pilgrims."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 598245638,
+      "timestamp": "2014-03-05T12:08:08Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "It is situated 5 kilometers to the east of the Holy city of Mecca... It covers an area of approximately 20 km\u00b2. Mina is best known for the role it plays during the annual [[Hajj]] pilgrimage. More than 100,000 air-conditioned tents provide temporary accommodation to visiting pilgrims."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-08-05",
+      "verified_true_pub_date_iso": "2014-08-05",
+      "url": "https://www.amusingplanet.com/2014/08/mina-city-of-tents.html",
+      "title": "Mina, The City of Tents",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "Mina is a small city located inside a low lying valley in the province of Makkh, in western Saudi Arabia, about 8 km to the east of the Holy city of Mecca. Inside the 20 square km valley, tents cover every open space... There are more than 100,000 air-conditioned tents in Mina providing temporary accommodation to 3 million pilgrims... Source: Wikipedia / Arabnews / Sunni Forum",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 971737007,
+      "timestamp": "2020-08-07T22:19:27Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=971737007&oldid=968610324",
+      "edit_comment": "expanded",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Propagated globally during 2015-2016 refugee-capacity debates and into Arab News itself (2018-08-24), Wikivoyage, and museum exhibition copy; cited six separate times on English Wikipedia HEAD revid 1380918311."
+    },
+    "lag_years_t0_to_t1": 2.17,
+    "launder_delay_days_t1_to_t2": 2194
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W5-B1-02",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T21:42:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Contra prior art: SL Rasch GmbH (Mahmoud Bodo Rasch, project engineer of the 1997-1998 Mina Tent City), 'Hi-Tech Tent City' project dossier \u2014 '8 x 8 m = 64 m2; Teflon-coated glass fibre fabric (PTFE); 40,000 units; 40.000 tents for two Million pilgrims.'",
+      "Contra prior art: Associated Press (2003-02-10) and CBS News (2004-01-30) \u2014 'Mina, where some 44,000 white, fireproof tents have been set up.'",
+      "Contra prior art: Anwar Al-Sayed, 'Mina \u2013 the city of white tents', Arab News (2009-11-18) \u2014 reports '650 hectares' (6.5 km2) and '700 degrees Celsius' Teflon resistance without any '100,000' tent figure."
+    ],
+    "summary": "Quantitative citogenesis with explicit 'Source: Wikipedia' credit on the T1 blog. Engineering specifications from SL Rasch GmbH and pre-2012 wire reports confirm Mina's permanent PTFE tent array comprises 40,000 to 44,000 units inside a 650-hectare (6.5 km2) valley (100,000 8x8 m tents would require 6.40 km2 of solid contiguous roofing alone). The '100,000 air-conditioned tents' figure was inserted unsourced at revid 495597904 (2012-06-02T10:35:42Z) and paired six minutes later (revid 495598599) with 'approximately 20 km2'. On 2014-08-05, Amusing Planet copied Wikipedia's sentence, area figure, and mixed-case capitalization quirk ('to the east of the Holy city of Mecca') while printing 'Source: Wikipedia / Arabnews / Sunni Forum'. After an inline August 2019 [citation needed] tag was added (visible in parent revid 968610324), revid 971737007 (2020-08-07) stripped the tag by citing Amusing Planet back six times."
+  },
+  "sha256_fingerprint": "0ed4c36ff3e58bce4c0c7d7cf41ce0b1bfc1b83a5e6c5dee2652efbfe391b7e3"
+}

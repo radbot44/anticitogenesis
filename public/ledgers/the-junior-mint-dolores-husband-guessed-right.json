@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0048",
+  "slug": "the-junior-mint-dolores-husband-guessed-right",
+  "wikipedia_article": "The Junior Mint",
+  "pageid": 5016167,
+  "cohort": "S2_ETYMOLOGY_NAME",
+  "claim_text": "During filming of Seinfeld's 'The Junior Mint', a warm-up comic asked studio audience members to guess Jerry's girlfriend's name (initially 'Cloris'), one guessed 'Dolores', Jerry Seinfeld approved adding it to the script, and afterwards a producer overheard the audience member's husband saying, 'You guessed right!'",
+  "core_anchor": "overhear the audience member's husband saying",
+  "timeline": {
+    "t0_origin": {
+      "revid": 519808018,
+      "parentid": 511895713,
+      "timestamp": "2012-10-25T18:58:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=519808018&oldid=511895713",
+      "edit_comment": "/* Episode Notes */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "* According to the \"Inside Look\" from the DVD, the writers had trouble coming up with a name for Jerry's girlfriend, initially settling upon \"Cloris.\"... Jerry Seinfeld approved in time to add it to the script and the scene was shot with that being the character's name. A producer for the show overheard the audience member's husband saying \"you guessed right!\""
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 976649725,
+      "timestamp": "2020-09-04T05:31:30Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Jerry runs to the window and yells \"Dolores!\" (rhyming with a common pronunciation of [[clitoris]]{{Cn|date=August 2018}})... According to the \"Inside Look\" from the DVD, the writers had trouble coming up with a name for Jerry's girlfriend, initially settling upon \"Cloris\"... Afterwards, a producer for the show was amused to overhear the audience member's husband saying \"you guessed right!\""
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-10-26",
+      "verified_true_pub_date_iso": "2020-10-26",
+      "url": "https://www.cheatsheet.com/news/seinfeld-writers-renamed-jerrys-girlfriend-dolores-when-audience-member-suggested-it-during-the-junior-mint.html/",
+      "title": "'Seinfeld' Writers Renamed Jerry's Girlfriend Dolores When Audience Member Suggested it During 'The Junior Mint'",
+      "publisher_or_work": "Showbiz Cheat Sheet",
+      "verbatim_echo_quote": "According to the show's 'Inside Look' extras on the DVDs... The writers and Seinfeld liked that idea better than 'Cloris,' so they quickly rewrote the scene with the new name... When Jerry revealed the name Dolores at the end, a producer overheard the audience member's husband saying to her, 'You guessed right!'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 998441888,
+      "timestamp": "2021-01-05T11:30:21Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=998441888&oldid=996202376",
+      "edit_comment": "/* Plot */ citation",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Wikipedia's unsourced Production paragraph was pasted onto Reddit r/seinfeld on 2020-06-29, rewritten by Showbiz Cheat Sheet on 2020-10-26, and wired back onto both Plot (clearing an August 2018 [citation needed] tag) and Production on 2021-01-05; remains live at HEAD revid 1358696134."
+    },
+    "lag_years_t0_to_t1": 8.0,
+    "launder_delay_days_t1_to_t2": 71
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W5-B3-04",
+    "auditor_role": "Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-15T21:50:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2005-05-17",
+    "prior_art_citations": [
+      "Sony Pictures Home Entertainment, Seinfeld: Season 4 DVD, Disc 4, 'The Junior Mint: Inside Look' (2005-05-17) \u2014 Castle Rock executive Glenn Padnick recounts taking 'Dolores' from the warm-up comic's audience poll and hearing the warm-up comic tell the woman 'Hey, you guessed the right name.'",
+      "WikiSein / Seinfeld Fandom 'Dolores' entry (archived 2010-04-24 through 2026-12-15) \u2014 names Glenn Padnick without mentioning 'Inside Look', 'Seinfeld' approving the rewrite, any producer/husband, or 'You guessed right!'"
+    ],
+    "summary": "Smoking-gun misattribution circular echo. On the actual 2005 Season 4 DVD featurette, Castle Rock executive Glenn Padnick recalls hearing the warm-up comic say 'Hey, you guessed the right name' to the woman who suggested 'Dolores'. Showbiz Cheat Sheet (2020-10-26) claims 'WikiSein reported', yet archival snapshots confirm WikiSein never mentioned 'Inside Look', never credited Seinfeld with approving the script change, and contained zero mention of a producer, a husband, or the quote 'You guessed right!'\u2014all four of which originated exclusively in English Wikipedia's unsourced 2012-10-25 paragraph (revid 519808018). Seventy-one days later (revid 998441888), Showbiz Cheat Sheet was cited back onto both Plot (clearing {{Cn|date=August 2018}}) and Production."
+  },
+  "sha256_fingerprint": "a628c3b0fb8725027c1942b0b1878972b8b83e5d8d95b65008006f4cf805f7a4"
+}

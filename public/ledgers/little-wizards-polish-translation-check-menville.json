@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0046",
+  "slug": "little-wizards-polish-translation-check-menville",
+  "wikipedia_article": "Little Wizards",
+  "pageid": 40463223,
+  "cohort": "S4_TRANSLATION_SCAR",
+  "claim_text": "Little Wizards follows young prince Dexter, whose father, the former king, is dead; after evil wizard Renvick stole the crown and proclaimed himself king, Dexter fled to the woods to magician Phineas, dragon Lulu, and three magical monsters (Winkle, Gump, and Boo)\u2014with CBR's typo 'Check Menville' copied back onto Wikipedia at T2.",
+  "core_anchor": "Winkle, Gump and Boo",
+  "timeline": {
+    "t0_origin": {
+      "revid": 571801151,
+      "parentid": 0,
+      "timestamp": "2013-09-06T16:47:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=571801151",
+      "edit_comment": "new article",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The series follows on Dexter, a young prince without a crown, whose King-Father is dead. Soon after that evil wizard Renvick stole the crown and proclaimed himself king... When preparing a potion, Dexter unwittingly caused an explosion referring to life three monsters endowed with magical powers \u2013 Winkle, Gump and Boo."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 777791529,
+      "timestamp": "2017-04-29T08:22:49Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The series follows the fortunes of Dexter, a young prince without a crown, whose father; the old king is dead. Soon after that, the evil wizard Renvick stole the crown and proclaimed himself king... * '''Dexter''' \u2013 a young prince without a crown, whose father, the former king is dead."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-05-05",
+      "verified_true_pub_date_iso": "2017-05-05",
+      "url": "https://www.cbr.com/15-cartoons-you-didnt-know-marvel-produced/",
+      "title": "15 CLASSIC Cartoons Marvel SECRETLY Produced",
+      "publisher_or_work": "Comic Book Resources",
+      "verbatim_echo_quote": "The show followed Dexter, a young prince whose father, the former King, is dead. When the evil Wizard Renvick stole the throne and proclaimed himself King, Dexter fled to the woods and met his future teacher, the wizard Phineas. In addition to Phineas' dragon Lulu, the team was rounded out by three magical monsters Dexter accidentally created named Winkle, Gump and Boo.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 826068113,
+      "timestamp": "2018-02-17T00:40:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=826068113&oldid=826056684",
+      "edit_comment": "Young Wizards aka, srcing",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "93 minutes earlier (revid 826056684), the citing edit transcribed CBR's misspelling 'Len Janson and Check Menville created the show for Marvel Productions' directly into == Production ==, where both 'Check Menville' and six <ref name='cbr0'/> tags remain live at HEAD revid 1387231443."
+    },
+    "lag_years_t0_to_t1": 3.66,
+    "launder_delay_days_t1_to_t2": 288
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W5-B2-03",
+    "auditor_role": "Blind Red-Team Auditor Batch 2",
+    "reviewed_at": "2026-12-15T21:43:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1987-05-05",
+    "prior_art_citations": [
+      "John Carmody, 'The TV Column', The Washington Post (1987-05-05) and Diane Haithman, Los Angeles Times (1987-09-03) \u2014 confirming Chuck Menville and Len Janson developed Little Wizards for ABC / Marvel Productions.",
+      "Big Cartoon DataBase (BCDB), 'The Singing Sword (1987) - Little Wizards' (2003-01-16) \u2014 pre-T0 English synopsis attesting Dexter, Phineas, Lulu, Winkle, Gump, and Boo, spelling the antagonist 'Renwick' with a 'w'.",
+      "Polish Wikipedia pl:Mali czarodzieje (revid 35900834, 2013-03-28) \u2014 direct Polish source text ('ojciec-kr\u00f3l umar\u0142', 'Renvick ukrad\u0142 koron\u0119 i og\u0142osi\u0142 si\u0119 kr\u00f3lem', 'powo\u0142uj\u0105c do \u017cycia') machine-translated into English Wikipedia T0."
+    ],
+    "summary": "Bidirectional cross-wiki translation scar loop. Comparison with Polish Wikipedia pl:Mali czarodzieje (revid 35900834, 2013-03-28) proves English Wikipedia T0 (revid 571801151, 2013-09-06) was raw machine translation from Polish ('ojciec-kr\u00f3l umar\u0142' -> 'whose King-Father is dead'; Polish dub spelling 'Renvick' replacing English 'Renwick'), later smoothed at revid 681474562 (2015-09-17) into 'a young prince without a crown, whose father, the former king is dead'. Six days after T1-1d, CBR (2017-05-05) converted the plot to past tense while leaving Wikipedia's relative clause in present tense ('The show followed Dexter, a young prince whose father, the former King, is dead'), kept 'Renvick', and misspelled Chuck Menville as 'Check Menville'. At T2 (revids 826056684 & 826068113), CBR was cited six times across Plot, Characters, and Production\u2014copying 'Check Menville' back into English Wikipedia."
+  },
+  "sha256_fingerprint": "2dc5abd349b7b1dba0873287d28b2fdbaa7ee45c014f3699274a45c1a35acb59"
+}

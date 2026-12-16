@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0043",
+  "slug": "nintendo-e-reader-japan-2008-discontinuation",
+  "wikipedia_article": "Nintendo e-Reader",
+  "pageid": 415341,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The Nintendo e-Reader was discontinued in North America in early 2004 and in Japan in 2008 (September 2008), having been produced in Japan up to the discontinuation of the Game Boy hardware line.",
+  "core_anchor": "discontinued = Early 2008",
+  "timeline": {
+    "t0_origin": {
+      "revid": 653643195,
+      "parentid": 650840007,
+      "timestamp": "2015-03-26T19:06:48Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=653643195&oldid=650840007",
+      "edit_comment": "This product was discontinued.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "| discontinued = Early 2008"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1030422654,
+      "timestamp": "2021-06-25T20:25:51Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "| discontinued = NA: Early 2004{{citation needed|date=March 2021}}<br>JP: September 2008{{citation needed|date=March 2021}} ... In Japan, it sold much better and was produced up to the discontinuation of the Game Boy hardware line.{{citation needed|date=April 2007}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-07-19",
+      "verified_true_pub_date_iso": "2021-07-19",
+      "url": "https://gamerant.com/rare-e3-nintendo-e-reader-card-worth-thousands-dollars/",
+      "title": "Rare E3 Nintendo e-Reader Card is Selling for Thousands of Dollars",
+      "publisher_or_work": "Game Rant",
+      "verbatim_echo_quote": "As the Nintendo e-Reader only lasted a few years, being discontinued in 2004 in the US and in 2008 in Japan, and the prize card was handed out at an event which, at the time, was fairly exclusive, the seller could be onto something that is a one of a kind.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1064382484,
+      "timestamp": "2022-01-08T02:25:54Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1064382484&oldid=1064382100",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Part of a 4-minute edit sequence (revids 1064381968..1064382564) stripping two March 2021 infobox [citation needed] tags and one 15-year-old April 2007 body tag; subsequently copied with Game Rant footnotes onto Polish Wikipedia, Super Mario Wiki, Nintendo Wiki Miraheze, and NamuWiki. Live on HEAD revid 1381054398."
+    },
+    "lag_years_t0_to_t1": 6.32,
+    "launder_delay_days_t1_to_t2": 173
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W5-B2-01",
+    "auditor_role": "Blind Red-Team Auditor Batch 2",
+    "reviewed_at": "2026-12-15T21:43:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Negative sweep: Nintendo Co., Ltd. official Card e-Reader+ hardware pages, Nintendo Japan repair termination schedule (ending GBA repair in June 2012), Famitsu archives, and Japanese Wikipedia (ja:\u30ab\u30fc\u30c9e) record zero 2008 or September 2008 Card e-Reader+ discontinuation.",
+      "Contra release timeline: Final commercial Japanese Card e-Reader+ card set (Capcom Rockman EXE 6 Kaizou Card Part 2) shipped March 18, 2006."
+    ],
+    "summary": "Four-step on-wiki synthesis loop falsified against Japanese primary records. On 2008-10-30 (revid 248560976), an unsourced edit guessed that in Japan the e-Reader 'was produced up to the discontinuation of the Game Boy hardware line.{{Fact|date=April 2007}}'. On 2015-03-26 (T0 revid 653643195), another editor added '| discontinued = Early 2008' from English Wikipedia's Game Boy Advance phase-out year, refined unsourced to 'September 2008' on 2017-09-12 (revid 800282001) and assigned to Japan on 2020-02-23 (revid 942245741). Game Rant (2021-07-19) lifted 'discontinued in 2004 in the US and in 2008 in Japan' straight across two March 2021 [citation needed] tags, and on 2022-01-08 Game Rant was wired back four times\u2014even cited to certify 'September 2008' despite Game Rant only printing '2008'."
+  },
+  "sha256_fingerprint": "d8a2b2a0437731cfc3bfbfc09acbb6cecacec31e0ef7576fec638150e35fa549"
+}

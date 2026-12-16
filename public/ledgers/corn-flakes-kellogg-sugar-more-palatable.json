@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0045",
+  "slug": "corn-flakes-kellogg-sugar-more-palatable",
+  "wikipedia_article": "Corn flakes",
+  "pageid": 181895,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "At his new company, Battle Creek Toasted Corn Flake Company, Will Keith Kellogg added sugar to the flakes to make them more palatable to a mass audience, causing a rift between him and his brother John Harvey Kellogg.",
+  "core_anchor": "sugar to the flakes to make them more palatable",
+  "timeline": {
+    "t0_origin": {
+      "revid": 160952636,
+      "parentid": 160951574,
+      "timestamp": "2007-09-28T17:31:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=160952636&oldid=160951574",
+      "edit_comment": "/* History */ copyedit",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "At his new company, [[Kellogg Company|Kellogg's]], he added sugar to the flakes to make them more palatable to a mass audience, but this caused a rift between him and his brother."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 523023119,
+      "timestamp": "2012-11-14T18:05:25Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "At his new company, [[Battle Creek Toasted Corn Flake Company]], he added sugar to the flakes to make them more palatable to a mass audience, but this caused a rift between him and his brother."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-03-07",
+      "verified_true_pub_date_iso": "2012-12-28",
+      "url": "https://www.mentalfloss.com/food/corn-flakes-were-invented-part-anti-masturbation-crusade",
+      "title": "When Corn Flakes Were Part of an Anti-Masturbation Crusade",
+      "publisher_or_work": "Mental Floss",
+      "verbatim_echo_quote": "He wanted to add sugar to the flakes to make them more palatable, but John wouldn't hear of it. Will eventually started selling the cereals through his own business, which became the Kellogg Company; the brothers feuded for decades after.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1162741684,
+      "timestamp": "2023-06-30T21:58:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1162741684&oldid=1157035048",
+      "edit_comment": "/* History */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Syndicated verbatim from Mental Floss into The Times of India (2015-08-07) and food-history blogs; remains sole inline citation on the 2007 sentence in English Wikipedia HEAD revid 1380004287."
+    },
+    "lag_years_t0_to_t1": 5.25,
+    "launder_delay_days_t1_to_t2": 3836
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W5-B1-04",
+    "auditor_role": "Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-15T21:42:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1956",
+    "prior_art_citations": [
+      "Horace B. Powell, The Original Has This Signature\u2014W. K. Kellogg (Prentice-Hall, 1956) and Gerald Carson, Cornflake Crusade (Rinehart, 1957) \u2014 documenting W. K. Kellogg adding sugar/malt flavoring in 1906 over J. H. Kellogg's dietary objections.",
+      "Lawrence W. Reed, 'Corn Flakes and Greatness', Mackinac Center for Public Policy (2006-02-16) \u2014 'And when Will added sugar to the flakes, his health faddist brother hit the ceiling.'"
+    ],
+    "summary": "While W. K. Kellogg's 1906 addition of sugar to corn flakes is established history, MediaWiki bisection proves the exact 8-word sequence 'add[ed] sugar to the flakes to make them more palatable' originated on Wikipedia via in-place copyediting: revid 15493508 (2005-06-12) inserted 'the addition of sugar to the flakes to make their taste more generally acceptable', which revid 160952636 (2007-09-28) tightened to 'added sugar to the flakes to make them more palatable'. Matt Soniak's Mental Floss article (originally published 2012-12-28 as article/32042 and reprinted verbatim in The Times of India on 2015-08-07 prior to Mental Floss's 2018-03-07 CMS re-date) lifted that exact phrase, and revid 1162741684 (2023-06-30) cited Mental Floss back to strip a June 2021 [citation needed] tag."
+  },
+  "sha256_fingerprint": "89ecdd969d0b63b94db14393239e47295619d8fee8a382ec9a39da46b5cb3f1f"
+}

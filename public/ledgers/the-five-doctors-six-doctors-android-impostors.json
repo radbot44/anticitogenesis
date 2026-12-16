@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0047",
+  "slug": "the-five-doctors-six-doctors-android-impostors",
+  "wikipedia_article": "The Five Doctors",
+  "pageid": 867545,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "Robert Holmes's unmade draft 'The Six Doctors' would have featured the Cybermen kidnapping the five incarnations of the Doctor to extract Time Lord DNA and turn themselves into 'Cyberlords', with the twist that the First Doctor and Susan were android impostors (the former being the 'Sixth Doctor' of the title) before Holmes dropped out at an early stage and Terrance Dicks took over.",
+  "core_anchor": "android impostors",
+  "timeline": {
+    "t0_origin": {
+      "revid": 23863445,
+      "parentid": 23018920,
+      "timestamp": "2005-09-23T21:25:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=23863445&oldid=23018920",
+      "edit_comment": "/* Notes */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "#The working title for this story was ''The Six Doctors''. It would have been written by former [[script editor]] [[Robert Holmes]] and would have featured the [[Cybermen]] and their [[kidnapping]] of the five incarnations of the Doctor; in their attempt to extract a [[Time Lord]] gene to turn themselves into \"Cyberlords\". However, it would turn out that the [[First Doctor]] is actually an [[android]] imposter (the \"Sixth Doctor\" of the title) and the [[Second Doctor]] would have saved the day. However, Holmes dropped out at an early stage and another former script editor, Terrance Dicks, was brought in instead."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 433554457,
+      "timestamp": "2011-06-10T13:27:33Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "*The working title for this story was ''The Six Doctors''. It would have been written by former [[script editor]] [[Robert Holmes (scriptwriter)|Robert Holmes]] and would have featured the [[Cyberman|Cybermen]] and their [[kidnapping]] of the five incarnations of the Doctor; in their attempt to extract [[Time Lord]] DNA to turn themselves into \"Cyberlords\", the twist being that the First Doctor and Susan would actually be [[android (robot)|android]] impostors (the former being the \"Sixth Doctor\" of the title) and the Second Doctor would have saved the day. However, Holmes dropped out at an early stage and another former script editor, Terrance Dicks, was brought in instead."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-06-19",
+      "verified_true_pub_date_iso": "2011-06-19",
+      "url": "https://www.denofgeek.com/tv/doctor-who-episodes-and-spin-offs-that-never-happened-2/",
+      "title": "Doctor Who episodes and spin-offs that never happened",
+      "publisher_or_work": "Den of Geek",
+      "verbatim_echo_quote": "The first draft, written by Robert Holmes, was titled The Six Doctors, and would have featured the five incarnations of the Doctor being abducted by the Cybermen, so that they could extract the Doctor's DNA and use it to become Cyberlords. The story's twist was that the First Doctor and his granddaughter, Susan, would be revealed as android imposters (the former being the Sixth Doctor of the title). However, Robert Holmes dropped out at an early stage and Terrance Dicks was hired to rewrite the episode.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 716650033,
+      "timestamp": "2016-04-22T23:32:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=716650033&oldid=709545061",
+      "edit_comment": "/* Production */ citations added",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Propagated across TV Tropes, Warped Factor, and Doctor Who Fandom pages; Den of Geek remains cited twice on this exact paragraph in English Wikipedia HEAD revid 1387237836."
+    },
+    "lag_years_t0_to_t1": 5.74,
+    "launder_delay_days_t1_to_t2": 1769
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W5-B3-01",
+    "auditor_role": "Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-15T21:50:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1982-08-02",
+    "prior_art_citations": [
+      "Robert Holmes, 'THE SIX DOCTORS' original BBC discussion document (commissioned 1982-08-02) \u2014 describes the fake First Doctor and Susan as 'cyborgs, created by cyber-technology' and refers to 'the organic mechanism' rather than 'DNA' or 'android impostors'.",
+      "David J. Howe, Mark Stammers & Stephen James Walker, Doctor Who: The Eighties (Virgin Publishing, 1996) and Andrew Pixley, 'Archive: The Five Doctors', Doctor Who Magazine #313 (2002-02-06) \u2014 use 'cyborg infiltrators' / 'genetic component', never 'android impostors'."
+    ],
+    "summary": "While Robert Holmes's aborted August 1982 BBC outline 'The Six Doctors' and 'Cyberlords' concept are authentic Doctor Who history, primary scholarship and Holmes's typescript explicitly call the First Doctor and Susan duplicates 'cyborgs' / 'cyborg infiltrators' and never use 'DNA' or 'android impostors'. Expanding a 2005-07-23 working-title seed (revid 19456738), revid 23863445 (2005-09-23) and revid 23865332 (24 minutes later) forged the six-clause Wikipedia summary with 'extract Time Lord DNA', 'android impostors', the 9-word parenthetical '(the former being the \"Sixth Doctor\" of the title)', and 'However, Holmes dropped out at an early stage'. Nine days after T1-1d, Den of Geek (2011-06-19) reproduced all six clauses in linear order with every Wikipedia lexical mutation intact, and revid 716650033 (2016-04-22) wired Den of Geek back twice onto the paragraph."
+  },
+  "sha256_fingerprint": "8ef99a7c8950c43b9077869cd82024cd1001896d59227098464ef1167b1dc58a"
+}

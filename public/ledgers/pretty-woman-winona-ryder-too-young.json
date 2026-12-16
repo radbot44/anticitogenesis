@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0044",
+  "slug": "pretty-woman-winona-ryder-too-young",
+  "wikipedia_article": "Pretty Woman",
+  "pageid": 156745,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "Winona Ryder auditioned for the role of Vivian Ward in Pretty Woman, but was turned down because director Garry Marshall felt she was 'too young'.",
+  "core_anchor": "Winona Ryder",
+  "timeline": {
+    "t0_origin": {
+      "revid": 299131015,
+      "parentid": 299111341,
+      "timestamp": "2009-06-28T15:22:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=299131015&oldid=299111341",
+      "edit_comment": "/* Pre-production */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "[[Jennifer Connelly]] auditioned for the role of Vivian, but was too young for the part, as well did [[Winona Ryder]] and [[Drew Barrymore]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 889517889,
+      "timestamp": "2019-03-26T05:26:37Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "[[Winona Ryder]] auditioned, but was turned down because Marshall felt she was \"too young\". [[Jennifer Connelly]] was also dismissed for the same reason.<ref name=\"dvd\" />"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-04-25",
+      "verified_true_pub_date_iso": "2019-04-25",
+      "url": "https://web.archive.org/web/20191018060939/https://collider.com/galleries/pretty-woman-behind-the-scenes-facts/",
+      "title": "Surprising Behind-the-Scenes Facts about Pretty Woman",
+      "publisher_or_work": "Collider",
+      "verbatim_echo_quote": "Both Jennifer Connelly and Winona Ryder auditioned for Vivian, but Garry Marshall turned them both down because he felt they were too young. Ryder was 18 at the time, while Connelly was 19.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1149662861,
+      "timestamp": "2023-04-13T16:57:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1149662861&oldid=1149658440",
+      "edit_comment": "/* Casting */ added refs",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Copied from Wikipedia's 2010-02-13 rewrite onto IMDb Trivia by August 2010, then echoed by Moviefone (2015), Collider (2019), Showbiz Cheat Sheet (2021), E! News (2026-07-14), and Spanish/Indonesian Wikipedias; remains live at HEAD revid 1389190781."
+    },
+    "lag_years_t0_to_t1": 9.82,
+    "launder_delay_days_t1_to_t2": 1449
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W5-B3-02",
+    "auditor_role": "Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-15T21:50:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Exhaustive pre-2009 sweeps across Garry Marshall's 1995 memoir Wake Me When It's Funny, 2005 15th Anniversary DVD reviews, pre-2009 Winona Ryder interviews, and all nine Wayback snapshots of IMDb Pretty Woman Trivia (2005-02-20 through 2008-12-29) return zero mention of Winona Ryder auditioning for Pretty Woman. Revision forensic analysis of revids 343685832..343688767 (2010-02-13) proves a subsequent editor reworded revid 299131015's unsourced 2009-06-28 interpolation to invent the phrasing 'turned down because Marshall felt she was \"too young\"' while slapping a blanket DVD tag onto pre-existing text. After punctuation splitting left Ryder's sentence uncited, Collider (2019-04-25; preserved in the 2019-10-18 Wayback snapshot prior to a 2025 Valnet CMS gallery strip) echoed Wikipedia's dual-actress causal clause verbatim and was cited back at revid 1149662861 (2023-04-13)."
+  },
+  "sha256_fingerprint": "296234c51174bd7b109293663067449c5b4b9c1d22d50f42888586a83af1d325"
+}
