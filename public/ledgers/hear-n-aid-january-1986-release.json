@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0051",
+  "slug": "hear-n-aid-january-1986-release",
+  "wikipedia_article": "Hear 'n Aid",
+  "pageid": 1030779,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "Multi-label contractual issues delayed the Hear 'n Aid charity release until January 1, 1986 (New Year's Day 1986), somewhat diminishing the impact of its release.",
+  "core_anchor": "delayed the release until January 1, 1986, somewhat diminishing the impact",
+  "timeline": {
+    "t0_origin": {
+      "revid": 174089612,
+      "parentid": 167838587,
+      "timestamp": "2007-11-27T07:13:28Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=174089612&oldid=167838587",
+      "edit_comment": "/* Background */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "[[Ronnie James Dio]] had intended for the song and album to be released shortly after its recording, but contractual issues with the different artists' record labels delayed the release until January 1, 1986, somewhat diminishing the impact of its release."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 662596929,
+      "timestamp": "2015-05-16T14:43:43Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Dio had originally intended the song and album to be released shortly after its recording, but contractual issues with the different artists' record labels delayed the release until January 1, 1986, somewhat diminishing the impact of its release."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-05-20",
+      "verified_true_pub_date_iso": "2015-05-20",
+      "url": "https://ultimateclassicrock.com/hear-n-aid-stars/",
+      "title": "The Day Heavy Metal Legends Convened for 'Hear 'n Aid'",
+      "publisher_or_work": "Ultimate Classic Rock",
+      "verbatim_echo_quote": "The Hear 'n Aid compilation LP finally arrived in stores in January 1986, packing recordings donated by major names such as Kiss, Rush, Motorhead, Accept, Y&T, Scorpions, the Jimi Hendrix estate and Dio. ... And while some of those involved feared that the legal delays had diminished Hear 'n Aid's impact, one could likewise argue that they also extended awareness for famine relief for a few more months, well into 1986.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1237172519,
+      "timestamp": "2024-07-28T13:40:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1237172519&oldid=1237029429",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Second-order re-corruption: At T2 (revid 1237172519), Wikipedia's prose date had been fixed to '26 May 1986', but after Ultimate Classic Rock was attached to that sentence, an editor in revid 1378886442 (2026-10-06) checked the laundered UCR reference and reverted both the infobox and prose back to 'January 1, 1986' / 'New Year's Day 1986' (live at 2026-12-16 HEAD, revid 1383818119)."
+    },
+    "lag_years_t0_to_t1": 7.48,
+    "launder_delay_days_t1_to_t2": 3357
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W6-B3-02",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-16T13:34:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "David Roberts (ed.), British Hit Singles & Albums (19th ed., Guinness World Records Limited, 2006), p. 248: Hear 'n Aid 'Stars' 7\"/12\" single debuted on the UK Singles Chart in April 1986 (peaking at No. 26).",
+      "Mercury / PolyGram Press Publicity, Richard Hogan Collection 1973-2000, Box 2, Folder 134, University of North Texas Music Library Special Collections (Collection 00021): 'Biography: Hear 'N Aid, 1986 May' accompanying the May 1986 US LP release (Mercury 826 044-1; UK LP Vertigo VERH 35 released June 1986)."
+    ],
+    "summary": "Confirmed CERTIFIED_CITOGENESIS with active 2026 double-loop re-corruption. While multi-label clearances delayed Hear 'n Aid from May 1985 into spring 1986, neither the 'Stars' single (April 1986) nor the LP (May/June 1986) was released on January 1, 1986 or in January 1986. All 100 Wikipedia revisions before T0 (revid 174089612, 2007-11-27) lacked any mention of January 1986. Ultimate Classic Rock (2015-05-20) echoed Wikipedia's bogus 'January 1986' LP release month\u2014creating an internal timeline contradiction by writing 'By then, \"Stars\" had also been made available... peaking at No. 26 in the U.K.' (April 1986)\u2014alongside 'diminished Hear 'n Aid's impact'. Cited onto Wikipedia at T2 (revid 1237172519, 2024-07-28), UCR later induced editors (revid 1378886442, 2026-10-06) to overwrite the true May 1986 release date back to 'New Year's Day 1986'."
+  },
+  "sha256_fingerprint": "7ee01b857b4c5c79506424eb48fe5c5311b54cc74ab0500f9737232c62368c08"
+}

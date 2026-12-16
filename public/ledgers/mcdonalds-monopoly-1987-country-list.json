@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0053",
+  "slug": "mcdonalds-monopoly-1987-country-list",
+  "wikipedia_article": "Monopoly (game)",
+  "pageid": 19692,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The McDonald's Monopoly game is a sweepstakes advertising promotion of McDonald's and Hasbro that has been offered in Argentina, Australia, Austria, Brazil, Canada, France, Germany, Hong Kong, Ireland, the Netherlands, New Zealand, Poland, Portugal, Romania, Russia, Singapore, South Africa, Spain, Switzerland, Taiwan, United Kingdom and United States.",
+  "core_anchor": "Australia, Austria, Brazil, Canada, France, Germany, Hong Kong",
+  "timeline": {
+    "t0_origin": {
+      "revid": 566194887,
+      "parentid": 566040708,
+      "timestamp": "2013-07-28T20:48:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=566194887&oldid=566040708",
+      "edit_comment": "/* Commercial promotions */ Argentina was one country McDonald's added besides Brazil for their Monopoly game this year.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The ''McDonald's Monopoly'' game is a sweepstakes advertising promotion of [[McDonald's]] and [[Hasbro]] that has been offered in the United States, Canada, Argentina, Australia, Austria, Brazil, France, Germany, Romania, Singapore, Spain, Switzerland, United Kingdom, [[South Africa]], [[Hong Kong]], and Taiwan.{{citation needed|reason=need verifiable data on McDonald's Monopoly promotions in Germany, Spain, Austria, and elsewhere|date=April 2013}}"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 624040905,
+      "timestamp": "2014-09-03T17:44:04Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The ''McDonald's Monopoly'' game is a sweepstakes advertising promotion of [[McDonald's]] and [[Hasbro]] that has been offered in the United States, Canada, Argentina, Australia, Austria, Brazil, France, Germany, [[Hong Kong]], the Netherlands, New Zealand, Poland, Portugal, Romania, Russia, Singapore, [[South Africa]], Spain, Switzerland, Taiwan, and United Kingdom.{{citation needed|reason=need verifiable data on McDonald's Monopoly promotions in Germany, Spain, Austria, and elsewhere|date=April 2013}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-09-10",
+      "verified_true_pub_date_iso": "2014-09-10",
+      "url": "https://www.thedailymeal.com/6-things-you-didnt-know-about-mcdonalds-monopoly/",
+      "title": "6 Things You Didn't Know About McDonald's Monopoly",
+      "publisher_or_work": "The Daily Meal",
+      "verbatim_echo_quote": "The sweepstakes launched in 1987 with United States, Canada, Australia, Austria, France, Germany, Hong Kong, the Netherlands, New Zealand, Poland, Portugal, Romania, Russia, Singapore, South Africa, Spain, Switzerland, Taiwan, and the United Kingdom on board. Argentina and Brazil were added in 2013.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 854902260,
+      "timestamp": "2018-08-14T15:45:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=854902260&oldid=854901290",
+      "edit_comment": "/* Media */ adding citations",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Deleted the 5.35-year-old {{citation needed|date=April 2013}} tag using The Daily Meal (and simultaneously sheltered 'Ireland', interpolated unsourced at revid 735737051 on 2016-08-22 and absent from T1); still live at 2026-12-16 HEAD (revid 1391830820)."
+    },
+    "lag_years_t0_to_t1": 1.12,
+    "launder_delay_days_t1_to_t2": 1434
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W6-B1-01",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-16T13:38:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1987-03-01",
+    "prior_art_citations": [
+      "Individual national McDonald's Monopoly promotions are historically attested (U.S. launch March 1987; subsequent rollouts in Canada, Australia, UK, Germany, Singapore in Nov 2009, and Argentina/Brazil in 2013), but zero pre-2013 external sources contain Wikipedia's accreted 19+2 country inventory or its hybrid 'United States, Canada, [A-to-U]' sort order."
+    ],
+    "summary": "Confirmed monograph-grade CIRCULAR_TEXTUAL_ECHO and 5-year [citation needed] clearance. Accreted unsourced on Monopoly (game) from 2008 (revid 203123013), tagged {{citation needed|date=April 2013}} (revid 549184194), and organized into the diagnostic hybrid order ('United States, Canada,' followed by A-to-U alphabetical order) at T0 (revid 566194887, 2013-07-28; mirrored onto companion article McDonald's Monopoly revid 614127980 with trailing 'since 1987. Argentina and Brazil were included in 2013.'), the exact 19-country string (including 'the Netherlands' sorted under N) was copied verbatim by The Daily Meal on 2014-09-10\u2014which misread 'since 1987' as 'launched in 1987 with [all 19 countries] on board' (anachronistically placing a 1987 McDonald's game in Soviet Russia, Communist Poland, and Ceau\u0219escu's Romania before McDonald's existed there). On 2018-08-14 (revid 854902260), The Daily Meal was cited back onto Monopoly (game) to remove the April 2013 {{citation needed}} tag."
+  },
+  "sha256_fingerprint": "41b332d4dd9895ed6607be91cd1eca9b70e6cd3a166b23a8ace9c003dacdf77f"
+}

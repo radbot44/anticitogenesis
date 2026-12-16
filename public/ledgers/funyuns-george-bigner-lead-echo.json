@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0054",
+  "slug": "funyuns-george-bigner-lead-echo",
+  "wikipedia_article": "Funyuns",
+  "pageid": 737093,
+  "cohort": "S5_BIOGRAPHY_BLP",
+  "claim_text": "Funyuns is a brand of onion-flavored corn extruded snack introduced in the United States in 1969, and invented by Frito-Lay employee George Wade Bigner.",
+  "core_anchor": "invented by [[Frito-Lay]] employee George Bigner",
+  "timeline": {
+    "t0_origin": {
+      "revid": 645668991,
+      "parentid": 640893342,
+      "timestamp": "2015-02-04T22:49:53Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=645668991&oldid=640893342",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Funyuns''' is the [[brand name]] of an [[onion]]-flavored [[maize|corn]] snack introduced in the [[United States]] in 1969 and invented by [[Frito-Lay]] employee George Bigner."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 719372359,
+      "timestamp": "2016-05-09T08:46:53Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "'''Funyuns''' is the [[brand name]] of an [[onion]]-flavored [[maize|corn]] snack introduced in the [[United States]] in 1969 and invented by [[Frito-Lay]] employee George Bigner. Funyuns consist primarily of [[cornmeal]], ring-shaped using an [[Food extrusion|extrusion]] process, representing the shape and texture of fried [[onion ring]]s."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-06-09",
+      "verified_true_pub_date_iso": "2016-06-09",
+      "url": "https://www.thedailymeal.com/eat/what-exactly-are-funyuns-anyway/",
+      "title": "What Exactly Are Funyuns, Anyway?",
+      "publisher_or_work": "The Daily Meal",
+      "verbatim_echo_quote": "Invented by Frito-Lay employee George Bigner and introduced to the public in 1969, Funyuns are basically just made of fried cornmeal, flavored primarily with onion powder and MSG.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 749196481,
+      "timestamp": "2016-11-13T00:35:18Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=749196481&oldid=747980877",
+      "edit_comment": "Added citation; changed article tag from \"Unreferenced\" to \"Refimprove\".",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared the article-level {{Unreferenced}} banner; a later unsourced edit interpolated middle name 'Wade' ('George Wade Bigner') inside the sentence still cited solely to The Daily Meal at 2026-12-16 HEAD (revid 1384822933)."
+    },
+    "lag_years_t0_to_t1": 1.34,
+    "launder_delay_days_t1_to_t2": 157
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W6-B1-02",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-16T13:38:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2015-01-28",
+    "prior_art_citations": [
+      "George Wade Bigner family obituary, The New Orleans Advocate / The Times-Picayune (published Jan. 28-30, 2015, following his death on Jan. 26, 2015, 7 days before T0): 'M.S. Degree in Food Science and Technology from LSU in 1965... He worked at Frito Lay in both Irving and Houston, where he created Funyuns, HEB in Corpus Christi and Rotel in McAllen.'",
+      "USPTO / Google Patents & pre-2015 print sweep (1967-2014): Zero patents, books, newspapers, or Frito-Lay corporate releases prior to January 28, 2015 credit George Bigner."
+    ],
+    "summary": "Blind Red-Team uncovered a Jan. 28, 2015 family obituary in The New Orleans Advocate\u2014falsifying pure zero-prior-art citogenesis\u2014while confirming a textbook CIRCULAR_TEXTUAL_ECHO. At T0 (revid 645668991, 2015-02-04, 7 days after the obituary), an unsourced edit simply substituted 'George Bigner' (dropping 'Wade') in place of an earlier unsourced name ('Ray Trinidad of Arlington, Texas') inside Wikipedia's pre-existing syntactic template: 'introduced in the United States in 1969 and invented by Frito-Lay employee [X]. Funyuns consist primarily of cornmeal... extrusion process'. The Daily Meal (2016-06-09) lifted Wikipedia's exact lead phrasing and surrounding 1969/cornmeal/extruder details (none of which appeared in the obituary, and omitting 'Wade' just like Wikipedia), and at T2 (revid 749196481, 2016-11-13) was cited back onto Funyuns to clear {{Unreferenced}}."
+  },
+  "sha256_fingerprint": "4e286a108d4d0dfbd2d901da3438a5df020f46bb6fe08436cd3e0e49c4f23dec"
+}

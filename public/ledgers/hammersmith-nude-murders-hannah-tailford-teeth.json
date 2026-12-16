@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0055",
+  "slug": "hammersmith-nude-murders-hannah-tailford-teeth",
+  "wikipedia_article": "Hammersmith nude murders",
+  "pageid": 264011,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "She [Hannah Tailford] had been strangled, several of her teeth were missing, and her underwear had been stuffed into her mouth.",
+  "core_anchor": "several of her teeth were missing",
+  "timeline": {
+    "t0_origin": {
+      "revid": 344222839,
+      "parentid": 343159370,
+      "timestamp": "2010-02-15T15:59:25Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=344222839&oldid=343159370",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Hannah Tailford:''' 30. Originally from a northwest mining family, Hannah Tailford was found dead on [[2 February]] [[1964]] near the [[Hammersmith Bridge]]. She had been strangled and several of her teeth were missing; her underwear had also been forced down her throat."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 659637879,
+      "timestamp": "2015-04-28T07:46:58Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Hannah Tailford was found dead on 2 February 1964 near the [[Hammersmith Bridge]]. She had been strangled and several of her teeth were missing; her underwear had also been forced down her throat."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-05-07",
+      "verified_true_pub_date_iso": "2015-05-07",
+      "url": "https://www.historicmysteries.com/major-crimes/jack-the-stripper/1228/",
+      "title": "Jack the Stripper: Hammersmith Nude Murders",
+      "publisher_or_work": "Historic Mysteries",
+      "verbatim_echo_quote": "Hannah Tailford \u2013 Hannah Tailford was born into a Lancashire mining family. She was found close to the Hammersmith Bridge on 2 February 1964. Several teeth were missing and her underwear had been forced down her throat. She was also strangled.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 835157051,
+      "timestamp": "2018-04-06T22:21:21Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=835157051&oldid=835155787",
+      "edit_comment": "/* Hannah Tailford */ Added ref",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached mid-sentence specifically to verify 'several of her teeth were missing,' after primary crime monographs (McConnell 1974, Seabrook 2007, Moore 2013) failed to support missing teeth for Tailford; remains live at 2026-12-16 HEAD (revid 1381797686)."
+    },
+    "lag_years_t0_to_t1": 5.22,
+    "launder_delay_days_t1_to_t2": 1065
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W6-B1-03",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-16T13:38:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2007-01-20",
+    "prior_art_citations": [
+      "Johnny Sharp, 'Jack the Stripper \u2014 Chapter 3: A Scandalous Death?', Crime Library / TruTV (archived Jan. 20, 2007): conflated later victims' missing teeth onto Tailford ('she had also been strangled, several teeth were missing, and her semen-stained underwear had been stuffed in her mouth... Born to a mining family in the Northeast of England').",
+      "Brian McConnell, Found Naked and Dead (1974), p. 84; David Seabrook, Jack of Jumps (2006/2007), p. 94; Tony Moore, Policing Notting Hill (Waterside Press, 2013), p. 108: document that Tailford was born in Heddon-on-the-Wall, Northumberland (Northeast England), drowned (open inquest verdict) with underwear in her mouth, and had no missing teeth reported (missing teeth occurred on later victims Gwynneth Rees, Helene Barthelemy, Mary Fleming, and Bridie O'Hara)."
+    ],
+    "summary": "Blind Red-Team traced a two-hop CIRCULAR_TEXTUAL_ECHO carrying an unmistakable Wikipedia directional typo scar. While Crime Library (2007) had earlier conflated missing teeth onto Tailford, Crime Library correctly wrote 'Northeast of England' (Northumberland). At T0 (revid 344222839, 2010-02-15), an unsourced Wikipedia edit miswrote 'Northeast' as 'Originally from a northwest mining family' and coined the exact clause 'several of her teeth were missing; her underwear had also been forced down her throat.' Scraped verbatim by The Chiswick Herald before Wikipedia corrected 'northwest' to 'Northumberland' in 2014, that superseded Wikipedia block was copied by Historic Mysteries on 2015-05-07\u2014converting Wikipedia's 'northwest mining family' scar into 'born into a Lancashire mining family' alongside 'Several teeth were missing and her underwear had been forced down her throat.' On 2018-04-06 (revid 835157051), an editor unable to verify Tailford's missing teeth in McConnell, Seabrook, or Moore cited Historic Mysteries mid-sentence specifically on 'several of her teeth were missing,'."
+  },
+  "sha256_fingerprint": "09666047f0d5c1a68aad60e6aac5dcf46c7f66143c41d8b56765b328b865fa31"
+}

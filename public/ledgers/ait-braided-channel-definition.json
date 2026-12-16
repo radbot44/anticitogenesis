@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0052",
+  "slug": "ait-braided-channel-definition",
+  "wikipedia_article": "Ait",
+  "pageid": 1923411,
+  "cohort": "S2_ETYMOLOGY_NAME",
+  "claim_text": "A channel with numerous aits is called a braided channel.",
+  "core_anchor": "channel with numerous aits is called a [[braided channel]]",
+  "timeline": {
+    "t0_origin": {
+      "revid": 56112217,
+      "parentid": 45773053,
+      "timestamp": "2006-05-31T11:54:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=56112217&oldid=45773053",
+      "edit_comment": "expanded article",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Some are known to be eroded however, the sediment is deposited further down the river to create another ait. A channel with numerous aits is called a [[braided channel]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 876245528,
+      "timestamp": "2019-01-01T02:53:41Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "However, aits may also be eroded: the resulting sediment is deposited further downstream and could result in another ait. A channel with numerous aits is called a [[braided channel]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-04-05",
+      "verified_true_pub_date_iso": "2019-04-05",
+      "url": "https://www.worldatlas.com/articles/what-is-an-ait-ait-defintion.html",
+      "title": "What Is An Ait? Ait Defintion",
+      "publisher_or_work": "WorldAtlas",
+      "verbatim_echo_quote": "If not protected, most of these small islands erode due to the actions of the water, with the sediments further downstream or used to form another ait. Certain channels known as braided channels are channels with numerous aits.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 954018474,
+      "timestamp": "2020-04-30T07:17:14Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=954018474&oldid=946429060",
+      "edit_comment": "copyedit, add citations",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "WorldAtlas (<ref name=atlas/>) remains the sole inline citation on 'A channel with numerous aits is called a [[braided channel]].' at 2026-12-16 HEAD (revid 1379245087)."
+    },
+    "lag_years_t0_to_t1": 12.85,
+    "launder_delay_days_t1_to_t2": 391
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W6-B1-04",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 1",
+    "reviewed_at": "2026-12-16T13:38:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Oxford English Dictionary ('ait | eyot, n.') and pre-2006 fluvial geomorphology textbooks: define an ait/eyot as a small vegetated river island (characteristically on the non-braided lowland River Thames, an anastomosing/anabranching island form), whereas braided channels are defined by shifting, unvegetated alluvial braid bars in high-sediment-load streams; zero pre-2006 sources define a braided channel as 'a channel with numerous aits'."
+    ],
+    "summary": "Confirmed CERTIFIED_CITOGENESIS with a 12.85-year T0->T1 lag. Added unsourced at T0 (revid 56112217, 2006-05-31), 'A channel with numerous aits is called a [[braided channel]]' conflated vegetated lowland Thames eyots with transient alluvial braid bars. On 2019-04-05, WorldAtlas ('What Is An Ait? Ait Defintion') paraphrased all five sentences of Wikipedia's Ait lead in exact sequential order, garbling Sentence 4 ('with the sediments further downstream or used to form another ait') and inverting Sentence 5 into 'Certain channels known as braided channels are channels with numerous aits.' At T2 (revid 954018474, 2020-04-30), WorldAtlas was attached directly to the 2006 sentence."
+  },
+  "sha256_fingerprint": "5259bb3ef5409ff9b331e1b132487895ddd379bd2edfbc5fa16bbcc3cfc1123e"
+}

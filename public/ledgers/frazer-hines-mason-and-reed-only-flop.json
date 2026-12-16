@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0056",
+  "slug": "frazer-hines-mason-and-reed-only-flop",
+  "wikipedia_article": "Frazer Hines",
+  "pageid": 1729242,
+  "cohort": "S5_BIOGRAPHY_BLP",
+  "claim_text": "Esteemed songwriters Barry Mason and Les Reed composed the music and lyrics [for 'Who's Dr. Who?'], but the record was a commercial failure. Hines later called it the only flop Mason and Reed ever wrote.",
+  "core_anchor": "only flop Mason and Reed ever wrote",
+  "timeline": {
+    "t0_origin": {
+      "revid": 417469045,
+      "parentid": 415866013,
+      "timestamp": "2011-03-06T19:06:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=417469045&oldid=415866013",
+      "edit_comment": "/* Doctor Who */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Hines released a novelty record entitled \"Who's Doctor Who\" during his tenure in the series, written by esteemed songwriters [[Barry Mason]] and [[Les Reed]]. Released on the [[Major Minor]] record label, it didn't chart. Hines has called it the only flop they ever wrote."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 637515425,
+      "timestamp": "2014-12-10T20:00:10Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In 1968, his third year on the show, Hines released with [[Major Minor Records]] a [[novelty record]] titled ''Who's Doctor Who?''. Esteemed songwriters [[Barry Mason]] and [[Les Reed (songwriter)|Les Reed]] composed the music and lyrics, but the record was a commercial failure. Hines later called it the only flop Mason and Reed ever wrote."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-12-28",
+      "verified_true_pub_date_iso": "2014-12-28",
+      "url": "https://whatculture.com/tv/5-best-worst-doctor-who-songs-of-all-time",
+      "title": "5 Best & Worst Doctor Who Songs Of All Time",
+      "publisher_or_work": "WhatCulture",
+      "verbatim_echo_quote": "This song was written and produced in 1968 by songwriters Barry Mason and Les Reed. It was considered a commercial failure and Hines called it the only flop Mason and Reed ever wrote.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 943166904,
+      "timestamp": "2020-02-29T07:45:40Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=943166904&oldid=943166784",
+      "edit_comment": "source",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "WhatCulture remains the sole inline citation on the 1968 'Who's Dr. Who?' paragraph at 2026-12-16 HEAD (revid 1390897499)."
+    },
+    "lag_years_t0_to_t1": 3.81,
+    "launder_delay_days_t1_to_t2": 1889
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W6-B3-03",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-16T13:34:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2003-12-27",
+    "prior_art_citations": [
+      "Frazer Hines, BBC Television interview recorded 2003/2004 for The Story of Doctor Who (released uncut August 26, 2013 as 'Doctor Who Stories: Frazer Hines Part 2' on Doctor Who: The Ice Warriors DVD, BBCDVD3558): 'I've written with Les Reed and Barry Mason. And I was the only flop they ever had.'"
+    ],
+    "summary": "Confirmed monograph-grade CIRCULAR_TEXTUAL_ECHO with a consecutive 10-word verbatim lift. While Hines genuinely made a first-person self-deprecating remark in his 2003 BBC interview ('I've written with Les Reed and Barry Mason. And I was the only flop they ever had'), the third-person Wikipedia wording ('songwriters Barry Mason and Les Reed... commercial failure. Hines [later] called it the only flop Mason and Reed ever wrote') was authored unsourced on Frazer Hines in 2011 (revid 417469045 on 2011-03-06, copyedited at revid 429117770 on 2011-05-14). Eighteen days after revid 637515425 (2014-12-10), WhatCulture (2014-12-28) lifted the exact 10-word string 'Hines called it the only flop Mason and Reed ever wrote' alongside '1968', 'songwriters Barry Mason and Les Reed', and 'commercial failure', and was attached back onto Wikipedia as the sole source at T2 (revid 943166904, 2020-02-29)."
+  },
+  "sha256_fingerprint": "5e7fbc9936ac64b335fb4208c2f0e04b6965e2413213b0432e0d0263851eaa4e"
+}

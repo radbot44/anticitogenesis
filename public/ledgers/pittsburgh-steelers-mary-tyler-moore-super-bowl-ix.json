@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0057",
+  "slug": "pittsburgh-steelers-mary-tyler-moore-super-bowl-ix",
+  "wikipedia_article": "Pittsburgh Steelers",
+  "pageid": 23338,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The January 11, 1975, episode of the Mary Tyler Moore Show featured Super Bowl IX (featuring the Steelers) as a plot device.",
+  "core_anchor": "episode of the ''[[Mary Tyler Moore Show]]'' used the",
+  "timeline": {
+    "t0_origin": {
+      "revid": 409213500,
+      "parentid": 409020796,
+      "timestamp": "2011-01-21T19:22:02Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=409213500&oldid=409020796",
+      "edit_comment": "/* Fictional portrayals */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "*The January 11, 1975 episode of the ''[[Mary Tyler Moore Show]]'' used the teams first Super Bowl as the plot device."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 822035075,
+      "timestamp": "2018-01-24T01:06:48Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "*The January 11, 1975 episode of the ''[[Mary Tyler Moore Show]]'' used the team's first Super Bowl as the plot device."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-02-09",
+      "verified_true_pub_date_iso": "2018-01-31",
+      "url": "https://www.yardbarker.com/nfl/articles/the_strangest_fact_or_story_from_every_super_bowl/s1__25590386",
+      "title": "The strangest fact or story from every Super Bowl",
+      "publisher_or_work": "Yardbarker",
+      "verbatim_echo_quote": "The \"Mary Tyler Moore Show\" used Super Bowl IX as part of the plot of an episode that aired the night before the game. On the show, which was set in Minneapolis, the Vikings won the game. As the end credits rolled, Moore herself apologized in advance to Steelers fans, should their team win. They did, and the apology, unlike Minnesota's attempt at bringing home the title, was successful.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1086950966,
+      "timestamp": "2022-05-09T11:21:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1086950966&oldid=1086950828",
+      "edit_comment": "/* Usage in popular culture */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{citation needed|date=May 2018}} (applied at revid 841885849 when the 2008 Wikipedia-mirror link died) using a Bing search text-fragment URL pointing to Yardbarker (which does not even contain the 'January 11, 1975' airdate); still live at 2026-12-16 HEAD (revid 1382403068)."
+    },
+    "lag_years_t0_to_t1": 7.03,
+    "launder_delay_days_t1_to_t2": 1559
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W6-B3-05",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 3",
+    "reviewed_at": "2026-12-16T13:34:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1975-01-11",
+    "prior_art_citations": [
+      "The Mary Tyler Moore Show, Season 5, Episode 17 ('Systematically Speaking'), CBS broadcast Saturday, January 11, 1975 (documented on T. Buck's episode guide 'The Ted Baxter System', https://www.t2buck.com/baxsys.htm, 2002-12-31): depicts a fictional Vikings win in Super Bowl IX and Mary Tyler Moore's closing-credits voiceover apology to Pittsburgh Steelers fans."
+    ],
+    "summary": "Confirmed double-laundered CIRCULAR_TEXTUAL_ECHO across Super Bowl IX and Pittsburgh Steelers (passing Trap C1 via JSON-LD datePublished 2018-01-31T19:16:06-05:00 beneath Yardbarker's 2025-02-09 annual Super Bowl refresh). At T0 (revid 409213500, 2011-01-21), Pittsburgh Steelers added the bullet citing superbowlconcierge.com\u2014already a verbatim 2008 scraper mirror of Wikipedia's own unsourced Super Bowl IX paragraph (revid 84752844, 2006-10-31). Yardbarker (2018-01-31) condensed Wikipedia's unsourced Super Bowl IX paragraph clause-for-clause in exact order ('used Super Bowl IX as part of the plot of an episode that aired the night before the game', verbatim 'which was set in Minneapolis', 'the Vikings won the game', Moore's end-credits apology, and 'the apology... was successful' echoing 'her apology did go into effect') while omitting both the episode title ('Systematically Speaking') and the January 11, 1975 airdate. When superbowlconcierge.com died, Pittsburgh Steelers received {{citation needed|date=May 2018}} (revid 841885849), which T2 (revid 1086950966, 2022-05-09) cleared by pasting a Bing #:~:text= search hit to Yardbarker."
+  },
+  "sha256_fingerprint": "7a7068eb855ae4943fd237ae8cb27fa8522707e717b134d0e3ccec294860d76e"
+}

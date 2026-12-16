@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0050",
+  "slug": "sennichi-department-store-fire-carbon-dioxide",
+  "wikipedia_article": "Sennichi Department Store Building fire",
+  "pageid": 25216148,
+  "cohort": "S4_TRANSLATION_SCAR",
+  "claim_text": "Of the 118 fatalities in the May 13, 1972 Sennichi Department Store Building fire, 93 died from 'carbon dioxide poisoning' [sic: carbon monoxide], 3 died from trampling, and 22 of 24 window-jumpers died, with the fire extinguished 'three days later' (misread from 'on the third day').",
+  "core_anchor": "carbon dioxide]] poisoning in 93 persons",
+  "timeline": {
+    "t0_origin": {
+      "revid": 432790441,
+      "parentid": 417789558,
+      "timestamp": "2011-06-06T03:31:46Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=432790441&oldid=417789558",
+      "edit_comment": "Wikified",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The fire was under control the next day and extinguished on the third day. Of the 81 persons injured, 27 were firemen. The causes of death were [[carbon dioxide]] poisoning in 93 persons, pressure on the chest and abdomen in 3 persons and jumping in 22 persons."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 545784462,
+      "timestamp": "2013-03-20T21:18:58Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Twenty-four people attempted to escape by jumping out of windows, of whom 22 fell to their deaths. Ninety-six were found dead inside the cabaret. The fire was brought under control the next day and finally extinguished on the third day. Of the dead, 93 suffered [[carbon dioxide]] poisoning, three died from compression injuries in the chest and abdomen (meaning that they were probably trampled to death), and 22 died from jumping."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-08-08",
+      "verified_true_pub_date_iso": "2013-08-07",
+      "url": "https://soranews24.com/2013/08/08/is-one-of-osakas-largest-electronics-stores-haunted-japanese-netizens-say-sure-its-summer/",
+      "title": "Is one of Osaka's largest electronics stores haunted? Japanese netizens say sure, it's summer",
+      "publisher_or_work": "SoraNews24",
+      "verbatim_echo_quote": "Three people are said to have died from trampling, while 24 people chose to jump out of windows. Only two of the people who jumped survived. A further 93 people died from carbon dioxide poisoning. By the time the fire was completely extinguished three days later 118 people had died and 78 more were injured.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1079196077,
+      "timestamp": "2022-03-25T14:45:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1079196077&oldid=1060887238",
+      "edit_comment": "/* Causes */ added some sources, details and c/e",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "At T2 (revid 1079196077), the prose wikilink was silently corrected from [[carbon dioxide]] back to [[carbon monoxide]] while attaching SoraNews24 (<ref name=\":0\" />)\u2014which still reads '93 people died from carbon dioxide poisoning'\u2014as the sole inline citation, remaining live at 2026-12-16 HEAD (revid 1390520727)."
+    },
+    "lag_years_t0_to_t1": 2.17,
+    "launder_delay_days_t1_to_t2": 3152
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W6-B2-01",
+    "auditor_role": "Independent Blind Red-Team Auditor Batch 2",
+    "reviewed_at": "2026-12-16T13:36:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Ken-ichi Horikawa, JST Failure Knowledge Database Case CD0000133 / English CD1000133 ('The Osaka Sennichi department store building fire', https://www.shippai.org/fkd/en/cfen/CD1000133.html): records ignition at 22:27 on 1972-05-13, extinguishment at 17:30 on 1972-05-15 (third calendar day, 43 hours post-ignition), 118 dead, 81 injured, and '93 persons due to carbon monoxide intoxication, 3 persons dur [sic] to oppresion [thoracic/abdominal compression], 22 persons due to jumping off'.",
+      "Japanese Wikipedia ja:\u5343\u65e5\u30c7\u30d1\u30fc\u30c8\u706b\u707d (revid 28683990 on 2009-10-26 and revid 37789522 on 2011-05-29): records \u4e00\u9178\u5316\u70ad\u7d20\u4e2d\u6bd2 (carbon monoxide poisoning) for 93 victims and \u80f8\u8179\u90e8\u5727\u8feb (chest/abdominal compression) for 3 victims; zero pre-2011 Japanese or English sources ever attributed the 93 deaths to carbon dioxide poisoning."
+    ],
+    "summary": "Confirmed CERTIFIED_CITOGENESIS. English Wikipedia's 2009 creation revision (328127179) accurately wrote 'CO poisoning in 93 persons'. At T0 (revid 432790441, 2011-06-06), a wikification edit mis-expanded 'CO' into '[[carbon dioxide]]', and revid 463724354 (2011-12-02) added the speculative gloss '(meaning that they were probably trampled to death)'. SoraNews24 (2013-08-07 UTC / 2013-08-08 JST) copied every element of that Wikipedia mutation bundle ('93 people died from carbon dioxide poisoning', 'trampling', '24 people... Only two... survived', '78 more were injured', and 'three days later'). At T2 (revid 1079196077, 2022-03-25), an editor corrected Wikipedia's prose to '[[carbon monoxide]] poisoning' while citing SoraNews24 (<ref name=\":0\" />) directly on that clause."
+  },
+  "sha256_fingerprint": "e2713cd1902af6808581f03106657757c2495b93ea2d51ebc07a6100f7f625b3"
+}
