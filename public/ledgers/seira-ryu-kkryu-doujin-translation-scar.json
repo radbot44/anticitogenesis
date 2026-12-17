@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0060",
+  "slug": "seira-ryu-kkryu-doujin-translation-scar",
+  "wikipedia_article": "Seira Ry\u016b",
+  "pageid": 48352343,
+  "cohort": "S4_TRANSLATION_SCAR",
+  "claim_text": "In high school she participated in the creation of doujin games, original drama CD, etc. and participated in voice actress/singer-related activities under the name of 'kkryu'.",
+  "core_anchor": "under the name of \"kkryu\"",
+  "timeline": {
+    "t0_origin": {
+      "revid": 859672003,
+      "parentid": 859670900,
+      "timestamp": "2018-09-15T14:55:51Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?title=Seira_Ry%C5%AB&diff=859672003&oldid=859670900",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Born in [[Beijing]], she longed to become a voice actor from a young age, and in high school she participated in the creation of doujin games, original drama CD, etc. and participated in voice actress/singer-related activities under the name of \"kkryu\"."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1026403046,
+      "timestamp": "2021-06-02T02:22:14Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Born in [[Beijing]], she longed to become a voice actor from a young age and in high school she participated in the creation of doujin games, original drama CD, etc. and participated in voice actress/singer-related activities under the name of \"kkryu\"."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-08-02",
+      "verified_true_pub_date_iso": "2021-08-02",
+      "url": "https://www.cbr.com/anime-characters-non-japanese-voice-actors/",
+      "title": "10 Anime Characters Not Voiced By Japanese Voice Actors",
+      "publisher_or_work": "CBR",
+      "verbatim_echo_quote": "Born in Beijing, China, Seira Ryu grew up an avid fan of anime and voice acting. During high school, she lent her voice to various dojinshi and video game projects under the name \"kkryu\" and eventually moved to Japan to pursue her acting career.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1052428539,
+      "timestamp": "2021-10-29T03:06:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?title=Seira_Ry%C5%AB&diff=1052428539&oldid=1040654736",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached bare CBR listicle URL (<ref name='CBR'>) directly to the high-school doujin/drama CD/'kkryu' sentence 88 days after CBR paraphrased it, even though CBR dropped drama CDs and mutated 'doujin games' into 'dojinshi and video game projects'. Remains live in HEAD (revid 1365393983, 2026-07-22)."
+    },
+    "lag_years_t0_to_t1": 2.88,
+    "launder_delay_days_t1_to_t2": 88,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W7-0060",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 7 Sniper Batch B)",
+    "reviewed_at": "2026-12-16T21:00:50Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2004",
+    "prior_art_citations": [
+      "2004 official website for original drama CD series 'Bokura ni Katatsubasa o' (cited on ja.wikipedia revid 69175815 on 2018-07-09)",
+      "Japanese blog profile of circle organizer 'kkryu' at Comiket (2008-03-14)",
+      "Japanese voice-actor profile blog (2013-05-16) and Niconico Pedia entry"
+    ],
+    "summary": "Confirmed cross-wiki translation scar circular echo. Pre-T0 Japanese primary/archival sources substantiate her pre-debut 'kkryu' doujin drama CD activity, and ja.wikipedia (revid 69175815) cited the 2004 drama CD site before en.wikipedia T0. However, en.wikipedia translated ja.wikipedia's prose verbatim at T0 (2018-09-15) while dropping the citation; CBR (2021-08-02) paraphrased en.wikipedia's unsourced biography in identical sequence while mutating 'doujin games, original drama CD' into 'dojinshi and video game projects'; and en.wikipedia (2021-10-29) cited CBR back onto the exact sentence CBR had paraphrased."
+  },
+  "sha256_fingerprint": "3a52aa60aea954130bc442d7bc58bfaad9d28d8fb453b3524558349adbb7721e"
+}

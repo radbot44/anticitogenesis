@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0058",
+  "slug": "road-rules-bunim-three-year-hiatus",
+  "wikipedia_article": "Road Rules",
+  "pageid": 781068,
+  "cohort": "S6_PRODUCTION_RUMOR",
+  "claim_text": "After Bunim died of cancer in early 2004, the show went into hiatus for three years.",
+  "core_anchor": "hiatus for three years",
+  "timeline": {
+    "t0_origin": {
+      "revid": 103693678,
+      "parentid": 103693285,
+      "timestamp": "2007-01-27T22:13:48Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?title=Road_Rules&diff=103693678&oldid=103693285",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "After Bunim lost her battle with cancer in early [[2004]], the show went on hiatus for three years."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 717333517,
+      "timestamp": "2016-04-27T02:54:48Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "After Bunim died of cancer in early 2004, the show went into hiatus for three years."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-06-10",
+      "verified_true_pub_date_iso": "2016-06-10",
+      "url": "https://www.looper.com/15787/untold-truth-road-rules/",
+      "title": "The Untold Truth Of Road Rules",
+      "publisher_or_work": "Looper",
+      "verbatim_echo_quote": "After one of the show creators passed away, the show went on a three-year hiatus ... Sadly, she died in early 2004 at the age of 57, following a long battle with breast cancer. Road Rules' production team put the show on hiatus and resumed again in 2007 for the 14th and final season, Viewer's Revenge.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 908022877,
+      "timestamp": "2019-07-26T21:56:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?title=Road_Rules&diff=908022877&oldid=903308936",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Attached Looper (<ref name='untold'/>) directly to the Bunim-hiatus sentence and the adjacent RV-origin paragraph while deleting the immediately following sentence that carried {{Citation needed|date=January 2009}}. Remains live in HEAD (revid 1391700785, 2026-12-15)."
+    },
+    "lag_years_t0_to_t1": 9.37,
+    "launder_delay_days_t1_to_t2": 1141,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W7-0058",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 7 Sniper Batch A)",
+    "reviewed_at": "2026-12-16T21:01:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Exhaustive pre-2007-01-27 news and trade-press sweep confirmed Mary-Ellis Bunim died of breast cancer on January 29, 2004, but zero pre-T0 sources attributed Road Rules' three-year hiatus to her death; Season 13 (X-Treme) aired June-September 2004 after her death, and MTV later shelved the show during renewal talks. Smoking-gun HTML provenance: in the immediately preceding section of the same Looper article, Ryan McKee explicitly hyperlinked to the LiquiSearch Wikipedia mirror (liquisearch.com/road_rules), proving direct Wikipedia ingestion before escalating Wikipedia's unsourced synthesis into 'Road Rules' production team put the show on hiatus'."
+  },
+  "sha256_fingerprint": "4bf243a62c4c03bcbc22f71a66e91502b1181484b8d47da2a957bf51caeaab6f"
+}

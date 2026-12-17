@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0059",
+  "slug": "ogre-battle-two-million-copies-synth",
+  "wikipedia_article": "Ogre Battle",
+  "pageid": 1706983,
+  "cohort": "S8_LISTICLE_LAUNDER",
+  "claim_text": "The series has sold over 2 million copies worldwide, placing it among the best-selling Japanese role-playing game franchises.",
+  "core_anchor": "The series has sold over 2 million copies worldwide",
+  "timeline": {
+    "t0_origin": {
+      "revid": 885882939,
+      "parentid": 885412714,
+      "timestamp": "2019-03-02T23:27:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?title=Ogre_Battle&diff=885882939&oldid=885412714",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The series has sold over 2 million copies worldwide, placing it among the [[List of best-selling Japanese role-playing game franchises|best-selling Japanese role-playing game franchises]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1050796610,
+      "timestamp": "2021-10-19T23:13:39Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The series has sold over 2 million copies worldwide, placing it among the [[List of best-selling Japanese role-playing game franchises|best-selling Japanese role-playing game franchises]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-10-26",
+      "verified_true_pub_date_iso": "2021-10-26",
+      "url": "https://www.thegamer.com/eidos-montreal-final-fantasy-tactics-geforce-now-remaster-leak/",
+      "title": "Eidos Montreal Gauges Interest In Final Fantasy Tactics After GeForce Now Remaster Leak",
+      "publisher_or_work": "TheGamer",
+      "verbatim_echo_quote": "Nevertheless, Ogre Battle was itself highly acclaimed and has sold over two million copies worlwide (although the bulk of those are in Japan, with a smaller number of copies sold in the United States).",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1056646577,
+      "timestamp": "2021-11-23T00:03:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?title=Ogre_Battle&diff=1056646577&oldid=1055038742",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Inserted bare URL citation to TheGamer directly after 'worldwide,' just 28 days after TheGamer echoed Wikipedia's unsourced WP:SYNTH tally. Remains live in HEAD (revid 1385918767, 2026-11-15)."
+    },
+    "lag_years_t0_to_t1": 2.65,
+    "launder_delay_days_t1_to_t2": 28,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W7-0059",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 7 Sniper Batch B)",
+    "reviewed_at": "2026-12-16T21:00:50Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Exhaustive English and Japanese archival searches across Square Enix, Famitsu, IGN, and GameSpot prior to 2019-03-02 found zero publisher announcements or press reports stating a 2 million franchise sales total. Parent revision 885412714 (2019-02-27) read 'over 1.9 million copies worldwide' (hand-summed 1,944,419); at T0 (885882939), an editor added a 10th row to bump the WP:SYNTH sum to 2,081,160. On 2021-10-26, TheGamer copied both the bespoke 'over two million copies worlwide' [sic] milestone and Wikipedia's Japan-vs-US wikitable split, and Wikipedia cited TheGamer back 28 days later."
+  },
+  "sha256_fingerprint": "126b630f48af2d2af58cbf3bcd38bfb331801c80407e2060fee285b2b9604ce7"
+}
