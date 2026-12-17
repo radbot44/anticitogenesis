@@ -38,7 +38,7 @@
       "stated_pub_date_iso": "2012-04-22",
       "verified_true_pub_date_iso": "2012-04-22",
       "url": "https://ultimateclassicrock.com/peter-frampton-readers-poll/",
-      "title": "Peter Frampton \u2014 Readers Poll",
+      "title": "Peter Frampton — Readers Poll",
       "publisher_or_work": "Ultimate Classic Rock",
       "verbatim_echo_quote": "The following year, he released 'I'm in You,' whose title single would also become a hit -- but although the album made it to No. 2 on the charts and featured music luminaries like Stevie Wonder, Ringo Starr and Mick Jagger , it was considered a disappointment when compared to the zillion-selling live record.",
       "lexical_echo_level": "HIGH"
@@ -51,7 +51,15 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "No T2 re-citation of ultimateclassicrock.com occurred. Ringo Starr was removed after Talk:I'm in You (2022-03-12) verified the 1977 LP inner sleeve and identified the 2007-2008 citogenesis chain."
     },
-    "lag_years_t0_to_t1": 4.55
+    "lag_years_t0_to_t1": 4.55,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1367230999,
+      "parentid": 1349677896,
+      "timestamp": "2026-08-01T21:20:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1367230999&diff=prev",
+      "note": "Circular Ultimate Classic Rock reference no longer present in live article text at HEAD (oldid=1367230999)."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
