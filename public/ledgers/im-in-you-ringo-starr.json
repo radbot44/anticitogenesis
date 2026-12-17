@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0062",
+  "slug": "im-in-you-ringo-starr",
+  "wikipedia_article": "I'm in You",
+  "pageid": 5972317,
+  "cohort": "music_personnel_echo",
+  "claim_text": "Ringo Starr played drums and percussion on Peter Frampton's 1977 album I'm in You (alongside Stevie Wonder and Mick Jagger).",
+  "core_anchor": "Ringo Starr",
+  "timeline": {
+    "t0_origin": {
+      "revid": 162318251,
+      "parentid": 162318014,
+      "timestamp": "2007-10-04T20:36:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=162318251&oldid=162318014",
+      "edit_comment": "Added unsourced Ringo Starr credit under Personnel",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "*Ringo Starr - [[drum kit|drums]], [[percussion]]"
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2008-06-01",
+        "source": "English Wikipedia (I'm in You lead expansion)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=216483330",
+        "verbatim_quote": "welcoming [[Stevie Wonder]], [[Richie Hayward]], [[Ringo Starr]], and [[Mick Jagger]] into the studio for his follow-up album",
+        "note": "Propagated the unsourced 2007 Personnel credit into the lead prose."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 484934541,
+      "timestamp": "2012-04-01T02:19:52Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "welcoming [[Stevie Wonder]], [[Richie Hayward]], [[Ringo Starr]], and [[Mick Jagger]] into the studio for his follow-up album.{{Citation needed|date=September 2010}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2012-04-22",
+      "verified_true_pub_date_iso": "2012-04-22",
+      "url": "https://ultimateclassicrock.com/peter-frampton-readers-poll/",
+      "title": "Peter Frampton \u2014 Readers Poll",
+      "publisher_or_work": "Ultimate Classic Rock",
+      "verbatim_echo_quote": "The following year, he released 'I'm in You,' whose title single would also become a hit -- but although the album made it to No. 2 on the charts and featured music luminaries like Stevie Wonder, Ringo Starr and Mick Jagger , it was considered a disappointment when compared to the zillion-selling live record.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1367230999,
+      "timestamp": "2026-08-01T21:20:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1367230999",
+      "edit_comment": "No T2 self-citation loop back into Wikipedia; checkpoint records verified post-cleanup HEAD snapshot with Ringo Starr removed.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "No T2 re-citation of ultimateclassicrock.com occurred. Ringo Starr was removed after Talk:I'm in You (2022-03-12) verified the 1977 LP inner sleeve and identified the 2007-2008 citogenesis chain."
+    },
+    "lag_years_t0_to_t1": 4.55
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W8-0062",
+    "auditor_role": "Blind Red-Team Auditor Batch 2 (Wave 8)",
+    "reviewed_at": "2026-12-17T11:56:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2007-10-04 sources credit Ringo Starr on Peter Frampton's 1977 album I'm in You. Original 1977 A&M LP liner notes credit drums/percussion solely to John Siomos, Peter Frampton, and Richie Hayward. Ultimate Classic Rock (2012-04-22, HTTP 200) echoed the exact ordered trio 'Stevie Wonder, Ringo Starr and Mick Jagger' while Wikipedia's sentence carried {{Citation needed|date=September 2010}}. No T2 loop occurred; HEAD (2026-08-01) is clean."
+  },
+  "sha256_fingerprint": "670d8907b3098c6db6956cbd2c6a2b0870c8a6292566553785d7cf22270bd73c"
+}

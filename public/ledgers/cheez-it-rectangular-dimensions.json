@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0061",
+  "slug": "cheez-it-rectangular-dimensions",
+  "wikipedia_article": "Cheez-It",
+  "pageid": 1514826,
+  "cohort": "food_trivia_dimensions",
+  "claim_text": "Original Cheez-It crackers measure roughly 26 by 24 mm (1.0 by 0.95 inch), making them technically rectangular rather than square.",
+  "core_anchor": "26 by 24 mm",
+  "timeline": {
+    "t0_origin": {
+      "revid": 15706914,
+      "parentid": 14568956,
+      "timestamp": "2005-06-02T05:56:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=15706914&oldid=14568956",
+      "edit_comment": "Changed one inch square crackers to roughly 2.6 by 2.4 cm (1.0 by 0.95 inch) with zero citations",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "They are roughly 2.6 by 2.4 [[cm]] (1.0 by 0.95 inch) crackers made with [[wheat]] [[flour]], [[vegetable oil]], sharp yellow [[cheese]], [[salt]], and [[spice]]s."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2005-08-17",
+        "source": "English Wikipedia (Cheez-It metric conversion)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=21193850&oldid=20876032",
+        "verbatim_quote": "26 by 24 [[millimeter|mm]]",
+        "note": "Converted T0's unsourced 2.6 by 2.4 cm to 26 by 24 mm."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 899589880,
+      "timestamp": "2019-05-31T01:56:46Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Approximately {{convert|26|by|26|mm|in|sigfig=2}}, the square crackers"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-06-18",
+      "verified_true_pub_date_iso": "2019-06-18",
+      "url": "https://www.mashed.com/155875/the-untold-truth-of-cheez-it-crackers/",
+      "title": "The Untold Truth Of Cheez-It Crackers",
+      "publisher_or_work": "Mashed",
+      "verbatim_echo_quote": "The size of the original, classic Cheez-It cracker is 26 by 24 millimeters. So technically, it's a rectangle, albeit a subtle one. Despite its rectangular status, the Cheez-It is often wrongfully described as a square-shaped cracker.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1006234546,
+      "timestamp": "2021-02-11T19:47:14Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1006234546&oldid=1002389702",
+      "edit_comment": "Restored lead from 26 by 26 mm square back to 26 by 24 mm rectangular and cited Mashed in new Cracker section",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Mashed also links Thrillist ('approximately 26 by 24 millimeters'). By HEAD (revid 1391858413, 2026-12-16), Quartz (2023-11-15) further echoed '26 x 24 mm (1.0 by 0.94 in), making them technically rectangular' and replaced Mashed on that exact sentence while Mashed remained cited on the following sentence."
+    },
+    "lag_years_t0_to_t1": 14.04
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W8-0061",
+    "auditor_role": "Blind Red-Team Auditor Batch 1 (Wave 8)",
+    "reviewed_at": "2026-12-17T11:56:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2005-06-02 print, newspaper, trade, or web sources report 26 by 24 mm / 2.6 by 2.4 cm / 1.0 by 0.95 inch dimensions or describe Cheez-It crackers as rectangular rather than square. Pre-2005 references treat cheese crackers as generic squares. Although Wikipedia had drifted to 26x26 mm square by T1-1d (2019-05-31), Mashed (2019-06-18, HTTP 200) reproduced the propagated 2005 26x24 mm figure via Thrillist, and T2 (2021-02-11) used Mashed to restore Wikipedia's own 2005 dimensions."
+  },
+  "sha256_fingerprint": "5b9dd37ecf63267b665527ebbd59214dc505573fd32e89ea27a5e860030d7a0d"
+}

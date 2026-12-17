@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0064",
+  "slug": "follow-the-leader-14-million-inflation",
+  "wikipedia_article": "Follow the Leader (Korn album)",
+  "pageid": 236765,
+  "cohort": "music_sales_footnote_laundering",
+  "claim_text": "Follow the Leader has sold over 14 million copies worldwide.",
+  "core_anchor": "14 million copies",
+  "timeline": {
+    "t0_origin": {
+      "revid": 439709121,
+      "parentid": 437205635,
+      "timestamp": "2011-07-16T01:01:26Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=439709121&oldid=437205635",
+      "edit_comment": "Silent footnote-laundering inflation: changed '12 million' to '14 million' while retaining inherited <ref name=\"fieldy 118\"/>",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "over 14 million copies worldwide"
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2010-12-31",
+        "source": "English Wikipedia (original cited figure)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=405086100",
+        "verbatim_quote": "Follow the Leader sold over five million albums, making it one of Korn's most successful albums.<ref name=\"fieldy 118\"/>",
+        "note": "Baseline figure supported by Fieldy's 2009 book p. 118."
+      },
+      {
+        "date": "2011-01-14",
+        "source": "English Wikipedia (step 1 inflation)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=407751765",
+        "verbatim_quote": "twelve million",
+        "note": "Inflated 'five million' to 'twelve million' while leaving <ref name=\"fieldy 118\"/> attached."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 743131236,
+      "timestamp": "2016-10-08T01:06:54Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Follow the Leader has sold over 7 million copies in the US according to Nielsen SoundScan as of January 4, 2013 and over 14 million copies worldwide, making it Korn's most successful album.<ref name=\"fieldy 118\" />"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-10-14",
+      "verified_true_pub_date_iso": "2016-10-14",
+      "url": "https://www.loudersound.com/features/the-a-z-of-korn",
+      "title": "The A-Z of Korn",
+      "publisher_or_work": "LouderSound",
+      "verbatim_echo_quote": "Scaling the top of the US Billboard 200 upon its release and having since shifted over 14 million copies worldwide, Follow The Leader was evidence that Korn were most definitely, ahem, here to stay.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1384229123,
+      "timestamp": "2026-11-07T06:33:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1384229123",
+      "edit_comment": "No T2 self-citation loop back into Wikipedia; checkpoint records verified post-cleanup HEAD snapshot citing 5x Platinum RIAA.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "No T2 attachment of loudersound.com to the 14 million sentence occurred. Wikipedia talk:List of citogenesis incidents (2024-05-16) documents the exact 3-step inflation chain (405086100 -> 407751765 -> 439709121)."
+    },
+    "lag_years_t0_to_t1": 5.25
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W8-0064",
+    "auditor_role": "Blind Red-Team Auditor Batch 2 (Wave 8)",
+    "reviewed_at": "2026-12-17T11:56:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero reliable pre-2011-07-16 sources state Follow the Leader sold 14 million copies. Revision lineage proves footnote-laundering inflation: <ref name='fieldy 118'/> backed 'five million' on 2010-12-31 (revid 405086100), was silently retained when inflated to 'twelve million' on 2011-01-14 (revid 407751765), and retained again when inflated to '14 million' on 2011-07-16 (revid 439709121, T0). LouderSound (2016-10-14, HTTP 200) echoed 'over 14 million copies worldwide' 5.25 years later. HEAD (2026-11-07) is clean (5x Platinum RIAA)."
+  },
+  "sha256_fingerprint": "6f7378ea696f645ec692977fd57296ceefa3a3003c144cd0b2b744b91733a795"
+}

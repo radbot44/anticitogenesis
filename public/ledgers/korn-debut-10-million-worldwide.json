@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0063",
+  "slug": "korn-debut-10-million-worldwide",
+  "wikipedia_article": "Korn (album)",
+  "pageid": 226704,
+  "cohort": "music_sales_inflation_echo",
+  "claim_text": "Korn's 1994 self-titled debut album has sold over 10 million copies worldwide.",
+  "core_anchor": "10 million copies worldwide",
+  "timeline": {
+    "t0_origin": {
+      "revid": 438876714,
+      "parentid": 437086452,
+      "timestamp": "2011-07-11T08:31:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=438876714&oldid=437086452",
+      "edit_comment": "Inserted unsourced 10 million worldwide sales claim",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The album has sold in excess of 10 million worldwide."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 625046166,
+      "timestamp": "2014-09-11T05:23:36Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The album has now sold over 10 million copies worldwide, and is considered to have popularized the nu metal genre."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-09-22",
+      "verified_true_pub_date_iso": "2014-09-22",
+      "url": "https://www.loudersound.com/news/korn-to-play-1st-album-live-in-full",
+      "title": "Korn to play 1st album live in full",
+      "publisher_or_work": "LouderSound",
+      "verbatim_echo_quote": "Korn , released in October 1994, is considered to have established the nu metal genre, and it\u2019s sold more than 10 million copies worldwide to date.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1391020939,
+      "timestamp": "2026-12-11T23:10:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391020939",
+      "edit_comment": "No T2 self-citation loop back into Wikipedia; checkpoint records verified post-cleanup HEAD snapshot citing Billboard (2.1M US, 2x Platinum).",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "No T2 attachment of loudersound.com to the 10 million sentence occurred. Wikipedia talk:List of citogenesis incidents (2024-05-16) documents oldid=438876714 as the unsourced origin."
+    },
+    "lag_years_t0_to_t1": 3.2
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W8-0063",
+    "auditor_role": "Blind Red-Team Auditor Batch 2 (Wave 8)",
+    "reviewed_at": "2026-12-17T11:56:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero reliable pre-2011-07-11 sources state that Korn's 1994 debut sold 10 million copies worldwide. Blind Red-Team directly fetched the August 14, 2009 NME listicle ('100 greatest heavy metal albums', HTTP 200) and falsified Google's search snippet splicing: '10 million copies sold' belonged to an adjacent Diamond-certified album, not entry #35 Korn. LouderSound (2014-09-22, HTTP 200) echoed both clauses of Wikipedia's lead sentence. HEAD (2026-12-11) is clean (2.1M US, 2x Platinum)."
+  },
+  "sha256_fingerprint": "d51e28e5de5b45264410b19bebbab34778b5a2b98ab476184070e1ebf9fdeb54"
+}
