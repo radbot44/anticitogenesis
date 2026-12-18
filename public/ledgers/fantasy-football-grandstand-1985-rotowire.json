@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0067",
+  "slug": "fantasy-football-grandstand-1985-rotowire",
+  "wikipedia_article": "Fantasy football (gridiron)",
+  "pageid": 275856,
+  "cohort": "sports_history_cn_clearance",
+  "claim_text": "In 1985, the Grandstand Sports Services launched the first nationally available fantasy football leagues online.",
+  "core_anchor": "Grandstand Sports Services launched the first nationally available fantasy football leagues online",
+  "timeline": {
+    "t0_origin": {
+      "revid": 798055310,
+      "parentid": 797656750,
+      "timestamp": "2017-08-30T18:38:19Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=798055310&oldid=797656750",
+      "edit_comment": "Inserted unsourced Grandstand Sports Services 1985 claim citing only bare self-attribution 'Founder of The Grandstand, Ken Schoenberg'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 1985, The Grandstand Sports Services launched the first nationally available fantasy football leagues online through Q-Link (later America Online)."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1307133132,
+      "timestamp": "2025-08-21T18:54:44Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "In 1985, the Grandstand Sports Services launched the first nationally available fantasy football leagues online through Q-Link (later [[America Online]]).{{citation needed|date=October 2020}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-08-23",
+      "verified_true_pub_date_iso": "2025-08-23",
+      "url": "https://www.rotowire.com/football/article/when-did-fantasy-football-start-95446",
+      "title": "When Did Fantasy Football Start?",
+      "publisher_or_work": "RotoWire",
+      "verbatim_echo_quote": "The Grandstand Sports Services launched the first nationally available fantasy football leagues online in 1985. In 1987, Fantasy Football Index became the first national magazine dedicated to fantasy football.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1377574973,
+      "timestamp": "2026-09-30T01:41:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1377574973",
+      "edit_comment": "Attached RotoWire directly after 'online', leaving {{citation needed|date=October 2020|reason=The RotoWire source does not mention Q-Link}} on the Q-Link clause",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "On HEAD (2026-11-11), the Q-Link clause was removed and the remaining sentence cites RotoWire with {{Circular reporting|date=October 2026}}."
+    },
+    "lag_years_t0_to_t1": 7.98
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W9-0067",
+    "auditor_role": "Blind Red-Team Auditor (Wave 9)",
+    "reviewed_at": "2026-12-18T02:06:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2017-08-30 sources confirm 'Grandstand Sports Services' launching fantasy football leagues online in 1985, Q-Link fantasy football in 1985, or Ken Schoenberg in connection with Grandstand. The only pre-2017 web hit for 'Grandstand Sports Services' is a Dec 1995 AOL wrestling announcement (10 years later). RotoWire (2025-08-23, HTTP 200) lifted Wikipedia's exact idiosyncratic phrasing two days after T1-1d carried {{citation needed|date=October 2020}}, and T2 (2026-09-30) wired it back onto Wikipedia. HEAD (2026-11-11) carries {{Circular reporting|date=October 2026}}."
+  },
+  "sha256_fingerprint": "3c3ace47461aee950ffdb24a259e940e4a829ee33525e91a1ada090752247215"
+}

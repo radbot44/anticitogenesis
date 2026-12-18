@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0066",
+  "slug": "katamachi-line-research-city-line-echo",
+  "wikipedia_article": "Katamachi Line",
+  "pageid": 871284,
+  "cohort": "cross_wiki_ja_en_translation_loop",
+  "claim_text": "The Katamachi Line connects Kizu Station in Kyoto Prefecture and Ky\u014dbashi Station in Osaka; its common name 'Gakkentoshi Line', literally 'Research City Line', comes from the Kansai Science City.",
+  "core_anchor": "literally \"Research City Line\"",
+  "timeline": {
+    "t0_origin": {
+      "revid": 228000953,
+      "parentid": 216424258,
+      "timestamp": "2008-07-26T12:29:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=228000953&oldid=216424258",
+      "edit_comment": "Rewrote unsourced lead gloss from 'Science City Line' to 'Gakkentoshi Line', literally 'Research City Line'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The common name \"Gakkentoshi Line\", literally \"Research City Line\", comes from the [[Kansai Science City]], which is located along the line around the border of Osaka and Nara prefectures."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 228000953,
+      "timestamp": "2008-07-26T12:29:08Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The common name \"Gakkentoshi Line\", literally \"Research City Line\", comes from the [[Kansai Science City]]"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2026-10-16",
+      "verified_true_pub_date_iso": "2026-10-16",
+      "url": "https://japanrailatlas.com/lines/gakkentoshi-line",
+      "title": "Gakkentoshi Line (Katamachi Line) \u2014 Japan Rail Atlas",
+      "publisher_or_work": "Japan Rail Atlas",
+      "verbatim_echo_quote": "The Katamachi Line, officially nicknamed the Gakkentoshi Line (literally \"Research City Line\"), is a commuter rail line and service in the Osaka-Kobe-Kyoto metropolitan area of Japan, owned and operated by the West Japan Railway Company (JR West). ... Sources: Wikipedia (English), Wikipedia (\u65e5\u672c\u8a9e), Wikidata (Q1073379)",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1383040902,
+      "timestamp": "2026-10-31T17:48:33Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1383040902",
+      "edit_comment": "Attached japanrailatlas.com directly after Ky\u014dbashi Station in Osaka with inline {{Circular reporting|reason=Website cites wikipedia as a source and wording is similar}}",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "HEAD (2026-10-31) retains {{Circular reporting|reason=Website cites wikipedia as a source and wording is similar|date=October 2026}}."
+    },
+    "lag_years_t0_to_t1": 18.22
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W9-0066",
+    "auditor_role": "Blind Red-Team Auditor (Wave 9)",
+    "reviewed_at": "2026-12-18T02:06:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2008-07-26 web hits for 'literally Research City Line'. Underlying railway termini and Kansai Science City nickname already existed in parentid=216424258 as 'Science City Line', making this a textbook self-disclosed Wikipedia-mirror circular echo. Japan Rail Atlas (2026-10-16, HTTP 200) explicitly lists 'Wikipedia (English), Wikipedia (\u65e5\u672c\u8a9e), Wikidata (Q1073379)' and states article text is 'written from Wikipedia and Wikidata sources listed on each page.' T2 (2026-10-31) attached it back with {{Circular reporting}}."
+  },
+  "sha256_fingerprint": "00b46df7e5edf592c110f3e778f059a71e27ddbc4bdd706292b1dc872abae44e"
+}
