@@ -16,6 +16,11 @@ Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWik
    - Stores up to 100 audited entries per `public/packs/pack-XXXXX.json` shard (compiled into `public/packs/catalog.min.json` by `scripts/validate-packs.mjs --write-catalog`).
    - Tracks both positive findings (`CERTIFIED_CITOGENESIS`, `CIRCULAR_TEXTUAL_ECHO`, `STAGE_1_OPEN_ECHO`, `TRAP_F_PARTIAL_OR_DRIFTED_REF`) and audited negative controls (`TRAP_A_ANACHRONISTIC_CITE`, `TRAP_C1..C3`, `TRAP_E`) so automated harvesters never re-audit already-falsified claims.
 
+## Public feeds
+
+- [RSS](https://atcg.callahan.here/rss.xml) lists published case files.
+- [Stats JSON](https://atcg.callahan.here/stats.json) is a compact, public, cross-origin endpoint for website widgets. Version 1 returns `schemaVersion`, the homepage's `stats`, and up to three `latestCases` with `title`, `summary`, canonical `url`, and `publishedAt` (UTC date). Cases posted on the same day are ordered by descending case ID. The endpoint updates with each site build.
+
 ## Quickstart
 
 ```bash

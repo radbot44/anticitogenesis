@@ -1,31 +1,16 @@
 ---
-import fs from 'node:fs';
-import path from 'node:path';
-import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { humanizeVerdict } from '../utils/sequencing';
-import catalog from '../../public/packs/catalog.min.json';
+import { getHomeCases, getHomeStats } from '../utils/home-cases';
 
-const rawCases = (await getCollection('cases')).sort((a, b) => a.data.caseId.localeCompare(b.data.caseId));
-const cases = rawCases.map((entry) => {
-  const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
-  const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
-  const tl = ledger.timeline;
-  return {
-    entry,
-    ledger,
-    t0Year: tl.t0_origin.timestamp.slice(0, 4),
-    t1Year: tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4),
-    t2Year: tl.t2_launder_attachment.timestamp.slice(0, 4),
-    publisher: tl.t1_external_source.publisher_or_work,
-    t3: tl.t3_remediation ?? null,
-  };
-});
-
-const fixedCount = cases.filter((c) => Boolean(c.t3)).length;
-const stillLiveCount = cases.length - fixedCount;
-const circularTotal = catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo;
-const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
+const cases = await getHomeCases();
+const {
+  fixedOnWikipedia: fixedCount,
+  stillLiveOnWikipedia: stillLiveCount,
+  circularLoops: circularTotal,
+  longestUnsourcedYears: maxLag,
+  claimsChecked,
+} = getHomeStats(cases);
 ---
 <BaseLayout title="Wikipedia Circular Citation Tracker">
   <section class="hero">
@@ -80,7 +65,7 @@ const maxLag = Math.max(...rawCases.map((c) => c.data.lagYears), 0);
         <div class="kpi-lbl">Longest Time Unsourced</div>
       </div>
       <div class="kpi-card kpi-c">
-        <div class="kpi-val">{catalog.total_entries}</div>
+        <div class="kpi-val">{claimsChecked}</div>
         <div class="kpi-lbl">Total Claims Checked</div>
       </div>
     </div>
