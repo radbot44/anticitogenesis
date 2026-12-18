@@ -298,6 +298,10 @@ nav.navlinks a.active {
   gap: 0.62rem;
   transition: border-color 0.15s ease;
 }
+/* The card's flex layout otherwise overrides the browser's hidden styling. */
+.case-card[hidden] {
+  display: none;
+}
 .case-card:hover {
   border-color: var(--border-strong);
 }
