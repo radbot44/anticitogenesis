@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0073",
+  "slug": "robbie-coltrane-howie-synonym-spinner",
+  "wikipedia_article": "Robbie Coltrane",
+  "pageid": 18958666,
+  "cohort": "Wave 10 \u2014 Vector C: Synonym-Spinner Obituary Laundering",
+  "claim_text": "Coltrane was the great-grandson of Scottish businessman Thomas W. Howie and the nephew of businessman Forbes Howie.",
+  "core_anchor": "great-grandson of Scottish businessman Thomas W. Howie and the nephew of businessman Forbes Howie",
+  "timeline": {
+    "t0_origin": {
+      "revid": 90658723,
+      "parentid": 90658277,
+      "timestamp": "2006-11-28T14:04:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=90658723&oldid=90658277",
+      "edit_comment": "Inserted uncited Thomas W. Howie lineage (refined to great-grandson 89 seconds later in revid 90658946; Forbes Howie added uncited in revid 625108854 on 2014-09-11)",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "* He is the grandson of Scottish businessman [[Thomas Wyllie Howie]]"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1046888391,
+      "timestamp": "2021-09-27T22:39:47Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Coltrane is the great-grandson of Scottish businessman [[Thomas W. Howie]] and the nephew of businessman [[Forbes Howie]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-10-14",
+      "verified_true_pub_date_iso": "2021-10-14",
+      "url": "https://web.archive.org/web/20211021190012/https://otakukart.com/how-tall-is-hagrid-in-the-harry-potter-movies/",
+      "title": "How Tall Is Hagrid In The Harry Potter Movies?",
+      "publisher_or_work": "OtakuKart (Om Prakash Kaushal)",
+      "verbatim_echo_quote": "Coltrane is the great-grandson of Scottish entrepreneur Thomas W. Howie and nephew of entrepreneur Forbes Howie.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1116086297,
+      "timestamp": "2022-10-14T18:46:43Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1116086297&oldid=1116085240",
+      "edit_comment": "/* Early life and education */ cite great grandgather and uncle",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "OtakuKart's two-paragraph Early Life section is a mechanical synonym-swapped scrape of Wikipedia ('teacher'->'educator', 'police'->'officer', 'businessman'->'entrepreneur', 'independent school'->'autonomous school', 'deeply unhappy'->'unfortunate', 'accent'->'tone'). Still live at HEAD (revid=1391441480, 2026-12-14) with {{Circular reporting|date=October 2022}}."
+    },
+    "lag_years_t0_to_t1": 14.88,
+    "launder_delay_days_t1_to_t2": 365,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W10-B3-01",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 3)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2006 online sources linked Robbie Coltrane to Thomas W. Howie or Forbes Howie prior to Wikipedia. OtakuKart (2021-10-14) mechanically synonym-spun Wikipedia's entire Early Life section, and an editor cited OtakuKart on Coltrane's death day (2022-10-14) to source the 15.88-year-old uncited claim."
+  },
+  "sha256_fingerprint": "6aca6cab3362fcdd0c7ad49b2b847d1d0c2d80c6d92c87d548877412ce98cbd4"
+}

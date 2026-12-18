@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0068",
+  "slug": "cleitagora-female-homer",
+  "wikipedia_article": "Cleitagora",
+  "pageid": 23545732,
+  "cohort": "Wave 10 \u2014 Vector A: [citation needed] Clearance",
+  "claim_text": "She was called a 'female Homer.'",
+  "core_anchor": "female Homer",
+  "timeline": {
+    "t0_origin": {
+      "revid": 329535511,
+      "parentid": 317628644,
+      "timestamp": "2009-12-03T21:24:51Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=329535511&oldid=317628644",
+      "edit_comment": "Inserted uncited epithet 'female Homer'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "She was called a \"female Homer.\""
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 783493871,
+      "timestamp": "2017-06-02T17:37:37Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "She was called a \"female Homer\".{{cn|date=June 2017}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-06-29",
+      "verified_true_pub_date_iso": "2017-06-29",
+      "url": "https://books.google.com/books?id=fjMqDwAAQBAJ&pg=PT156",
+      "title": "Women in Ancient Greece",
+      "publisher_or_work": "Paul Chrystal / Fonthill Media Limited",
+      "verbatim_echo_quote": "Cleitagora or Clitagora was a Spartan lyric poet referred to by Aristophanes in his Wasps and his lost play Danaids. She is also variously represented as a Thessalian, and a Lesbian; she was even called a 'female Homer.'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 975406515,
+      "timestamp": "2020-08-28T09:53:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=975406515&oldid=956167386",
+      "edit_comment": "Cleared {{cn|date=June 2017}} using Paul Chrystal (2017)",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Chrystal's 2017 trade monograph lifted Wikipedia's exact clause sequence before T2 wired the book back to clear the June 2017 {{cn}} tag."
+    },
+    "lag_years_t0_to_t1": 7.57,
+    "launder_delay_days_t1_to_t2": 1156,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1125988916,
+      "timestamp": "2022-12-06T00:00:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1125988916",
+      "note": "Removed on 2022-12-06; remains absent at HEAD (revid=1355727712, 2026-05-23)."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W10-B1-01",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 1)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2009 classical scholarship connects Cleitagora to the epithet 'female Homer', which historically belongs to Anyte of Tegea (Anthologia Palatina 9.26). Chrystal (2017) mirrors Wikipedia's exact three-clause sentence verbatim."
+  },
+  "sha256_fingerprint": "1ef5de9ff417df1c0763025e8c250ad5de0e7597e4902d73f7eb550ffe6a718c"
+}

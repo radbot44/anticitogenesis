@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0070",
+  "slug": "fallback-font-figma-hyperlink-loop",
+  "wikipedia_article": "Fallback font",
+  "pageid": 3109055,
+  "cohort": "Wave 10 \u2014 Vector A: Explicit Hyperlink Circular Echo",
+  "claim_text": "A fallback font is a reserve typeface containing symbols for as many Unicode characters as possible.",
+  "core_anchor": "reserve typeface containing symbols for as many Unicode characters as possible",
+  "timeline": {
+    "t0_origin": {
+      "revid": 231522029,
+      "parentid": 219193995,
+      "timestamp": "2008-08-12T20:16:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=231522029&oldid=219193995",
+      "edit_comment": "Mutated unsourced 2005 lead from 'all Unicode characters' to 'as many Unicode characters as possible'",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "A fallback font is a reserve typeface containing symbols for as many Unicode characters as possible."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 967770038,
+      "timestamp": "2020-07-15T05:57:38Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "A fallback font is a reserve typeface containing symbols for as many Unicode characters as possible."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-09-29",
+      "verified_true_pub_date_iso": "2020-09-29",
+      "url": "https://www.figma.com/blog/when-fonts-fall/",
+      "title": "When fonts fail",
+      "publisher_or_work": "Figma Blog (Marcin Wichary)",
+      "verbatim_echo_quote": "Explicitly hyperlinks 'fallback fonts' directly to Wikipedia's Fallback_font article while introducing Wikipedia's catch-all pan-Unicode reserve typeface framing.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1004939835,
+      "timestamp": "2021-02-05T04:43:31Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1004939835&oldid=967770038",
+      "edit_comment": "Attached Figma Blog post directly to the lead definition sentence",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Still live at HEAD (revid=1390714583, 2026-12-10) tagged with {{Circular reporting|date=November 2026}}."
+    },
+    "lag_years_t0_to_t1": 12.13,
+    "launder_delay_days_t1_to_t2": 129,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W10-B1-03",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 1)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2003-01-01",
+    "prior_art_citations": [
+      "i18nguy (2003) and W3C WCAG 2.0 working drafts (2005) attested 'fallback font' in the broader CSS/Unicode font-fallback chain sense."
+    ],
+    "summary": "Classified as CIRCULAR_TEXTUAL_ECHO because the term 'fallback font' predates 2008 in CSS/Unicode specifications, yet Figma Blog (2020-09-29) explicitly hyperlinked Wikipedia's article for the narrow catch-all sense and T2 (2021-02-05) cited Figma Blog straight back onto Wikipedia's own lead definition."
+  },
+  "sha256_fingerprint": "c2889e47aa3fd2a317d007052b9f93876ef7401e0e4f6609dbe84458847dc5b9"
+}

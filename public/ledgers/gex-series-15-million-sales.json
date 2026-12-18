@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0071",
+  "slug": "gex-series-15-million-sales",
+  "wikipedia_article": "Gex (series)",
+  "pageid": 818660,
+  "cohort": "Wave 10 \u2014 Vector B: Gaming Sales Inflation",
+  "claim_text": "The Gex series has sold a combined total of over 15 million copies for all platforms.",
+  "core_anchor": "over 15 million copies for all platforms",
+  "timeline": {
+    "t0_origin": {
+      "revid": 340227073,
+      "parentid": 338733513,
+      "timestamp": "2010-01-26T22:57:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=340227073&oldid=338733513",
+      "edit_comment": "Inserted uncited 15 million combined sales claim",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The ''Gex'' series has sold a combined total of over 15 million copies for all platforms."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 433782028,
+      "timestamp": "2011-06-11T21:50:23Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The ''Gex'' series has sold a combined total of over 15 million copies for all platforms."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-06-23",
+      "verified_true_pub_date_iso": "2011-06-23",
+      "url": "https://web.archive.org/web/20150923172633/http://www.psu.com/feature/12094/Inside-PlayStation-Network---Gex",
+      "title": "Inside PlayStation Network - Gex",
+      "publisher_or_work": "PlayStation Universe (Michael Harradence)",
+      "verbatim_echo_quote": "Spawning two sequels on Sony's grey box of tricks, the franchise became a popular attraction among platform purists, with the series raking in over 15 million sales worldwide.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 682858267,
+      "timestamp": "2015-09-26T15:27:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=682858267&oldid=675773853",
+      "edit_comment": "Attached PSU.com feature as <ref name='GEXsales'> on the 15 million sentence",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Talk:Gex (series) opened a citogenesis investigation on 2023-06-08; editors removed the inflated figure on 2024-02-07."
+    },
+    "lag_years_t0_to_t1": 1.4,
+    "launder_delay_days_t1_to_t2": 1556,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1383410046,
+      "timestamp": "2024-02-07T00:00:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1383410046",
+      "note": "Removed on 2024-02-07 following Talk-page citogenesis audit; remains absent at HEAD (revid=1383410046, 2026-11-02)."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W10-B2-01",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 2)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2010 Crystal Dynamics or Eidos press releases attest 15 million series sales for Gex (contemporary fifth-generation sales reports credit the original game with ~1 million units). PSU.com echoed Wikipedia's uncited 2010 figure 17 months later and was cited back in 2015."
+  },
+  "sha256_fingerprint": "feed820cf6c6a5bc0bd8fdca26beda454ae1580ccdf7111a7ed1922abf8e838e"
+}

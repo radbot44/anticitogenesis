@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0075",
+  "slug": "zombieland-phantom-rules-34-49",
+  "wikipedia_article": "Zombieland",
+  "pageid": 21835208,
+  "cohort": "Wave 10 \u2014 Vector C: Pop-Culture Listicle Restoration",
+  "claim_text": "Columbus's survival rules include Rule #34 'Clean socks', Rule #48 'Hygiene', and Rule #49 'Always have backup'.",
+  "core_anchor": "Rule #34 'Clean socks' ... Rule #49 'Always have backup'",
+  "timeline": {
+    "t0_origin": {
+      "revid": 415866924,
+      "parentid": 415339006,
+      "timestamp": "2011-02-25T14:15:02Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=415866924&oldid=415339006",
+      "edit_comment": "Inserted uncited Rule #34 'clean socks' (joined by uncited Rule #49 'Always have backup' in revid 437260107 on 2011-07-01)",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "<li value='34'>'clean socks'</li>"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 852146213,
+      "timestamp": "2018-07-26T23:25:02Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "| item34_value = 34 | 34 = 'Clean socks' ... | item48_value = 48 | 48 = 'Hygiene' ... | item49_value = 49 | 49 = 'Always have backup'"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-07-30",
+      "verified_true_pub_date_iso": "2018-07-30",
+      "url": "https://web.archive.org/web/20200606203616/https://screenrant.com/zombieland-behind-scenes-details-making-trivia/",
+      "title": "20 Crazy Details Behind The Making Of Zombieland",
+      "publisher_or_work": "Screen Rant (Tamara Jude)",
+      "verbatim_echo_quote": "Rule #6: 'Cast iron skillet' Rule #12: 'Bounty paper towels' Rule #15: 'Bowling Ball' Rule #29: 'The buddy system' Rule #33: 'Swiss army knife' Rule #34: 'Clean socks' Rule #48: 'Hygiene' Rule #49: 'Always have backup'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 960266964,
+      "timestamp": "2020-06-02T01:06:23Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=960266964&oldid=960265675",
+      "edit_comment": "Again, already shown in the videos but a web page as reference is easier to [[WP:VERIFY]]",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Restored deleted rules #34, #48, and #49 citing Screen Rant as 'easier to WP:VERIFY'. Still live at HEAD (revid=1390798554, 2026-12-11) with Screen Rant as sole citation."
+    },
+    "lag_years_t0_to_t1": 7.42,
+    "launder_delay_days_t1_to_t2": 673,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W10-B3-03",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 3)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-2011 archival sweeps found zero attestations of Rule #34 ('Clean socks') or Rule #49 ('Always have backup') in the 2009 film, deleted scenes, Blu-ray extras, or official 2009 Sony promo sites (Rule #48 had a link-rotted IMDb trailer ref in 2010). Screen Rant copied Wikipedia's exact 8-item non-film list in 2018, and T2 cited Screen Rant in June 2020 to restore the deleted rules."
+  },
+  "sha256_fingerprint": "010aa0305696822f658dae1bcb8f649c1cf4bddf20b8058f32ddaa0612f22c5e"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0072",
+  "slug": "brazo-de-oro-1950-birth-year-typo",
+  "wikipedia_article": "Brazo de Oro (wrestler)",
+  "pageid": 16992762,
+  "cohort": "Wave 10 \u2014 Vector B: Spanish-Language Obituary Date Mutation",
+  "claim_text": "Jes\u00fas Alvarado Nieves (Brazo de Oro) was born on October 7, 1950 (and died at age 66).",
+  "core_anchor": "October 7, 1950 / 66 a\u00f1os",
+  "timeline": {
+    "t0_origin": {
+      "revid": 279830708,
+      "parentid": 273424005,
+      "timestamp": "2009-03-26T17:15:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=279830708&oldid=273424005",
+      "edit_comment": "Infobox birth year mistyped as 1950 instead of 1959",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "|birth_date = {{birth date and age|1950|9|7}}"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 770358215,
+      "timestamp": "2017-03-14T22:45:46Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "|birth_date = {{Birth date and age|1950|10|7}} ... '''Jes\u00fas Alvarado Nieves''' (born October 7, 1950) ... [[Category:1959 births]]"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-04-28",
+      "verified_true_pub_date_iso": "2017-04-28",
+      "url": "https://web.archive.org/web/20170428220503/https://laopinion.com/2017/04/28/murio-el-luchador-brazo-de-oro/",
+      "title": "Muri\u00f3 el luchador Brazo de Oro",
+      "publisher_or_work": "La Opini\u00f3n (Agencia Reforma)",
+      "verbatim_echo_quote": "Jes\u00fas Alvarado Nieves falleci\u00f3 v\u00edctima de un infarto a la edad de 66 a\u00f1os en la Ciudad de M\u00e9xico. Nacido el 7 de octubre de 1950 en la capital mexicana, sigui\u00f3 los pasos de su padre, Shadito Cruz, desde los 16 a\u00f1os, edad a la que debut\u00f3 profesionalmente.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 777728862,
+      "timestamp": "2017-04-28T21:57:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=777728862&oldid=777727561",
+      "edit_comment": "birthdate sourced",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Multiple Mexican outlets (Milenio, El Universal, Exc\u00e9lsior, MedioTiempo, ESPN Deportes, Publimetro) echoed the 1950/age-66 error from Wikipedia on death day; Talk:Brazo de Oro (wrestler) exposed the 1950 + 16 != 1975 debut contradiction the very next day."
+    },
+    "lag_years_t0_to_t1": 8.09,
+    "launder_delay_days_t1_to_t2": 0,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1378628062,
+      "timestamp": "2026-10-05T09:10:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1378628062",
+      "note": "Birth year corrected back to October 7, 1959 (age 57) citing El Mundo de Tehuac\u00e1n; La Opini\u00f3n detached from birth_date."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W10-B2-04",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 2)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2009 lucha libre sources give a 1950 birth year. Established lucha libre databases (Luchawiki, Cagematch) confirm October 7, 1959 (matching his documented October 5, 1975 debut at age 16). La Opini\u00f3n's own sentence is mathematically self-contradictory, and the 2009 Wikipedia editor acknowledged the 1950 infobox typo on the Talk page."
+  },
+  "sha256_fingerprint": "f082a1e58134e00c013ab4e8553d42d81df2cdcc4c11195b4476039a66384079"
+}

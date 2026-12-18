@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0074",
+  "slug": "susan-roces-firstly-settled-obituary",
+  "wikipedia_article": "Susan Roces",
+  "pageid": 3618899,
+  "cohort": "Wave 10 \u2014 Vector C: 9-Hour Obituary Turnaround",
+  "claim_text": "Born to a French-American mother of Jewish descent and a mestizo father of Spanish and Chinese descent, Roces was a member of one of the country's biggest clans, the Locsin family of Negros Occidental.",
+  "core_anchor": "French-American mother of Jewish descent ... firstly settled in Molo, Iloilo City",
+  "timeline": {
+    "t0_origin": {
+      "revid": 171619988,
+      "parentid": 170578972,
+      "timestamp": "2007-11-15T07:43:43Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=171619988&oldid=170578972",
+      "edit_comment": "Inserted uncited French-American and Chinese ancestry claims (later expanded with Locsin/Wo Sin Lok in 2010 and Jewish descent in 2015)",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "white American mother of [[French Americans|French]] blood and a Filipino father of Spanish and [[Filipinos of Chinese descent|Chinese]] blood"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1065657643,
+      "timestamp": "2022-01-14T17:17:07Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Born to a [[French Americans|French American]] mother of [[Jews|Jewish]] descent and a ''mestizo'' father of [[Spanish Filipino|Spanish]]{{Dubious|date=May 2020}} and [[Chinese Filipinos|Chinese]] descent, Roces is a member of one of the country's biggest clans, the Locsin family of [[Negros Occidental]] (the original origin of the clan is from [[Iloilo City]]).{{citation needed|date=March 2019}} The clan's eponymous forebear, Wo Sin Lok, was a peddler from [[Xiamen]] who emigrated to the Philippines and firstly settled in [[Molo, Iloilo City]]"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-05-20",
+      "verified_true_pub_date_iso": "2022-05-20",
+      "url": "https://www.panaynews.net/bacolodnon-movie-queen-susan-roces-passes-away/",
+      "title": "Bacolodnon 'movie queen' Susan Roces passes away",
+      "publisher_or_work": "Panay News",
+      "verbatim_echo_quote": "Roces was born on July 29, 1941 to a French-American mother of Jewish descent and a mestizo father of Spanish and Chinese descent. She was a member of one of the country's biggest clans, the Locsin family of Negros Occidental. The clan's eponymous forebear, Wo Sin Lok, was a peddler from Xiamen who emigrated to the Philippines and firstly settled in Molo, Iloilo City.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1088988339,
+      "timestamp": "2022-05-21T07:00:02Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1088988339&oldid=1088985971",
+      "edit_comment": "/* Family */ replaced {{citation needed|date=March 2019}} with Panay News obituary",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Because Wikipedia had copy-edited 'firstly settled' to 'first settled' by revid 1088985971 (2022-05-21T06:30:19Z), Panay News's retention of 'firstly settled' proves it scraped an earlier Wikipedia revision. The circular ancestry paragraph was later removed after a May 22, 2022 Talk-page WP:CIRCULAR warning."
+    },
+    "lag_years_t0_to_t1": 14.51,
+    "launder_delay_days_t1_to_t2": 0,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1390869429,
+      "timestamp": "2026-12-11T07:39:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1390869429",
+      "note": "Circular ancestry paragraph removed following May 22, 2022 Talk-page WP:CIRCULAR thread; residual Panay News ref remains only on birth date."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W10-B3-02",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 3)",
+    "reviewed_at": "2026-12-18T11:33:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-2007 Philippine press sweeps found zero mentions of a 'French-American mother of Jewish descent' (independent genealogical reporting shows her maternal ancestor Adolphe Blum Levy emigrated directly from Alsace, France to Iloilo). Panay News copied three Wikipedia sentences verbatim including the non-idiomatic 'firstly settled' scar and was wired back 9 hours later to clear {{citation needed}}."
+  },
+  "sha256_fingerprint": "38df76f3affbdf7b448772399f1622eaf7f2ad30f84113813d6a4482737fe735"
+}
