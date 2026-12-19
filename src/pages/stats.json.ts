@@ -10,6 +10,7 @@ export const GET: APIRoute = async ({ site }) => {
     .slice(0, 3)
     .map((entry) => ({
       title: entry.title,
+      label: entry.wikipediaArticle,
       summary: entry.summary,
       url: new URL(`/cases/${entry.ledgerSlug}/`, site ?? SITE_ORIGIN).href,
       publishedAt: entry.pubDate.toISOString().slice(0, 10),
