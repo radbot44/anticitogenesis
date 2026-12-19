@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0076",
+  "slug": "australia-speed-limits-120kmh-whichcar",
+  "wikipedia_article": "Speed limits in Australia",
+  "pageid": 5887344,
+  "cohort": "Wave 11 \u2014 Vector A: Unreferenced Section Restoration",
+  "claim_text": "This led to the widespread but misleading belief that no limit applied, and that derestriction signs indicated an 'unlimited' limit. This belief, coupled with repeated studies showing 85th percentile speeds in excess of 120 km/h on major routes, led New South Wales to harmonise its rural default limit to 100 km/h (62 mph) in 1978.",
+  "core_anchor": "85th percentile speeds in excess of 120 km/h",
+  "timeline": {
+    "t0_origin": {
+      "revid": 268184669,
+      "parentid": 259280597,
+      "timestamp": "2009-02-03T04:12:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=268184669&oldid=259280597",
+      "edit_comment": "Refactored and expanded history section; removed random anecdotes",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "This led to the widespread but misleading belief that no limit applied, and that derestriction signs indicated an 'unlimited' limit. This belief, coupled with repeated studies showing 85th percentile speeds in excess of 120 km/h on major routes ... led New South Wales to harmonise its rural default limit to 100 km/h in 1978."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 793497997,
+      "timestamp": "2017-08-02T03:41:46Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "This led to the widespread but misleading belief that no limit applied, and that derestriction signs indicated an 'unlimited' limit. This belief, coupled with repeated studies showing 85th percentile speeds in excess of 120 km/h on major routes ... led New South Wales to harmonise its rural default limit to 100 km/h"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-02-18",
+      "verified_true_pub_date_iso": "2018-02-18",
+      "url": "https://www.whichcar.com.au/features/a-brief-history-of-open-speed-limits-in-australia",
+      "title": "A brief history of open speed limits in Australia",
+      "publisher_or_work": "WhichCar (Australia)",
+      "verbatim_echo_quote": "This led to a false belief that derestriction signs indicated unlimited speed was permitted, with studies from the period showing 85th percentile speeds on unrestricted roads were often in excess of 120km/h. ... In 1978, NSW implemented a state-wide maximum rural speed limit of 100km/h, with derestriction signs progressively replaced by signposted limits.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 998754156,
+      "timestamp": "2021-01-06T22:00:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=998754156&oldid=998672917",
+      "edit_comment": "/* NT open speed limits */ Instead of wholesale removing unreferenced section, added it back in, this time with refs",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Restored the previously deleted unreferenced section using WhichCar as verification. Still live at HEAD (revid=1388220642, 2026-11-27) citing WhichCar (with year tweaked from 1978 to 1979)."
+    },
+    "lag_years_t0_to_t1": 9.04,
+    "launder_delay_days_t1_to_t2": 1053,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W11-B1-01",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 11 Batch 1)",
+    "reviewed_at": "2026-12-19T01:25:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1980-01-01",
+    "prior_art_citations": [
+      "Federal Office of Road Safety Report CR20 ('A review of rural speed limits in Australia', 1980) documents the 1978/79 ACRUPTC review and NSW's absolute 100 km/h rural limit by 1980, without Wikipedia's 4-clause 'false belief / 85th percentile speeds in excess of 120 km/h' narrative."
+    ],
+    "summary": "Red-Team bisection pushed true T0 back from proposed revid 352940134 (2010-03-30, an unrelated caption tweak) to revid 268184669 (2009-02-03). Classified as monograph-grade CIRCULAR_TEXTUAL_ECHO because NSW's 1978/79 100 km/h rural limit has a historical kernel in CR20 (1980), while WhichCar (2018-02-18) demonstrably lifted Wikipedia's exact four-clause uncited prose and was wired back at T2 (2021-01-06) to restore the deleted section."
+  },
+  "sha256_fingerprint": "d4f193959105033144872712979a8b9b84b75684d1ae54836958a28e03da823c"
+}

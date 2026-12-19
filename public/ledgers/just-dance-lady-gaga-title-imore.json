@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0078",
+  "slug": "just-dance-lady-gaga-title-imore",
+  "wikipedia_article": "Just Dance (video game series)",
+  "pageid": 37641465,
+  "cohort": "Wave 11 \u2014 Vector B: Gaming Folk Etymology & Cross-Wiki Spread",
+  "claim_text": "The series' title is derived from the Lady Gaga song of the same name, which also appears in the fifth game.",
+  "core_anchor": "derived from the Lady Gaga song of the same name",
+  "timeline": {
+    "t0_origin": {
+      "revid": 479764369,
+      "parentid": 479690642,
+      "timestamp": "2012-03-02T03:54:25Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=479764369&oldid=479690642",
+      "edit_comment": "Inserted uncited Lady Gaga title origin on Just Dance (video game) (split to Just Dance (video game series) at revid 523004260 on 2012-11-14)",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The title is derived from the 2008 Lady Gaga song of the same name."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 856619471,
+      "timestamp": "2018-08-26T14:16:28Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The series' title is derived from the [[Lady Gaga]] [[Just Dance (song)|song of the same name]]{{Citation needed|date=December 2017}}, which also appears in [[Just Dance 2014|the fifth game]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-10-19",
+      "verified_true_pub_date_iso": "2018-10-19",
+      "url": "https://web.archive.org/web/20181019212250/https://www.imore.com/everything-you-need-know-about-just-dance-2019-nintendo-switch",
+      "title": "Everything you need to know about Just Dance 2019 on Nintendo Switch",
+      "publisher_or_work": "iMore (Christine Chan)",
+      "verbatim_echo_quote": "Just Dance is a rhythm game series from Ubisoft. The name of Just Dance is derived from Lady Gaga's song of the same name, which is playable in the fifth game.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 882379477,
+      "timestamp": "2019-02-08T17:43:36Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=882379477&oldid=881916128",
+      "edit_comment": "Replaced {{Citation needed|date=December 2017}} directly with iMore citation",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Spread cross-wiki to Greek (el.wikipedia) and Norwegian (no.wikipedia) articles citing the same iMore URL before English Wikipedia editors identified the WP:CITOGENESIS loop on Talk:Just Dance (video game series) and removed it."
+    },
+    "lag_years_t0_to_t1": 6.63,
+    "launder_delay_days_t1_to_t2": 112,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1388101501,
+      "timestamp": "2026-11-26T16:21:18Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1388101501",
+      "note": "Removed from English Wikipedia following Talk-page WP:CITOGENESIS identification; absent at HEAD (revid=1388101501)."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W11-B2-01",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 11 Batch 2)",
+    "reviewed_at": "2026-12-19T01:25:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2012 Ubisoft developer interviews or press releases attribute the Just Dance franchise name to Lady Gaga's 2008 single (which did not even appear in the series until Just Dance 2014, the fifth main installment). iMore (2018-10-19) copied both clauses of Wikipedia's tagged sentence verbatim and was cited back in Feb 2019 to clear {{Citation needed|date=December 2017}}."
+  },
+  "sha256_fingerprint": "2d61b532f1ec3569bdbf6115c2460e1ee80d584fb23814c927cf47300bceafb5"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0079",
+  "slug": "rachael-lillis-1978-birth-year-obituary-rush",
+  "wikipedia_article": "Rachael Lillis",
+  "pageid": 2692779,
+  "cohort": "Wave 11 \u2014 Vector C: 19-Year Obituary Age Shift",
+  "claim_text": "She was born in Niagara Falls, New York on July 8, 1978 (reported at death on August 10, 2024 as age 46 instead of her true birth date July 8, 1969, age 55).",
+  "core_anchor": "July 8, 1978",
+  "timeline": {
+    "t0_origin": {
+      "revid": 22030384,
+      "parentid": 0,
+      "timestamp": "2005-08-28T14:36:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=22030384",
+      "edit_comment": "created stub (Rachel Lillis, merged into Rachael Lillis at revid 49146161 on 2006-04-19)",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Rachel Lillis''' is an [[United States|American]] [[voice actor|voice actress]]. She was born in Niagra Falls, [[New_york|New York]] on July 8, 1978."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 957492174,
+      "timestamp": "2020-05-19T00:00:00Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "born July 8, 1978 in Niagara Falls, New York (also present uncited in Wikidata Q3416058 and briefly restored uncited in revid 1239966538 on 2024-08-12T18:52:25Z prior to THR's 19:02Z obituary)"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-08-12",
+      "verified_true_pub_date_iso": "2024-08-12",
+      "url": "https://web.archive.org/web/20240812190928/https://www.hollywoodreporter.com/tv/tv-news/rachael-lillis-dead-pokemon-misty-jessie-voice-actor-1235972345/",
+      "title": "Rachael Lillis, 'Pok\u00e9mon' Misty and Jessie Voice Actor, Dies at 46",
+      "publisher_or_work": "The Hollywood Reporter (Etan Vlessing; corroborated by Variety & ComicBook.com)",
+      "verbatim_echo_quote": "Lillis was born on July 8, 1978 in Niagara Falls, New York, and trained in opera before becoming a voice actor.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1239968475,
+      "timestamp": "2024-08-12T19:09:25Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1239968475&oldid=1239967790",
+      "edit_comment": "Adding source for birthdate.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Six minutes after an editor blanked the unsourced 1978 date pleading '[[WP:V]], *please*' (revid 1239967790), T2 restored 'July 8, 1978' citing The Hollywood Reporter (and Variety on death_date). Later corrected to July 8, 1969 (age 55) after The New York Times confirmed her true age with her sister Laurie Orr (HEAD revid=1387219872)."
+    },
+    "lag_years_t0_to_t1": 18.96,
+    "launder_delay_days_t1_to_t2": 0,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1387219872,
+      "timestamp": "2026-11-23T01:58:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1387219872",
+      "note": "Corrected to July 8, 1969 (died age 55) citing The New York Times interview with sister Laurie Orr, plus an explanatory footnote on the erroneous age-46 obituaries."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W11-B2-02",
+    "auditor_role": "Blind Red-Team Falsifier (Wave 11 Batch 2)",
+    "reviewed_at": "2026-12-19T01:25:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Zero pre-2005-08-28 IMDb, Anime News Network, or press records report July 8, 1978. The unsourced 2005 Wikipedia stub date propagated across Wikidata (Q3416058) and entertainment databases for nearly 19 years before Variety, ComicBook.com, and The Hollywood Reporter all ran 'Dies at 46' obituaries on August 12, 2024\u2014which T2 cited back onto Wikipedia 7 minutes after THR published, until her sister confirmed July 8, 1969 (age 55) to The New York Times."
+  },
+  "sha256_fingerprint": "7fb48c6c4dc63f5fec935b3e649d4b8e3f84e8eae08cad55f9d9a74f7de5cd62"
+}
