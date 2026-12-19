@@ -20,6 +20,7 @@ Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWik
 
 - [RSS](https://atcg.callahan.here/rss.xml) lists published case files.
 - [Stats JSON](https://atcg.callahan.here/stats.json) is a compact, public, cross-origin endpoint for website widgets. Version 1 returns `schemaVersion`, the homepage's `stats`, and up to three `latestCases` with `title` (full case title), `label` (Wikipedia article title), `summary`, canonical `url`, and `publishedAt` (UTC date). Cases posted on the same day are ordered by descending case ID. The endpoint updates with each site build.
+- [Cases index JSON](https://atcg.callahan.here/cases-index.json) lists every published case as `{ schemaVersion: 1, cases }`. Each row has `label` (Wikipedia article title), `title` (full case title), `url` (canonical case page), and `publishedAt` (UTC date), without the case summary. Newest cases come first, with descending case ID as the same-day tiebreaker. This public, cross-origin file updates with each site build.
 
 ## Quickstart
 
