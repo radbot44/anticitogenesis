@@ -4,7 +4,7 @@
   "slug": "buford-wyoming-1866-time-conflation",
   "wikipedia_article": "Buford, Wyoming",
   "pageid": 1585542,
-  "cohort": "Wave 11 \u2014 Vector A: Geographic Toponym Conflation",
+  "cohort": "Wave 11 — Vector A: Geographic Toponym Conflation",
   "claim_text": "Buford was established in 1866 during the construction of the Transcontinental Railroad in Wyoming, boasting a peak population of 2,000 workers.",
   "core_anchor": "established 1866 ... population of 2000",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://web.archive.org/web/20110722151029id_/http://newsfeed.time.com:80/2011/07/20/meet-the-only-resident-of-americas-smallest-town/",
       "title": "Meet the Only Resident of America's Smallest Town",
       "publisher_or_work": "TIME NewsFeed (Everett Rosenfeld)",
-      "verbatim_echo_quote": "Founded in 1866, Buford at one time hosted a population of 2,000 \u2014 mostly railroad workers. But at an elevation of 8,000 feet near the top of a mountain, it is not exactly convenient.",
+      "verbatim_echo_quote": "Founded in 1866, Buford at one time hosted a population of 2,000 — mostly railroad workers. But at an elevation of 8,000 feet near the top of a mountain, it is not exactly convenient.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -44,7 +44,14 @@
     },
     "lag_years_t0_to_t1": 4.17,
     "launder_delay_days_t1_to_t2": 261,
-    "t3_remediation": null
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1388709976,
+      "parentid": 1383135722,
+      "timestamp": "2026-11-29T17:19:26Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1388709976&diff=prev",
+      "note": "Circular TIME NewsFeed (Everett Rosenfeld) reference no longer present in live article text at HEAD (oldid=1388709976)."
+    }
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
@@ -55,7 +62,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Wyoming State Historical Society (WyoHistory.org) and National Park Service records prove Fort John Buford (renamed Fort Sanders in Sept 1866) was established July 4, 1866 three miles south of Laramie\u2014NOT at Buford, Wyoming, where Union Pacific tracks across Sherman Summit were not laid until 1868. Red-Team also corrected T2 from proposed revid 440533791 (which only cited TIME for population 1) to revid 485841697 (2012-04-06), where TIME was attached directly to 'founded in 1866' and 'population of 2000'."
+    "summary": "Wyoming State Historical Society (WyoHistory.org) and National Park Service records prove Fort John Buford (renamed Fort Sanders in Sept 1866) was established July 4, 1866 three miles south of Laramie—NOT at Buford, Wyoming, where Union Pacific tracks across Sherman Summit were not laid until 1868. Red-Team also corrected T2 from proposed revid 440533791 (which only cited TIME for population 1) to revid 485841697 (2012-04-06), where TIME was attached directly to 'founded in 1866' and 'population of 2000'."
   },
   "sha256_fingerprint": "c69dadf117db9e4a8b5a82ed9076abfea98e678f660042772666895754fad81b"
 }
