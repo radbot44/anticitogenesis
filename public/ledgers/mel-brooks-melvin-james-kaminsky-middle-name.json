@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0080",
+  "slug": "mel-brooks-melvin-james-kaminsky-middle-name",
+  "wikipedia_article": "Mel Brooks",
+  "pageid": 20218,
+  "cohort": "Wave 12 \u2014 Vector C: Biographical Middle-Name Vandalism Echo",
+  "claim_text": "Mel Brooks was born 'Melvin James Kaminsky' (spurious middle name 'James' inserted into 'Melvin Kaminsky').",
+  "core_anchor": "Melvin James Kaminsky",
+  "timeline": {
+    "t0_origin": {
+      "revid": 514240193,
+      "parentid": 513962739,
+      "timestamp": "2012-09-24T00:25:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=514240193&oldid=513962739",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "| birth_name = Melvin James Kaminsky"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 693583391,
+      "timestamp": "2015-12-03T14:37:28Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "| birth_name = Melvin James Kaminsky"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-12-04",
+      "verified_true_pub_date_iso": "2015-12-04",
+      "url": "https://www.the-independent.com/arts-entertainment/theatre-dance/mel-brooks-the-comic-genius-and-risktaking-director-on-how-retirement-is-not-an-option-and-faking-happiness-woody-allen-a6759956.html",
+      "title": "Mel Brooks: The comic genius and risk-taking director on how retirement is not an option and faking happiness",
+      "publisher_or_work": "The Independent (Gill Pringle)",
+      "verbatim_echo_quote": "He was born Melvin James Kaminsky into a Jewish family in Brooklyn in 1928; his grandparents hailed from Germany and Russia.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1112996378,
+      "timestamp": "2022-09-29T05:13:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1112996378&oldid=1112988071",
+      "edit_comment": "Expanding article",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Echoed in CNN Fast Facts and biographical aggregators; remains live across the lead, infobox, and Early life prose of Mel Brooks as of revid 1391673823 (2026-12-15)."
+    },
+    "lag_years_t0_to_t1": 3.19,
+    "launder_delay_days_t1_to_t2": 2491,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0080",
+    "auditor_role": "Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-19T11:47:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Annual English Wikipedia snapshots from 2002-02-27 (revid 170649) through 2012-09-22 (revid 513962739) contain zero instances of 'Melvin James Kaminsky'. Pre-2012 biographical dictionaries (including the Dictionary of International Biography cited nearby on the page) record only 'Melvin Kaminsky'. The Independent's December 4, 2015 profile copied 'Melvin James Kaminsky' (while also misstating his birth year as 1928 instead of 1926) and was wired back at revid 1112996378 to overturn a cleanup edit."
+  },
+  "sha256_fingerprint": "8ec421e85e8e8ff307dcda7a2235de61efc1f9c296ed791d2a0027f0c1b1211b"
+}

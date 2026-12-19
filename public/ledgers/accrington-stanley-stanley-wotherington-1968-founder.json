@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0085",
+  "slug": "accrington-stanley-stanley-wotherington-1968-founder",
+  "wikipedia_article": "Accrington Stanley F.C.",
+  "pageid": 65431,
+  "cohort": "Wave 12 \u2014 Vector B: Fabricated Club-Founder Hoax Loop",
+  "claim_text": "The 1968 reformation of Accrington Stanley F.C. was founded/started by 'Stanley Wotherington'.",
+  "core_anchor": "Stanley Wotherington",
+  "timeline": {
+    "t0_origin": {
+      "revid": 382332314,
+      "parentid": 382145372,
+      "timestamp": "2010-09-01T19:25:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=382332314&oldid=382145372",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The club was formed in 1968, by [[Stanley Wotherington]] with the town regaining a club with league status after 44 years"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 407689781,
+      "timestamp": "2011-01-13T17:40:20Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The club was formed in 1968, by Stanley Wotherington, with the town regaining a club with league status after 44 years"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-01-18",
+      "verified_true_pub_date_iso": "2011-01-18",
+      "url": "https://web.archive.org/web/20160408195452/http://www.whoateallthepies.tv/lists/61864/top-10-football-stanleys.html?pid=11612",
+      "title": "Top 10 Football Stanleys",
+      "publisher_or_work": "Who Ate All The Pies (Ollie Irish)",
+      "verbatim_echo_quote": "8. ACCRINGTON STANLEY - One of the most famous names in English football. The Lancastrian club was founded in 1968 by Stanley Wotherington.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 438033486,
+      "timestamp": "2011-07-06T11:03:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=438033486&oldid=437584072",
+      "edit_comment": "/* History & Re-Formation */ +ref",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Propagated for six years into third-party stadium guides (including Football-Stadiums.co.uk in 2017) before removal and Redirects-for-Discussion deletion of Stanley Wotherington in November 2017."
+    },
+    "lag_years_t0_to_t1": 0.38,
+    "launder_delay_days_t1_to_t2": 169,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 794374914,
+      "parentid": 793932310,
+      "timestamp": "2017-08-07T16:38:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=794374914&oldid=793932310",
+      "note": "Removed 'by Stanley Wotherington' with summary 'remove name with no sources pre-dating its addition to this Wikipedia page; venue for meeting per club website history page'."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0085",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-19T11:47:20Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Scan of 299 pre-T0 Wikipedia revisions and pre-2010 Lancashire football histories found zero attestations of 'Stanley Wotherington'. Accrington Stanley's actual 1968 revival took place at a Bold Street Working Men's Club meeting, and the club's 'Stanley' name dates back to Villa Road / Stanley Street in the 1890s rather than an eponymous 1968 founder."
+  },
+  "sha256_fingerprint": "91362664ace80631d28bfadddbcb1cabba812eebd717140ddc71284139d33beb"
+}

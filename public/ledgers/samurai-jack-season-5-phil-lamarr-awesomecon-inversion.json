@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0087",
+  "slug": "samurai-jack-season-5-phil-lamarr-awesomecon-inversion",
+  "wikipedia_article": "Samurai Jack season 5",
+  "pageid": 50623032,
+  "cohort": "Wave 12 \u2014 Vector A: [citation needed] Clearance with Semantic Inversion",
+  "claim_text": "At AwesomeCon 2016 in Washington, D.C., Phil LaMarr declined to confirm whether he would return to voice Samurai Jack, noting the significance of not being allowed to confirm or deny his involvement.",
+  "core_anchor": "AwesomeCon 2016",
+  "timeline": {
+    "t0_origin": {
+      "revid": 725580476,
+      "parentid": 725571759,
+      "timestamp": "2016-06-16T15:20:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=725580476&oldid=725571759",
+      "edit_comment": "/* Development */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "At AwesomeCon 2016 in [[Washington, DC]], [[Phil Lamarr]] declined to confirm that he would return to voice the title character, but noted the significance of his not being allowed to confirm or deny his involvement."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 761418417,
+      "timestamp": "2017-01-22T22:03:36Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "[[Phil LaMarr]] declined to confirm at AwesomeCon 2016 whether he would return as the voice of the title character, but noted the significance of him not being allowed to confirm or deny his involvement.{{citation needed|date=July 2016}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-09-06",
+      "verified_true_pub_date_iso": "2017-01-23",
+      "url": "https://comicbook.com/anime/news/new-samurai-jack-season-premiere-date-revealed/",
+      "title": "New Samurai Jack Season Premiere Date Revealed",
+      "publisher_or_work": "ComicBook.com (Megan Peters)",
+      "verbatim_echo_quote": "While LaMarr was initially unable to comment on his involvement with Samurai Jack's fifth season, the actor was later able to do so following an appearance at AwesomeCon 2016.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 761714227,
+      "timestamp": "2017-01-24T11:44:49Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=761714227&oldid=761635257",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Flagged with {{Circular reporting|date=January 2017}} later on 2017-01-24 (revid 761797055) before full removal in revid 761798828."
+    },
+    "lag_years_t0_to_t1": 0.61,
+    "launder_delay_days_t1_to_t2": 1,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 761798828,
+      "parentid": 761797055,
+      "timestamp": "2017-01-24T21:26:14Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=761798828&oldid=761797055",
+      "note": "Removed AwesomeCon 2016 sentence and circular ComicBook.com reference after {{Circular reporting|date=January 2017}} tag."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0087",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-19T11:47:20Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "All 7 pre-T0 Wikipedia revisions and pre-2016-06-16 entertainment press searches contain zero reports linking Phil LaMarr's Samurai Jack season 5 casting confirmation or non-confirmation to AwesomeCon 2016. Wayback CDX snapshot 20170125154037 of http://comicbook.com/anime/2017/01/23/new-samurai-jack-season-premiere-date-revealed proves true publication on 2017-01-23 (resolving CMS migration redate 2017-09-06 under Trap C1)."
+  },
+  "sha256_fingerprint": "c2ef005ef30aa2edf13e4fcc6cbba1687f91eff0b4029c0906515256b34fb854"
+}

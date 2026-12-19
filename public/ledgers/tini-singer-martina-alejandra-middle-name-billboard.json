@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0083",
+  "slug": "tini-singer-martina-alejandra-middle-name-billboard",
+  "wikipedia_article": "Tini (singer)",
+  "pageid": 35814152,
+  "cohort": "Wave 12 \u2014 Vector C: Celebrity Birth-Name Citogenesis via Music Trade Press",
+  "claim_text": "Argentine singer Tini's full real name is 'Martina Alejandra Stoessel Muzlera' (spurious middle name 'Alejandra').",
+  "core_anchor": "Martina Alejandra Stoessel Muzlera",
+  "timeline": {
+    "t0_origin": {
+      "revid": 846596943,
+      "parentid": 846596784,
+      "timestamp": "2018-06-19T19:05:38Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=846596943&oldid=846596784",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Martina Alejandra Stoessel Muzlera''' (born 21 March 1997), also known as '''Tini Stoessel'''"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 908789103,
+      "timestamp": "2019-08-01T00:12:33Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "| birth_name      = Martina Alejandra Stoessel Muzlera"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-08-06",
+      "verified_true_pub_date_iso": "2019-08-06",
+      "url": "https://web.archive.org/web/20190807014530/https://www.billboard.com/articles/columns/latin/8526412/tini-things-to-know-argentine-singer",
+      "title": "7 Things You Should Know About Argentine Pop Star TINI",
+      "publisher_or_work": "Billboard",
+      "verbatim_echo_quote": "Real name & birthdate: Tini's real name is Martina Alejandra Stoessel Muzlera. She was born on March 21, 1997, in Buenos Aires, Argentina.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 930053512,
+      "timestamp": "2019-12-09T22:47:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=930053512&oldid=930053298",
+      "edit_comment": "add source for middle name",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 1.13,
+    "launder_delay_days_t1_to_t2": 125,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1053384803,
+      "parentid": 1053384591,
+      "timestamp": "2021-11-03T15:39:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1053384803&oldid=1053384591",
+      "note": "Removed 'Alejandra' and added hidden warning comment <!-- Before adding 'Alejandra', see talk page discussion. -->."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0083",
+    "auditor_role": "Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-19T11:50:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Programmatic sweep across 1,500 pre-T0 English Wikipedia revisions (2012-05-14 through 2018-06-19 parent 846596784) and Spanish Wikipedia es:Tini Stoessel (revid 108421770, 2018-06-03, reading 'nombre real = Martina Stoessel') confirmed zero occurrences of 'Martina Alejandra' prior to 2018-06-19 (an earlier 2013 substring hit was journalist author=Alejandra Herren). An EthniCelebs profile created 2016-10-17 is a living continuously updated WordPress entry (Trap C2). Wayback snapshot 20190807014530 confirms Billboard's JSON-LD datePublished 2019-08-06T17:35:26-04:00 and exact four-part name echo."
+  },
+  "sha256_fingerprint": "17967a752e071a2f2b93adf1bc7c9710814fc3814e32127bfa7510db95ab7f1c"
+}

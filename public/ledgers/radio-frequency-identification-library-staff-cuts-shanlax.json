@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0082",
+  "slug": "radio-frequency-identification-library-staff-cuts-shanlax",
+  "wikipedia_article": "Radio-frequency identification",
+  "pageid": 169320,
+  "cohort": "Wave 12 \u2014 Vector A: Open-Access Journal Verbatim Plagiarism Loop",
+  "claim_text": "In North America, recent surveys have not returned a single library that cut staff because of adding RFID, and library budgets are being reduced for personnel and increased for infrastructure.",
+  "core_anchor": "recent surveys have not returned a single library that cut staff because of adding RFID",
+  "timeline": {
+    "t0_origin": {
+      "revid": 107340493,
+      "parentid": 107335582,
+      "timestamp": "2007-02-11T16:32:33Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=107340493&oldid=107335582",
+      "edit_comment": "/* RFID in Libraries */ Corrected information",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "where recent surveys have not returned a single library that cut staff because of adding RFID. In fact, library budgets are being reduced for personnel and increased for infrastructure, making it necessary for libraries to add automation to makeup for the reduced staff size."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 574822532,
+      "timestamp": "2013-09-28T03:02:34Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "where recent surveys have not returned a single library that cut staff because of adding RFID. In fact, library budgets are being reduced for personnel and increased for infrastructure, making it necessary for libraries to add automation to compensate for the reduced staff size."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-10-01",
+      "verified_true_pub_date_iso": "2013-10-01",
+      "url": "https://www.researchgate.net/publication/259854363_Implementation_of_RFID_Technology_In_Library_-_Book_Exhausting_and_Retrieval_For_Readers",
+      "title": "Implementation Of RFID Technology In Library - Book Exhausting and Retrieval For Readers",
+      "publisher_or_work": "P. Chellappandi & S. Sivankalai, Shanlax International Journal of Arts, Science & Humanities, Vol. 1, Issue 2, pp. 25-32",
+      "verbatim_echo_quote": "that has so far not happened in North America where recent surveys have not returned a single library that cut staff because of adding RFID. In fact, library budgets are being reduced for personnel and increased for infrastructure, making it necessary for libraries to add automation to compensate for the reduced staff size.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1014801359,
+      "timestamp": "2021-03-29T04:34:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1014801359&oldid=1014318117",
+      "edit_comment": "/* Tags */ Added a number of references/citations throughout the text, 9 I think, and changed text in 3 location to clarify the dates in which events occured.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Appended directly beside an existing {{citation needed|date=November 2020}} tag and remained live for over five years until July 2026."
+    },
+    "lag_years_t0_to_t1": 6.64,
+    "launder_delay_days_t1_to_t2": 2736,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1365471431,
+      "parentid": 1365447010,
+      "timestamp": "2026-07-22T17:15:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1365471431&oldid=1365447010",
+      "note": "Removed circular journal/book reference with edit summary '/* Libraries */ Remove vanity press book, an example of citogenesis'."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0082",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-19T11:46:30Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-2007 library-automation literature contains zero attestations of the sweeping claim that 'recent surveys have not returned a single library that cut staff because of adding RFID'. Moreover, the post-2007 Wikipedia copy-edit replacing 'to makeup for' with 'to compensate for' (visible in T1-1d revid 574822532) appears word-for-word in Chellappandi & Sivankalai (October 2013), which lists 'www.wikipedia.org - Library' in its bibliography."
+  },
+  "sha256_fingerprint": "a736825c2ac6c0bda2f928821a3fdc8faaf9e38018a30b3ab1b71809530a1f06"
+}

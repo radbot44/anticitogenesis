@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0086",
+  "slug": "mavis-beacon-teaches-typing-charles-haymond-creator",
+  "wikipedia_article": "Mavis Beacon Teaches Typing",
+  "pageid": 1411089,
+  "cohort": "Wave 12 \u2014 Vector B: Unattributed Wiki-Mirror Authorship Hoax",
+  "claim_text": "Mavis Beacon Teaches Typing (1987) was originally created by an independent computer programmer named Charles Haymond (Charles R. Haymond).",
+  "core_anchor": "Charles Haymond",
+  "timeline": {
+    "t0_origin": {
+      "revid": 311385507,
+      "parentid": 310341889,
+      "timestamp": "2009-09-02T01:16:01Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=311385507&oldid=310341889",
+      "edit_comment": "Included name of original programmer",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "It was originally created by an independent computer programming expert, Charles Haymond."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 375697995,
+      "timestamp": "2010-07-27T08:37:38Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "It was originally created by independent computer programmer, Charles Haymond."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-08-09",
+      "verified_true_pub_date_iso": "2010-08-10",
+      "url": "https://web.archive.org/web/20191031044559/https://gamicus.gamepedia.com/Mavis_Beacon_Teaches_Typing",
+      "title": "Mavis Beacon Teaches Typing - Codex Gamicus",
+      "publisher_or_work": "Codex Gamicus (Gamepedia)",
+      "verbatim_echo_quote": "It was originally created by independent computer programmer, Charles Haymond. Mavis Beacon is currently published by Encore Software and is available throughout retail.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 923850319,
+      "timestamp": "2019-10-31T05:08:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=923850319&oldid=923847023",
+      "edit_comment": "/* History */ add reference",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 0.94,
+    "launder_delay_days_t1_to_t2": 3369,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1069389769,
+      "parentid": 1068305221,
+      "timestamp": "2022-02-02T02:42:23Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1069389769&oldid=1068305221",
+      "note": "Removed Charles R. Haymond claim and Codex Gamicus citation ('Per edit request by Walt Bilofsky himself.')."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0086",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-19T11:47:20Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "219 pre-T0 English Wikipedia revisions and contemporary 1987-1998 coverage (including J. D. Biersdorfer, The New York Times, 1998-12-31) establish that Mavis Beacon Teaches Typing 1.0 was written at The Software Toolworks by Walt Bilofsky, Norm Worthington, and Mike Duffy (with Les Crane naming Mavis Beacon), with zero involvement by 'Charles Haymond'. MediaWiki revision logs on Gamicus confirm the mirror copied Wikipedia's July 2010 prose verbatim by August 10, 2010 (rev 307473) before being cited back on October 31, 2019."
+  },
+  "sha256_fingerprint": "18c07e694dbd1efe8038c328b18397ef27b347b3c4b374e6abb30a5bc91adf16"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0084",
+  "slug": "yan-diomande-yulee-hornets-fox-sports",
+  "wikipedia_article": "Yan Diomande",
+  "pageid": 79596824,
+  "cohort": "Wave 12 \u2014 Vector B: Modern Sports Biography Citogenesis",
+  "claim_text": "Ivorian footballer Yan Diomande played boys high school soccer for the Yulee Hornets (Yulee High School, Florida) before joining DME Academy in 2022.",
+  "core_anchor": "Yulee Hornets",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1300488514,
+      "parentid": 1298028469,
+      "timestamp": "2025-07-14T16:49:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1300488514&oldid=1298028469",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Born in [[Abidjan]], Diomande moved to the United States at young age and joined [[DME Academy]] in 2022, after playing for Boys High School Soccer for [[Yulee High School|Yulee Hornets]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1327203123,
+      "timestamp": "2025-12-13T05:06:10Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "after playing for Boys High School Soccer for [[Yulee High School|Yulee Hornets]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-12-19",
+      "verified_true_pub_date_iso": "2025-12-19",
+      "url": "https://www.foxsports.com/articles/soccer/yan-diomande-red-bulls-best-prospect-since-erling-haaland-being-developed-by-jurgen-klopp-ahead-of-liverpool-man-city-transfer-battle",
+      "title": "Yan Diomande: Red Bull's best prospect since Erling Haaland being developed by Jurgen Klopp ahead of Liverpool & Man City transfer battle",
+      "publisher_or_work": "FOX Sports (Goal.com syndication)",
+      "verbatim_echo_quote": "After playing high-school soccer for Yulee Hornets in Florida, Diomande joined the DME Academy down the road in Daytona Beach when he was 14",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1361874831,
+      "timestamp": "2026-06-30T16:12:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1361874831&oldid=1361874504",
+      "edit_comment": "Undid removal revision 1361645877: Referenced now.",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 0.43,
+    "launder_delay_days_t1_to_t2": 193,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1362193327,
+      "parentid": 1361899465,
+      "timestamp": "2026-07-02T12:39:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1362193327&oldid=1361899465",
+      "note": "Removed Yulee Hornets from infobox and prose ('Contested info.') after Talk:Yan Diomande identified revid 1300488514 as unsourced single-edit circular origin."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0084",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-19T11:47:20Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "All 13 Wikipedia revisions prior to revid 1300488514 (2025-07-14) contain zero mentions of Yulee, and DME Academy's own December 2023 player feature credits only DME Academy and AS Frenzi. MaxPreps Yulee High School rosters list no Yan Diomande. FOX Sports (2025-12-19) closely mirrors Wikipedia's syntactic structure ('After playing high-school soccer for Yulee Hornets... joined DME Academy')."
+  },
+  "sha256_fingerprint": "087496d38e2e94d60bf4f4d5fce5e9d84c52c2dfb514034a34ff63df5d8e8efa"
+}

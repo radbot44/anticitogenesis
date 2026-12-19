@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0081",
+  "slug": "zuhair-nashed-university-central-florida-springer-typo-echo",
+  "wikipedia_article": "Zuhair Nashed",
+  "pageid": 51507024,
+  "cohort": "Wave 12 \u2014 Vector A: Academic Journal Typo-Preserving Circular Echo",
+  "claim_text": "In 2002, he moved to the University of Central Florida, Orlando, where he held the position of Professor and Chair 2002\u20132006. Since 2007 he is a professor at the University Central Florida, Orlando.",
+  "core_anchor": "University Central Florida, Orlando",
+  "timeline": {
+    "t0_origin": {
+      "revid": 737623824,
+      "parentid": 737623051,
+      "timestamp": "2016-09-04T01:37:25Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=737623824&oldid=737623051",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "He moved to the University Central Florida, Orlando, in 2002, where he held the position of Professor and chair 2002 \u2013 2006. Since 2007 he is a Professor  at  the University Central Florida, Orlando."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1334536443,
+      "timestamp": "2026-01-24T03:57:58Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "He moved to the [[University of Central Florida]], Orlando, in 2002, where he held the position of Professor and Chair 2002 \u2013 2006. Since 2007 he is a professor  at  the University Central Florida, Orlando."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2026-05-13",
+      "verified_true_pub_date_iso": "2026-05-13",
+      "url": "https://link.springer.com/article/10.1007/s13137-026-00292-9",
+      "title": "M. Zuhair Nashed: a geomathematically reflected biographical tribute",
+      "publisher_or_work": "Willi Freeden, GEM - International Journal on Geomathematics 17(1):13 (Springer Berlin Heidelberg)",
+      "verbatim_echo_quote": "In 2002, he moved to the University of Central Florida, Orlando, where he held the position of Professor and Chair 2002\u20132006. Since 2007 he is a professor at the University Central Florida, Orlando.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1387356912,
+      "timestamp": "2026-11-23T16:01:58Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1387356912&oldid=1334536443",
+      "edit_comment": "From sandbox, improving sourcing and expanding article.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Flagged two hours after T2 with {{Circular reporting|date=November 2026}} in revid 1387378858; circular Springer citation remains attached at HEAD as of 2026-12-19."
+    },
+    "lag_years_t0_to_t1": 9.69,
+    "launder_delay_days_t1_to_t2": 194,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE12-0081",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-19T11:46:30Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2008-06-01",
+    "prior_art_citations": [
+      "Atkinson, K. & Groetsch, C. (2008). 'M. Zuhair Nashed: A Biographical Tribute.' Journal of Integral Equations and Applications, 20(2): 153-160."
+    ],
+    "summary": "While Nashed's real-world UCF Mathematics chairship (2002-2006) and professorship are genuine (attested in Atkinson & Groetsch 2008), the May 13, 2026 Springer tribute by Willi Freeden lifted Wikipedia's January 2026 snapshot (revid 1334536443) verbatim\u2014preserving the asymmetric wikilink fix where the first sentence read 'University of Central Florida' while the second sentence retained the 2016 missing-preposition typo 'at the University Central Florida, Orlando'."
+  },
+  "sha256_fingerprint": "b1dbec70e05a11d27433ba7e63a60a55714bcb42c59f80cf2cee2be9fe1c33fe"
+}
