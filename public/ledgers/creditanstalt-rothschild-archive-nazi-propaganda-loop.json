@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0096",
+  "slug": "creditanstalt-rothschild-archive-nazi-propaganda-loop",
+  "wikipedia_article": "Creditanstalt",
+  "pageid": 1865004,
+  "cohort": "Wave 14 \u2014 Vector A: Institutional Archive Contamination (Wikipedia -> The Rothschild Archive -> Wikipedia)",
+  "claim_text": "The Creditanstalt's bankruptcy and its impact in producing a global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party in which they further blamed the Jews for German and international economic and social troubles.",
+  "core_anchor": "major propaganda opportunity for Adolf Hitler",
+  "timeline": {
+    "t0_origin": {
+      "revid": 600114890,
+      "parentid": 599200850,
+      "timestamp": "2014-03-18T05:06:37Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=600114890&oldid=599200850",
+      "edit_comment": "/* First Republic */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The banking crisis produced by this banking failure was the ultimate propaganda victory that Adolf Hitler and the Nazis used to the fullest to blame the Jews for all the economic and social troubles of Germany and the world"
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2014-12-25",
+        "source": "English Wikipedia Creditanstalt copy-edit (oldid=639599508)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=639599508&oldid=617563204",
+        "verbatim_quote": "The Creditanstalt bankruptcy and its impact in producing a major global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party: it allowed them to further blame Jews for German and international economic and social troubles",
+        "note": "Refined Wikipedia's March 2014 prose into the exact colon-delimited 36-word sentence later copied onto rothschildarchive.org."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1113634275,
+      "timestamp": "2022-10-02T13:41:06Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The CA's bankruptcy and its impact in producing a major global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party: it allowed them to further blame Jews for German and international economic and social troubles."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-02-02",
+      "verified_true_pub_date_iso": "2023-02-02",
+      "url": "https://web.archive.org/web/20230311210105/https://guide-to-the-archive.rothschildarchive.org/the-vienna-banking-house/depts/the-creditanstalt",
+      "title": "The Vienna banking house: The Creditanstalt (Guide to the Archive)",
+      "publisher_or_work": "The Rothschild Archive",
+      "verbatim_echo_quote": "The failure of the Creditanstalt and its impact in producing a major global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party: it allowed them to further blame Jews for German and international economic and social troubles.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1144108193,
+      "timestamp": "2023-03-11T21:50:56Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1144108193&oldid=1137216423",
+      "edit_comment": "update Economist URL; expand Rothschild Archive citation; wikilink to page on 1931 European banking crisis; reword sentence regarding use in Nazi propaganda, replace citation but tag for possible circular referencing",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Replaced the dead buyandhold.com URL with <ref name=RothschildArchive /> directly on the propaganda sentence and appended {{Circular reporting|date=March 2023}}, which still stands unresolved at HEAD (oldid=1390459436)."
+    },
+    "lag_years_t0_to_t1": 8.88,
+    "launder_delay_days_t1_to_t2": 37,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-0096",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-20T07:57:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      {
+        "date": "2014-03-18",
+        "title": "Wayback capture of BuyandHold.com ('The Collapse of Austria's Creditanstalt Bank', 2012)",
+        "url": "https://web.archive.org/web/20140318080458/http://www.buyandhold.com/bh/en/education/history/2012/collapse.html",
+        "note": "Proves the URL appended at revid 600114890 contained zero occurrences of 'propaganda', 'Jew', 'blame', 'opportunity', 'victory', or 'social troubles'\u2014confirming the sentence was composed entirely on Wikipedia."
+      }
+    ],
+    "summary": "Blind Red-Team audit of the March 18, 2014 Wayback snapshot of buyandhold.com (the bare link appended when revid 600114890 introduced the claim) confirmed zero occurrences of 'propaganda', 'Jew', 'blame', or 'social troubles' in that source. Sequential Wayback snapshots of guide-to-the-archive.rothschildarchive.org confirm The Rothschild Archive page lacked the sentence through October 4, 2022 and added Wikipedia's December 25, 2014 36-word sentence nearly word-for-word (preserving the exact colon and tail clause) by February 2, 2023\u201437 days before revid 1144108193 cited RothschildArchive back onto Creditanstalt, where it remains live at HEAD."
+  },
+  "sha256_fingerprint": "9458185222c609250fe511b3472c900c4ecfb384dc43cb292b93256e7cc0dc61"
+}

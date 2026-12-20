@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0097",
+  "slug": "sandra-bullock-die-welt-gnu-fdl-mirror",
+  "wikipedia_article": "Sandra Bullock",
+  "pageid": 29455,
+  "cohort": "Wave 14 \u2014 Vector B: Cross-Wiki Newspaper Mirror Loop (en.wiki / de.wiki -> Die Welt GNU FDL -> en.wiki)",
+  "claim_text": "For 12 years, Bullock lived in Nuremberg, West Germany, and Vienna and Salzburg, Austria.",
+  "core_anchor": "lived in Nuremberg",
+  "timeline": {
+    "t0_origin": {
+      "revid": 34466610,
+      "parentid": 34462547,
+      "timestamp": "2006-01-09T06:35:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=34466610&oldid=34462547",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Bullock's mother took her along on her musical tours, and as a result Bullock lived in [[Germany]] and other parts of [[Europe]] for twelve years during her early life"
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2008-04-27",
+        "source": "German Wikipedia Sandra Bullock (de.wikipedia.org oldid=45357631)",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=45357631",
+        "verbatim_quote": "In ihren ersten zw\u00f6lf Lebensjahren lebte sie meist in [[N\u00fcrnberg]], wo sie die [[Waldorfschule]] besuchte, in [[Salzburg]] und [[Wien]]; sie spricht flie\u00dfend Deutsch mit einem leicht [[Franken (Region)|fr\u00e4nkischen]] [[Akzent (Aussprache)|Akzent]].",
+        "note": "Unsourced German Wikipedia childhood sentence (building on de.wiki oldid=13093716 from 2006-01-27) live 3 days before Die Welt mirrored the article."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 208203810,
+      "timestamp": "2008-04-25T21:55:53Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Bullock lived in Nuremberg until age twelve, where she sang in the opera's children's choir"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2008-04-30",
+      "verified_true_pub_date_iso": "2008-04-30",
+      "url": "https://web.archive.org/web/20161220115218/https://www.welt.de/vermischtes/article1952673/SANDRA-BULLOCK.html",
+      "title": "Sandra Bullock",
+      "publisher_or_work": "Die Welt",
+      "verbatim_echo_quote": "In ihren ersten zw\u00f6lf Lebensjahren lebte sie meist in N\u00fcrnberg, wo sie die Waldorfschule besuchte, in Salzburg und Wien ... Dieser Artikel basiert auf dem Artikel Sandra Bullock aus der freien Enzyklop\u00e4die Wikipedia und steht unter der GNU-Lizenz f\u00fcr freie Dokumentation.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 753497292,
+      "timestamp": "2016-12-07T14:55:36Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=753497292&oldid=753187745",
+      "edit_comment": "/* Early life */ added a bit to her growing up",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Translated Die Welt's Vienna/Salzburg clause back into English Wikipedia (initially keeping German wikilink [[Wien]]) and cited welt.de as a newspaper profile; still live at HEAD (oldid=1388092045) with {{Circular reference|date=July 2019}}."
+    },
+    "lag_years_t0_to_t1": 2.31,
+    "launder_delay_days_t1_to_t2": 3143,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-0097",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-20T07:57:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2000-04-09",
+    "prior_art_citations": [],
+    "summary": "While Sandra Bullock's childhood years accompanying her opera-singer mother Helga Meyer in Nuremberg and Austria have genuine pre-2006 biographical roots (putting this in CIRCULAR_TEXTUAL_ECHO rather than a fabricated hoax), the archived April 30, 2008 Die Welt article wired onto English Wikipedia at revid 753497292 (2016-12-07) is a literal word-for-word mirror of German Wikipedia (oldid=45357631, 2008-04-27) that explicitly prints a GNU Free Documentation License notice crediting Wikipedia at the bottom of the page. Both the sentence and the circular Die Welt footnote remain live on Sandra Bullock at HEAD (oldid=1388092045)."
+  },
+  "sha256_fingerprint": "6368c210d61f4494d72d345234c8071c792a5cffa507501d461fcb3b44730fc7"
+}

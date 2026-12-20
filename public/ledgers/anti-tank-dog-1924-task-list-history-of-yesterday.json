@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0104",
+  "slug": "anti-tank-dog-1924-task-list-history-of-yesterday",
+  "wikipedia_article": "Anti-tank dog",
+  "pageid": 12383290,
+  "cohort": "Wave 14 \u2014 Vector A: Military History Task-List Echo & URL Migration Date Corruption (Wikipedia -> History of Yesterday -> Wikipedia)",
+  "claim_text": "In 1924, the Revolutionary Military Council of the Union of Soviet Socialist Republics approved the use of dogs for military purposes, which included a wide range of tasks such as rescue, delivery of first aid, communication, tracking mines and people, assisting in combat, transporting food, medicine and injured soldiers on sleds, and destruction of enemy targets.",
+  "core_anchor": "tracking mines and people, assisting in combat, transporting food, medicine and injured soldiers on sleds, and destruction of enemy targets",
+  "timeline": {
+    "t0_origin": {
+      "revid": 310498137,
+      "parentid": 309373377,
+      "timestamp": "2009-08-28T05:53:30Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=310498137&oldid=309373377",
+      "edit_comment": "expansion",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 1924, the [[Revolutionary Military Council]] of the [[Soviet Union]] approved use of dogs for military purposes, which included a wide range of tasks such as rescue, delivery of first aid, communication, tracking mines and people, assisting in combat, transporting food, medicine and injured soldiers, on sledges; detonation of enemy targets, etc."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2020-04-10",
+        "source": "History of Yesterday original Medium-hosted publication (Wayback capture)",
+        "url": "https://web.archive.org/web/20220302170014/https://historyofyesterday.com/the-soviet-anti-tank-dog-7f00425652eb",
+        "verbatim_quote": "Thus in 1924, the Revolutionary Military Council of the Union of Soviet Socialist Republics approved the introduction of dogs as military equipment within the Red Army. The plan was to use the dogs for a range of purposes such as first aid, tracking mines and people, rapid communication, assisting in combat, transporting small amounts of supplies, dragging injured soldiers on sleds, and what we\u2019re going to be focusing on today, the destruction of enemy targets.",
+        "note": "JSON-LD datePublished verified as 2020-04-10T22:06:01.363Z on the original Medium URL cited at T2 before the domain migrated to WordPress on 2022-09-12."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 948556956,
+      "timestamp": "2020-04-01T18:09:11Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In 1924, the [[Revolutionary Military Council]] of the [[Union of Soviet Socialist Republics]] approved the use of dogs for military purposes, which included a wide range of tasks such as rescue, delivery of first aid, communication, tracking mines and people, assisting in combat, transporting food, medicine and injured soldiers on sleds, and destruction of enemy targets."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-09-12",
+      "verified_true_pub_date_iso": "2020-04-10",
+      "url": "https://historyofyesterday.com/the-soviet-anti-tank-dog/",
+      "title": "The Soviet Anti-Tank Dog",
+      "publisher_or_work": "History of Yesterday",
+      "verbatim_echo_quote": "Thus in 1924, the Revolutionary Military Council of the Union of Soviet Socialist Republics approved the introduction of dogs as military equipment within the Red Army. The plan was to use the dogs for a range of purposes such as first aid, tracking mines and people, rapid communication, assisting in combat, transporting small amounts of supplies, dragging injured soldiers on sleds, and what we\u2019re going to be focusing on today, the destruction of enemy targets.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1074868519,
+      "timestamp": "2022-03-02T17:00:09Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1074868519&oldid=1053359867",
+      "edit_comment": "Added citations and a paragraph",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Following History of Yesterday's 2022-09-12 CMS migration off Medium, live HEAD (oldid=1365800379) displays a spliced citation date '|date=2020-09-12' combining the 2020 original year with the 09-12 migration month/day."
+    },
+    "lag_years_t0_to_t1": 10.62,
+    "launder_delay_days_t1_to_t2": 691,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-20261220-04",
+    "auditor_role": "Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-20T11:36:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Verified live HTTP 200 on historyofyesterday.com and HTTP 200 on the 2022-03-02 Wayback capture of the original Medium slug (-7f00425652eb), proving true original publication date 2020-04-10 (strictly satisfying T0 2009-08-28 < T1 2020-04-10 <= T2 2022-03-02). Pre-2009 English searches found zero matches for this seven-item English list sequence; T1 reproduces both Wikipedia's exact expanded wikilink string ('Revolutionary Military Council of the Union of Soviet Socialist Republics') and six of the seven duties in near-identical phrasing. Still live as sole citation for that sentence at HEAD (oldid=1365800379)."
+  },
+  "sha256_fingerprint": "8df7c845ea31738534a786c9cb7cc6e06909a8c61be4d0e90032c7378b5c18ff"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0101",
+  "slug": "carlton-the-bear-mascot-summit-sportskeeda",
+  "wikipedia_article": "List of NHL mascots",
+  "pageid": 3273619,
+  "cohort": "Wave 14 \u2014 Vector B: Sports Mascot Trivia & 12-Year [citation needed] Clearance (Wikipedia -> Fandom -> Sportskeeda -> Wikipedia)",
+  "claim_text": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th National Hockey League All-Star Game in Toronto.",
+  "core_anchor": "chairing the first annual Mascot Summit in 2000",
+  "timeline": {
+    "t0_origin": {
+      "revid": 203184932,
+      "parentid": 203182681,
+      "timestamp": "2008-04-04T01:01:47Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=203184932&oldid=203182681",
+      "edit_comment": "Merging various stubs into this article",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th [[National Hockey League All-Star Game]] in Toronto."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2012-04-01",
+        "source": "English Wikipedia List of NHL mascots maintenance tag",
+        "url": "https://en.wikipedia.org/w/index.php?title=List_of_NHL_mascots&oldid=1203759418",
+        "verbatim_quote": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th [[National Hockey League All-Star Game]] in Toronto.{{Citation needed|date=April 2012}}",
+        "note": "Sentence remained continuously flagged as unsourced on English Wikipedia for 12 years (April 2012 \u2013 June 2024) while Fandom wikis scraped it and mutated '50th' into '69th All-Star Game held in Toronto in 2000'."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1203759418,
+      "timestamp": "2024-02-05T14:38:32Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th [[National Hockey League All-Star Game]] in Toronto.{{Citation needed|date=April 2012}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-02-06",
+      "verified_true_pub_date_iso": "2024-02-06",
+      "url": "https://web.archive.org/web/20251008001122/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear",
+      "title": "Who is Toronto Maple Leafs mascot Carlton The Bear?",
+      "publisher_or_work": "Sportskeeda",
+      "verbatim_echo_quote": "Carlton was also named chair of the first annual Mascot Summit, which was held during the National Hockey League's 69th All-Star Game held in Toronto in 2000.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1229276966,
+      "timestamp": "2024-06-15T22:07:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1229276966&oldid=1227212663",
+      "edit_comment": "resolving 4 citations, removing 5 unsourced statements",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Also echoed into official McFarlane Toys NHL 8-inch Carlton the Bear vinyl figure packaging copy ('Carlton was also named chair of the first annual Mascot Summit which took place at the NHL All-Star Game in 2000')."
+    },
+    "lag_years_t0_to_t1": 15.84,
+    "launder_delay_days_t1_to_t2": 130,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-20261220-01",
+    "auditor_role": "Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-20T11:38:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Exhaustive pre-2008 archival sweeps and complete revision bisection of both List of NHL mascots and the standalone Carlton the Bear stub (53 revisions from 2005-08-06) found zero pre-T0 evidence for a 'first annual Mascot Summit' chaired by Carlton in 2000. Downstream propagation displays a decisive chronological mutation tracer: toronto-maple-leafs.fandom.com altered Wikipedia's '50th' to '69th All-Star Game held in Toronto in 2000' (the 69th NHL All-Star Game took place in February 2024), which Sportskeeda (2024-02-06) reproduced verbatim before being cited back onto Wikipedia on 2024-06-15 to remove the 12-year [citation needed] tag. Verified still live at HEAD (oldid=1391734563)."
+  },
+  "sha256_fingerprint": "41eb3453cc103505a5326283b80530129b9b52f9d0866afcc42eb72e92d4b7cc"
+}

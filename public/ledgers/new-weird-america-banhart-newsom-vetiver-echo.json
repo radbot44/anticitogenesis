@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0100",
+  "slug": "new-weird-america-banhart-newsom-vetiver-echo",
+  "wikipedia_article": "New Weird America",
+  "pageid": 2409796,
+  "cohort": "Wave 14 \u2014 Vector C: Music-Genre Explainer Echo Loop (Wikipedia -> American Songwriter -> Wikipedia)",
+  "claim_text": "This wave was spearheaded by Devendra Banhart, Joanna Newsom, and Vetiver. Both scenes were widely referred to in the music press as 'New Weird America.'",
+  "core_anchor": "spearheaded by",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1036314570,
+      "parentid": 1036110679,
+      "timestamp": "2021-07-30T19:35:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1036314570&oldid=1036110679",
+      "edit_comment": "added additional chapters",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "this wave was spearheaded by [[Devendra Banhart]], [[Joanna Newsom]], and [[Vetiver]]."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2021-08-02",
+        "source": "English Wikipedia New Weird America follow-up edit (oldid=1036780198)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1036780198&oldid=1036480504",
+        "verbatim_quote": "Both scenes were widely referred to in the music press as 'New Weird America.'",
+        "note": "Appended the unsourced concluding sentence three days after T0."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1225088215,
+      "timestamp": "2024-05-22T08:55:07Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "this wave was spearheaded by [[Devendra Banhart]], [[Joanna Newsom]], and [[Vetiver (band)|Vetiver]]. Both scenes were widely referred to in the music press as 'New Weird America.'"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-11-22",
+      "verified_true_pub_date_iso": "2024-11-22",
+      "url": "https://americansongwriter.com/microgenres-101-the-pioneers-of-freak-folk-and-new-weird-america/",
+      "title": "Microgenres 101: The Pioneers of Freak Folk and New Weird America",
+      "publisher_or_work": "American Songwriter",
+      "verbatim_echo_quote": "In terms of New Weird America, this term was coined by Scottish writer David Keenan in an issue of The Wire. It reflects on the term Old Weird America, invented by journalist Greil Marcus and used to link pre-WWII folk artists to artists like Bob Dylan, et al. New Weird America is generally used to describe the 2000s American freak folk revival led by Newsom, Banhart, and the band Vetiver.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1333598929,
+      "timestamp": "2026-01-18T18:55:30Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1333598929&oldid=1333573463",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Wired American Songwriter (<ref name=':42'>) onto the unsourced closing sentence and infobox alias field; remains live and untagged at HEAD (oldid=1362089578)."
+    },
+    "lag_years_t0_to_t1": 3.32,
+    "launder_delay_days_t1_to_t2": 422,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-0100",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-20T07:57:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2003-08-01",
+    "prior_art_citations": [
+      {
+        "date": "2003-08",
+        "title": "David Keenan, 'Welcome to the New Weird America', The Wire Issue 234",
+        "url": "https://www.thewire.co.uk/issues/234",
+        "note": "Original August 2003 cover feature coining 'New Weird America' around the Brattleboro free-folk festival and Sunburned Hand of the Man."
+      }
+    ],
+    "summary": "While David Keenan coined 'New Weird America' in The Wire #234 (August 2003) and Banhart, Newsom, and Vetiver are genuine mid-2000s freak-folk collaborators, paragraph-by-paragraph collation of Lauren Boisvert's November 22, 2024 American Songwriter explainer confirms it walks directly through English Wikipedia's New Weird America summary (David Keenan coining -> Greil Marcus 'Old, Weird America' pre-WWII folk to Bob Dylan contrast -> 1960s/1970s Incredible String Band roots -> 'led by Newsom, Banhart, and the band Vetiver'), echoing the unsourced triad inserted at revid 1036314570 (2021-07-30) before revid 1333598929 (2026-01-18) cited American Songwriter back onto the article."
+  },
+  "sha256_fingerprint": "149e6b4b7b9c49cb4c7021a2c1252870a21fb249bab9a49727f4f090ec5f8521"
+}

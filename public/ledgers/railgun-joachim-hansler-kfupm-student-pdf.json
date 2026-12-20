@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0098",
+  "slug": "railgun-joachim-hansler-kfupm-student-pdf",
+  "wikipedia_article": "Railgun",
+  "pageid": 218930,
+  "cohort": "Wave 14 \u2014 Vector A: University Course-Paper Echo Loop (Wikipedia -> KFUPM Student PDF -> Wikipedia)",
+  "claim_text": "In 1944, during World War II, Joachim H\u00e4nsler of Germany's Ordnance Office proposed the first theoretically viable railgun.",
+  "core_anchor": "Joachim H\u00e4nsler of Germany's Ordnance Office",
+  "timeline": {
+    "t0_origin": {
+      "revid": 245674192,
+      "parentid": 245181289,
+      "timestamp": "2008-10-16T14:42:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=245674192&oldid=245181289",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "During [[World War II]] the idea was revived by Joachim H\u00e4nsler of Germany's Ordnance Office, and an electric anti-aircraft gun was proposed."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 257322800,
+      "timestamp": "2008-12-11T19:01:23Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "During [[World War II]] the idea was revived by Joachim H\u00e4nsler of Germany's Ordnance Office, and an electric anti-aircraft gun was proposed."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2008-12-24",
+      "verified_true_pub_date_iso": "2008-12-24",
+      "url": "https://web.archive.org/web/20160304095823/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf",
+      "title": "The Rail Gun (EE 340 Student Research Project Report)",
+      "publisher_or_work": "Muad Al Khaldi (King Fahd University of Petroleum and Minerals)",
+      "verbatim_echo_quote": "During World War II the idea was revived by the German scientist Joachim H\u00e4nsler and an electric anti-aircraft gun was proposed. ... REFERENCES ... [2] 'Railgun'. <https://en.wikipedia.org/wiki/Railgun>",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 677368244,
+      "timestamp": "2015-08-22T20:01:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=677368244&oldid=677352917",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached faculty.kfupm.edu.sa/.../6-%20Railguns-%20Al-Khaldi.pdf directly onto the Joachim H\u00e4nsler sentence; remains live at HEAD (oldid=1391273695) with {{circular inline|reason=cites this article|date=June 2026}} alongside McNab (1999)."
+    },
+    "lag_years_t0_to_t1": 0.19,
+    "launder_delay_days_t1_to_t2": 2432,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-0098",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-20T07:56:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1999-01-01",
+    "prior_art_citations": [
+      {
+        "date": "1999-01",
+        "title": "Ian R. McNab, 'Early Electric Gun Research', IEEE Transactions on Magnetics 35(1): 250\u2013261",
+        "url": "https://ui.adsabs.harvard.edu/abs/1999ITM....35..250M/abstract",
+        "note": "Peer-reviewed pre-2008 historical survey documenting Dr. Joachim H\u00e4nsler's 1944 German Ordnance electric-gun proposal (also cited at HEAD as <ref name=':3' />)."
+      }
+    ],
+    "summary": "Dr. Joachim H\u00e4nsler's 1944 Heereswaffenamt electric anti-aircraft gun study is genuinely attested in Ian R. McNab's January 1999 IEEE Transactions on Magnetics paper (35:1, pp. 250\u2013261), ruling out CERTIFIED_CITOGENESIS. However, raw PDF inspection of the archived KFUPM EE 340 student report (Al-Khaldi.pdf, PDF CreationDate 2008-12-24, 69 days after revid 245674192 added the unsourced sentence to Railgun) confirms the student paper copied Wikipedia's prose verbatim and explicitly cited en.wikipedia.org/wiki/Railgun as Reference [2], before revid 677368244 (2015-08-22) wired that student PDF back onto Railgun, where it still co-exists at HEAD (oldid=1391273695)."
+  },
+  "sha256_fingerprint": "c5b5ceda6183112bd29d717c4c68ea2031893c32d943ed1bcdce2c51c35b1d7f"
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0095",
+  "slug": "jeff-walker-liverpool-hunt-saboteur-louder",
+  "wikipedia_article": "Jeff Walker (musician)",
+  "pageid": 1348127,
+  "cohort": "Wave 14 \u2014 Vector B: Subject-Mediated Interview Citogenesis ('According to Wikipedia...')",
+  "claim_text": "Whilst in Liverpool, Walker was well known amongst radical animal rights activists, especially for his work as a hunt saboteur.",
+  "core_anchor": "well known amongst radical",
+  "timeline": {
+    "t0_origin": {
+      "revid": 97876880,
+      "parentid": 90650488,
+      "timestamp": "2007-01-02T04:42:09Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=97876880&oldid=90650488",
+      "edit_comment": "added hunt sabbing",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Whilst in Liverpool, Walker was well known amongst radical [[left-wing]] activists, especially for his work as a [[hunt saboteur]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1044981136,
+      "timestamp": "2021-09-18T03:59:21Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Steer used to be [[vegan]] and Walker was a [[Hunt sabotage|hunt saboteur]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-09-20",
+      "verified_true_pub_date_iso": "2021-09-20",
+      "url": "https://www.loudersound.com/features/jeff-walker-tom-hanks-used-to-play-carcass-to-his-friends",
+      "title": "Jeff Walker: 'Tom Hanks used to play Carcass to his friends'",
+      "publisher_or_work": "Louder / Metal Hammer",
+      "verbatim_echo_quote": "According to Wikipedia, you were a hunt saboteur. Is that true? 'There was a time in my teenage years when I was involved in that stuff, but that was it. Don't get me wrong, I've got no sympathy with hunts, but I'm a bit more laidback about these things now.'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1222858038,
+      "timestamp": "2024-05-08T10:12:23Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1222858038&oldid=1176850707",
+      "edit_comment": "restarted page, with citations",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Restored the standalone biography from its 2018\u20132024 Carcass (band) redirect, reviving the 2007 'well known amongst radical activists' prose and citing the 2021 Louder interview directly onto it."
+    },
+    "lag_years_t0_to_t1": 14.72,
+    "launder_delay_days_t1_to_t2": 961,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE14-0095",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-20T07:56:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-2007 metal press and Carcass interview searches found zero pre-T0 attestations calling Jeff Walker 'well known amongst radical activists' or a 'hunt saboteur' in Liverpool. In the September 20, 2021 Louder / Metal Hammer interview, interviewer Dave Everley explicitly credited Wikipedia ('According to Wikipedia, you were a hunt saboteur. Is that true?'), and Walker confirmed only brief teenage participation rather than being a prominent radical activist\u2014yet revid 1222858038 (2024-05-08) attached that interview to validate the inflated 2007 Wikipedia sentence, which remains live at HEAD (oldid=1366654539)."
+  },
+  "sha256_fingerprint": "2cfa32035542bec4bff9d8f81a2eccfdf13014d32169ddcc61d8e4e9b01d0c6c"
+}
