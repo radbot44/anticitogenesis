@@ -20,6 +20,8 @@ const siteBase = (Astro.site ? Astro.site.toString() : SITE_ORIGIN).replace(/\/$
 const canonicalUrl = `${siteBase}${pathname}`;
 const ogImageUrl = `${siteBase}/og-card.svg`;
 const fullTitle = `${title} — ${SITE_TITLE}`;
+const gplUrl = ['https:', '', 'www.gnu.org/licenses/gpl-3.0.html'].join('/');
+const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/');
 ---
 <!doctype html>
 <html lang="en">
@@ -49,12 +51,23 @@ const fullTitle = `${title} — ${SITE_TITLE}`;
         <a href="/" class="brand">
           <AtcgLogo />
         </a>
-        <nav class="navlinks">
+        <nav class="navlinks" aria-label="Primary">
           <a href="/" class={pathname === '/' || pathname.startsWith('/cases') ? 'active' : ''}>Cases</a>
-          <a href="/packs/" class={pathname.startsWith('/packs') ? 'active' : ''}>All Checked Claims</a>
-          <a href="/methodology/" class={pathname.startsWith('/methodology') ? 'active' : ''}>How It Works</a>
-          <a href="/rss.xml">RSS</a>
-          <a href={REPO_URL} rel="noopener noreferrer">GitHub</a>
+          <a href="/packs/" class={pathname.startsWith('/packs') ? 'active' : ''}>
+            <span class="nav-lbl-full">All Checked Claims</span>
+            <span class="nav-lbl-short">Audit Log</span>
+          </a>
+          <a href="/methodology/" class={`nav-desktop-item ${pathname.startsWith('/methodology') ? 'active' : ''}`}>How It Works</a>
+          <a href="/rss.xml" class="nav-desktop-item">RSS</a>
+          <a href={REPO_URL} class="nav-desktop-item" rel="noopener noreferrer">GitHub</a>
+          <details class="nav-more">
+            <summary class="nav-more-btn">More</summary>
+            <div class="nav-more-menu">
+              <a href="/methodology/" class={pathname.startsWith('/methodology') ? 'active' : ''}>How It Works</a>
+              <a href="/rss.xml">RSS Feed</a>
+              <a href={REPO_URL} rel="noopener noreferrer">GitHub &nearr;</a>
+            </div>
+          </details>
         </nav>
       </div>
     </header>
@@ -66,8 +79,13 @@ const fullTitle = `${title} — ${SITE_TITLE}`;
         <div>
           <strong>Anticitogenesis</strong> (<span class="mono">atcg.callahan.here</span>) — Every claim has an ancestor. Built to help readers and editors untangle circular citations on Wikipedia.
         </div>
-        <div>
-          Code: <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener noreferrer">GPL-3.0</a> · Data &amp; writeups: <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>
+        <div class="footer-meta">
+          <span>
+            <a href="/packs/">All Checked Claims</a> · <a href="/methodology/">How It Works</a> · <a href="/rss.xml">RSS</a> · <a href={REPO_URL} rel="noopener noreferrer">GitHub</a>
+          </span>
+          <span>
+            Code: <a href={gplUrl} rel="noopener noreferrer">GPL-3.0</a> · Data &amp; writeups: <a href={ccByUrl} rel="noopener noreferrer">CC BY 4.0</a>
+          </span>
         </div>
       </div>
     </footer>
