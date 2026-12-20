@@ -87,7 +87,7 @@ def sync_markdown_frontmatter(md_path: str, case_id: str | None, cito_id: str | 
     open(md_path, "w", encoding="utf-8").write("".join(out))
 
 
-def ingest_citopack(zip_path: str, repo_dir: str) -> int:
+def ingest_citopack(zip_path: str, repo_dir: str, allow_historical: bool = False) -> int:
     packs_dir = os.path.join(repo_dir, "public", "packs")
     ledgers_dir = os.path.join(repo_dir, "public", "ledgers")
     cases_dir = os.path.join(repo_dir, "src", "content", "cases")
@@ -160,7 +160,12 @@ def ingest_citopack(zip_path: str, repo_dir: str) -> int:
             ldata = json.load(open(lfp, "r", encoding="utf-8"))
             slug = ldata.get("slug") or os.path.basename(lfp).replace(".json", "")
             req_cid = ldata.get("case_id", "")
-            if slug in slug_to_case_id:
+            is_existing_case = slug in slug_to_case_id
+            if not is_existing_case and not allow_historical and ldata.get("timeline", {}).get("t3_remediation"):
+                raise ValueError(
+                    f"Refusing to ingest pre-fixed new monograph '{slug}': automated waves must target live Wikipedia loops (t3_remediation must be null)."
+                )
+            if is_existing_case:
                 final_case_id = slug_to_case_id[slug]
             elif not re.match(r"^CASE-\d{4,5}$", req_cid) or req_cid in used_case_ids:
                 final_case_id = f"CASE-{next_case_num:04d}"
@@ -198,8 +203,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("zip_path", help="Path to *.citopack.zip bundle")
     ap.add_argument("--repo-dir", default=".", help="Repository root")
+    ap.add_argument("--allow-historical", action="store_true", default=False, help="Allow net-new historical monographs with t3_remediation set")
     args = ap.parse_args()
-    n = ingest_citopack(args.zip_path, os.path.abspath(args.repo_dir))
+    n = ingest_citopack(args.zip_path, os.path.abspath(args.repo_dir), allow_historical=args.allow_historical)
     print(f"[pack_citopack_outbox] Ingested {n} new pack entries and rebuilt catalog.min.json.")
 
 

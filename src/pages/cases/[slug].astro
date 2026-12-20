@@ -6,6 +6,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import HelixGlyph from '../../components/HelixGlyph.astro';
 import NucleotideStrip from '../../components/NucleotideStrip.astro';
 import LineageLoop from '../../components/LineageLoop.astro';
+import { classifyRemediation } from '../../utils/home-cases';
 import { humanizeVerdict } from '../../utils/sequencing';
 
 export async function getStaticPaths() {
@@ -26,6 +27,9 @@ const wikiArticleUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(ledge
 const isCertified = ledger.verdict === 'CERTIFIED_CITOGENESIS';
 const bridgeYear = tl.intermediate_bridges?.[0]?.date?.slice(0, 4) ?? null;
 const t3 = tl.t3_remediation ?? null;
+const wikiStatus = classifyRemediation(ledger);
+const isLive = wikiStatus === 'LIVE';
+const isPreFixed = wikiStatus === 'PRE_FIXED';
 
 const talkSlipWikitext = `== Circular source notice (${ledger.case_id}: ${ledger.verdict}) ==
 Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
@@ -44,9 +48,13 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
         {humanizeVerdict(ledger.verdict)}
       </span>
       <span class="badge badge-muted">{ledger.case_id} · {entry.data.citoId}</span>
-      {t3 ? (
-        <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed">
+      {wikiStatus === 'FIXED' && t3 ? (
+        <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed" title="Cleaned up on Wikipedia after Anticitogenesis audit">
           &#10003; Fixed on Wikipedia ({t3.timestamp.slice(0, 10)}) &nearr;
+        </a>
+      ) : isPreFixed && t3 ? (
+        <a href={t3.diff_url} rel="noopener noreferrer" class="status-prefixed" title="Already removed on Wikipedia prior to Anticitogenesis audit">
+          Prior Wiki Cleanup ({t3.timestamp.slice(0, 10)}) &nearr;
         </a>
       ) : (
         <span class="status-live">Still Live on Wikipedia</span>
@@ -90,18 +98,22 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
       </div>
     </div>
 
-    <div style="margin-top:1rem;display:flex;gap:0.6rem;flex-wrap:wrap;">
-      <button id="toggle-slip-btn" class="btn" type="button">Grab Wikipedia Talk-Page Fix</button>
-    </div>
+    {isLive && (
+      <div style="margin-top:1rem;display:flex;gap:0.6rem;flex-wrap:wrap;">
+        <button id="toggle-slip-btn" class="btn" type="button">Grab Wikipedia Talk-Page Fix</button>
+      </div>
+    )}
   </section>
 
-  <section id="talk-slip-panel" class="slip-box" hidden>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;">
-      <strong>Ready-to-Post Notice for Talk:{ledger.wikipedia_article}</strong>
-      <button id="copy-slip-btn" class="btn" type="button">Copy Wikitext</button>
-    </div>
-    <pre id="slip-wikitext">{talkSlipWikitext}</pre>
-  </section>
+  {isLive && (
+    <section id="talk-slip-panel" class="slip-box" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;">
+        <strong>Ready-to-Post Notice for Talk:{ledger.wikipedia_article}</strong>
+        <button id="copy-slip-btn" class="btn" type="button">Copy Wikitext</button>
+      </div>
+      <pre id="slip-wikitext">{talkSlipWikitext}</pre>
+    </section>
+  )}
 
   <section class="section">
     <h2>The Paper Trail</h2>
@@ -142,10 +154,16 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
       </div>
 
       {t3 && (
-        <div class="step step-t3">
-          <div class="mono" style="color:var(--base-a);">
-            &#10003; T3 · FIXED ON WIKIPEDIA · {t3.timestamp.slice(0, 10)} · <a href={t3.diff_url} rel="noopener noreferrer">oldid={t3.revid}</a>
-          </div>
+        <div class={`step ${isPreFixed ? 'step-t3-pre' : 'step-t3'}`}>
+          {isPreFixed ? (
+            <div class="mono" style="color:var(--muted);">
+              T3 · PRIOR WIKIPEDIA CLEANUP (RESOLVED PRE-AUDIT) · {t3.timestamp.slice(0, 10)} · <a href={t3.diff_url} rel="noopener noreferrer">oldid={t3.revid}</a>
+            </div>
+          ) : (
+            <div class="mono" style="color:var(--base-a);">
+              &#10003; T3 · FIXED ON WIKIPEDIA · {t3.timestamp.slice(0, 10)} · <a href={t3.diff_url} rel="noopener noreferrer">oldid={t3.revid}</a>
+            </div>
+          )}
           <p style="margin:0.45rem 0 0;font-size:0.92rem;color:var(--text);">
             {t3.note}
           </p>
@@ -180,16 +198,17 @@ Forensic revision-history audit of the claim: ''"${ledger.claim_text}"''
     const toggleBtn = document.getElementById('toggle-slip-btn');
     const copyBtn = document.getElementById('copy-slip-btn');
     const pre = document.getElementById('slip-wikitext');
-    if (new URLSearchParams(window.location.search).get('view') === 'talk-slip') {
+    if (panel && toggleBtn && new URLSearchParams(window.location.search).get('view') === 'talk-slip') {
       panel.hidden = false;
       toggleBtn.classList.add('active');
     }
     toggleBtn?.addEventListener('click', () => {
+      if (!panel) return;
       panel.hidden = !panel.hidden;
       toggleBtn.classList.toggle('active', !panel.hidden);
     });
     copyBtn?.addEventListener('click', async () => {
-      await navigator.clipboard.writeText(pre.textContent || '');
+      await navigator.clipboard.writeText(pre?.textContent || '');
       copyBtn.textContent = 'Copied!';
       setTimeout(() => { copyBtn.textContent = 'Copy Wikitext'; }, 1800);
     });

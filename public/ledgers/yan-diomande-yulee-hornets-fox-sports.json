@@ -4,7 +4,7 @@
   "slug": "yan-diomande-yulee-hornets-fox-sports",
   "wikipedia_article": "Yan Diomande",
   "pageid": 79596824,
-  "cohort": "Wave 12 \u2014 Vector B: Modern Sports Biography Citogenesis",
+  "cohort": "Wave 12 — Vector B: Modern Sports Biography Citogenesis",
   "claim_text": "Ivorian footballer Yan Diomande played boys high school soccer for the Yulee Hornets (Yulee High School, Florida) before joining DME Academy in 2022.",
   "core_anchor": "Yulee Hornets",
   "timeline": {
@@ -44,7 +44,7 @@
     "lag_years_t0_to_t1": 0.43,
     "launder_delay_days_t1_to_t2": 193,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1362193327,
       "parentid": 1361899465,
       "timestamp": "2026-07-02T12:39:20Z",

@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 4.17,
     "launder_delay_days_t1_to_t2": 261,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1388709976,
       "parentid": 1383135722,
       "timestamp": "2026-11-29T17:19:26Z",

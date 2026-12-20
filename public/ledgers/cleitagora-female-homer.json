@@ -4,7 +4,7 @@
   "slug": "cleitagora-female-homer",
   "wikipedia_article": "Cleitagora",
   "pageid": 23545732,
-  "cohort": "Wave 10 \u2014 Vector A: [citation needed] Clearance",
+  "cohort": "Wave 10 — Vector A: [citation needed] Clearance",
   "claim_text": "She was called a 'female Homer.'",
   "core_anchor": "female Homer",
   "timeline": {
@@ -45,11 +45,12 @@
     "lag_years_t0_to_t1": 7.57,
     "launder_delay_days_t1_to_t2": 1156,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1125988916,
-      "timestamp": "2022-12-06T00:00:00Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1125988916",
-      "note": "Removed on 2022-12-06; remains absent at HEAD (revid=1355727712, 2026-05-23)."
+      "timestamp": "2022-12-06T23:23:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1125988916&oldid=1104618783",
+      "note": "Removed on 2022-12-06; remains absent at HEAD (revid=1355727712, 2026-05-23).",
+      "parentid": 1104618783
     }
   },
   "verification_status": "independently_agent_reviewed",

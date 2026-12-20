@@ -4,7 +4,7 @@
   "slug": "rachael-lillis-1978-birth-year-obituary-rush",
   "wikipedia_article": "Rachael Lillis",
   "pageid": 2692779,
-  "cohort": "Wave 11 \u2014 Vector C: 19-Year Obituary Age Shift",
+  "cohort": "Wave 11 — Vector C: 19-Year Obituary Age Shift",
   "claim_text": "She was born in Niagara Falls, New York on July 8, 1978 (reported at death on August 10, 2024 as age 46 instead of her true birth date July 8, 1969, age 55).",
   "core_anchor": "July 8, 1978",
   "timeline": {
@@ -29,7 +29,7 @@
       "stated_pub_date_iso": "2024-08-12",
       "verified_true_pub_date_iso": "2024-08-12",
       "url": "https://web.archive.org/web/20240812190928/https://www.hollywoodreporter.com/tv/tv-news/rachael-lillis-dead-pokemon-misty-jessie-voice-actor-1235972345/",
-      "title": "Rachael Lillis, 'Pok\u00e9mon' Misty and Jessie Voice Actor, Dies at 46",
+      "title": "Rachael Lillis, 'Pokémon' Misty and Jessie Voice Actor, Dies at 46",
       "publisher_or_work": "The Hollywood Reporter (Etan Vlessing; corroborated by Variety & ComicBook.com)",
       "verbatim_echo_quote": "Lillis was born on July 8, 1978 in Niagara Falls, New York, and trained in opera before becoming a voice actor.",
       "lexical_echo_level": "HIGH"
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 18.96,
     "launder_delay_days_t1_to_t2": 0,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1387219872,
       "timestamp": "2026-11-23T01:58:03Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1387219872",
@@ -61,7 +61,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero pre-2005-08-28 IMDb, Anime News Network, or press records report July 8, 1978. The unsourced 2005 Wikipedia stub date propagated across Wikidata (Q3416058) and entertainment databases for nearly 19 years before Variety, ComicBook.com, and The Hollywood Reporter all ran 'Dies at 46' obituaries on August 12, 2024\u2014which T2 cited back onto Wikipedia 7 minutes after THR published, until her sister confirmed July 8, 1969 (age 55) to The New York Times."
+    "summary": "Zero pre-2005-08-28 IMDb, Anime News Network, or press records report July 8, 1978. The unsourced 2005 Wikipedia stub date propagated across Wikidata (Q3416058) and entertainment databases for nearly 19 years before Variety, ComicBook.com, and The Hollywood Reporter all ran 'Dies at 46' obituaries on August 12, 2024—which T2 cited back onto Wikipedia 7 minutes after THR published, until her sister confirmed July 8, 1969 (age 55) to The New York Times."
   },
   "sha256_fingerprint": "7fb48c6c4dc63f5fec935b3e649d4b8e3f84e8eae08cad55f9d9a74f7de5cd62"
 }

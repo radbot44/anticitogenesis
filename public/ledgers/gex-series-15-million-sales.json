@@ -4,7 +4,7 @@
   "slug": "gex-series-15-million-sales",
   "wikipedia_article": "Gex (series)",
   "pageid": 818660,
-  "cohort": "Wave 10 \u2014 Vector B: Gaming Sales Inflation",
+  "cohort": "Wave 10 — Vector B: Gaming Sales Inflation",
   "claim_text": "The Gex series has sold a combined total of over 15 million copies for all platforms.",
   "core_anchor": "over 15 million copies for all platforms",
   "timeline": {
@@ -45,11 +45,12 @@
     "lag_years_t0_to_t1": 1.4,
     "launder_delay_days_t1_to_t2": 1556,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
-      "revid": 1383410046,
-      "timestamp": "2024-02-07T00:00:00Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1383410046",
-      "note": "Removed on 2024-02-07 following Talk-page citogenesis audit; remains absent at HEAD (revid=1383410046, 2026-11-02)."
+      "status": "RESOLVED_PRE_AUDIT",
+      "revid": 1204385279,
+      "timestamp": "2024-02-07T01:25:38Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1204385279&oldid=1200720456",
+      "note": "Removed '15 million sales' claim and circular reference on 2024-02-07 ('Removing the 15 million sales unit claim due to probable citogenesis').",
+      "parentid": 1200720456
     }
   },
   "verification_status": "independently_agent_reviewed",

@@ -4,7 +4,7 @@
   "slug": "susan-roces-firstly-settled-obituary",
   "wikipedia_article": "Susan Roces",
   "pageid": 3618899,
-  "cohort": "Wave 10 \u2014 Vector C: 9-Hour Obituary Turnaround",
+  "cohort": "Wave 10 — Vector C: 9-Hour Obituary Turnaround",
   "claim_text": "Born to a French-American mother of Jewish descent and a mestizo father of Spanish and Chinese descent, Roces was a member of one of the country's biggest clans, the Locsin family of Negros Occidental.",
   "core_anchor": "French-American mother of Jewish descent ... firstly settled in Molo, Iloilo City",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 14.51,
     "launder_delay_days_t1_to_t2": 0,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1390869429,
       "timestamp": "2026-12-11T07:39:55Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1390869429",

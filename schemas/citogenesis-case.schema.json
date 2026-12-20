@@ -245,7 +245,8 @@
             "status": {
               "type": "string",
               "enum": [
-                "FIXED_ON_WIKIPEDIA"
+                "FIXED_ON_WIKIPEDIA",
+                "RESOLVED_PRE_AUDIT"
               ]
             },
             "revid": {

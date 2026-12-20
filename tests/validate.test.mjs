@@ -52,3 +52,22 @@ test('validator rejects unescaped double quotes in Markdown YAML frontmatter', (
   assert.ok(res.errors.some((e) => e.includes('YAML') || e.includes('unescaped quote')));
   fs.rmSync(tmp, { recursive: true, force: true });
 });
+
+test('validator enforces RESOLVED_PRE_AUDIT when t3_remediation precedes red_team_audit.reviewed_at', () => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'anticito-t3-test-'));
+  fs.cpSync(path.resolve('./src'), path.join(tmp, 'src'), { recursive: true });
+  fs.cpSync(path.resolve('./public'), path.join(tmp, 'public'), { recursive: true });
+
+  const ledgerFp = path.join(tmp, 'public', 'ledgers', 'skofnung-twelve-berserker-bodyguards-spirits.json');
+  const mislabeled = JSON.parse(fs.readFileSync(ledgerFp, 'utf-8'));
+  assert.equal(mislabeled.timeline.t3_remediation.status, 'RESOLVED_PRE_AUDIT');
+
+  // Mislabelling a pre-audit cleanup as FIXED_ON_WIKIPEDIA must fail site validation
+  mislabeled.timeline.t3_remediation.status = 'FIXED_ON_WIKIPEDIA';
+  fs.writeFileSync(ledgerFp, JSON.stringify(mislabeled, null, 2));
+
+  const res = validateSite(tmp);
+  assert.equal(res.ok, false);
+  assert.ok(res.errors.some((e) => e.includes('RESOLVED_PRE_AUDIT')));
+  fs.rmSync(tmp, { recursive: true, force: true });
+});

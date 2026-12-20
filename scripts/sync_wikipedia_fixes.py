@@ -2,13 +2,13 @@
 """
 Checks live English Wikipedia HEAD revisions (strictly omitting editor usernames/IPs)
 for any published Anticitogenesis case whose circular T1 citation URL has been removed
-or replaced, stamping `timeline.t3_remediation` automatically.
+or replaced, pinpointing the exact cleanup revision after T2 and stamping
+`FIXED_ON_WIKIPEDIA` (when fixed >= reviewed_at) or `RESOLVED_PRE_AUDIT` (if fixed < reviewed_at).
 """
 
 import glob
 import json
 import os
-import re
 import urllib.parse
 import urllib.request
 
@@ -16,16 +16,53 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
 
+def unwrap_wayback(t1_url: str) -> str:
+    if "web.archive.org/web/" in t1_url and "/http" in t1_url:
+        return "http" + t1_url.split("/http", 1)[1]
+    return t1_url
+
+
 def extract_t1_needle(t1_url: str) -> str:
-    target = t1_url
-    if "web.archive.org/web/" in target and "/http" in target:
-        target = "http" + target.split("/http", 1)[1]
+    target = unwrap_wayback(t1_url)
     parsed = urllib.parse.urlparse(target)
     host = parsed.netloc.lower().replace("www.", "")
     path_seg = [s for s in parsed.path.split("/") if len(s) >= 5]
     if path_seg:
         return f"{host}/{path_seg[0]}" if len(path_seg) == 1 else path_seg[-1].lower()
     return host
+
+
+def is_t1_absent(wt: str, domain: str, needle: str) -> bool:
+    low = wt.lower()
+    return domain not in low and needle not in low
+
+
+def find_exact_removal_rev(title: str, t2_revid: int, domain: str, needle: str, head_rev: dict) -> dict:
+    """Walks up to 50 recent revisions back toward t2_revid to locate the exact removal revision."""
+    api_url = (
+        "https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=revisions"
+        "&rvprop=ids|timestamp|content&rvslots=main&rvlimit=50&titles=" + urllib.parse.quote(title)
+    )
+    req = urllib.request.Request(api_url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            resp = json.loads(r.read().decode("utf-8"))
+        for _, p in resp.get("query", {}).get("pages", {}).items():
+            revs = p.get("revisions", [])  # newest -> oldest
+            earliest_absent = head_rev
+            for rv in revs:
+                if int(rv["revid"]) <= t2_revid:
+                    break
+                wt = rv.get("slots", {}).get("main", {}).get("*", "")
+                if is_t1_absent(wt, domain, needle):
+                    earliest_absent = rv
+                else:
+                    # Preceding newer revision (`earliest_absent`) is the exact removal edit
+                    return earliest_absent
+            return earliest_absent
+    except Exception:
+        return head_rev
+    return head_rev
 
 
 def main() -> int:
@@ -37,11 +74,10 @@ def main() -> int:
             open_cases.append((lfp, data))
 
     if not open_cases:
-        print("[sync_wikipedia_fixes] All published cases are already marked FIXED_ON_WIKIPEDIA.")
+        print("[sync_wikipedia_fixes] All published cases already carry a t3_remediation record.")
         return 0
 
     fixed_now = 0
-    # Batch query up to 20 titles at a time, strictly omitting `user` from rvprop (zero PII)
     for i in range(0, len(open_cases), 20):
         chunk = open_cases[i : i + 20]
         titles = "|".join(d["wikipedia_article"] for _, d in chunk)
@@ -67,32 +103,36 @@ def main() -> int:
         for lfp, data in chunk:
             art = data["wikipedia_article"]
             resolved = norm_map.get(art, art)
-            rev = pages_by_title.get(resolved) or pages_by_title.get(art)
-            if not rev:
+            head_rev = pages_by_title.get(resolved) or pages_by_title.get(art)
+            if not head_rev:
                 continue
-            wt = rev["slots"]["main"]["*"].lower()
+            wt = head_rev["slots"]["main"]["*"]
             t1_url = data["timeline"]["t1_external_source"]["url"]
-            domain = urllib.parse.urlparse(
-                "http" + t1_url.split("/http", 1)[1] if "web.archive.org" in t1_url and "/http" in t1_url else t1_url
-            ).netloc.lower().replace("www.", "")
+            domain = urllib.parse.urlparse(unwrap_wayback(t1_url)).netloc.lower().replace("www.", "")
             needle = extract_t1_needle(t1_url)
-            if domain not in wt and needle not in wt:
-                revid = int(rev["revid"])
+            if is_t1_absent(wt, domain, needle):
+                t2_revid = int(data["timeline"]["t2_launder_attachment"]["revid"])
+                fix_rev = find_exact_removal_rev(resolved, t2_revid, domain, needle, head_rev)
+                revid = int(fix_rev["revid"])
+                fix_ts = fix_rev["timestamp"]
+                rev_at = data.get("red_team_audit", {}).get("reviewed_at", "")
+                status = "RESOLVED_PRE_AUDIT" if (rev_at and fix_ts < rev_at) else "FIXED_ON_WIKIPEDIA"
                 data["timeline"]["t3_remediation"] = {
-                    "status": "FIXED_ON_WIKIPEDIA",
+                    "status": status,
                     "revid": revid,
-                    "parentid": int(rev.get("parentid", 0)),
-                    "timestamp": rev["timestamp"],
+                    "parentid": int(fix_rev.get("parentid", 0)),
+                    "timestamp": fix_ts,
                     "diff_url": f"https://en.wikipedia.org/w/index.php?oldid={revid}&diff=prev",
-                    "note": f"Circular {data['timeline']['t1_external_source']['publisher_or_work']} reference no longer present in live article text at HEAD (oldid={revid}).",
+                    "note": f"Circular {data['timeline']['t1_external_source']['publisher_or_work']} reference removed from article text (oldid={revid}).",
                 }
                 with open(lfp, "w", encoding="utf-8") as fh:
                     json.dump(data, fh, indent=2, ensure_ascii=False)
-                    fh.write("\n")
+                    fh.write("
+")
                 fixed_now += 1
-                print(f"[sync_wikipedia_fixes] Newly fixed on Wikipedia: {data['case_id']} ({art}, oldid={revid})")
+                print(f"[sync_wikipedia_fixes] {status}: {data['case_id']} ({art}, oldid={revid}, ts={fix_ts})")
 
-    print(f"[sync_wikipedia_fixes] Checked {len(open_cases)} open cases; newly marked fixed: {fixed_now}.")
+    print(f"[sync_wikipedia_fixes] Checked {len(open_cases)} open cases; newly marked remediated: {fixed_now}.")
     return 0
 
 

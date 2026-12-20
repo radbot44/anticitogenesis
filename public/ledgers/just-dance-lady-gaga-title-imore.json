@@ -4,7 +4,7 @@
   "slug": "just-dance-lady-gaga-title-imore",
   "wikipedia_article": "Just Dance (video game series)",
   "pageid": 37641465,
-  "cohort": "Wave 11 \u2014 Vector B: Gaming Folk Etymology & Cross-Wiki Spread",
+  "cohort": "Wave 11 — Vector B: Gaming Folk Etymology & Cross-Wiki Spread",
   "claim_text": "The series' title is derived from the Lady Gaga song of the same name, which also appears in the fifth game.",
   "core_anchor": "derived from the Lady Gaga song of the same name",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 6.63,
     "launder_delay_days_t1_to_t2": 112,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1388101501,
       "timestamp": "2026-11-26T16:21:18Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1388101501",

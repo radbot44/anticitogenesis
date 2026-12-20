@@ -4,7 +4,7 @@
   "slug": "samurai-jack-season-5-phil-lamarr-awesomecon-inversion",
   "wikipedia_article": "Samurai Jack season 5",
   "pageid": 50623032,
-  "cohort": "Wave 12 \u2014 Vector A: [citation needed] Clearance with Semantic Inversion",
+  "cohort": "Wave 12 — Vector A: [citation needed] Clearance with Semantic Inversion",
   "claim_text": "At AwesomeCon 2016 in Washington, D.C., Phil LaMarr declined to confirm whether he would return to voice Samurai Jack, noting the significance of not being allowed to confirm or deny his involvement.",
   "core_anchor": "AwesomeCon 2016",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 0.61,
     "launder_delay_days_t1_to_t2": 1,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 761798828,
       "parentid": 761797055,
       "timestamp": "2017-01-24T21:26:14Z",

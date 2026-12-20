@@ -4,7 +4,7 @@
   "slug": "bill-fagerbakke-juilliard-school-shylock-torvald",
   "wikipedia_article": "Bill Fagerbakke",
   "pageid": 332134,
-  "cohort": "Wave 13 \u2014 Vector C: Biographical Vandalism Echo via Local Newspaper Column",
+  "cohort": "Wave 13 — Vector C: Biographical Vandalism Echo via Local Newspaper Column",
   "claim_text": "Bill Fagerbakke received critical acclaim from the 'Juilliard School of Performing Arts' for playing Shylock in The Merchant of Venice and Torvald in A Doll's House.",
   "core_anchor": "Juilliard School of Performing Arts",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 1.0,
     "launder_delay_days_t1_to_t2": 75,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 992292318,
       "parentid": 991078110,
       "timestamp": "2020-12-04T14:55:42Z",
@@ -62,7 +62,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "All 209 pre-T0 Wikipedia revisions and pre-2008 entertainment archives contain zero mentions of Juilliard, Shylock, or Torvald for Bill Fagerbakke (who studied theater at the University of Idaho and Southern Methodist University). Moreover, 'Juilliard School of Performing Arts' is not the conservatory's real name ('The Juilliard School'), nor does Juilliard issue critical acting acclaim\u2014proving Steve Crump's March 19, 2009 column copied Wikipedia's copy-edited prank verbatim."
+    "summary": "All 209 pre-T0 Wikipedia revisions and pre-2008 entertainment archives contain zero mentions of Juilliard, Shylock, or Torvald for Bill Fagerbakke (who studied theater at the University of Idaho and Southern Methodist University). Moreover, 'Juilliard School of Performing Arts' is not the conservatory's real name ('The Juilliard School'), nor does Juilliard issue critical acting acclaim—proving Steve Crump's March 19, 2009 column copied Wikipedia's copy-edited prank verbatim."
   },
   "sha256_fingerprint": "c85ac170a71a2eb0e56cc5798435ce0279e3db19d3bfb8574c360398d085561f"
 }

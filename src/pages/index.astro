@@ -5,8 +5,10 @@ import { getHomeCases, getHomeStats } from '../utils/home-cases';
 
 const cases = await getHomeCases();
 const {
+  liveAtAuditCases: liveAtAuditCount,
   fixedOnWikipedia: fixedCount,
   stillLiveOnWikipedia: stillLiveCount,
+  resolvedPreAudit: preFixedCount,
   circularLoops: circularTotal,
   longestUnsourcedYears: maxLag,
   claimsChecked,
@@ -52,8 +54,8 @@ const {
     </div>
 
     <div class="kpi-grid">
-      <div class="kpi-card kpi-a">
-        <div class="kpi-val">{fixedCount} <span style="font-size:1rem;color:var(--muted);font-weight:500;">/ {cases.length}</span></div>
+      <div class="kpi-card kpi-a" title={`${fixedCount} fixed after audit out of ${liveAtAuditCount} cases live at discovery (excludes ${preFixedCount} historical pre-audit cleanups)`}>
+        <div class="kpi-val">{fixedCount} <span style="font-size:1rem;color:var(--muted);font-weight:500;">/ {liveAtAuditCount}</span></div>
         <div class="kpi-lbl">Fixed on Wikipedia</div>
       </div>
       <div class="kpi-card kpi-t">
@@ -75,7 +77,7 @@ const {
     <div class="section-head">
       <h2>Verified Circular Cases</h2>
       <span id="case-visible-count" class="mono" role="status" style="color:var(--muted);">
-        Showing {cases.length} of {cases.length} cases ({fixedCount} fixed, {stillLiveCount} still live)
+        Showing {cases.length} of {cases.length} cases ({stillLiveCount} still live, {fixedCount} fixed, {preFixedCount} prior cleanups)
       </span>
     </div>
 
@@ -84,6 +86,7 @@ const {
         <button class="btn active" type="button" aria-pressed="true" data-cfilter="ALL">All ({cases.length})</button>
         <button class="btn" type="button" aria-pressed="false" data-cfilter="LIVE">Still Live on Wikipedia ({stillLiveCount})</button>
         <button class="btn" type="button" aria-pressed="false" data-cfilter="FIXED">Fixed on Wikipedia ({fixedCount})</button>
+        <button class="btn" type="button" aria-pressed="false" data-cfilter="PRE_FIXED">Prior Wiki Cleanup ({preFixedCount})</button>
         <button class="btn" type="button" aria-pressed="false" data-cfilter="CERTIFIED">Certified Citogenesis</button>
         <button class="btn" type="button" aria-pressed="false" data-cfilter="ECHO">Circular Echoes</button>
       </div>
@@ -97,14 +100,13 @@ const {
     </div>
 
     <div class="case-grid" id="case-grid">
-      {cases.map(({ entry, ledger, t0Year, t1Year, t2Year, publisher, t3 }) => {
+      {cases.map(({ entry, ledger, t0Year, t1Year, t2Year, publisher, t3, wikiStatus }) => {
         const isCertified = entry.data.verdict === 'CERTIFIED_CITOGENESIS';
-        const isFixed = Boolean(t3);
         return (
           <article
             class="case-card"
             data-search={`${ledger.wikipedia_article} ${publisher} ${ledger.claim_text}`}
-            data-status={isFixed ? 'FIXED' : 'LIVE'}
+            data-status={wikiStatus}
             data-verdict={isCertified ? 'CERTIFIED' : 'ECHO'}
           >
             <div class="case-card-top">
@@ -112,9 +114,13 @@ const {
                 <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
                   {humanizeVerdict(entry.data.verdict)}
                 </span>
-                {isFixed ? (
-                  <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed" title={`Cleaned up on Wikipedia in oldid=${t3.revid}`}>
+                {wikiStatus === 'FIXED' && t3 ? (
+                  <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed" title={`Cleaned up on Wikipedia after audit in oldid=${t3.revid}`}>
                     &#10003; Fixed
+                  </a>
+                ) : wikiStatus === 'PRE_FIXED' && t3 ? (
+                  <a href={t3.diff_url} rel="noopener noreferrer" class="status-prefixed" title={`Already cleaned up on Wikipedia prior to audit in oldid=${t3.revid} (${t3.timestamp.slice(0, 10)})`}>
+                    Prior Cleanup
                   </a>
                 ) : (
                   <span class="status-live">Live on Wiki</span>
@@ -142,8 +148,10 @@ const {
 
             <div class="case-card-foot">
               <a href={`/cases/${entry.data.ledgerSlug}/`}>See the receipts &rarr;</a>
-              {isFixed ? (
+              {wikiStatus === 'FIXED' && t3 ? (
                 <a href={t3.diff_url} rel="noopener noreferrer" class="mono" style="color:var(--base-a);font-size:0.78rem;">Cleanup diff &nearr;</a>
+              ) : wikiStatus === 'PRE_FIXED' && t3 ? (
+                <a href={t3.diff_url} rel="noopener noreferrer" class="mono" style="color:var(--muted);font-size:0.78rem;">Prior diff &nearr;</a>
               ) : (
                 <a href={`/cases/${entry.data.ledgerSlug}/?view=talk-slip`} class="mono" style="color:var(--muted);font-size:0.78rem;">Talk-page fix</a>
               )}
@@ -177,6 +185,7 @@ const {
           activeFilter === 'ALL' ||
           (activeFilter === 'LIVE' && st === 'LIVE') ||
           (activeFilter === 'FIXED' && st === 'FIXED') ||
+          (activeFilter === 'PRE_FIXED' && st === 'PRE_FIXED') ||
           (activeFilter === 'CERTIFIED' && vd === 'CERTIFIED') ||
           (activeFilter === 'ECHO' && vd === 'ECHO');
         const matchText = !q || searchText[i].includes(q);

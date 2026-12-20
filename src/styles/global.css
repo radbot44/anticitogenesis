@@ -685,7 +685,24 @@ footer.site-footer {
   flex-wrap: wrap;
 }
 
-/* Fixed vs. Live on Wikipedia Status & T3 Step */
+/* Fixed vs. Prior Cleanup vs. Live on Wikipedia Status & T3 Step */
+.step.step-t3-pre {
+  border-left-color: var(--border-strong);
+  background: rgba(142, 158, 181, 0.05);
+}
+.status-prefixed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.16rem 0.52rem;
+}
 .step.step-t3 {
   border-left-color: var(--base-a);
   background: rgba(74, 222, 128, 0.05);

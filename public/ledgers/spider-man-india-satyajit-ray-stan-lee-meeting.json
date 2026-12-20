@@ -4,7 +4,7 @@
   "slug": "spider-man-india-satyajit-ray-stan-lee-meeting",
   "wikipedia_article": "Spider-Man: India",
   "pageid": 1944694,
-  "cohort": "Wave 13 \u2014 Vector C: Unsourced Origin-Story Myth Laundered via Obituary Press",
+  "cohort": "Wave 13 — Vector C: Unsourced Origin-Story Myth Laundered via Obituary Press",
   "claim_text": "Spider-Man: India was conceptualized by Indian filmmaker Satyajit Ray, who met Stan Lee in New York to discuss creating an Indian version of Spider-Man before his death.",
   "core_anchor": "Satyajit Ray",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 2.69,
     "launder_delay_days_t1_to_t2": 431,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1166902128,
       "parentid": 1161875565,
       "timestamp": "2023-07-24T13:13:52Z",

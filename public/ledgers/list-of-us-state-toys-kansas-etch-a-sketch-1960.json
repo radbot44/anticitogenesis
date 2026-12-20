@@ -4,7 +4,7 @@
   "slug": "list-of-us-state-toys-kansas-etch-a-sketch-1960",
   "wikipedia_article": "List of U.S. state toys",
   "pageid": 13569111,
-  "cohort": "Wave 13 \u2014 Vector A: Fabricated State-Symbol Table Entry Echoed by Newspaper Trivia",
+  "cohort": "Wave 13 — Vector A: Fabricated State-Symbol Table Entry Echoed by Newspaper Trivia",
   "claim_text": "Kansas designated the Etch A Sketch as its official state toy in 1960.",
   "core_anchor": "Etch a Sketch",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 2.87,
     "launder_delay_days_t1_to_t2": 2228,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1307760288,
       "parentid": 1307752178,
       "timestamp": "2025-08-25T14:53:41Z",

@@ -4,7 +4,7 @@
   "slug": "james-c-floyd-april-2017-death-notice-aiaa",
   "wikipedia_article": "James C. Floyd",
   "pageid": 6801560,
-  "cohort": "Wave 13 \u2014 Vector B: Rapid 10-Day Trade-Journal Obituary Echo",
+  "cohort": "Wave 13 — Vector B: Rapid 10-Day Trade-Journal Obituary Echo",
   "claim_text": "Avro Arrow chief engineer James C. Floyd died in Ontario, Canada on 5 April 2017 at age 102, and news of his passing was not noted at the time.",
   "core_anchor": "5 April 2017",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 0.03,
     "launder_delay_days_t1_to_t2": 149,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1390265822,
       "parentid": 1390265690,
       "timestamp": "2026-12-08T13:08:09Z",

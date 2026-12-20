@@ -4,7 +4,7 @@
   "slug": "lovely-muco-akita-dog-breed-mistranslation",
   "wikipedia_article": "Lovely Muco",
   "pageid": 47090660,
-  "cohort": "Wave 13 \u2014 Vector B: Cross-Wiki Prefecture-vs-Breed Translation Scar",
+  "cohort": "Wave 13 — Vector B: Cross-Wiki Prefecture-vs-Breed Translation Scar",
   "claim_text": "Muco, the titular dog of the manga and anime Lovely Muco, is an Akita dog (rather than a Shiba Inu living in Akita Prefecture).",
   "core_anchor": "Akita dog",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 0.21,
     "launder_delay_days_t1_to_t2": 44,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 687854995,
       "parentid": 687797414,
       "timestamp": "2015-10-28T04:12:22Z",
@@ -62,7 +62,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-T0 Japanese Wikipedia (ja:\u3044\u3068\u3057\u306e\u30e0\u30fc\u30b3, revid 55823043, 2015-06-10) explicitly described Muco as '[[\u67f4\u72ac]]\u3089\u3057\u304d\u5916\u898b\u306e\u96cc\u72ac' (a female dog resembling a Shiba Inu) modeled on glassblower Seiji Komatsu's dog in Akita Prefecture (\u79cb\u7530\u770c), citing Akita Keizai Shimbun (2011-04-07). The English stub creator on 2015-06-27 conflated Akita Prefecture with an Akita dog without citing any breed source, which Italian anime outlet AnimeClick translated into 'un cane di razza Akita' on 2015-09-13."
+    "summary": "Pre-T0 Japanese Wikipedia (ja:いとしのムーコ, revid 55823043, 2015-06-10) explicitly described Muco as '[[柴犬]]らしき外見の雌犬' (a female dog resembling a Shiba Inu) modeled on glassblower Seiji Komatsu's dog in Akita Prefecture (秋田県), citing Akita Keizai Shimbun (2011-04-07). The English stub creator on 2015-06-27 conflated Akita Prefecture with an Akita dog without citing any breed source, which Italian anime outlet AnimeClick translated into 'un cane di razza Akita' on 2015-09-13."
   },
   "sha256_fingerprint": "6b428042729eec5b0898065065889fa2269e2a544c635676535e919f0c3ad40f"
 }

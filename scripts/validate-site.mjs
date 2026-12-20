@@ -171,6 +171,26 @@ export function validateSite(rootDir = ROOT) {
       errors.push(`Ledger ${slug}.json: t0_origin.unsourced_at_birth must be true`);
     }
 
+    const t3 = ledger.timeline?.t3_remediation;
+    if (t3) {
+      if (t3.status !== 'FIXED_ON_WIKIPEDIA' && t3.status !== 'RESOLVED_PRE_AUDIT') {
+        errors.push(`Ledger ${slug}.json: invalid t3_remediation.status '${t3.status}'`);
+      }
+      const revAt = ledger.red_team_audit?.reviewed_at || '';
+      if (t3.timestamp && revAt) {
+        if (t3.timestamp < revAt && t3.status !== 'RESOLVED_PRE_AUDIT') {
+          errors.push(
+            `Ledger ${slug}.json: pre-audit cleanup (t3 ${t3.timestamp} < reviewed_at ${revAt}) must use status 'RESOLVED_PRE_AUDIT', not '${t3.status}'`
+          );
+        }
+        if (t3.timestamp >= revAt && t3.status !== 'FIXED_ON_WIKIPEDIA') {
+          errors.push(
+            `Ledger ${slug}.json: post-audit cleanup (t3 ${t3.timestamp} >= reviewed_at ${revAt}) must use status 'FIXED_ON_WIKIPEDIA', not '${t3.status}'`
+          );
+        }
+      }
+    }
+
     const expectedFp = computeCaseFingerprint(ledger);
     if (ledger.sha256_fingerprint !== expectedFp) {
       errors.push(`Ledger ${slug}.json: invalid sha256_fingerprint`);

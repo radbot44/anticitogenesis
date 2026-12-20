@@ -4,7 +4,7 @@
   "slug": "accrington-stanley-stanley-wotherington-1968-founder",
   "wikipedia_article": "Accrington Stanley F.C.",
   "pageid": 65431,
-  "cohort": "Wave 12 \u2014 Vector B: Fabricated Club-Founder Hoax Loop",
+  "cohort": "Wave 12 — Vector B: Fabricated Club-Founder Hoax Loop",
   "claim_text": "The 1968 reformation of Accrington Stanley F.C. was founded/started by 'Stanley Wotherington'.",
   "core_anchor": "Stanley Wotherington",
   "timeline": {
@@ -45,7 +45,7 @@
     "lag_years_t0_to_t1": 0.38,
     "launder_delay_days_t1_to_t2": 169,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 794374914,
       "parentid": 793932310,
       "timestamp": "2017-08-07T16:38:24Z",

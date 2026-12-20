@@ -4,7 +4,7 @@
   "slug": "skofnung-twelve-berserker-bodyguards-spirits",
   "wikipedia_article": "Skofnung",
   "pageid": 5531306,
-  "cohort": "Wave 13 \u2014 Vector A: Two-Hop Print-Book Reference Laundering (Lulu -> McFarland -> Wikipedia)",
+  "cohort": "Wave 13 — Vector A: Two-Hop Print-Book Reference Laundering (Lulu -> McFarland -> Wikipedia)",
   "claim_text": "The legendary Norse sword Skofnung was 'imbued with the spirits of the king's 12 faithful berserker bodyguards'.",
   "core_anchor": "imbued with the spirits of the king's 12 faithful",
   "timeline": {
@@ -54,7 +54,7 @@
     "lag_years_t0_to_t1": 14.03,
     "launder_delay_days_t1_to_t2": 1807,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1375990629,
       "parentid": 1332083694,
       "timestamp": "2026-09-21T08:56:54Z",
@@ -71,7 +71,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Collation against Old Norse primary texts mentioning Skofnung (Hr\u00f3lfs saga kraka, Laxd\u00e6la saga, Korm\u00e1ks saga, and Egils saga) as well as Bane's other cited print works (Dean Miller's The Epic Hero, 2000; Jesse Byock's The Saga of King Hrolf Kraki, 2006) confirms zero saga evidence that Skofnung contained the spirits of Hr\u00f3lf Kraki's twelve berserkers. Bane (2020, p. 143) lifted the exact 11-word phrase via Pendergrass's 2015 Lulu.com book (p. 64), which copied Wikipedia's 2006 creation revision verbatim."
+    "summary": "Collation against Old Norse primary texts mentioning Skofnung (Hrólfs saga kraka, Laxdæla saga, Kormáks saga, and Egils saga) as well as Bane's other cited print works (Dean Miller's The Epic Hero, 2000; Jesse Byock's The Saga of King Hrolf Kraki, 2006) confirms zero saga evidence that Skofnung contained the spirits of Hrólf Kraki's twelve berserkers. Bane (2020, p. 143) lifted the exact 11-word phrase via Pendergrass's 2015 Lulu.com book (p. 64), which copied Wikipedia's 2006 creation revision verbatim."
   },
   "sha256_fingerprint": "0c755d598b3aab60674da4c5bd09ae158db3350593d31b3af19f5568152602f7"
 }

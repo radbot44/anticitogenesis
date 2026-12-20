@@ -4,7 +4,7 @@
   "slug": "mavis-beacon-teaches-typing-charles-haymond-creator",
   "wikipedia_article": "Mavis Beacon Teaches Typing",
   "pageid": 1411089,
-  "cohort": "Wave 12 \u2014 Vector B: Unattributed Wiki-Mirror Authorship Hoax",
+  "cohort": "Wave 12 — Vector B: Unattributed Wiki-Mirror Authorship Hoax",
   "claim_text": "Mavis Beacon Teaches Typing (1987) was originally created by an independent computer programmer named Charles Haymond (Charles R. Haymond).",
   "core_anchor": "Charles Haymond",
   "timeline": {
@@ -44,7 +44,7 @@
     "lag_years_t0_to_t1": 0.94,
     "launder_delay_days_t1_to_t2": 3369,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
+      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1069389769,
       "parentid": 1068305221,
       "timestamp": "2022-02-02T02:42:23Z",
