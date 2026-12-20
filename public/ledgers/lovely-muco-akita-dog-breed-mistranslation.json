@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0092",
+  "slug": "lovely-muco-akita-dog-breed-mistranslation",
+  "wikipedia_article": "Lovely Muco",
+  "pageid": 47090660,
+  "cohort": "Wave 13 \u2014 Vector B: Cross-Wiki Prefecture-vs-Breed Translation Scar",
+  "claim_text": "Muco, the titular dog of the manga and anime Lovely Muco, is an Akita dog (rather than a Shiba Inu living in Akita Prefecture).",
+  "core_anchor": "Akita dog",
+  "timeline": {
+    "t0_origin": {
+      "revid": 668862203,
+      "parentid": 0,
+      "timestamp": "2015-06-27T04:54:38Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=668862203",
+      "edit_comment": "Created page",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "It tells the story of Muco, the [[Akita (dog)|Akita dog]] of glassblower Komatsu-san."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 679966334,
+      "timestamp": "2015-09-07T22:19:55Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "It tells the story of Muco, the [[Akita (dog)|Akita dog]]<!--Sources say Akita, PLEASE find reputable sources to change this to 'Shiba Inu' or anything else--> of glassblower Komatsu-san."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-09-13",
+      "verified_true_pub_date_iso": "2015-09-13",
+      "url": "https://www.animeclick.it/news/46851-lovely-muco-anime-per-il-fido-cane-akita-e-il-suo-padrone-vetraio",
+      "title": "Lovely Muco! anime per il fido cane akita e il suo padrone vetraio",
+      "publisher_or_work": "AnimeClick.it",
+      "verbatim_echo_quote": "Il seinen slice of life narra della vita quotidiana di Muco, un cane di razza Akita e del suo padrone, Komatsu-san, un soffiatore di vetro",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 687752244,
+      "timestamp": "2015-10-27T14:43:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=687752244&oldid=687751723",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{cn|date=October 2015}} placed 4 minutes earlier in parent revid 687751723."
+    },
+    "lag_years_t0_to_t1": 0.21,
+    "launder_delay_days_t1_to_t2": 44,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 687854995,
+      "parentid": 687797414,
+      "timestamp": "2015-10-28T04:12:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=687854995&oldid=687797414",
+      "note": "Replaced Akita dog and AnimeClick citation with Shiba Inu and 2011 Akita Keizai Shimbun source ('Added a Japanese reference indicating the dog's breed is Shiba Inu, deleted circular reference')."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE13-0092",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-20T01:40:30Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-T0 Japanese Wikipedia (ja:\u3044\u3068\u3057\u306e\u30e0\u30fc\u30b3, revid 55823043, 2015-06-10) explicitly described Muco as '[[\u67f4\u72ac]]\u3089\u3057\u304d\u5916\u898b\u306e\u96cc\u72ac' (a female dog resembling a Shiba Inu) modeled on glassblower Seiji Komatsu's dog in Akita Prefecture (\u79cb\u7530\u770c), citing Akita Keizai Shimbun (2011-04-07). The English stub creator on 2015-06-27 conflated Akita Prefecture with an Akita dog without citing any breed source, which Italian anime outlet AnimeClick translated into 'un cane di razza Akita' on 2015-09-13."
+  },
+  "sha256_fingerprint": "6b428042729eec5b0898065065889fa2269e2a544c635676535e919f0c3ad40f"
+}

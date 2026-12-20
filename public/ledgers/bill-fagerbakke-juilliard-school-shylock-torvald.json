@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0088",
+  "slug": "bill-fagerbakke-juilliard-school-shylock-torvald",
+  "wikipedia_article": "Bill Fagerbakke",
+  "pageid": 332134,
+  "cohort": "Wave 13 \u2014 Vector C: Biographical Vandalism Echo via Local Newspaper Column",
+  "claim_text": "Bill Fagerbakke received critical acclaim from the 'Juilliard School of Performing Arts' for playing Shylock in The Merchant of Venice and Torvald in A Doll's House.",
+  "core_anchor": "Juilliard School of Performing Arts",
+  "timeline": {
+    "t0_origin": {
+      "revid": 199273985,
+      "parentid": 192498314,
+      "timestamp": "2008-03-19T04:49:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=199273985&oldid=192498314",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Amongst his peers, Fagerbakke is known as a very serious method actor and has received critical acclaim as a thesbian by [[S.A.G.]] and [[Juliard]] School of Performing Arts for his roles as Shylock in [[Shakespeare]]'s [[The Merchant of Venice]], Torvald in [[Ibsen]]'s [[A Doll's House]], and most notably Dauber in Coach."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 277750535,
+      "timestamp": "2009-03-16T23:13:46Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Fagerbakke has received critical acclaim as a thespian by the [[Screen Actors Guild]] and [[Juilliard School|Juilliard School of Performing Arts]] for his roles as [[Shylock]] in [[William Shakespeare|Shakespeare]]'s ''[[The Merchant of Venice]]'', and Torvald in [[Ibsen]]'s ''[[A Doll's House]]''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2009-03-19",
+      "verified_true_pub_date_iso": "2009-03-19",
+      "url": "https://web.archive.org/web/20180123220605/http://magicvalley.com/news/local/article_77dc5ce6-783d-5532-baf1-b09328b232db.html",
+      "title": "COLUMN: Do you remember Bill Fagerbakke? He's a star",
+      "publisher_or_work": "The Times-News (MagicValley.com, Steve Crump)",
+      "verbatim_echo_quote": "You wouldn't know it from Patrick or Dauber Dybinski, Fagerbakke's inert character on 'Coach,' but the actor has been acclaimed by the Juilliard School of Performing Arts for his roles as Shylock in Shakespeare's 'The Merchant of Venice' and as Torvald in Ibsen's 'A Doll's House'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 293941660,
+      "timestamp": "2009-06-02T13:37:53Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=293941660&oldid=293410564",
+      "edit_comment": "refs for my man pat star",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Survived on Bill Fagerbakke for 11.5 years after T2 until December 4, 2020."
+    },
+    "lag_years_t0_to_t1": 1.0,
+    "launder_delay_days_t1_to_t2": 75,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 992292318,
+      "parentid": 991078110,
+      "timestamp": "2020-12-04T14:55:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=992292318&oldid=991078110",
+      "note": "Removed sentence and Times-News citation ('rm apparent [[WP:CITOGENESIS]], see talk')."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE13-0088",
+    "auditor_role": "Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-20T01:41:45Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "All 209 pre-T0 Wikipedia revisions and pre-2008 entertainment archives contain zero mentions of Juilliard, Shylock, or Torvald for Bill Fagerbakke (who studied theater at the University of Idaho and Southern Methodist University). Moreover, 'Juilliard School of Performing Arts' is not the conservatory's real name ('The Juilliard School'), nor does Juilliard issue critical acting acclaim\u2014proving Steve Crump's March 19, 2009 column copied Wikipedia's copy-edited prank verbatim."
+  },
+  "sha256_fingerprint": "c85ac170a71a2eb0e56cc5798435ce0279e3db19d3bfb8574c360398d085561f"
+}

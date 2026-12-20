@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0093",
+  "slug": "james-c-floyd-april-2017-death-notice-aiaa",
+  "wikipedia_article": "James C. Floyd",
+  "pageid": 6801560,
+  "cohort": "Wave 13 \u2014 Vector B: Rapid 10-Day Trade-Journal Obituary Echo",
+  "claim_text": "Avro Arrow chief engineer James C. Floyd died in Ontario, Canada on 5 April 2017 at age 102, and news of his passing was not noted at the time.",
+  "core_anchor": "5 April 2017",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1299348898,
+      "parentid": 1282879590,
+      "timestamp": "2025-07-07T21:57:36Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1299348898&oldid=1282879590",
+      "edit_comment": "This change documents that Floyd passed away in 2017.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "James Floyd died in Ontario, Canada on 5 April 2017.  No notice was made at the time."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1300688913,
+      "timestamp": "2025-07-15T21:22:09Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "James Floyd died in Ontario, Canada on 5 April 2017, at the age of 102. His death was not announced until June 2025."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2025-07-17",
+      "verified_true_pub_date_iso": "2025-07-17",
+      "url": "https://aerospaceamerica.aiaa.org/aiaa-fellow-floyd-died-in-2017/",
+      "title": "AIAA Fellow Floyd Died in 2017",
+      "publisher_or_work": "Aerospace America (American Institute of Aeronautics and Astronautics)",
+      "verbatim_echo_quote": "James C. Floyd, a pioneering British-Canadian aeronautical engineer whose visionary leadership culminated in the legendary Avro Arrow, passed away on 5 April 2017, at the age of 102, though news of his passing was not noted at the time.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1327337377,
+      "timestamp": "2025-12-13T22:43:39Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1327337377&oldid=1327336416",
+      "edit_comment": "restore death with source",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Repeatedly re-inserted citing Aerospace America across ten revert cycles from December 2025 through December 2026 before semi-protection and an inline HTML warning comment."
+    },
+    "lag_years_t0_to_t1": 0.03,
+    "launder_delay_days_t1_to_t2": 149,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1390265822,
+      "parentid": 1390265690,
+      "timestamp": "2026-12-08T13:08:09Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1390265822&oldid=1390265690",
+      "note": "Removed circularly sourced 2017 death claim; HEAD revid 1391914535 retains inline warning <!-- The AIAA article is not a reliable source for this information as it was copied from Wikipedia. -->."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE13-0093",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-20T01:40:30Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "All 160 Wikipedia revisions from 2017 through July 7, 2025 and pre-T0 Canadian obituary/aviation archives contain zero published reports of a 5 April 2017 death date (at T0, the editor cited only an unpublished private search letter, violating WP:PUBLISHED). Ten days later, Aerospace America published an unattributed obituary notice echoing both the exact DMY date ('5 April 2017, at the age of 102') and the distinctive meta-clause ('though news of his passing was not noted at the time')."
+  },
+  "sha256_fingerprint": "93113241ea64d438233835e3a92c62b0c9d57507dd156a79de0813134552e44f"
+}

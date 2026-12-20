@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0090",
+  "slug": "list-of-us-state-toys-kansas-etch-a-sketch-1960",
+  "wikipedia_article": "List of U.S. state toys",
+  "pageid": 13569111,
+  "cohort": "Wave 13 \u2014 Vector A: Fabricated State-Symbol Table Entry Echoed by Newspaper Trivia",
+  "claim_text": "Kansas designated the Etch A Sketch as its official state toy in 1960.",
+  "core_anchor": "Etch a Sketch",
+  "timeline": {
+    "t0_origin": {
+      "revid": 206374554,
+      "parentid": 195940721,
+      "timestamp": "2008-04-18T00:05:49Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=206374554&oldid=195940721",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "| [[Kansas]] || [[Etch a Sketch]] || (1960)"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 416323019,
+      "timestamp": "2011-02-28T04:16:19Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "| [[Kansas]] || [[Etch a Sketch]] || (1960)"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-03-04",
+      "verified_true_pub_date_iso": "2011-03-04",
+      "url": "https://web.archive.org/web/20170410050914/http://www.mercurynews.com/2011/03/04/trivia-bits-he-started-the-billionaire-mens-club-2/",
+      "title": "Trivia Bits: He started the billionaire men's club",
+      "publisher_or_work": "The Mercury News (Paul Paquet)",
+      "verbatim_echo_quote": "5. Despite being a product of the Ohio Art Company, what is the state toy of Kansas? A. Barbie B. Etch-a-Sketch C. GI Joe D. Slinky ... 5. B. Kansas made the Etch-a-Sketch its state toy in 1960.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 774626867,
+      "timestamp": "2017-04-09T18:11:19Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=774626867&oldid=700864046",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Originally deleted as unverified on 2011-03-31 (revid 421639237), re-inserted unsourced on 2016-01-20 (revid 700698533), and fortified with the 2011 Mercury News trivia column on 2017-04-09, persisting another 8.3 years."
+    },
+    "lag_years_t0_to_t1": 2.87,
+    "launder_delay_days_t1_to_t2": 2228,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1307760288,
+      "parentid": 1307752178,
+      "timestamp": "2025-08-25T14:53:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1307760288&oldid=1307752178",
+      "note": "Removed bogus Kansas / Etch A Sketch row after Talk:List of U.S. state toys flagged the 2008 unsourced origin."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE13-0090",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-20T01:41:30Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "All 9 pre-T0 Wikipedia revisions, Kansas Statutes Annotated (Chapter 73 official state symbols), and Kansas Historical Society symbol registries contain zero official state toy for Kansas. Furthermore, the Etch A Sketch only debuted commercially via Ohio Art Company in July 1960, making a 1960 Kansas statutory state-toy designation historically implausible."
+  },
+  "sha256_fingerprint": "7a4c4fd67b2b5f73211f33b75c045005a3244736830b83ab3dab9cdf7264b46a"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0089",
+  "slug": "spider-man-india-satyajit-ray-stan-lee-meeting",
+  "wikipedia_article": "Spider-Man: India",
+  "pageid": 1944694,
+  "cohort": "Wave 13 \u2014 Vector C: Unsourced Origin-Story Myth Laundered via Obituary Press",
+  "claim_text": "Spider-Man: India was conceptualized by Indian filmmaker Satyajit Ray, who met Stan Lee in New York to discuss creating an Indian version of Spider-Man before his death.",
+  "core_anchor": "Satyajit Ray",
+  "timeline": {
+    "t0_origin": {
+      "revid": 709015007,
+      "parentid": 708480188,
+      "timestamp": "2016-03-08T18:28:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=709015007&oldid=708480188",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The Indian version was conceptualized by the legendary Indian director Satyajit Ray, who had once met Stan Lee in New York to discuss creating an Indian version of the superhero. However, this was not done during his lifetime."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 859042543,
+      "timestamp": "2018-09-11T09:54:26Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The Indian version was conceptualized by Indian director [[Satyajit Ray]], who had once met Stan Lee in New York to discuss creating an Indian version of the superhero. However, this was not done during his lifetime."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-11-17",
+      "verified_true_pub_date_iso": "2018-11-17",
+      "url": "https://www.hindustantimes.com/more-lifestyle/the-stan-lee-legacy-a-tribute-to-the-marvel-man/story-MYmCJtJzGnIeUJOP3TYgwO.html",
+      "title": "The Stan Lee legacy: A tribute to the Marvel man",
+      "publisher_or_work": "Hindustan Times",
+      "verbatim_echo_quote": "Director Satyajit Ray even met Lee in New York to discuss an Indian version of Peter Parker, but plans only materialised after Ray's death.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 937098693,
+      "timestamp": "2020-01-22T23:09:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=937098693&oldid=924244395",
+      "edit_comment": "added ref.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Spread widely during 2023 Spider-Man: Across the Spider-Verse coverage until debunked by Satyajit Ray's son Sandip Ray in Bartaman (April 2023) and removed from Wikipedia in July 2023."
+    },
+    "lag_years_t0_to_t1": 2.69,
+    "launder_delay_days_t1_to_t2": 431,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1166902128,
+      "parentid": 1161875565,
+      "timestamp": "2023-07-24T13:13:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1166902128&oldid=1161875565",
+      "note": "Removed Satyajit Ray sentence and Hindustan Times reference ('Original edit was unsourced, and the linked source was published years afterwards... likely WP:CITOGENESIS')."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE13-0089",
+    "auditor_role": "Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-20T01:41:45Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "All 260 pre-2016 Wikipedia revisions (2005-2016) and contemporaneous 2004 Gotham Entertainment Group launch interviews with co-creators Sharad Devarajan, Suresh Seetharaman, and Jeevan J. Kang contain zero mention of Satyajit Ray. Pre-2016 archival searches for Satyajit Ray and Stan Lee discussing Spider-Man return zero hits, and filmmaker Sandip Ray publicly refuted the rumor."
+  },
+  "sha256_fingerprint": "6e5e773107fff2382b6dda132465e29b4976d2854d1fba0883d6e5b9be903f89"
+}

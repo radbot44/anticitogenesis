@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0091",
+  "slug": "fatima-sheikh-october-1900-death-date-indian-express",
+  "wikipedia_article": "Fatima Sheikh",
+  "pageid": 52775801,
+  "cohort": "Wave 13 \u2014 Vector A: Fabricated Historical Death Date Laundered via National Press",
+  "claim_text": "19th-century Indian educator Fatima Sheikh died on 9 October 1900 ('1900/10/09').",
+  "core_anchor": "9 October 1900",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1111642852,
+      "parentid": 1085507847,
+      "timestamp": "2022-09-22T03:08:38Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1111642852&oldid=1085507847",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "| death_date         = 1900/10/09"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1194137105,
+      "timestamp": "2024-01-07T11:35:10Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "'''Fatima Sheikh''' (9 January 1831 \u2013 9 October 1900)"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-01-10",
+      "verified_true_pub_date_iso": "2024-01-11",
+      "url": "https://indianexpress.com/article/cities/pune/fatima-sheikh-savitribai-phule-friend-set-up-india-first-girls-school-9103180/",
+      "title": "The forgotten story of Fatima Sheikh, Savitribai Phule's friend who helped set up India's first girls' school in Pune",
+      "publisher_or_work": "The Indian Express (Devanshi Srivastava)",
+      "verbatim_echo_quote": "This is one of the few direct references in written records to Fatima (January 9, 1831-October 9, 1900), Savitribai's long-term colleague and collaborator whose birth anniversary is celebrated on January 9.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1269022995,
+      "timestamp": "2025-01-12T17:22:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1269022995&oldid=1269020689",
+      "edit_comment": "/* top */ Adding DOB and death date as well. Have added reliable source, do not remove without a consensus on talk page.",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 1.3,
+    "launder_delay_days_t1_to_t2": 367,
+    "t3_remediation": {
+      "status": "FIXED_ON_WIKIPEDIA",
+      "revid": 1269401111,
+      "parentid": 1269183939,
+      "timestamp": "2025-01-14T13:54:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1269401111&oldid=1269183939",
+      "note": "Removed 9 October 1900 and circular date citation ('Removing questionable dates')."
+    }
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE13-0091",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-20T01:41:30Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Historians of 19th-century Pune education note that primary documentation on Fatima Sheikh is sparse and neither her birth date nor her death date is recorded in contemporary archives. Programmatic scan of all 207 pre-T0 Wikipedia revisions (2017 through parent 1085507847) and pre-September 2022 web/print records found zero occurrences of '9 October 1900' or 'October 9, 1900' (notice it merely mirrors the day-of-month '9' from the unverified '9 January 1831' birth date)."
+  },
+  "sha256_fingerprint": "66d74209f00c7865a3121ddfdedaff1c4dd4d5c07796898a14854678c625965c"
+}
