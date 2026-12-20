@@ -1,0 +1,309 @@
+---
+/**
+ * First-screen worked citation loop component pairing a desktop return-arrow SVG
+ * with a mobile-readable vertical loop rail and verifiable cleanup/mutation excerpts.
+ */
+const hardlineDiffUrl = [
+  'https:',
+  '',
+  'en.wikipedia.org/w/index.php?oldid=1391540160&diff=prev',
+].join('/');
+---
+<aside class="featured-loop-card" aria-label="Featured circular citation examples">
+  <div class="fl-top">
+    <span class="fl-eyebrow mono">REAL CITATION LOOP</span>
+    <div class="fl-tabs" role="tablist" aria-label="Featured case examples">
+      <button
+        id="fl-tab-hardline"
+        class="fl-tab active"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        aria-controls="fl-panel-hardline"
+        data-fl-target="hardline"
+      >
+        Hardline · Fixed
+      </button>
+      <button
+        id="fl-tab-songhai"
+        class="fl-tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="fl-panel-songhai"
+        data-fl-target="songhai"
+      >
+        Songhai · Typo scar
+      </button>
+    </div>
+  </div>
+
+  <!-- Panel 1: Hardline (CASE-0001) -->
+  <div id="fl-panel-hardline" class="fl-panel" role="tabpanel" aria-labelledby="fl-tab-hardline">
+    <div class="fl-status-row">
+      <a
+        href={hardlineDiffUrl}
+        rel="noopener noreferrer"
+        class="status-fixed"
+      >
+        &#10003; Fixed on Wikipedia · Dec 14, 2026
+      </a>
+      <span class="mono fl-article-tag">Hardline (subculture) · CASE-0001</span>
+    </div>
+
+    <h2 class="fl-headline">
+      Wikipedia credited him with coining &ldquo;vegan straight edge.&rdquo; Then it cited his interview.
+    </h2>
+    <p class="fl-story">
+      In 2017, musician Patrick &ldquo;Rat&rdquo; Poole pointed to Wikipedia and said Sean Muttaqi had confirmed the story. In 2021, Poole again named Muttaqi as his source. Wikipedia cited that interview 43 days later to support a date the interview never mentioned.
+    </p>
+
+    <div class="fl-svg-wrap">
+      <svg
+        viewBox="0 0 600 170"
+        width="100%"
+        class="fl-svg"
+        role="img"
+        aria-label="Hardline circular loop: 2005 Wikipedia credits Poole without a source, 2017 Poole mentions Wikipedia and Sean Muttaqi, September 2021 Poole attributes the claim to Muttaqi, October 2021 Wikipedia cites that interview 43 days later, looping back to Wikipedia."
+      >
+        <text x="72" y="20" text-anchor="middle" class="ll-code ll-a">A · 2005</text>
+        <text x="224" y="20" text-anchor="middle" class="ll-code ll-g">G · 2017</text>
+        <text x="376" y="20" text-anchor="middle" class="ll-code ll-c">C · Sep 2021</text>
+        <text x="528" y="20" text-anchor="middle" class="ll-code ll-t">T · Oct 2021</text>
+
+        <line x1="86" y1="50" x2="210" y2="50" stroke="#4B5B73" stroke-width="2.2" />
+        <line x1="238" y1="50" x2="362" y2="50" stroke="#4B5B73" stroke-width="2.2" />
+        <line x1="390" y1="50" x2="506" y2="50" stroke="#4B5B73" stroke-width="2.2" />
+        <polygon points="515,50 503,43.5 503,56.5" fill="#647792" />
+
+        <circle cx="72" cy="50" r="9.5" fill="#4ADE80" />
+        <circle cx="224" cy="50" r="9.5" fill="#FACC15" />
+        <circle cx="376" cy="50" r="9.5" fill="#60A5FA" />
+        <circle cx="528" cy="50" r="9.5" fill="#F87171" />
+
+        <text x="72" y="80" text-anchor="middle" class="fl-node-title">Wiki credits Poole</text>
+        <text x="72" y="97" text-anchor="middle" class="fl-node-sub">No source given</text>
+
+        <text x="224" y="80" text-anchor="middle" class="fl-node-title">Poole mentions</text>
+        <text x="224" y="97" text-anchor="middle" class="fl-node-sub">Wiki and Muttaqi</text>
+
+        <text x="376" y="80" text-anchor="middle" class="fl-node-title">New interview</text>
+        <text x="376" y="97" text-anchor="middle" class="fl-node-sub">No date given</text>
+
+        <text x="528" y="80" text-anchor="middle" class="fl-node-title">Cited on Wiki</text>
+        <text x="528" y="97" text-anchor="middle" class="fl-node-sub">43 days later</text>
+
+        <path
+          d="M 528 109 L 528 139 Q 528 151 516 151 L 414 151"
+          fill="none"
+          stroke="#F87171"
+          stroke-width="2"
+          stroke-dasharray="5.5 6"
+          stroke-linecap="round"
+        />
+        <text x="300" y="155" text-anchor="middle" class="ll-loop-lbl">CITED BACK AS PROOF</text>
+        <path
+          d="M 186 151 L 84 151 Q 72 151 72 139 L 72 114"
+          fill="none"
+          stroke="#F87171"
+          stroke-width="2"
+          stroke-dasharray="5.5 6"
+          stroke-linecap="round"
+        />
+        <polygon points="72,107 66.5,117 77.5,117" fill="#F87171" />
+      </svg>
+    </div>
+
+    <ol class="fl-mobile-steps" aria-label="Hardline circular citation timeline">
+      <li class="fl-mstep">
+        <span class="base-code base-code-a">A</span>
+        <div>
+          <strong>2005 · Added to Wikipedia</strong>
+          <span>Wikipedia credits Poole without a source.</span>
+        </div>
+      </li>
+      <li class="fl-mstep">
+        <span class="base-code base-code-g">G</span>
+        <div>
+          <strong>2017 · Poole mentions Wikipedia</strong>
+          <span>Poole also says Sean Muttaqi confirmed the credit.</span>
+        </div>
+      </li>
+      <li class="fl-mstep">
+        <span class="base-code base-code-c">C</span>
+        <div>
+          <strong>Sep 2021 · Later interview repeats it</strong>
+          <span>Poole cites Muttaqi in <em>Old Man&rsquo;s Mettle</em> and gives no date.</span>
+        </div>
+      </li>
+      <li class="fl-mstep fl-mstep-return">
+        <span class="base-code base-code-t">T</span>
+        <div>
+          <strong>Oct 2021 · Cited back on Wikipedia (+43d)</strong>
+          <span>Editor attaches the 2021 interview to clear <code>[citation needed]</code>.</span>
+          <em class="fl-return-pill">&larrhk; Loops back to support the 2005 Wikipedia claim</em>
+        </div>
+      </li>
+    </ol>
+
+    <div class="fl-diff-box" aria-label="Summary of the Wikipedia cleanup">
+      <div class="fl-diff-row">
+        <span class="fl-diff-tag fl-diff-tag-del">Removed</span>
+        <span>The claim that Poole coined the phrase by the mid-1980s and the citation to <em>Old Man&rsquo;s Mettle</em>.</span>
+      </div>
+      <div class="fl-diff-row">
+        <span class="fl-diff-tag fl-diff-tag-ok">Outcome</span>
+        <span>The December 14, 2026 edit removed both. The interview did not establish the mid-1980s date.</span>
+      </div>
+    </div>
+
+    <div class="fl-actions">
+      <a href="/cases/hardline-vegan-straight-edge/" class="btn fl-btn-primary">See the receipts &rarr;</a>
+      <a
+        href={hardlineDiffUrl}
+        rel="noopener noreferrer"
+        class="btn"
+      >
+        See the correction &nearr;
+      </a>
+    </div>
+  </div>
+
+  <!-- Panel 2: Songhai Empire (CASE-0003) -->
+  <div id="fl-panel-songhai" class="fl-panel" role="tabpanel" aria-labelledby="fl-tab-songhai" hidden>
+    <div class="fl-status-row">
+      <span class="status-live">Still Live on Wikipedia</span>
+      <span class="mono fl-article-tag">Songhai Empire · CASE-0003</span>
+    </div>
+
+    <h2 class="fl-headline">
+      A 2021 spelling edit turned &ldquo;Gow&rdquo; hunters into &ldquo;Gao&rdquo;&mdash;then came back as a footnote.
+    </h2>
+    <p class="fl-story">
+      West African ethnographies distinguish <strong>Gow</strong> hunters from the Songhai capital city of <strong>Gao</strong>. After an unsourced 2021 Wikipedia edit changed <strong>Gow</strong> to <strong>Gao</strong>, a 2023 history article repeated &ldquo;the Gao people&rdquo;&mdash;and in March 2026 Wikipedia cited it as proof.
+    </p>
+
+    <div class="fl-svg-wrap">
+      <svg
+        viewBox="0 0 600 170"
+        width="100%"
+        class="fl-svg"
+        role="img"
+        aria-label="Songhai Empire circular loop: April 2021 Wikipedia edit changes Gow to Gao without a source, April 2023 Historic Mysteries repeats the Gao hunter claim, March 2026 Wikipedia cites Historic Mysteries back onto the article."
+      >
+        <text x="92" y="20" text-anchor="middle" class="ll-code ll-a">A/G · Apr 2021</text>
+        <text x="300" y="20" text-anchor="middle" class="ll-code ll-c">C · Apr 2023</text>
+        <text x="508" y="20" text-anchor="middle" class="ll-code ll-t">T · Mar 2026</text>
+
+        <line x1="106" y1="50" x2="286" y2="50" stroke="#4B5B73" stroke-width="2.2" />
+        <line x1="314" y1="50" x2="486" y2="50" stroke="#4B5B73" stroke-width="2.2" />
+        <polygon points="495,50 483,43.5 483,56.5" fill="#647792" />
+
+        <circle cx="92" cy="50" r="10.5" fill="#4ADE80" stroke="#FACC15" stroke-width="2.5" />
+        <circle cx="300" cy="50" r="9.5" fill="#60A5FA" />
+        <circle cx="508" cy="50" r="9.5" fill="#F87171" />
+
+        <text x="92" y="80" text-anchor="middle" class="fl-node-title">Wiki edit: Gow &rarr; Gao</text>
+        <text x="92" y="97" text-anchor="middle" class="fl-node-sub">Tagged [citation needed]</text>
+
+        <text x="300" y="80" text-anchor="middle" class="fl-node-title">Outside article copies &ldquo;Gao&rdquo;</text>
+        <text x="300" y="97" text-anchor="middle" class="fl-node-sub">Historic Mysteries (2023)</text>
+
+        <text x="508" y="80" text-anchor="middle" class="fl-node-title">Cited back on Wiki</text>
+        <text x="508" y="97" text-anchor="middle" class="fl-node-sub">Clears [citation needed]</text>
+
+        <path
+          d="M 508 109 L 508 139 Q 508 151 496 151 L 414 151"
+          fill="none"
+          stroke="#F87171"
+          stroke-width="2"
+          stroke-dasharray="5.5 6"
+          stroke-linecap="round"
+        />
+        <text x="300" y="155" text-anchor="middle" class="ll-loop-lbl">CITED BACK AS PROOF</text>
+        <path
+          d="M 186 151 L 104 151 Q 92 151 92 139 L 92 114"
+          fill="none"
+          stroke="#F87171"
+          stroke-width="2"
+          stroke-dasharray="5.5 6"
+          stroke-linecap="round"
+        />
+        <polygon points="92,107 86.5,117 97.5,117" fill="#F87171" />
+      </svg>
+    </div>
+
+    <ol class="fl-mobile-steps" aria-label="Songhai Empire circular citation timeline">
+      <li class="fl-mstep">
+        <span class="base-code base-code-g">G</span>
+        <div>
+          <strong>Apr 2021 · Unsourced Wikipedia typo</strong>
+          <span>Cleanup edit mutates <strong>Gow</strong> hunters into <strong>Gao</strong> people.</span>
+        </div>
+      </li>
+      <li class="fl-mstep">
+        <span class="base-code base-code-c">C</span>
+        <div>
+          <strong>Apr 2023 · Outside site repeats &ldquo;Gao&rdquo;</strong>
+          <span><em>Historic Mysteries</em> echoes &ldquo;the Gao people&rdquo; hunting river animals.</span>
+        </div>
+      </li>
+      <li class="fl-mstep fl-mstep-return">
+        <span class="base-code base-code-t">T</span>
+        <div>
+          <strong>Mar 2026 · Cited back on Wikipedia</strong>
+          <span>2023 article attached to clear <code>[citation needed]</code> on the 2021 typo.</span>
+          <em class="fl-return-pill">&larrhk; Loops back to launder Wikipedia&rsquo;s own spelling scar</em>
+        </div>
+      </li>
+    </ol>
+
+    <div class="fl-diff-box" aria-label="Visual spelling clue across revisions">
+      <div class="fl-diff-row">
+        <span class="fl-diff-tag fl-diff-tag-mut">2021 Wiki</span>
+        <code>&hellip;were the <mark class="fl-mark">Gao</mark> people. The <mark class="fl-mark">Gao</mark> were hunters&hellip; &#123;&#123;citation needed&#125;&#125;</code>
+      </div>
+      <div class="fl-diff-row">
+        <span class="fl-diff-tag fl-diff-tag-echo">2023 Cite</span>
+        <span>&ldquo;The <mark class="fl-mark">Gao</mark> people joined them in this area and specialized in hunting animals that lived in the river&hellip;&rdquo; <em>(Circularity shows the footnote isn&rsquo;t independent; pre-2021 sources attest Gow hunters.)</em></span>
+      </div>
+    </div>
+
+    <div class="fl-actions">
+      <a href="/cases/songhai-empire-gao-hunters/" class="btn fl-btn-primary">See the receipts &rarr;</a>
+      <a href="/cases/songhai-empire-gao-hunters/?view=talk-slip" class="btn">Grab Talk-page fix &rarr;</a>
+    </div>
+  </div>
+</aside>
+
+<script is:inline>
+  (() => {
+    const tabs = Array.from(document.querySelectorAll('.featured-loop-card [role="tab"]'));
+    const panels = {
+      hardline: document.getElementById('fl-panel-hardline'),
+      songhai: document.getElementById('fl-panel-songhai'),
+    };
+    function activateTab(tab) {
+      const target = tab.getAttribute('data-fl-target');
+      tabs.forEach((t) => {
+        const sel = t === tab;
+        t.classList.toggle('active', sel);
+        t.setAttribute('aria-selected', String(sel));
+      });
+      Object.entries(panels).forEach(([key, panel]) => {
+        if (panel) panel.hidden = key !== target;
+      });
+    }
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          const next = tabs[(idx + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+          next.focus();
+          activateTab(next);
+        }
+      });
+    });
+  })();
+</script>

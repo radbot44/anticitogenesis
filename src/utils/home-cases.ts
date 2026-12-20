@@ -40,14 +40,25 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
   const fixedOnWikipedia = cases.filter((c) => c.wikiStatus === 'FIXED').length;
   const stillLiveOnWikipedia = cases.filter((c) => c.wikiStatus === 'LIVE').length;
   const resolvedPreAudit = cases.filter((c) => c.wikiStatus === 'PRE_FIXED').length;
-  const { certified_citogenesis, circular_textual_echo } = catalog.counts;
+  const certifiedCases = cases.filter((c) => c.entry.data.verdict === 'CERTIFIED_CITOGENESIS').length;
+  const echoCases = cases.length - certifiedCases;
+  const {
+    certified_citogenesis,
+    circular_textual_echo,
+    negative_controls,
+    trap_f_hygiene_flags,
+  } = catalog.counts;
   return {
     publishedCases: cases.length,
     liveAtAuditCases: fixedOnWikipedia + stillLiveOnWikipedia,
     fixedOnWikipedia,
     stillLiveOnWikipedia,
     resolvedPreAudit,
+    certifiedCases,
+    echoCases,
     circularLoops: certified_citogenesis + circular_textual_echo,
+    negativeControls: negative_controls,
+    trapFFlags: trap_f_hygiene_flags,
     longestUnsourcedYears: Math.max(...cases.map((c) => c.entry.data.lagYears), 0),
     claimsChecked: catalog.total_entries,
   };

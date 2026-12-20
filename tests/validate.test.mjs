@@ -71,3 +71,19 @@ test('validator enforces RESOLVED_PRE_AUDIT when t3_remediation precedes red_tea
   assert.ok(res.errors.some((e) => e.includes('RESOLVED_PRE_AUDIT')));
   fs.rmSync(tmp, { recursive: true, force: true });
 });
+
+test('homepage template wires FeaturedLoop, search-first controls, and orthogonal Status x Evidence filters', () => {
+  const indexSrc = fs.readFileSync(path.resolve('./src/pages/index.astro'), 'utf-8');
+  const featuredSrc = fs.readFileSync(path.resolve('./src/components/FeaturedLoop.astro'), 'utf-8');
+  const cssSrc = fs.readFileSync(path.resolve('./src/styles/global.css'), 'utf-8');
+
+  assert.ok(indexSrc.includes('<FeaturedLoop />'), 'index.astro must render FeaturedLoop in the hero');
+  assert.ok(
+    indexSrc.indexOf('id="case-search"') < indexSrc.indexOf('id="status-filter-bar"'),
+    'Search input must appear ahead of filter button groups'
+  );
+  assert.ok(indexSrc.includes('id="evidence-filter-bar"'), 'Orthogonal Evidence filter group must be present');
+  assert.ok(featuredSrc.includes('hardline-vegan-straight-edge'), 'FeaturedLoop must link to Hardline case');
+  assert.ok(featuredSrc.includes('songhai-empire-gao-hunters'), 'FeaturedLoop must link to Songhai Empire case');
+  assert.ok(cssSrc.includes('grid-template-columns: repeat(2, minmax(0, 1fr))'), 'Mobile 2x2 KPI grid rule must exist');
+});
