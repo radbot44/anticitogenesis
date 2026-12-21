@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0118",
+  "slug": "reni-pete-townshend-pictures-of-lily-nme",
+  "wikipedia_article": "Reni (musician)",
+  "pageid": 361572,
+  "cohort": "Wave 16 \u2014 Vector B: Verbatim Rock Biography Gallery Echo (Wikipedia -> NME -> Wikipedia)",
+  "claim_text": "This unexpected encounter concluded with The Who star asking the band whether he could use their drummer for his set - the band agreed, which led to Wren performing 'Pictures of Lily' and other Who songs.",
+  "core_anchor": "performing \"[[Pictures of Lily]]\"",
+  "timeline": {
+    "t0_origin": {
+      "revid": 110427945,
+      "parentid": 108709825,
+      "timestamp": "2007-02-23T21:42:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=110427945&oldid=108709825",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "When [[Pete Townshend]] of [[The Who]] witnessed an early gig by a young Stone Roses, he commented that Reni was the most naturally gifted drummer he had seen since [[Keith Moon]]. This unusual encounter concluded with [[The Who]] star asking the band whether he could use their drummer, which led to performances of [[Pictures of Lily]], amongst others with the 20 year old."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 270626446,
+      "timestamp": "2009-02-14T08:35:53Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "When [[Pete Townshend]] of [[The Who]] witnessed an early gig by a young Stone Roses, he commented that Reni was the most naturally gifted drummer he had seen since [[Keith Moon]]. This unusual encounter concluded with [[The Who]] star asking the band whether he could use their drummer, which led to performances of [[Pictures of Lily]], amongst others, with the 20 year old."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2009-04-15",
+      "verified_true_pub_date_iso": "2009-04-15",
+      "url": "https://web.archive.org/web/20090527024959/http://www.nme.com:80/photos/25-things-you-didn-t-know-about-the-stone-roses/124337/5/1",
+      "title": "25 things you didn't know about The Stone Roses (Slide 5)",
+      "publisher_or_work": "NME",
+      "verbatim_echo_quote": "Stone Roses drummer Alan 'Reni' Wren once rehearsed with The Who, filling Keith Moon's vacant dum stool on tracks such as 'Pictures Of Lily'. The extraodinary collaboration came about after Pete Townshend witnessed an early gig by a young Stone Roses, and remarked that Reni was the most naturally gifted drummer he had seen since Keith Moon.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 331487804,
+      "timestamp": "2009-12-13T20:37:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=331487804&oldid=325455728",
+      "edit_comment": "/* Early career */  cite for townsend",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Live NME gallery URL now returns HTTP 404, while HEAD (oldid=1371664250) continues to cite it on the 'asking the band whether he could use their drummer... performing Pictures of Lily' sentence."
+    },
+    "lag_years_t0_to_t1": 2.14,
+    "launder_delay_days_t1_to_t2": 242,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE16-20261221-05",
+    "auditor_role": "W16 Red-Team Auditor 2",
+    "reviewed_at": "2026-12-21T11:51:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1999-08-01",
+    "prior_art_citations": [
+      "Mick Middles (1999), Breaking Into Heaven: The Rise and Fall of The Stone Roses, Omnibus Press (documenting Pete Townshend jamming with the young Stone Roses on 'Substitute' and 'Pictures of Lily' at an October 1984 anti-heroin gig in London)",
+      "Simon Spence (2012), The Stone Roses: War and Peace, Viking (quoting first bassist Pete Garner on the October 1984 Kensington Town Hall anti-heroin benefit)"
+    ],
+    "summary": "Two-stage genesis verified on Reni (musician): revid=34572628 (2006-01-10T03:38:14Z) introduced the unsourced 13-word attribution ('was the most naturally gifted drummer he had seen since Keith Moon', alongside 'witnessed an early gig by a young Stone Roses'), and revid=110427945 (2007-02-23T21:42:24Z) appended the unsourced second sentence ('asking the band whether he could use their drummer, which led to performances of Pictures of Lily'). On April 15, 2009, NME's '25 things you didn't know about The Stone Roses' gallery (Wayback 20090527024959 HTTP 200) lifted a 19-word verbatim string directly from Wikipedia ('witnessed an early gig by a young Stone Roses, and [commented/remarked] that Reni was the most naturally gifted drummer he had seen since Keith Moon') while garbling the solo October 1984 Kensington Town Hall anti-heroin benefit jam into 'once rehearsed with The Who, filling Keith Moon's vacant dum [sic] stool'. Attached back at revid=331487804 (2009-12-13) and still live on the 'Pictures of Lily' sentence at HEAD (oldid=1371664250)."
+  },
+  "sha256_fingerprint": "0d574ece394cf6a7b6be17c49fbcb4d9c8d9c94a78cfe60c08f3a892adabb38f"
+}

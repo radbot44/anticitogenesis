@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0114",
+  "slug": "flounder-30-million-world-population",
+  "wikipedia_article": "Flounder",
+  "pageid": 46311,
+  "cohort": "Wave 16 \u2014 Vector A: [citation needed] Numeric Fabrication Laundering (Wikipedia -> A-Z Animals -> Wikipedia)",
+  "claim_text": "Current estimates suggest that approximately 30 million flounder (excluding sole) are alive in the world today.",
+  "core_anchor": "approximately 30 million flounder",
+  "timeline": {
+    "t0_origin": {
+      "revid": 181623657,
+      "parentid": 180702365,
+      "timestamp": "2008-01-02T16:18:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=181623657&oldid=180702365",
+      "edit_comment": "/* Threats */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Current estimates suggest that approximately 30 million flounder (not including [[Sole (fish)|sole]]) are alive in the world today.{{Fact|date=December 2007}}"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 919040787,
+      "timestamp": "2019-10-01T14:30:24Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Current estimates suggest that approximately 30 million flounder (excluding [[Sole (fish)|sole]]) are alive in the world today. {{Citation needed|date=February 2017}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-11-08",
+      "verified_true_pub_date_iso": "2019-11-08",
+      "url": "https://a-z-animals.com/animals/flounder/",
+      "title": "Flounder Animal Facts - Pleuronectiformes",
+      "publisher_or_work": "A-Z Animals",
+      "verbatim_echo_quote": "It is estimated that some 30 million flounders are still alive across the entire world's oceans, but pollution, habitat change, and overfishing in the 20th and 21st centuries have depleted some stocks. ... How many Flounders are left in the world? There are around 30 million Flounders left in the world.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1029887549,
+      "timestamp": "2021-06-22T16:29:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1029887549&oldid=1003244920",
+      "edit_comment": "/* Threats */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Remains live at HEAD (oldid=1391917595) citing A-Z Animals, with an added {{when|date=October 2024}} tag questioning the undated 'current estimates' phrasing."
+    },
+    "lag_years_t0_to_t1": 11.85,
+    "launder_delay_days_t1_to_t2": 592,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE16-20261221-01",
+    "auditor_role": "W16 Red-Team Auditor 1",
+    "reviewed_at": "2026-12-21T11:50:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Binary search across all 204 Flounder revisions from 2006-01-07 to 2008-01-02 confirmed revid=181623657 (2008-01-02T16:18:34Z) is the exact genesis of the '30 million flounder' global population claim (parentid=180702365 has zero matches; the adding editor self-applied {{Fact|date=December 2007}}). Wayback Machine snapshot 20100211235216 of a-z-animals.com/animals/flounder/ contains zero mention of '30 million', confirming the figure entered A-Z Animals only in its November 8, 2019 rewrite (after mirroring through 2018 fishing blogs that copied Wikipedia's '[citation needed]' tag verbatim). Biologically, 30 million individual fish across the world's oceans is orders of magnitude too low for commercial flatfish guilds whose single-species annual landings routinely exceed tens of millions of pounds. Still live at HEAD (oldid=1391917595)."
+  },
+  "sha256_fingerprint": "08d285b1d1cd2d7cfc75d0ef21238534d5802840eb7db8980312fc935b815d25"
+}

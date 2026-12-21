@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0115",
+  "slug": "mtv-first-broadcast-phil-chen-first-non-white-musician",
+  "wikipedia_article": "List of first music videos aired on MTV",
+  "pageid": 3162782,
+  "cohort": "Wave 16 \u2014 Vector C: Pop-Culture Broadcast Trivia Listicle Loop (Wikipedia -> Flavorwire -> Wikipedia)",
+  "claim_text": "Bassist Phil Chen was the first non-white musician to appear on MTV.",
+  "core_anchor": "first non-white musician to appear on MTV",
+  "timeline": {
+    "t0_origin": {
+      "revid": 502677608,
+      "parentid": 498934957,
+      "timestamp": "2012-07-16T20:10:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=502677608&oldid=498934957",
+      "edit_comment": "/* List */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "#\"She Won't Dance with Me\" by [[Rod Stewart]] (Phil Chen was the first non-caucasion to appear on MTV)"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 671662411,
+      "timestamp": "2015-07-16T05:16:26Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "[[Phil Chen]] was the first non-white musician to appear on MTV, Stewart was the artist with the most videos played that day."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-08-01",
+      "verified_true_pub_date_iso": "2015-08-01",
+      "url": "https://www.flavorwire.com/530855/25-things-you-didnt-know-about-mtvs-first-broadcast",
+      "title": "25 Things You Didn't Know About MTV's First Broadcast",
+      "publisher_or_work": "Flavorwire",
+      "verbatim_echo_quote": "Rod Stewart's video for 'She Won't Dance with Me' aired third. Rod Stewart session band bassist Phil Chen was the first non-white musician to appear on MTV. The artist with the most videos aired was Rod Stewart (11 in total).",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1079569801,
+      "timestamp": "2022-03-27T13:48:32Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1079569801&oldid=1073889428",
+      "edit_comment": "Adds citation to Rod Stewart/Phil Chen note",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Editor pasted a Google-highlighted #:~:text= fragment URL pointing directly to Flavorwire's echoed sentence; claim also propagated into December 2021 obituaries of Phil Chen and remains live at HEAD (oldid=1375066781)."
+    },
+    "lag_years_t0_to_t1": 3.04,
+    "launder_delay_days_t1_to_t2": 2430,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE16-20261221-02",
+    "auditor_role": "W16 Red-Team Auditor 3",
+    "reviewed_at": "2026-12-21T11:51:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Revision bisection confirmed that parentid=498934957 (2012-06-23) contained zero mention of Phil Chen and instead credited The Specials' Neville Staple and Lynval Golding at #57 ('Rat Race') as the first non-white musicians on MTV; revid=502677608 (2012-07-16T20:10:05Z) inserted the unsourced parenthetical '(Phil Chen was the first non-caucasion to appear on MTV)' onto video #3 ('She Won't Dance with Me'). Cross-check of Wikipedia's Phil Chen biography at 2012-07-15 (oldid=500152134) and 2015-07-31 (oldid=659463157) confirmed zero mention of MTV. Pre-2012 archival searches across MTV launch retrospectives and Craig Marks & Rob Tannenbaum's 2011 oral history I Want My MTV returned zero attestations. Flavorwire (2015-08-01) lifted both paired clauses from Wikipedia's #3 table row ('first non-white musician to appear on MTV' + 'artist with the most videos') and was cited back on 2022-03-27 (revid=1079569801). Still live at HEAD (oldid=1375066781)."
+  },
+  "sha256_fingerprint": "b957586c13115abe7969ccf4c6638ed8bdf9731b5eb0b5617f0ef3151c401e8c"
+}

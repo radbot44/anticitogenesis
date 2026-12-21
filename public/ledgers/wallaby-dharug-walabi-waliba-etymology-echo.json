@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0116",
+  "slug": "wallaby-dharug-walabi-waliba-etymology-echo",
+  "wikipedia_article": "Wallaby",
+  "pageid": 89529,
+  "cohort": "Wave 16 \u2014 Vector A: Multi-Sentence Etymology Block Echo (Wikipedia -> A-Z Animals -> Wikipedia)",
+  "claim_text": "The name wallaby comes from Dharug walabi or waliba.",
+  "core_anchor": "comes from Dharug",
+  "timeline": {
+    "t0_origin": {
+      "revid": 608692029,
+      "parentid": 607542352,
+      "timestamp": "2014-05-15T14:16:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=608692029&oldid=607542352",
+      "edit_comment": "/* Overview */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The name \"wallaby\" comes from [[Dharug]] 'walabi' or 'waliba', who were the first human inhabitants of the [[Sydney]] area."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 968414084,
+      "timestamp": "2020-07-19T07:29:33Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The name ''wallaby'' comes from [[Dharug language|Dharug]] ''walabi'' or ''waliba''.{{citation needed|date=January 2017}} Another early name for the wallaby, in use from at least 1802, was the ''brush-kangaroo''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-07-25",
+      "verified_true_pub_date_iso": "2020-07-25",
+      "url": "https://a-z-animals.com/animals/wallaby/",
+      "title": "Wallaby Animal Facts - Macropodidae",
+      "publisher_or_work": "A-Z Animals",
+      "verbatim_echo_quote": "The term wallaby is derived from the Dharug 'walabi' or 'waliba,' which comes from the Eora Aboriginal people of coastal New South Wales, which is near modern-day Sydney. Starting around 1802, residents called these creatures 'brush kangaroos.' The young are called joeys. Adult males are called boomers, jacks, and bucks, while adult females are called does, jills, or flyers.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1167197134,
+      "timestamp": "2023-07-26T08:56:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1167197134&oldid=1163897645",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Editor pasted the A-Z Animals citation right after {{citation needed|date=January 2017}} without removing the template; both the tag and the circular A-Z Animals ref (dated 25 July 2020) remain juxtaposed at HEAD (oldid=1390735074)."
+    },
+    "lag_years_t0_to_t1": 6.2,
+    "launder_delay_days_t1_to_t2": 1096,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE16-20261221-03",
+    "auditor_role": "W16 Red-Team Auditor 1",
+    "reviewed_at": "2026-12-21T11:50:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1898-01-01",
+    "prior_art_citations": [
+      "Edward E. Morris (1898), A Dictionary of Austral English, Macmillan & Co., p. 59 (attesting 1802 'brush-kangaroo' usage)",
+      "R. M. W. Dixon et al. (1990 / 2006), Australian Aboriginal Words in English: Their Origin and Meaning, Oxford University Press (attesting Dharug/Sydney language etymon walabi / waliba)"
+    ],
+    "summary": "While the Dharug etymology ('walabi' or 'waliba' from the Sydney/Eora language) and 1802 'brush-kangaroo' attestation are genuine lexicographical facts, Wayback snapshot 20130120000000 of a-z-animals.com/animals/wallaby/ contained zero mention of 'Dharug', 'walabi', 'waliba', 'Eora', or '1802'. On July 25, 2020\u2014six days after Wikipedia snapshot oldid=968414084\u2014A-Z Animals rewrote its page, lifting all five consecutive sentences of Wikipedia's 'Etymology and terminology' paragraph in lockstep order (Dharug 'walabi' or 'waliba' -> Eora/Sydney -> 'Starting around 1802... brush kangaroos' -> joeys -> boomers, jacks, and bucks / does, jills, or flyers). On July 26, 2023 (revid=1167197134), an editor attached A-Z Animals right next to {{citation needed|date=January 2017}}, where both remain live at HEAD (oldid=1390735074)."
+  },
+  "sha256_fingerprint": "161c6838e9aa5e76e2ad134f7b092957c3419409e3bc1ed150ce8ed7169f1819"
+}

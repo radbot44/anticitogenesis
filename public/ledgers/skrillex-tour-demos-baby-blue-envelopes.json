@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0117",
+  "slug": "skrillex-tour-demos-baby-blue-envelopes",
+  "wikipedia_article": "Skrillex",
+  "pageid": 34016927,
+  "cohort": "Wave 16 \u2014 Vector B: Music Listicle Biography Mining (Wikipedia -> NME -> Wikipedia)",
+  "claim_text": "Moore made several demo CDs available on this tour, limited to about 30 per show. These CDs were tour-exclusive, and were packaged in 'baby blue envelopes', each with a unique drawing by Moore or a bandmate.",
+  "core_anchor": "baby blue envelopes",
+  "timeline": {
+    "t0_origin": {
+      "revid": 228688288,
+      "parentid": 228120763,
+      "timestamp": "2008-07-29T21:54:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=228688288&oldid=228120763",
+      "edit_comment": "/* Solo Career (2007-present) */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Moore made several demo CD's available on this tour, limited to about 30 per show. These CD's were tour exclusive, and were packaged in \"baby blue envelopes\", each with a unique drawing by Moore or bandmate."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 477741959,
+      "timestamp": "2012-02-19T17:59:39Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Moore made several demo CDs available on this tour, limited to about 30 per show. These CDs were tour exclusive, and were packaged in \"baby blue envelopes\", each with a unique drawing by Moore or bandmate."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2012-02-20",
+      "verified_true_pub_date_iso": "2012-02-20",
+      "url": "https://www.nme.com/blogs/nme-blogs/30-things-you-should-know-about-skrillex-777916",
+      "title": "30 Things You Should Know About Skrillex",
+      "publisher_or_work": "NME",
+      "verbatim_echo_quote": "Determined to do things in DIY fashion, he sold his demos at shows all packaged in blue envelopes featuring unique drawings he made.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 819209670,
+      "timestamp": "2018-01-08T02:31:08Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=819209670&oldid=819004090",
+      "edit_comment": "/* 2004\u201307: From First to Last */ Adding citation",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "NME listicle remains the sole footnote verifying both the '30 per show' limit and 'baby blue envelopes, each with a unique drawing by Moore or a bandmate' at HEAD (oldid=1390653452), even though NME omitted '30 per show', 'baby', and 'or a bandmate'."
+    },
+    "lag_years_t0_to_t1": 3.56,
+    "launder_delay_days_t1_to_t2": 2149,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE16-20261221-04",
+    "auditor_role": "W16 Red-Team Auditor 2",
+    "reviewed_at": "2026-12-21T11:51:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2007-12-01",
+    "prior_art_citations": [
+      "Physical self-released tour CDr artifact: Sonny (Sonny Moore) \u2013 Bells (December 2007 tour demo CDr distributed in blue 9x12 Quality Park envelopes with hand-drawn marker artwork)"
+    ],
+    "summary": "Diff check between parentid=228120763 (2008-07-27) and revid=228688288 (2008-07-29T21:54:22Z, when the biography was titled Sonny Moore) confirmed the two-sentence claim ('limited to about 30 per show... packaged in \"baby blue envelopes\", each with a unique drawing by Moore or bandmate') entered Wikipedia completely unsourced. Exhaustive pre-2008-07-29 searches returned zero indexed press articles documenting the packaging, though collector photographs of the December 2007 Sonny \u2013 Bells CDr confirm physical copies were sold in blue envelopes with custom drawings. On 2012-02-20, NME's Priya Elan published '30 Things You Should Know About Skrillex', mining multiple consecutive items from Wikipedia oldid=477741959 (Carol Robbins harpist collaboration, Twipz moniker, Matt Good, Dear Diary album title, Warped Tour, and 'packaged in blue envelopes featuring unique drawings'). Cited back at revid=819209670 (2018-01-08) and still live at HEAD (oldid=1390653452)."
+  },
+  "sha256_fingerprint": "5ae8420d4b836f13ab82dc0fb8fa06e696f0a3f01df1f3a2537ecebcb1021166"
+}
