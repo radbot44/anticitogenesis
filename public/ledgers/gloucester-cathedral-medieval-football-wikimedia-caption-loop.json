@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0111",
+  "slug": "gloucester-cathedral-medieval-football-wikimedia-caption-loop",
+  "wikipedia_article": "Gloucester Cathedral",
+  "pageid": 145237,
+  "cohort": "Wave 15 \u2014 Vector A: Wikimedia Commons Caption Laundering (Wikipedia/Wikimedia -> History Collection -> Wikipedia)",
+  "claim_text": "Among these is a depiction of people playing a ball game, which has been suggested as one of the earliest images of medieval football.",
+  "core_anchor": "one of the earliest images of medieval football",
+  "timeline": {
+    "t0_origin": {
+      "revid": 108044725,
+      "parentid": 107799363,
+      "timestamp": "2007-02-14T10:19:53Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=108044725&oldid=107799363",
+      "edit_comment": "/* Foundations */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "There is also a carved image of people playing a ball game, believed by some to be one of the earliest images of [[football]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 881892966,
+      "timestamp": "2019-02-05T14:01:05Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "There is also a carved image of people playing a ball game, believed by some to be one of the earliest images of [[medieval football]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-11-14",
+      "verified_true_pub_date_iso": "2019-11-14",
+      "url": "https://historycollection.com/40-unusual-laws-in-history/18/",
+      "title": "40 Unusual Laws in History",
+      "publisher_or_work": "History Collection",
+      "verbatim_echo_quote": "A game of medieval football was depicted on a misericord at Gloucester Cathedral, England, c.1350. Wikimedia Commons",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1032605316,
+      "timestamp": "2021-07-08T13:45:45Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1032605316&oldid=1024566290",
+      "edit_comment": "/* Foundations */",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "T2 pasted the caption text into |quote= while stripping off its trailing two words ('Wikimedia Commons'); even History Collection's CDN JPEG filename ends in '.-wikimedia-commons.jpg'."
+    },
+    "lag_years_t0_to_t1": 12.75,
+    "launder_delay_days_t1_to_t2": 602,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE15-20261220-05",
+    "auditor_role": "W15 Red-Team Auditor 1",
+    "reviewed_at": "2026-12-21T01:49:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Blind Red-Team bisection pushed T0 back twelve years from the 2019 link tweak (revid=881892966) to its true unsourced birth on 2007-02-14 (revid=108044725). Inspection of live HTTP 200 HTML on historycollection.com/40-unusual-laws-in-history/18/ (2019-11-14) confirms that Gloucester Cathedral never appears in the article prose at all\u2014only inside a single <figcaption> reading 'A game of medieval football was depicted on a misericord at Gloucester Cathedral, England, c.1350. Wikimedia Commons'. On 2021-07-08 (revid=1032605316), Wikipedia cited that Wikimedia-attributed caption back onto Gloucester Cathedral (omitting the words 'Wikimedia Commons' from |quote=), where it remains live at HEAD (oldid=1391415824)."
+  },
+  "sha256_fingerprint": "aa780605e6e7c9586cdc30ba68480877dc3e80cea09d0886bec3e15507df9599"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0113",
+  "slug": "marcos-baghdatis-2010-world-no-1-essentiallysports-loop",
+  "wikipedia_article": "Marcos Baghdatis",
+  "pageid": 1421422,
+  "cohort": "Wave 15 \u2014 Vector B: Sports Statistic [citation needed] Laundering (Wikipedia -> EssentiallySports -> Wikipedia)",
+  "claim_text": "During the 2010 season, Baghdatis was the only player to beat both Roger Federer and Rafael Nadal while they were world No. 1.",
+  "core_anchor": "only player to beat both Roger Federer and Rafael Nadal while they were world No. 1",
+  "timeline": {
+    "t0_origin": {
+      "revid": 449513517,
+      "parentid": 449261485,
+      "timestamp": "2011-09-10T10:08:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=449513517&oldid=449261485",
+      "edit_comment": "/* 2010 */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 2010 season Baghdtis was the only player to beat both Roger Federer and Rafael Nadal while they were world No. 1."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 881090951,
+      "timestamp": "2019-01-31T11:18:54Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "During the 2010 season, Baghdatis was the only player to beat both [[Roger Federer]] and [[Rafael Nadal]] while they were world no. 1.{{citation needed|date=February 2016}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-02-09",
+      "verified_true_pub_date_iso": "2019-02-09",
+      "url": "https://web.archive.org/web/20190331203013/https://www.essentiallysports.com/a-tribute-to-marcos-baghdatis-the-forgotten-legend/",
+      "title": "A tribute to Marcos Baghdatis: the forgotten legend",
+      "publisher_or_work": "EssentiallySports",
+      "verbatim_echo_quote": "That season, Baghdatis was the only player to beat both Roger Federer and Rafael Nada l while they were dwelling on the top-ranked position on the ATP list.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 956312002,
+      "timestamp": "2020-05-12T17:36:02Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=956312002&oldid=955623840",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Live EssentiallySports URL now returns HTTP 410 Gone, while HEAD (oldid=1388752169) continues to rely on it as the sole citation for the 2010 statistic."
+    },
+    "lag_years_t0_to_t1": 7.42,
+    "launder_delay_days_t1_to_t2": 458,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE15-20261220-07",
+    "auditor_role": "W15 Red-Team Auditor 2",
+    "reviewed_at": "2026-12-21T01:49:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2010-08-20",
+    "prior_art_citations": [
+      "2010 ATP World Tour match records: Indian Wells R3 (2010-03-16, Baghdatis def. No. 1 Federer) and Cincinnati QF (2010-08-20, Baghdatis def. No. 1 Nadal)"
+    ],
+    "summary": "Full set-intersection verification across all 2010 ATP Tour losses suffered by Roger Federer while ranked No. 1 (Jan 1 \u2013 Jun 6, 2010: Davydenko, Baghdatis, Berdych, Gulbis, Monta\u00f1\u00e9s, Nadal, S\u00f6derling) and Rafael Nadal while ranked No. 1 (Jun 7 \u2013 Dec 31, 2010: L\u00f3pez, Murray, Baghdatis, Garc\u00eda-L\u00f3pez, Melzer, Federer) confirms that Baghdatis is genuinely the sole mathematical intersection\u2014yet zero pre-2011-09-10 sports articles stated that trivia formulation. EssentiallySports (2019-02-09, Wayback 20190331203013 HTTP 200) paraphrased Wikipedia's [citation needed]-tagged sentence clause-for-clause and was cited back on 2020-05-12 (revid=956312002) to clear the four-year tag. Remains live at HEAD (oldid=1388752169)."
+  },
+  "sha256_fingerprint": "d3dc062f11d4f007684d9919e51add47471cb7aa0d3ce460714b2b5e1b122833"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0112",
+  "slug": "boy-george-lieutenant-lush-smooth-radio-8day-loop",
+  "wikipedia_article": "Boy George",
+  "pageid": 24935995,
+  "cohort": "Wave 15 \u2014 Vector B: 8-Day Synonym-Swap [citation needed] Laundering (Wikipedia -> Smooth Radio -> Wikipedia)",
+  "claim_text": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer Annabella Lwin.",
+  "core_anchor": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic",
+  "timeline": {
+    "t0_origin": {
+      "revid": 608436615,
+      "parentid": 608387256,
+      "timestamp": "2014-05-13T19:54:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=608436615&oldid=608387256",
+      "edit_comment": "/* Career */ expanded, added sources",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer [[Annabella Lwin]]. George eventually left the group and started his own band with bassist [[Mikey Craig]]. They were joined by [[Jon Moss]]"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 846037493,
+      "timestamp": "2018-06-15T21:29:41Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer [[Annabella Lwin]].{{Citation needed|date=April 2018}} George eventually left the group and started his own band with bassist [[Mikey Craig]]. They were joined by [[Jon Moss]]"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-06-19",
+      "verified_true_pub_date_iso": "2018-06-19",
+      "url": "https://web.archive.org/web/20180619204331/http://www.smoothradio.com/features/boy-george-facts-net-worth-age-real-name-songs/",
+      "title": "Boy George facts: Net worth, age, real name, songs and more",
+      "publisher_or_work": "Smooth Radio",
+      "verbatim_echo_quote": "Going by the stage name Lieutenant Lush, his time with Bow Wow Wow proved difficult with lead singer Annabella Lwin. He eventually left the group and started his own band with bassist Mikey Craig. They were joined by drummer Jon Moss and guitarist Roy Hay.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 847791637,
+      "timestamp": "2018-06-27T20:09:24Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=847791637&oldid=847790901",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Laundered back onto Wikipedia just 8 days after Smooth Radio's publication (same-day Wayback capture 20180619204331 avoids Smooth Radio's later 2022-11-04 live CMS redate)."
+    },
+    "lag_years_t0_to_t1": 4.1,
+    "launder_delay_days_t1_to_t2": 8,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE15-20261220-06",
+    "auditor_role": "W15 Red-Team Auditor 2",
+    "reviewed_at": "2026-12-21T01:49:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1995-01-01",
+    "prior_art_citations": [
+      "Boy George with Spencer Bright, Take It Like a Man: The Autobiography of Boy George (Sidgwick & Jackson, 1995); The Herald (2000-06-01)"
+    ],
+    "summary": "While Boy George's brief stint as 'Lieutenant Lush' with Bow Wow Wow and friction with Annabella Lwin are genuine pre-2014 biographical facts, Smooth Radio (verified original publication 2018-06-19 via same-day Wayback capture 20180619204331, HTTP 200) lifted three consecutive sentences directly from Wikipedia's May 13, 2014 draft (revid=608436615), substituting only three single-word synonyms ('tenure'->'time', 'problematic'->'difficult', 'George'->'He'). Eight days later (2018-06-27, revid=847791637), Smooth Radio was cited back to clear {{Citation needed|date=April 2018}}, and remains live at HEAD (oldid=1392076302)."
+  },
+  "sha256_fingerprint": "06866ddd5ab9c82d13c7aff8abfd78260c940d84ffaf60181d8dc5f4b6656691"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0109",
+  "slug": "baarle-hertog-border-restaurants-amusing-planet-mirror",
+  "wikipedia_article": "Baarle-Hertog",
+  "pageid": 156823,
+  "cohort": "Wave 15 \u2014 Vector A: Explicit Self-Citing Two-Paragraph Verbatim Copy (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "claim_text": "For some restaurants directly on the border, this simply meant that customers had to move to a table on the Belgian side.",
+  "core_anchor": "change their tables to the Belgian side",
+  "timeline": {
+    "t0_origin": {
+      "revid": 5346306,
+      "parentid": 5221548,
+      "timestamp": "2004-08-15T15:47:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=5346306&oldid=5221548",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "There was a time when according to dytch laws restaurants had to close earlyer. For some restaurants in the border it meants that the clients had simply to change their tables to the belgian side."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 514046594,
+      "timestamp": "2012-09-22T17:45:37Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "There was a time when according to Dutch laws restaurants had to close earlier. For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side. The border's complexity results from a number of equally complex medieval treaties, agreements, land-swaps and sales between the Lords of [[Breda]] and the Dukes of [[Brabant]]"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2012-11-06",
+      "verified_true_pub_date_iso": "2012-11-06",
+      "url": "https://www.amusingplanet.com/2012/11/the-curious-case-of-baarle-nassau-and.html",
+      "title": "The Curious Case of Baarle-Nassau and Baarle-Hertog",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "There was a time when according to Dutch laws restaurants had to close earlier. For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side. ... Baarle-Hertog and Baarle-Nassau\u2019s bizarre geography results from a number of equally complex medieval treaties, agreements, land-swaps and sales between the Lords of Breda and the Dukes of Brabant ... Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 532943910,
+      "timestamp": "2013-01-14T00:14:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=532943910&oldid=532786434",
+      "edit_comment": "/* The border with Baarle-Nassau, Netherlands */  added missing citation",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 8.23,
+    "launder_delay_days_t1_to_t2": 69,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE15-20261220-03",
+    "auditor_role": "W15 Red-Team Auditor 1",
+    "reviewed_at": "2026-12-21T01:49:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Verified unsourced birth on 2004-08-15 (revid=5346306, absent from parent 5221548 and early Baarle-Nassau revisions). Live HTTP 200 on amusingplanet.com (2012-11-06) confirms a 31-word verbatim copy of the two restaurant sentences plus an additional 19-word verbatim copy of the medieval treaties sentence, accompanied by an explicit footer credit 'Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu'. Attached 69 days later on 2013-01-14 (revid=532943910) and still live on the sentence after nearly 14 years at HEAD (oldid=1375646116)."
+  },
+  "sha256_fingerprint": "971de4c7c6f66712585c6ba2678b581c3917290e3755f56ead3ab1a70abd73d5"
+}

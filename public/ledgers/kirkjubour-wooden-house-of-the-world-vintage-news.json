@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0110",
+  "slug": "kirkjubour-wooden-house-of-the-world-vintage-news",
+  "wikipedia_article": "Kirkjub\u00f8ur",
+  "pageid": 1148531,
+  "cohort": "Wave 15 \u2014 Vector A: Non-Idiomatic Preposition Scar Echoed in Headline (Wikipedia -> The Vintage News -> Wikipedia)",
+  "claim_text": "Kirkjub\u00f8argar\u00f0ur, the oldest still inhabited wooden house of the world from 11th century.",
+  "core_anchor": "oldest still inhabited wooden house of the world",
+  "timeline": {
+    "t0_origin": {
+      "revid": 21424118,
+      "parentid": 17837411,
+      "timestamp": "2005-08-20T10:20:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=21424118&oldid=17837411",
+      "edit_comment": "each of the attractions is an own article worth",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "*The oldest still inhabited wooden house of the world, [[Kirkjub\u00f8urgar\u00f0ur]] from [[11th century]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 688956514,
+      "timestamp": "2015-11-04T01:52:40Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "*The oldest still inhabited wooden house of the world, [[Kirkjub\u00f8argar\u00f0ur]] from 11th century."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-01-19",
+      "verified_true_pub_date_iso": "2016-01-19",
+      "url": "https://web.archive.org/web/20260520155038/https://www.thevintagenews.com/2016/01/19/46557/",
+      "title": "King's Farm in Faroe Island is the oldest still inhabited wooden house of the world",
+      "publisher_or_work": "The Vintage News",
+      "verbatim_echo_quote": "King\u2019s Farm in Faroe Island is the oldest still inhabited wooden house of the world ... Kirkjub\u00f8argar\u00f0ur or also known as King\u2019s Farm is one of the oldest still inhabited wooden houses of the world and the largest farm in the Faroe Islands.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 811116915,
+      "timestamp": "2017-11-19T16:47:56Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=811116915&oldid=768737428",
+      "edit_comment": "images, references, external link",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "The live thevintagenews.com/2016/01/19/46557/ URL cited in HEAD (oldid=1388646750) now returns HTTP 404, while 30+ Wayback captures (2017\u20132026) preserve its verbatim headline echo."
+    },
+    "lag_years_t0_to_t1": 10.42,
+    "launder_delay_days_t1_to_t2": 670,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE15-20261220-04",
+    "auditor_role": "W15 Red-Team Auditor 1",
+    "reviewed_at": "2026-12-21T01:49:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Verified T0 unsourced origin on 2005-08-20 (revid=21424118, absent in parent 17837411), introducing the non-idiomatic Germanic/Scandinavian calque 'the oldest still inhabited wooden house of the world' (for 'in the world'). Wayback capture 20260520155038 (and 30+ CDX captures since 2017-12-01, HTTP 200) confirms The Vintage News (2016-01-19) copied the exact nine-word grammatical scar straight into its article title before being attached back onto that exact bullet on 2017-11-19 (revid=811116915). Still live at HEAD (oldid=1388646750)."
+  },
+  "sha256_fingerprint": "479c2f22d1f76ccdb7e011639762c8dab7ca596425ddcc417acafe9de3fa284f"
+}

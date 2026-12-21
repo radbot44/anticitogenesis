@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0107",
+  "slug": "ronettes-best-part-breakin-up-folgers-jingle-loop",
+  "wikipedia_article": "(The Best Part of) Breakin' Up",
+  "pageid": 23350542,
+  "cohort": "Wave 15 \u2014 Vector B: Music Trivia Escalation Citogenesis (Wikipedia -> Classic Rock History -> Wikipedia)",
+  "claim_text": "The song is remembered in the US for being the influence for Folgers advertising campaign 'The best part of waking up, is Folgers in your cup,' a slogan the company has used since 1984.",
+  "core_anchor": "being the influence for Folgers advertising campaign",
+  "timeline": {
+    "t0_origin": {
+      "revid": 424035740,
+      "parentid": 390994383,
+      "timestamp": "2011-04-14T14:41:39Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=424035740&oldid=390994383",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The song is best remembered for being the influence for [[Folgers]] advertising campaign 'The best part of waking up, is Folgers in your cup,' a slogan the company has used since 1984."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 962068677,
+      "timestamp": "2020-06-11T23:02:19Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The song is remembered in the US for being the influence for [[Folgers]] advertising campaign 'The best part of waking up, is Folgers in your cup,' a slogan the company has used since 1984."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-12-01",
+      "verified_true_pub_date_iso": "2020-12-01",
+      "url": "https://web.archive.org/web/20210117021927/https://www.classicrockhistory.com/top-10-ronettes-songs/",
+      "title": "Top 10 Ronettes Songs",
+      "publisher_or_work": "Classic Rock History",
+      "verbatim_echo_quote": "Even if you were not a music fan, you knew this melody, because the song was used in a very successful Folgers Coffee advertising campaign that read 'The Best Part of Waking up, is Folgers in your cup.'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1018918125,
+      "timestamp": "2021-04-20T16:02:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1018918125&oldid=1015707415",
+      "edit_comment": "/* Original recording */ add ref",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Live Classic Rock History URL later CMS-redated its JSON-LD datePublished to 2023-12-11, whereas Wayback capture 20210117021927 preserves the original 2020-12-01T18:37:27+00:00 timestamp."
+    },
+    "lag_years_t0_to_t1": 9.64,
+    "launder_delay_days_t1_to_t2": 140,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-WAVE15-20261220-01",
+    "auditor_role": "W15 Red-Team Auditor 2",
+    "reviewed_at": "2026-12-21T01:49:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Exhaustive pre-2011 archival sweeps found zero evidence linking the 1964 Phil Spector / Andreoli / Poncia Ronettes single '(The Best Part of) Breakin' Up' to Folgers Coffee's 1984 jingle ('The Best Part of Wakin' Up', an original jingle composed by Leslie Pearl with lyrics by Susan Spiegel Solovay and Bill Vernick). Classic Rock History (published 2020-12-01 per Wayback 20210117021927, HTTP 200) not only copied Wikipedia's unsourced 2011 Folgers claim\u2014preserving Wikipedia's erroneous comma before 'is Folgers in your cup'\u2014but escalated 'being the influence for' into the false claim that the Ronettes melody itself 'was used in a very successful Folgers Coffee advertising campaign'. Still live at HEAD (oldid=1390679806)."
+  },
+  "sha256_fingerprint": "de99bbe6fbd4e9cf25dec1c602fdac84f4d8a6d2d7ab7d458ff752677702c517"
+}
