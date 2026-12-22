@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0120",
+  "slug": "karl-wiedergott-simpsons-200-episodes-thethings",
+  "wikipedia_article": "Karl Wiedergott",
+  "pageid": 2006950,
+  "cohort": "Wave 17 \u2014 Vector C: Unsourced BLP Maintenance-Banner Laundering (Wikipedia -> TheThings -> Wikipedia)",
+  "claim_text": "He is noted for his voice work on the animated series The Simpsons, voicing background characters and some celebrities such as John Travolta and Bill Clinton.",
+  "core_anchor": "celebrities such as John Travolta and Bill Clinton",
+  "timeline": {
+    "t0_origin": {
+      "revid": 202234680,
+      "parentid": 201984634,
+      "timestamp": "2008-03-31T05:32:09Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=202234680&oldid=201984634",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "He is noted for his voicework on ''[[The Simpsons]]'' since 1998, supplying \"additional voices\" on more than 200 epiosdes. A working actor throughout his career--on stage, in film, and on television--Wiedergott decided in 2005 to take a break from auditioning and concentrate solely on his work for ''[[The Simpsons]]''."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 937745401,
+      "timestamp": "2020-01-27T00:42:07Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Karl Wiedergott (born Berliner; February 8, 1969) is a German-American actor. He is noted for his voice work on the Fox sitcom ''[[The Simpsons]]'' since 1998, voicing background characters and some celebrities such as [[John Travolta]] and [[Bill Clinton]]. Wiedergott has supplied various voices on more than 200 episodes, his most recent appearance being in 2010. A working actor throughout his career\u2014on stage, in film, and on television\u2014Wiedergott decided in 2005 to take a break from auditioning and concentrate solely on his work for ''The Simpsons''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-03-13",
+      "verified_true_pub_date_iso": "2020-03-13",
+      "url": "https://www.thethings.com/major-simpsons-voice-actors-ranked-net-worth/",
+      "title": "Here's Every Major Simpsons Voice Actor, Ranked By Net Worth",
+      "publisher_or_work": "TheThings",
+      "verbatim_echo_quote": "Karl Wiedergott is a German actor who has worked in television, film, and on stage for many years. Although he has not appeared in The Simpsons for many years, he was a regular contributor for more than a decade, providing voice work on over 200 episodes. He even voiced celebrities such as Bill Clinton.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 949045127,
+      "timestamp": "2020-04-04T11:21:23Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=949045127&oldid=937745401",
+      "edit_comment": "Sources",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Removed the nearly 12-year {{BLP IMDb refimprove|only=yes|date=October 2008}} banner upon attaching TheThings; remains live on the 'voicing background characters and some celebrities such as John Travolta and Bill Clinton' sentence at HEAD (oldid=1384722423)."
+    },
+    "lag_years_t0_to_t1": 11.95,
+    "launder_delay_days_t1_to_t2": 22,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE17-20261221-02",
+    "auditor_role": "W17 Red-Team Auditor 3",
+    "reviewed_at": "2026-12-22T01:53:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2002-05-29",
+    "prior_art_citations": [
+      "The Simpsons episode credits (Seasons 9\u201322, 1998\u20132010, beginning with 'The Trouble with Trillions' on April 5, 1998) and pre-2008 dubbing/voice cast indexes crediting Wiedergott for celebrity impressions including Bill Clinton"
+    ],
+    "summary": "Revision bisection confirmed that parentid=201984634 (2008-03-30) contained only a two-sentence stub; on 2008-03-31T05:32:09Z (revid=202234680, copyedited seven minutes later in revid=202235571 via a self-disclosed personal/family edit), an unsourced expansion introduced 'on more than 200 episodes' and 'on stage, in film, and on television', followed on 2008-04-29T04:21:44Z (revid=208928224) by 'voicing such celebrities as actor John Travolta and former U.S. President Bill Clinton'. Flagged since October 2008 with {{BLP IMDb refimprove|only=yes|date=October 2008}} (oldid=937745401), all four clauses were paraphrased in lockstep by TheThings on 2020-03-13 ('German actor who has worked in television, film, and on stage... more than a decade, providing voice work on over 200 episodes. He even voiced celebrities such as Bill Clinton') and cited back 22 days later at revid=949045127 (2020-04-04) to strip the 2008 BLP maintenance banner. Still live at HEAD (oldid=1384722423)."
+  },
+  "sha256_fingerprint": "b928972801f8ca77a1a0695cba49c06851c01991704ea1c8881471bfe3659350"
+}

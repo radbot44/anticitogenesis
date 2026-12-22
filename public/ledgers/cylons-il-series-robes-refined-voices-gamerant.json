@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0121",
+  "slug": "cylons-il-series-robes-refined-voices-gamerant",
+  "wikipedia_article": "Cylons",
+  "pageid": 880723,
+  "cohort": "Wave 17 \u2014 Vector B: 15-Year [citation needed] & Anti-OR Cleanup Irony (Wikipedia -> Game Rant -> Wikipedia)",
+  "claim_text": "The IL-Series possess humanoid bodies covered in long, sparkling robes, and speak in refined, masculine voices.",
+  "core_anchor": "speak in refined, masculine voices",
+  "timeline": {
+    "t0_origin": {
+      "revid": 24108824,
+      "parentid": 24108585,
+      "timestamp": "2005-09-26T21:33:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=24108824&oldid=24108585",
+      "edit_comment": "/* Cylon models */ effete, almost prissy voice",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "IL-series Cylons have an effete human-sounding voice, unlike the flat mechanical tones of Centurions."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1180291499,
+      "timestamp": "2023-10-15T18:20:25Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Although they look much more civilian than centurions, IL-series Cylons act as commanders for the military and governors for civilians of the Alliance.{{Citation needed|date=January 2009}} They have two brains, and a mostly transparent head through which various lights can be seen pulsing. They also have a metallic, humanoid face with two eye scanners (compared to the single eye scanner of the Centurion models), and wear clothing (full-length glittering robes). Two IL-series Cylons have been featured onscreen, both of which have an effete human-sounding voice, unlike the flat mechanical tones of Centurions."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-10-27",
+      "verified_true_pub_date_iso": "2023-10-27",
+      "url": "https://gamerant.com/battlestar-galactica-il-series-explained/",
+      "title": "Battlestar Galactica: The IL-Series, Explained",
+      "publisher_or_work": "Game Rant",
+      "verbatim_echo_quote": "Contrasting the monotonous tones of Centurions, IL-Series Cylons speak in a refined, masculine voice. Their visage, sculpted to resemble human faces, is accentuated by glowing red eyes. Their distinct, cone-shaped, transparent cranium, reveals a crystalline 'brain' inside. Clad in regal robes symbolizing their status, the IL-Series exude an aura of power within the Cylon hierarchy.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1223727066,
+      "timestamp": "2024-05-13T23:43:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1223727066&oldid=1222960322",
+      "edit_comment": "Gut OR and trivia from original series section, add sources",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Editor intentionally sought to purge unsourced 2004\u20132005 Original Research (carrying {{Citation needed|date=January 2009}}), unknowingly replacing it with Game Rant's October 2023 paraphrase of that exact Wikipedia paragraph; remains live at HEAD (oldid=1373588473)."
+    },
+    "lag_years_t0_to_t1": 18.08,
+    "launder_delay_days_t1_to_t2": 199,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-WAVE17-20261221-03",
+    "auditor_role": "W17 Red-Team Auditor 2",
+    "reviewed_at": "2026-12-22T01:54:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1978-09-17",
+    "prior_art_citations": [
+      "Battlestar Galactica (1978 TV series), 'Saga of a Star World', 'The Living Legend', and 'The Young Lords' (onscreen appearances of IL-series Cylons Lucifer, voiced by Jonathan Harris, and Specter, voiced by Murray Matheson)"
+    ],
+    "summary": "Pre-split and post-merge lineage traced across Cylons and Cylon (1978): revid=8827868 (2004-12-24T06:02:14Z) introduced unsourced 'glittering robes', and revid=24108824 (2005-09-26T21:33:10Z) introduced unsourced 'IL-series Cylons have an effete human-sounding voice, unlike the flat mechanical tones of Centurions'. Split to Cylon (1978) in 2006, tagged with {{Citation needed|date=January 2009}}, and merged back into Cylons at revid=950563456 (2020-04-12), the five-element paragraph sat unsourced on Wikipedia on 2023-10-15 (oldid=1180291499). Twelve days later, Game Rant (2023-10-27, HTTP 200) paraphrased all five elements ('Contrasting the monotonous tones of Centurions, IL-Series Cylons speak in a refined, masculine voice... human faces... glowing red eyes... transparent cranium... regal robes'). On 2024-05-13 (revid=1223727066, comment 'Gut OR and trivia from original series section, add sources'), a cleanup editor cleared the 15-year [citation needed] tag by rewriting the paragraph from Game Rant. Remains live at HEAD (oldid=1373588473)."
+  },
+  "sha256_fingerprint": "67a6e2458f410b785afeca550663150721ef6f20a275e8deb803b5b079e6364e"
+}
