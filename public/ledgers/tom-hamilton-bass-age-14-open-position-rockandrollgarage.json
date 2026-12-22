@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0122",
+  "slug": "tom-hamilton-bass-age-14-open-position-rockandrollgarage",
+  "wikipedia_article": "Tom Hamilton (musician)",
+  "pageid": 505336,
+  "cohort": "Wave 18 \u2014 Vector B: Verbatim Music-Bio Copy Laundering (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+  "claim_text": "He switched to bass when he was 14 due to an open position in a local band.",
+  "core_anchor": "switched to bass when he was 14",
+  "timeline": {
+    "t0_origin": {
+      "revid": 96357876,
+      "parentid": 96357241,
+      "timestamp": "2006-12-25T01:48:47Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=96357876&oldid=96357241",
+      "edit_comment": "/* Pre-Aerosmith/Making of Aerosmith */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Hamilton first started playing guitar when he was 12 and switched to bass when he was 14 to join a local band."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1017688044,
+      "timestamp": "2021-04-14T03:43:05Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Hamilton first started playing guitar when his older brother Scott taught him his first chords at age 12. Tom switched to bass when he was 14 to join a local band because they had an open space at that position."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-04-21",
+      "verified_true_pub_date_iso": "2021-04-21",
+      "url": "https://rockandrollgarage.com/aerosmiths-tom-hamilton-and-his-3-favorite-bass-players-of-all-time/",
+      "title": "Aerosmith's Tom Hamilton and his 3 favorite bass players of all time",
+      "publisher_or_work": "Rock and Roll Garage",
+      "verbatim_echo_quote": "Hamilton first started playing guitar when his older brother Scott taught him his first chords at age 12. Tom switched to bass when he was 14 to join a local band because they had an open space at that position.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1176370844,
+      "timestamp": "2023-09-21T08:08:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1176370844&oldid=1173255005",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 14.32,
+    "launder_delay_days_t1_to_t2": 883,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W18-01",
+    "auditor_role": "Wave 18 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-22T12:00:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Verified exact four-stage unsourced MediaWiki accumulation: revid 49826264 (2006-04-23) introduced switching from guitar at 12 to bass for a local band; revid 96357876 (2006-12-25, parent 96357241) introduced age 14 unsourced; revid 224288547 (2008-07-08) appended 'because they had an open space at that position'; and revid 689379733 (2015-11-06) merged 'when his older brother Scott taught him his first chords at age 12.' Pre-2006 online archival sweeps found zero independent attestations of the age-14 open-position formulation. Rock and Roll Garage (2021-04-21, JSON-LD datePublished and same-day Wayback capture 20210421231825) reproduced all 37 consecutive words verbatim and was cited back at revid 1176370844 (2023-09-21), remaining live at HEAD revid 1387473037."
+  },
+  "sha256_fingerprint": "9787f4ef0706ae0aaeeb1544fd9273504700c65029dafcf8b49dd0bfb2605ba3"
+}

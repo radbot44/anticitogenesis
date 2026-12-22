@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0123",
+  "slug": "zak-starkey-sunny-heights-tittenhurst-highgate-rockandrollgarage",
+  "wikipedia_article": "Zak Starkey",
+  "pageid": 228830,
+  "cohort": "Wave 18 \u2014 Vector A/B: Five-Year [citation needed] Laundering via Verbatim Listicle Copy (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+  "claim_text": "He grew up at Sunny Heights at St George's Hill in Surrey and Tittenhurst Park at Sunninghill, Berkshire, and attended Highgate School in London until 1981.",
+  "core_anchor": "Sunny Heights at St George's Hill in Surrey and Tittenhurst Park at Sunninghill, Berkshire",
+  "timeline": {
+    "t0_origin": {
+      "revid": 555701515,
+      "parentid": 553883553,
+      "timestamp": "2013-05-18T21:15:45Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=555701515&oldid=553883553",
+      "edit_comment": "childhood homes",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Starkey grew up at [[Sunny Heights]] at [[St George's Hill]] in [[Surrey]] and then at [[Tittenhurst Park]] at [[Sunninghill]] in [[Berkshire]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 978276529,
+      "timestamp": "2020-09-13T23:36:29Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "He grew up at Sunny Heights at [[St George's Hill]] in Surrey and [[Tittenhurst Park]] at [[Sunninghill, Berkshire]] and attended [[Highgate School]] in London until 1981.{{cn|date=February 2018}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-09-14",
+      "verified_true_pub_date_iso": "2020-09-14",
+      "url": "https://rockandrollgarage.com/who-are-the-10-beatles-sons-and-daughters-that-look-exactly-like-them/",
+      "title": "Who are the 10 Beatles sons and daughters that look exactly like them",
+      "publisher_or_work": "Rock and Roll Garage",
+      "verbatim_echo_quote": "He grew up at Sunny Heights at St George\u2019s Hill in Surrey and Tittenhurst Park at Sunninghill, Berkshire. Also attended Highgate School in London until 1981.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1147697979,
+      "timestamp": "2023-04-01T16:16:01Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1147697979&oldid=1146088619",
+      "edit_comment": "Added missing refs, tidying",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 7.33,
+    "launder_delay_days_t1_to_t2": 929,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W18-02",
+    "auditor_role": "Wave 18 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-22T12:00:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1973",
+    "prior_art_citations": [
+      "General Beatles biographical literature documenting Ringo Starr's ownership of Sunny Heights (1965\u20131969) and purchase of Tittenhurst Park from John Lennon (1973)."
+    ],
+    "summary": "Verified unsourced genesis of the childhood-homes sentence at revid 555701515 (2013-05-18, parent 553883553), subsequent addition of 'attended Highgate School in London until 1981' by revid 805932871 (2017-10-18), and explicit {{cn|date=February 2018}} tag present at T1-1d revid 978276529 (2020-09-13, 21 hours before T1). Rock and Roll Garage (2020-09-14T20:59:15+00:00, earliest Wayback capture 20201001084708) copied the 25-word tagged Wikipedia sentence verbatim (splitting 'and attended' into '. Also attended'). On 2023-04-01, revid 1147697979 ('Added missing refs, tidying') deleted {{citation needed|date=February 2018}} by citing Rock and Roll Garage, which remains live at HEAD revid 1374724270."
+  },
+  "sha256_fingerprint": "5d099b9e24fbf36fd4d229335d8979f7df497a79dccf4b5d78601727cb2ec7b9"
+}
