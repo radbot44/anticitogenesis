@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0126",
+  "slug": "colin-evans-welsh-spiritualist-levitate-allthatsinteresting",
+  "wikipedia_article": "Colin Evans (medium)",
+  "pageid": 38782142,
+  "cohort": "Wave 19 \u2014 Vector A: Unsourced Lead Nationality & Definition Echo (Wikipedia -> All That's Interesting -> Wikipedia)",
+  "claim_text": "Colin Evans was an early 20th-century Welsh spiritualist medium who claimed to have the ability to levitate but was discovered to be a fraud.",
+  "core_anchor": "early 20th-century Welsh spiritualist medium",
+  "timeline": {
+    "t0_origin": {
+      "revid": 543446296,
+      "parentid": 0,
+      "timestamp": "2013-03-11T16:19:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=543446296",
+      "edit_comment": "Created page",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Colin Evans''' was an early 20th century Welsh [[Spiritualism|Spiritualist]] medium who claimed to have the ability to [[levitate]] but was discovered to be a fraud."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 783506698,
+      "timestamp": "2017-06-02T19:16:08Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "'''Colin Evans''' was an early 20th-century Welsh [[Spiritualism|Spiritualist]] medium who claimed to have the ability to [[levitation (paranormal)|levitate]] but was discovered to be a fraud."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-10-20",
+      "verified_true_pub_date_iso": "2017-10-20",
+      "url": "https://allthatsinteresting.com/famous-fake-photos/3",
+      "title": "5 Infamous Fake Photos That Once Fooled The World",
+      "publisher_or_work": "All That's Interesting",
+      "verbatim_echo_quote": "Colin Evans was an early 20th-century Welsh spiritualist and medium who claimed to be able to levitate.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 855479561,
+      "timestamp": "2018-08-18T16:27:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=855479561&oldid=847106304",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 4.61,
+    "launder_delay_days_t1_to_t2": 302,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W19-02",
+    "auditor_role": "Wave 19 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-23T01:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1938-07-04",
+    "prior_art_citations": [
+      "Life Magazine (July 4, 1938, p. 35) and Harry Price, Fifty Years of Psychical Research (1939, p. 199), documenting Colin Evans's 1937\u20131938 London s\u00e9ance levitation photographs."
+    ],
+    "summary": "Verified unsourced lead definition at page creation revid 543446296 (2013-03-11, parentid 0) and T1-1d revid 783506698 (2017-06-02). While the 1937\u20131938 Finsbury Park / Conway Hall levitation hoax is well documented in Life (1938), Harry Price (1939), Michell & Rickard (2000), and Joe Nickell (2005), pre-2013 archival sweeps found zero pre-2013 sources describing Colin Evans as 'Welsh' (an apparent surname inference introduced unsourced in Wikipedia's 2013 lead). All That's Interesting (2017-10-20, crediting Wikimedia Commons) opened its entry with a near-verbatim copy of Wikipedia's lead ('Colin Evans was an early 20th-century Welsh spiritualist and medium who claimed to be able to levitate') and was cited back onto that exact lead sentence at T2 revid 855479561 (2018-08-18), remaining live at HEAD revid 1274153110."
+  },
+  "sha256_fingerprint": "18eafb96953a3bd6a8f6f835b0f646bf649633c7a346a468cc2aafdbba160a0a"
+}

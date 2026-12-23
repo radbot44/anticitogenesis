@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0125",
+  "slug": "andrew-carnegie-whitfield-plane-wreckage-historicmysteries",
+  "wikipedia_article": "Andrew Carnegie Whitfield",
+  "pageid": 8010084,
+  "cohort": "Wave 19 \u2014 Vector A: Explicit 'Wikipedia, Pulled 2/28/13' Footer Re-Cited on Wikipedia (Wikipedia -> Historic Mysteries -> Wikipedia)",
+  "claim_text": "Although a thorough search of the coastal areas surrounding Long Island was conducted, no plane wreckage was ever discovered.",
+  "core_anchor": "no plane wreckage was ever discovered",
+  "timeline": {
+    "t0_origin": {
+      "revid": 88743455,
+      "parentid": 0,
+      "timestamp": "2006-11-19T04:05:47Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=88743455",
+      "edit_comment": "Created page",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "A thorough search of the ocean surrounding Long Island was conducted; it turned up no signs of plane wreckage."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 540227699,
+      "timestamp": "2013-02-25T11:27:27Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Although a thorough search of the coastal areas surrounding [[Long Island]] was conducted, no plane wreckage was ever discovered."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-03-01",
+      "verified_true_pub_date_iso": "2013-03-01",
+      "url": "https://www.historicmysteries.com/aerial-disappearances/",
+      "title": "Five Aerial Disappearances Shrouded in Mystery",
+      "publisher_or_work": "Historic Mysteries",
+      "verbatim_echo_quote": "Sources: \u201cTop 10 People who have Vanished in Airplanes,\u201d Listverse website, pulled 2/28/13; Wikipedia, various articles, pulled 2/28/13",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 912284415,
+      "timestamp": "2019-08-24T13:36:39Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=912284415&oldid=912284224",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 6.28,
+    "launder_delay_days_t1_to_t2": 2367,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W19-01",
+    "auditor_role": "Wave 19 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-23T01:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1938-05-02",
+    "prior_art_citations": [
+      "Time Magazine, 'People' (May 2, 1938), reporting Andrew Carnegie Whitfield's April 17, 1938 flight disappearance over Long Island.",
+      "The Charley Project missing-person dossier for Andrew Carnegie Whitfield (established October 12, 2004)."
+    ],
+    "summary": "Verified page creation at revid 88743455 (2006-11-19, parentid 0) with zero inline <ref> tags across the entire article, and confirmed the target sentence stood unsourced at T1-1d revid 540227699 (2013-02-25, three days before T1's pull date). Historic Mysteries (published 2013-03-01, verified by Wayback snapshot 20130316143200) explicitly discloses at the bottom of the page: 'Sources: \"Top 10 People who have Vanished in Airplanes,\" Listverse website, pulled 2/28/13; Wikipedia, various articles, pulled 2/28/13' (and Listverse's 2011-03-14 listicle had likewise lifted Wikipedia's 2006 prose). At T2 revid 912284415 (2019-08-24), a Wikipedia editor cited that Wikipedia-derived Historic Mysteries URL back onto Andrew Carnegie Whitfield, where it remains live at HEAD revid 1381828196."
+  },
+  "sha256_fingerprint": "fa6f7669055dea7d3d338761e2ffab007df75cc37478f5cda4c8de02f2a3ce05"
+}

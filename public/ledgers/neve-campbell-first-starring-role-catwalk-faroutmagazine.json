@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0127",
+  "slug": "neve-campbell-first-starring-role-catwalk-faroutmagazine",
+  "wikipedia_article": "Neve Campbell",
+  "pageid": 83049,
+  "cohort": "Wave 19 \u2014 Vector B: 16-Year Unsourced Lead Sentence Verbatim Listicle Copy (Wikipedia -> Far Out Magazine -> Wikipedia)",
+  "claim_text": "Her first starring role was as Daisy in the Canadian drama series Catwalk.",
+  "core_anchor": "first starring role",
+  "timeline": {
+    "t0_origin": {
+      "revid": 6071249,
+      "parentid": 5980420,
+      "timestamp": "2004-09-19T03:15:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=6071249&oldid=5980420",
+      "edit_comment": "Link to Catwalk",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Following several injuries, Campbell moved from dancing into acting at the age of 15, performing ''[[The Phantom of the Opera]]'' at the [[Pantages Theatre]] in [[Toronto]]. Her first starring role was on the short-lived Canadian television series [[Catwalk (TV series)|Catwalk]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 987646627,
+      "timestamp": "2020-11-08T11:39:05Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Her first starring role was as Daisy in the Canadian drama series ''[[Catwalk (Canadian TV series)|Catwalk]]'' (1992\u20131994)."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-11-11",
+      "verified_true_pub_date_iso": "2020-11-11",
+      "url": "https://faroutmagazine.co.uk/neve-campbell-5-favourite-films-list/",
+      "title": "Neve Campbell names her 5 favourite films of all time",
+      "publisher_or_work": "Far Out Magazine",
+      "verbatim_echo_quote": "Although she trained as a ballet dancer when she was young, injuries prevented Campbell from pursuing it as a career and she transitioned to acting at the age of 15. Her first starring role was as Daisy in the Canadian drama series Catwalk.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1040440331,
+      "timestamp": "2021-08-24T15:19:33Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1040440331&oldid=1040435376",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 16.15,
+    "launder_delay_days_t1_to_t2": 286,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W19-03",
+    "auditor_role": "Wave 19 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-23T01:45:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1992",
+    "prior_art_citations": [
+      "Canadian television broadcast credits for YTV drama series Catwalk (1992\u20131994), starring Neve Campbell as Daisy McKenzie."
+    ],
+    "summary": "Bisected exact unsourced genesis of the ballet-injury -> age-15 transition -> 'Her first starring role was on the short-lived Canadian television series Catwalk' two-sentence sequence to revid 6071249 (2004-09-19, absent in parent 5980420), and verified its copyedit into the exact 12-word string 'Her first starring role was as Daisy in the Canadian drama series Catwalk' at revid 589920763 (2014-01-09), standing unsourced at T1-1d revid 987646627 (2020-11-08). Three days later, Far Out Magazine (2020-11-11, Wayback capture 20201116064816 five days post-publish) paraphrased the ballet-injury/age-15 clause and copied all 12 words of the Catwalk sentence verbatim. At T2 revid 1040440331 (2021-08-24), Far Out Magazine was cited back onto that exact clause, where it remains live at HEAD revid 1392840308."
+  },
+  "sha256_fingerprint": "84061bd11dd368de6c349076c2ac552fa18e1e055e06b3c923823caf9a05b9b7"
+}
