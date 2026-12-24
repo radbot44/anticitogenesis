@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0129",
+  "slug": "public-security-section-9-mobile-armored-riot-police-cbr",
+  "wikipedia_article": "Public Security Section 9",
+  "pageid": 1998495,
+  "cohort": "Wave 20 \u2014 Vector B: Manga Subtitle-to-Agency Conflation & Paired-Sentence Listicle Laundering (Wikipedia -> CBR -> Wikipedia)",
+  "claim_text": "In the original publication of the manga, Public Security Section 9 was known as Mobile Armored Riot Police Section 9.",
+  "core_anchor": "Mobile Armored Riot Police Section 9",
+  "timeline": {
+    "t0_origin": {
+      "revid": 777047445,
+      "parentid": 776872390,
+      "timestamp": "2017-04-24T22:42:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=777047445&oldid=776872390",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In the original publication of the manga, it was known as '''Mobile Armored Riot Police Section 9'''."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 945233676,
+      "timestamp": "2020-03-12T17:12:22Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In the original film, it is known as the '''Shell Squad''' or '''Security Police Section 9'''.<ref name=\"S9 page\">...</ref> In the original publication of the manga, it was known as '''Mobile Armored Riot Police Section 9'''."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-04-07",
+      "verified_true_pub_date_iso": "2020-04-07",
+      "url": "https://www.cbr.com/ghost-in-the-shell-section-9-never-knew/",
+      "title": "Ghost In The Shell: 10 Things About Section 9 You Never Knew",
+      "publisher_or_work": "Comic Book Resources (CBR)",
+      "verbatim_echo_quote": "While the basic idea behind the super-secret organization is the same, its official name has been different depending on the medium it appears in. In the original 1989 manga publication, it was Mobile Armored Riot Police Section 9. In the original 1995 anime film, it was called Shell Squad, or alternately Security Police Section 9.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 961378320,
+      "timestamp": "2020-06-08T03:46:28Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=961378320&oldid=957957561",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 2.95,
+    "launder_delay_days_t1_to_t2": 62,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W20-01",
+    "auditor_role": "Wave 20 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-24T11:34:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Verified unsourced origin at revid 777047445 (2017-04-24, absent in parent 776872390). Pre-2017 archival searches returned zero occurrences of 'Mobile Armored Riot Police Section 9': in Masamune Shirow's 1989 Japanese manga K\u014dkaku Kid\u014dtai, 'THE GHOST IN THE SHELL: MOBILE ARMORED RIOT POLICE' is the series cover subtitle translating K\u014dkaku Kid\u014dtai, whereas the fictional agency itself is K\u014dan Ky\u016bka ('Public Security Section 9'). At T1-1d (revid 945233676, 2020-03-12), the unsourced sentence stood immediately after 'In the original film, it is known as the Shell Squad or Security Police Section 9.' On 2020-04-07, CBR copied both sentences together in reverse order, and on 2020-06-08 (revid 961378320) a Wikipedia editor attached that CBR URL onto the unsourced 2017 sentence, where both remain live at HEAD revid 1391839021."
+  },
+  "sha256_fingerprint": "faaf56de6ae5b313880c40641fcac7e0d9bc7a60404585dec0d7ca6d6e82861b"
+}

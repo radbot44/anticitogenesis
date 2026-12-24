@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0130",
+  "slug": "features-marvel-universe-vorozheika-northeast-chechnya-cbr",
+  "wikipedia_article": "Features of the Marvel Universe",
+  "pageid": 4483267,
+  "cohort": "Wave 20 \u2014 Vector B: Cross-Article 17-Year Parenthetical Gloss Laundering (Wikipedia -> CBR -> Wikipedia)",
+  "claim_text": "Vorozheika is a fictional country to the northeast of Chechnya.",
+  "core_anchor": "country to the northeast of Chechnya",
+  "timeline": {
+    "t0_origin": {
+      "revid": 80306146,
+      "parentid": 77834659,
+      "timestamp": "2006-10-08T23:08:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=80306146&oldid=77834659",
+      "edit_comment": "/* Regions and Countries */ Vorozheika added",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "* [[Vorozheika]] - A country to the northeast of [[Chechnya]], formerly part of the [[USSR]]. [[Druig|Ivan Druig]] is the deputy Prime Minister."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 911617909,
+      "timestamp": "2019-08-20T01:20:06Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "* Vorozheika \u2013 a country to the northeast of [[Chechnya]], formerly part of the [[USSR]] and now ruled by the [[Eternal (comics)|Eternal]] [[Druig]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-08-25",
+      "verified_true_pub_date_iso": "2019-08-25",
+      "url": "https://www.cbr.com/eternals-villain-druig-explained/",
+      "title": "Eternals: Who is Druig, the MCU Film's Villain?",
+      "publisher_or_work": "Comic Book Resources (CBR)",
+      "verbatim_echo_quote": "Druig was eventually freed and became deputy Prime Minister of Vorozheika (a fictional country to the northeast of Chechnya) under the name \"Ivan Druig.\"",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1201835082,
+      "timestamp": "2024-02-01T13:14:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1201835082&oldid=1201793461",
+      "edit_comment": "/* Regions and countries */",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 12.88,
+    "launder_delay_days_t1_to_t2": 1621,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W20-02",
+    "auditor_role": "Wave 20 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-24T11:34:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2006-06-21",
+    "prior_art_citations": [
+      "Neil Gaiman and John Romita Jr., Eternals Vol. 3 #1\u20134 (Marvel Comics, June\u2013October 2006), introducing the fictional former Soviet republic of Vorozheika and deputy Prime Minister 'Ivan Druig'."
+    ],
+    "summary": "Cross-article bisection traced the exact parenthetical string first to Druig revid 69689405 (2006-08-14, parent 69687343: 'deputy Prime Minister of Vorozheika (a country to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is using the name \"Ivan Druig\"') and 55 days later to Features of the Marvel Universe revid 80306146 (2006-10-08, parent 77834659), both completely unsourced. Less than 17 hours before CBR published on 2019-08-25, Druig revid 912325356 (2019-08-24T19:29:52Z) read 'deputy Prime Minister of Vorozheika (a [[fictional country]] to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is currently using the name Ivan Druig', while Features of the Marvel Universe revid 911617909 (2019-08-20) carried 'Vorozheika \u2013 a country to the northeast of Chechnya'. CBR reproduced the exact 18-word parenthetical sequence verbatim on 2019-08-25, and on 2024-02-01 (revid 1201835082) Wikipedia cited CBR back onto Features of the Marvel Universe, where it remains live at HEAD revid 1391605511."
+  },
+  "sha256_fingerprint": "7015e3b59e1ce63ff8ca2a7ad5d4e4974a72d3ef9746f974966872e171016217"
+}

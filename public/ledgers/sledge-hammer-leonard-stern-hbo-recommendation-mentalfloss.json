@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0131",
+  "slug": "sledge-hammer-leonard-stern-hbo-recommendation-mentalfloss",
+  "wikipedia_article": "Sledge Hammer!",
+  "pageid": 870082,
+  "cohort": "Wave 20 \u2014 Vector C: 9.5-Year [citation needed] Laundering via 9-Point Listicle Mirror (Wikipedia -> Mental Floss -> Wikipedia)",
+  "claim_text": "When HBO approached Leonard Stern, former producer of Get Smart, about developing such a show, Stern recommended Alan Spencer's 'Sledge Hammer!' idea.",
+  "core_anchor": "Stern recommended Spencer's \"Sledge Hammer!\" idea",
+  "timeline": {
+    "t0_origin": {
+      "revid": 44453533,
+      "parentid": 44449907,
+      "timestamp": "2006-03-19T03:56:02Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=44453533&oldid=44449907",
+      "edit_comment": "/* Origins */ rework section",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "When [[HBO]] approached [[Leonard Stern]], the producer of ''[[Get Smart!]]'' about developing such a show, Stern recommended Spencer's \"Sledge Hammer!\" idea."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 823768908,
+      "timestamp": "2018-02-03T08:14:45Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "When [[HBO]] approached [[Leonard B. Stern]], former producer of ''[[Get Smart]]'', about developing such a show, Stern recommended Spencer's \"Sledge Hammer!\" idea.{{Citation needed|date=July 2013}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-02-11",
+      "verified_true_pub_date_iso": "2018-02-11",
+      "url": "https://www.mentalfloss.com/article/86343/11-bulletproof-facts-about-sledge-hammer",
+      "title": "11 Bulletproof Facts About Sledge Hammer!",
+      "publisher_or_work": "Mental Floss",
+      "verbatim_echo_quote": "2. IT ALMOST ENDED UP AT HBO. Leonard Stern, who produced the 1960s spy spoof Get Smart, knew of Spencer's script and connected him with HBO. The network wasn't sure what to make of the excessive violence and dark humor and wanted Spencer to revise it to fit the persona of Rodney Dangerfield, who they wanted to have starring in the project.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1133908090,
+      "timestamp": "2023-01-16T02:26:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1133908090&oldid=1133906826",
+      "edit_comment": "Added requested citation to Production history",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 11.9,
+    "launder_delay_days_t1_to_t2": 1800,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W20-03",
+    "auditor_role": "Wave 20 Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-24T11:34:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2004-07-27",
+    "prior_art_citations": [
+      "Alan Spencer production commentary on Anchor Bay Entertainment's Sledge Hammer! Season One DVD release (2004) and Spencer's later September 19, 2022 retrospective interview recounting Leonard Stern pitching the pilot to HBO."
+    ],
+    "summary": "Verified exact unsourced introduction at revid 44453533 (2006-03-19, absent in parent 44449907), tagged {{Citation needed|date=July 2013}} and still carrying that tag eight days before T1 at revid 823768908 (2018-02-03). Pre-2006 online archival sweeps found zero indexed web or print mentions pairing 'Leonard Stern', 'Sledge Hammer', and 'HBO' (suggesting the 2006 Wikipedia editor summarized unindexed 2004 DVD audio commentary from memory). Mental Floss (2018-02-11, JSON-LD datePublished verified) cited zero sources across items 1\u201310 and reproduced 9 distinct production facts already sitting in Wikipedia revid 823768908 (Leonard Stern/Get Smart -> HBO -> Rodney Dangerfield rewrite, rejected Danny Elfman theme, laugh-track battle, Peter Gabriel 'Sledgehammer' bump, 'Trust me, I know what I'm doing', nuclear detonation cliffhanger, Marvel comic adaptation, and Bill Bixby). At T2 revid 1133908090 (2023-01-16, 'Added requested citation to Production history'), an editor cleared the 9.5-year-old {{Citation needed}} tag using Mental Floss, remaining live at HEAD revid 1390067858."
+  },
+  "sha256_fingerprint": "d0cd648e84dd2269f8895c158c5ceeca2ae228b732fe82df1081c704129872c6"
+}

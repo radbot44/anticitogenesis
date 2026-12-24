@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0132",
+  "slug": "the-everly-brothers-keep-a-lovin-me-columbia-drop-grunge",
+  "wikipedia_article": "The Everly Brothers",
+  "pageid": 102943,
+  "cohort": "Wave 20 \u2014 Vector A: [citation needed] Clearance via Multi-Beat Biography Echo (Wikipedia -> Grunge -> Wikipedia)",
+  "claim_text": "Their 'Keep a-Lovin' Me', which Don wrote and composed, flopped, and they were dropped from the Columbia label.",
+  "core_anchor": "dropped from the Columbia label",
+  "timeline": {
+    "t0_origin": {
+      "revid": 698123108,
+      "parentid": 698122699,
+      "timestamp": "2016-01-04T03:46:46Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=698123108&oldid=698122699",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Despite affiliation with RCA Victor, Atkins somehow arranged for the Everly Brothers to record for [[Columbia Records]] in early 1956. Their \"Keep A' Lovin' Me,\" which Don wrote, flopped, and they were dropped from the Columbia label."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1031881452,
+      "timestamp": "2021-07-04T06:58:09Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Despite affiliation with RCA Victor, Atkins somehow  arranged for the Everly Brothers to record for [[Columbia Records]] in early 1956. Their \"Keep a-Lovin' Me\", which Don wrote and composed, flopped, and they were dropped from the Columbia label.{{Citation needed|date=April 2020}} Atkins introduced the Everly Brothers to [[Wesley Rose]], of [[Acuff-Rose]] music publishers."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-07-22",
+      "verified_true_pub_date_iso": "2021-07-22",
+      "url": "https://www.grunge.com/468223/the-untold-truth-of-the-everly-brothers/",
+      "title": "The Untold Truth Of The Everly Brothers",
+      "publisher_or_work": "Grunge",
+      "verbatim_echo_quote": "The Everly Brothers' first single for Columbia, titled \"Keep A' Lovin Me,\" was also their last. The single flopped and Columbia dropped the brothers, but Atkins still believed in their talent. He introduced them to music executive Wesley Rose of Acuff-Rose music publishers, who recognized their talent as songwriters.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1043750602,
+      "timestamp": "2021-09-11T19:40:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1043750602&oldid=1043607950",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 5.55,
+    "launder_delay_days_t1_to_t2": 51,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W20-04",
+    "auditor_role": "Wave 20 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-24T11:34:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1984-01-01",
+    "prior_art_citations": [
+      "Roger White, Walk Right Back: The Story of the Everly Brothers ( Plexus Publishing, 1984), documenting the November 1955 Nashville Columbia session ('Keep A'Lovin' Me', Columbia 4-21496, released February 1956) and subsequent move via Chet Atkins and Wesley Rose to Acuff-Rose and Cadence Records."
+    ],
+    "summary": "Exact binary bisection located the unsourced birth of the 'flopped, and they were dropped from the Columbia label' sentence at revid 698123108 (2016-01-04T03:46:46Z, absent in parent 698122699). By T1-1d (revid 1031881452, 2021-07-04), the sentence carried {{Citation needed|date=April 2020}}. While Grunge (2021-07-22, HTTP 200) links inline to external pages (studiob.org, kmaland.com, shsu.edu) for surrounding paragraphs, its 'Keep A' Lovin Me' flopped -> Columbia dropped the brothers -> Atkins introduced them to Wesley Rose of Acuff-Rose music publishers -> songwriter deal -> Cadence Records passage carries zero external citation and follows Wikipedia's exact six-beat narrative sequence and lexical verbs ('flopped', 'dropped', 'introduced... to... Wesley Rose of Acuff-Rose music publishers'). Fifty-one days later, at revid 1043750602 (2021-09-11), an editor replaced {{Citation needed|date=April 2020}} with that Grunge URL, where it remains live at HEAD revid 1390953240."
+  },
+  "sha256_fingerprint": "2c00720c990c9472e9bbb7bbce49eb26e7dc4aa1d1f205285c536f1a48fbb6b2"
+}
