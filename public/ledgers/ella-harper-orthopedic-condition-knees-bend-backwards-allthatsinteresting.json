@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0134",
+  "slug": "ella-harper-orthopedic-condition-knees-bend-backwards-allthatsinteresting",
+  "wikipedia_article": "Ella Harper",
+  "pageid": 27092703,
+  "cohort": "Wave 21 \u2014 Vector A: 16-Year Creation-Edit Medical Phrasing Double-Laundered Within 90 Seconds (Wikipedia -> All That's Interesting & Historic Mysteries -> Wikipedia)",
+  "claim_text": "Ella Harper was born with an extremely rare orthopedic condition that caused her knees to bend backwards, called congenital genu recurvatum.",
+  "core_anchor": "orthopedic condition that caused her knees to bend backwards",
+  "timeline": {
+    "t0_origin": {
+      "revid": 358079821,
+      "parentid": 0,
+      "timestamp": "2010-04-24T21:02:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=358079821",
+      "edit_comment": "Created new article on Ella Harper \"Camel Girl\"",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "She was born with an orthopedic condition that caused her knees to bend backwards, called congenital genu recurvatum. This deformity is very rare and relatively unknown. Her preference to walk on all fours resulted in her nickname \"Camel Girl\"."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1078599377,
+      "timestamp": "2022-03-22T10:44:24Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "was born with an extremely rare [[Musculoskeletal disorder|orthopedic condition]] that caused her knees to bend backwards, called ''congenital [[genu recurvatum]]''. Her preference to walk on all fours resulted in her nickname \"Camel Girl\"."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-10-24",
+      "verified_true_pub_date_iso": "2022-10-24",
+      "url": "https://allthatsinteresting.com/today-in-history/december-19",
+      "title": "December 19 \u2014 Today in History (1932: Ella Harper Dies)",
+      "publisher_or_work": "All That's Interesting",
+      "verbatim_echo_quote": "Born in 1870 with a rare orthopedic condition called genu recurvatum that caused her knees to bend backward, Harper had risen to fame as a circus attraction due to her preference for walking on all fours.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1362925279,
+      "timestamp": "2026-07-07T00:57:18Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1362925279&oldid=1356037574",
+      "edit_comment": "Added citation",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 12.5,
+    "launder_delay_days_t1_to_t2": 1352,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W21-02",
+    "auditor_role": "Wave 21 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-25T01:32:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1886-01-01",
+    "prior_art_citations": [
+      "W. H. Harris's Nickel Plate Circus 1886 Ella Harper pitch card and J. Tithonus Pednaud, 'Ella Harper \u2014 The Camel Girl', The Human Marvels (May 8, 2006)."
+    ],
+    "summary": "Verified that Ella Harper's creation revision (revid 358079821, 2010-04-24, parentid 0) introduced the unsourced phrasing 'She was born with an orthopedic condition that caused her knees to bend backwards, called congenital genu recurvatum... Her preference to walk on all fours resulted in her nickname \"Camel Girl\"' (zero pre-2010 web or print occurrences of that formulation). By revid 1078599377 (2022-03-22, still active on 2022-10-23), the unsourced lead sentence read 'was born with an extremely rare orthopedic condition that caused her knees to bend backwards, called congenital genu recurvatum. Her preference to walk on all fours...' Both Historic Mysteries (2021-09-21, Wayback capture 20261204032300) and All That's Interesting (2022-10-24, direct HTTP 200, adding an erroneous '1932: Ella Harper Dies' heading despite her 1921 death certificate) echoed that exact phrasing. On 2026-07-07, two edits 90 seconds apart (revids 1362925279 and 1362925497) attached both circular blogs directly onto the 2010 sentence, where both <ref name='ATI'> and <ref name='HistoricMysteries'> remain live at HEAD revid 1381188809."
+  },
+  "sha256_fingerprint": "7b5eb3792eed9573258df5ba69ca7edd1c37e78053a542b133455093a8cb06ca"
+}

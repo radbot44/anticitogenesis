@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0136",
+  "slug": "dakota-fanning-towne-lake-arts-center-woodstock-cheatsheet",
+  "wikipedia_article": "Dakota Fanning",
+  "pageid": 6162301,
+  "cohort": "Wave 21 \u2014 Vector C: 10-Year Three-Sentence Childhood-Bio Scrape & Anachronistic Venue Echo (Wikipedia -> Showbiz Cheat Sheet -> Wikipedia)",
+  "claim_text": "When Fanning was a small child, she was an actress at the Towne Lake Arts Center in Woodstock, Georgia, starring in small plays.",
+  "core_anchor": "Towne Lake Arts Center in Woodstock",
+  "timeline": {
+    "t0_origin": {
+      "revid": 523765549,
+      "parentid": 523204516,
+      "timestamp": "2012-11-19T00:56:51Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=523765549&oldid=523204516",
+      "edit_comment": "/* 1999\u20132003 */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "When Fanning was a small child, she was an actor at the Towne Lake Arts Center in [[Woodstock, GA]] starring in small plays, then in 2000, Fanning began acting at the age of five after appearing on a [[Tide (brand)|Tide]] [[Television advertisement|commercial]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1132109135,
+      "timestamp": "2023-01-07T08:33:56Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "When Fanning was a small child, she was an actress at the Towne Lake Arts Center in [[Woodstock, Georgia]], starring in small plays. In 1999, at the age of five, she began her professional acting career, appearing in a [[Tide (brand)|Tide]] television commercial. Her first significant acting job was a guest role in the [[NBC]] prime-time drama ''[[ER (TV series)|ER]]''"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2023-01-09",
+      "verified_true_pub_date_iso": "2023-01-10",
+      "url": "https://www.cheatsheet.com/entertainment/dakota-fanning-says-pressure-go-child-star-adult-actor-make-crazy.html/",
+      "title": "Dakota Fanning Says the Pressure to Go From Child Star to Adult Actor 'Would Make You Crazy'",
+      "publisher_or_work": "Showbiz Cheat Sheet",
+      "verbatim_echo_quote": "Fanning started acting as a child, performing in plays at the Towne Lake Arts Center in Woodstock, Georgia. When she was just five, she made her professional acting debut in a 1999 Tide commercial. Her first major acting role was as a guest star on the NBC primetime medical drama ER.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1170533679,
+      "timestamp": "2023-08-15T16:35:01Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1170533679&oldid=1169927164",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 10.14,
+    "launder_delay_days_t1_to_t2": 217,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W21-04",
+    "auditor_role": "Wave 21 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-25T01:32:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2011-07-07",
+    "prior_art_citations": [
+      "Unattributed Fandango celebrity capsule biography ('Dakota Fanning Biography', dated July 7, 2011), mentioning Towne Lake Arts Center; contrasted with early 2001\u20132002 profiles placing four-year-old Fanning at a Conyers/Covington community playhouse and Woodstock Arts institutional records dating Towne Lake Arts Center's founding to 2002."
+    ],
+    "summary": "Exact binary bisection from 2006 to 2012 confirmed revid 523765549 (2012-11-19, parent 523204516) as the unsourced Wikipedia introduction of 'at the Towne Lake Arts Center in Woodstock, GA starring in small plays' followed by 'age of five... Tide commercial'. Two days before T1, revid 1132109135 (2023-01-07) paired three consecutive sentences: (1) plays at the Towne Lake Arts Center in Woodstock, Georgia, (2) 1999 age-five professional acting debut in a Tide commercial, and (3) first significant acting job as a guest role on the NBC prime-time drama ER\u2014plus a lead list of roles ('Lily in The Secret Life of Bees, Cherie Currie in The Runaways, and Jane in The Twilight Saga'). Showbiz Cheat Sheet (published 2023-01-09 EST / 2023-01-10T01:21:00Z UTC, HTTP 200) reproduced all three consecutive sentences and the three-role list in identical order without attribution, and was cited back onto the Towne Lake Arts Center sentence at revid 1170533679 (2023-08-15), remaining live at HEAD revid 1392829868."
+  },
+  "sha256_fingerprint": "d79cf3e773b73f004b3c4aafb4ea8ea5d05e3330698116d9cebdbce373454fa6"
+}

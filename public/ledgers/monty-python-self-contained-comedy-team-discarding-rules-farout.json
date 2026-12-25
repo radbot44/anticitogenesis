@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0133",
+  "slug": "monty-python-self-contained-comedy-team-discarding-rules-farout",
+  "wikipedia_article": "Monty Python",
+  "pageid": 18942,
+  "cohort": "Wave 21 \u2014 Vector B: 17-Year Multi-Paragraph Lead Scrape & Same-Sentence Return (Wikipedia -> Far Out Magazine -> Wikipedia)",
+  "claim_text": "A self-contained comedy team responsible for both writing and performing their work, the Pythons had creative control that allowed them to experiment with form and content, discarding rules of television comedy.",
+  "core_anchor": "experiment with form and content, discarding",
+  "timeline": {
+    "t0_origin": {
+      "revid": 82774057,
+      "parentid": 82593334,
+      "timestamp": "2006-10-21T06:51:19Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=82774057&oldid=82593334",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The group's influence on comedy has often been compared to [[The Beatles]]' influence on [[music]]: a self-contained comedy team responsible for both writing and performing their work, the Pythons' creative control allowed them to experiment with form and content, discarding the established rules of television comedy and breaking new ground for those who came after"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1016532923,
+      "timestamp": "2021-04-07T17:44:53Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Loosely structured as a sketch show, but with an innovative [[Stream of consciousness writing|stream-of-consciousness]] approach aided by Gilliam's animation, it pushed the boundaries of what was acceptable in style and content. A self-contained comedy team responsible for both writing and performing their work, the Pythons had creative control which allowed them to experiment with form and content, discarding rules of television comedy. Following their television work, they began making films, including ''[[Monty Python and the Holy Grail]]'' (1975)"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-04-20",
+      "verified_true_pub_date_iso": "2021-04-20",
+      "url": "https://web.archive.org/web/20250728181953/https://faroutmagazine.co.uk/george-harrison-love-affair-with-monty-python/",
+      "title": "George Harrison's remarkable love affair with Monty Python",
+      "publisher_or_work": "Far Out Magazine",
+      "verbatim_echo_quote": "the show was loosely structured as a sketch show but featured a highly innovative stream-of-consciousness approach, aided by the absurd animation of Terry Gilliam. In a style indicative of the time, it pushed the boundaries of what was acceptable in style and content. This was not the only ground-breaking element of 'The Pythons'. They were a self-contained team of comics, responsible for the writing and performance of their work. This gave them total creative control, allowing them to experiment with form and content, discarding the rules of television comedy.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1187114342,
+      "timestamp": "2023-11-27T15:36:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1187114342&oldid=1187051316",
+      "edit_comment": "source",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 14.5,
+    "launder_delay_days_t1_to_t2": 951,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W21-01",
+    "auditor_role": "Wave 21 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-25T01:32:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1969-10-05",
+    "prior_art_citations": [
+      "General BBC comedy histories and Monty Python biographies documenting the troupe's writer-performer autonomy on Monty Python's Flying Circus (1969\u20131974), with zero pre-2006 occurrences of Wikipedia's compound sentence."
+    ],
+    "summary": "Verified true unsourced birth of the lead characterization at revid 82774057 (2006-10-21, parent 82593334 was a normal image edit lacking the clause). Pre-2006 searches for 'self-contained comedy team' and 'experiment with form and content, discarding' paired with 'Monty Python' returned zero matches. Thirteen days before T1, revid 1016532923 (2021-04-07) paired the 'loosely structured as a sketch show... stream-of-consciousness approach aided by Gilliam's animation, it pushed the boundaries of what was acceptable in style and content' sentence immediately above 'A self-contained comedy team responsible for both writing and performing their work, the Pythons had creative control which allowed them to experiment with form and content, discarding rules of television comedy. Following their television work, they began making films, including Monty Python and the Holy Grail (1975).' Far Out Magazine (2021-04-20, verified via Wayback capture 20250728181953) reproduced all three consecutive sentences nearly verbatim, and at T2 revid 1187114342 (2023-11-27, edit summary 'source') Wikipedia attached that Far Out Magazine post directly onto its own 2006 sentence, where it remains live as <ref name='Handmade'> at HEAD revid 1390401155."
+  },
+  "sha256_fingerprint": "430d62cb2535cf393bff3e3f7fc8c8065b8cb9d0f90e0215a415e31965f78e80"
+}
