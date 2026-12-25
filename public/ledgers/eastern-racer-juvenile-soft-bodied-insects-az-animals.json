@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0137",
+  "slug": "eastern-racer-juvenile-soft-bodied-insects-az-animals",
+  "wikipedia_article": "Eastern racer",
+  "pageid": 4958245,
+  "cohort": "Wave 22 \u2014 Vector A: 16-Year [citation needed] Laundering via Explicit Wikipedia-Sourced Explainer (Wikipedia -> A-Z Animals -> Wikipedia)",
+  "claim_text": "Juveniles often consume soft-bodied insects and other small invertebrates.",
+  "core_anchor": "soft-bodied insects",
+  "timeline": {
+    "t0_origin": {
+      "revid": 54083646,
+      "parentid": 50990190,
+      "timestamp": "2006-05-19T20:12:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=54083646&oldid=50990190",
+      "edit_comment": "minor edits",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Juveniles often consume soft-bodied [[insect]]s, such as [[cricket]]s and [[moth]]s."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1081990234,
+      "timestamp": "2022-04-10T19:55:19Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Juveniles often consume soft-bodied [[insect]]s, such as [[crickets]] and [[moth]]s {{Citation needed|date=April 2011}}."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-05-06",
+      "verified_true_pub_date_iso": "2022-05-06",
+      "url": "https://a-z-animals.com/animals/eastern-racer/",
+      "title": "Eastern Racer Animal Facts - Coluber constrictor constrictor - A-Z Animals",
+      "publisher_or_work": "A-Z Animals",
+      "verbatim_echo_quote": "Juvenile racers eat insects and other smaller invertebrates. ... Eastern racers are found mainly in the United States east of the Rocky Mountains. There are also populations in Mexico, Belize, Guatemala, and the Canadian provinces of Saskatchewan and British Columbia. ... Sources: Wikipedia / Accessed May 3, 2022",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1100780263,
+      "timestamp": "2022-07-27T17:08:27Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1100780263&oldid=1081990234",
+      "edit_comment": "/* Behavior */",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 15.97,
+    "launder_delay_days_t1_to_t2": 82,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W22-01",
+    "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-25T11:38:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2001-10-01",
+    "prior_art_citations": [
+      "Shewchuk, C. H., & Austin, J. D. (2001), 'Food habits of the racer (Coluber constrictor mormon) in the northern part of its range', The Herpetological Journal, 11(4), documenting insectivory in juvenile and small Coluber constrictor."
+    ],
+    "summary": "Binary bisection across Eastern racer's 2006\u20132022 history isolated revid 54083646 (2006-05-19, parent 50990190) as the unsourced birth of 'Juveniles often consume soft-bodied insects, such as crickets and moths.' By April 2011 the sentence was tagged {{Citation needed|date=April 2011}}, remaining unsourced at revid 1081990234 (2022-04-10). On 2022-05-06, A-Z Animals published its Eastern Racer profile explicitly listing 'Wikipedia / Accessed May 3, 2022' as its lead source while mirroring both juvenile insect/invertebrate diet and Wikipedia's geographic distribution list ('United States east of the Rocky Mountains... Mexico, Belize, Guatemala'). On 2022-07-27 (revid 1100780263), an editor cleared the 11-year-old [citation needed] tag by attaching A-Z Animals directly to the clause, where it remains live at HEAD (oldid=1387339813)."
+  },
+  "sha256_fingerprint": "e177f875fe287f7423c557191d05d94130d2fd5a32b3254c9d3f7c29a70c1a5d"
+}

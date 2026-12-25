@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0138",
+  "slug": "scarlet-kingsnake-eastern-coral-snake-sympatric-az-animals",
+  "wikipedia_article": "Scarlet kingsnake",
+  "pageid": 610844,
+  "cohort": "Wave 22 \u2014 Vector A: Explicit Wikipedia-Cited Species Profile Laundered onto 8-Year Unsourced Mimicry Clause (Wikipedia -> A-Z Animals -> Wikipedia)",
+  "claim_text": "...which included the eastern coral snake (Micrurus fulvius), a venomous species which the scarlet kingsnake resembles and with which the scarlet kingsnake is partly sympatric.",
+  "core_anchor": "partly sympatric",
+  "timeline": {
+    "t0_origin": {
+      "revid": 593056939,
+      "parentid": 589785810,
+      "timestamp": "2014-01-30T02:56:30Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=593056939&oldid=589785810",
+      "edit_comment": "Taxomonic accuracy, habitat additions, development of coloration.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "which included the coral snake ''([[Micrurus fulvius]])'', a [[venomous]] [[species]] which the scarlet kingsnake resembles and with which the scarlet kingsnake is partly [[sympatric]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1065777092,
+      "timestamp": "2022-01-15T07:10:07Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "which included the eastern coral snake ''([[Micrurus fulvius]])'', a [[venomous]] [[species]] which the scarlet kingsnake resembles and with which the scarlet kingsnake is partly [[sympatric]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-01-25",
+      "verified_true_pub_date_iso": "2022-01-25",
+      "url": "https://web.archive.org/web/20220205165114/https://a-z-animals.com/animals/scarlet-kingsnake/",
+      "title": "Scarlet Kingsnake Animal Facts - Lampropeltis elapsoides - A-Z Animals",
+      "publisher_or_work": "A-Z Animals",
+      "verbatim_echo_quote": "Its colors mimic those of the coral snake, which is venomous. ... Wikipedia, Available here: https://en.wikipedia.org/wiki/Micrurus_fulvius",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1159542222,
+      "timestamp": "2023-06-11T00:44:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1159542222&oldid=1159539828",
+      "edit_comment": "citations people, CITATIONS! I added a few!",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 7.99,
+    "launder_delay_days_t1_to_t2": 502,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W22-02",
+    "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-25T11:38:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1998-01-01",
+    "prior_art_citations": [
+      "Conant, R., & Collins, J. T. (1998), A Field Guide to Reptiles & Amphibians: Eastern and Central North America; Harper, G. R., & Pfennig, D. W. (2008), documenting Batesian mimicry and partial sympatry between Lampropeltis elapsoides and Micrurus fulvius."
+    ],
+    "summary": "MediaWiki bisection verified that revid 593056939 (2014-01-30, parent 589785810) introduced the unsourced clause comparing Scarlet kingsnake to the venomous eastern coral snake (Micrurus fulvius) 'with which the scarlet kingsnake is partly sympatric.' At T1-1d (revid 1065777092, 2022-01-15) the sentence remained completely uncited. Ten days later, on 2022-01-25 (verified via HTTP 200 Wayback snapshot 20220205165114), A-Z Animals published its Scarlet Kingsnake fact sheet echoing coral-snake venomous mimicry while explicitly citing https://en.wikipedia.org/wiki/Micrurus_fulvius in its bibliography (rendered on the live page as 'Wikipedia / Accessed January 23, 2022') and omitting the technical term 'sympatric' altogether. On 2023-06-11 (revid 1159542222, edit summary 'citations people, CITATIONS! I added a few!'), an editor attached A-Z Animals to the 2014 sentence while clearing a May 2023 {{cn}} tag in the same paragraph; the circular ref remains live at HEAD (oldid=1390667090)."
+  },
+  "sha256_fingerprint": "7a148530850cc92d8257ef327c1616aa02a9f3a6f5df3e5d768d96d7c31fea4c"
+}

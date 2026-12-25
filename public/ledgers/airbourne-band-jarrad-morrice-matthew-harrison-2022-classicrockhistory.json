@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0141",
+  "slug": "airbourne-band-jarrad-morrice-matthew-harrison-2022-classicrockhistory",
+  "wikipedia_article": "Airbourne (band)",
+  "pageid": 13078470,
+  "cohort": "Wave 22 \u2014 Vector B: Unsourced 2022 Lineup-Succession Chain Echoed by ClassicRockHistory & Cited Back (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
+  "claim_text": "Harrison was replaced by Jarrad Morrice on rhythm guitar and backing vocals during mid-2022.",
+  "core_anchor": "replaced by Jarrad Morrice",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1085037533,
+      "parentid": 1082654591,
+      "timestamp": "2022-04-28T02:06:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1085037533&oldid=1082654591",
+      "edit_comment": "member status update",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Roads amicably left in 2017, after a short tenure Mathew Harrison was replaced by Jarrad Morrice on rhythm guitar and backing vocals in 2022."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1122592791,
+      "timestamp": "2022-11-18T11:24:52Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Roads amicably left in 2017, Mathew Harrison joined in 2018 and was replaced by Jarrad Morrice on rhythm guitar and backing vocals in mid-2022."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-11-26",
+      "verified_true_pub_date_iso": "2022-11-26",
+      "url": "https://www.classicrockhistory.com/top-10-airbourne-songs/",
+      "title": "Top 10 Airbourne Songs",
+      "publisher_or_work": "ClassicRockHistory.com",
+      "verbatim_echo_quote": "However, as of 2017, Roads has moved on. He was first replaced by Matthew Harrison before Jarrad Morrice took over in 2022.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1166082353,
+      "timestamp": "2023-07-19T07:47:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1166082353&oldid=1166029613",
+      "edit_comment": "better ref needed for Brett Tyrrell permanently replacing Jarrad Morrice; Morrice still member in June 2023 see ref [58];",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 0.58,
+    "launder_delay_days_t1_to_t2": 235,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W22-05",
+    "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-25T11:37:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "No trade-press articles in Blabbermouth, Loudwire, NME, or Wall of Sound reported Jarrad Morrice replacing Matthew Harrison prior to T0 (2022-04-28) or T1 (2022-11-26); Morrice's live touring appearances with Airbourne in mid-2022 are independently attested only by August 2022 concert photographs."
+    ],
+    "summary": "Revision diffing confirmed revid 1085037533 (2022-04-28, parent 1082654591) added the unsourced three-guitarist succession sentence ('Roads amicably left in 2017, after a short tenure Mathew Harrison was replaced by Jarrad Morrice on rhythm guitar and backing vocals in 2022'). Because Airbourne issued no formal trade-press announcement when Morrice took over live rhythm-guitar duties in 2022, rock outlets carried zero pre-November-2022 coverage of the change, whereas Wikipedia mirrors (Fandom, Music Festival Wizard, Metallian) copied Wikipedia's sentence verbatim. On 2022-11-26 (no dateModified header, HTTP 200), Millie Zeiler's ClassicRockHistory.com listicle 'Top 10 Airbourne Songs' echoed Wikipedia's three-step sequence ('as of 2017, Roads has moved on. He was first replaced by Matthew Harrison before Jarrad Morrice took over in 2022'), and on 2023-07-19 (revid 1166082353) an editor cited Zeiler (co-cited alongside a June 2023 Getty concert photo caption) to verify the 2022 succession, where it remains live at HEAD (oldid=1388142077)."
+  },
+  "sha256_fingerprint": "1e649955000dcdaeabc6229849a476170db9a56f4ecf7cff6ed4272b2aa2fe38"
+}

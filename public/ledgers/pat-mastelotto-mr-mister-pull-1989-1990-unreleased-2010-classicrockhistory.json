@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0140",
+  "slug": "pat-mastelotto-mr-mister-pull-1989-1990-unreleased-2010-classicrockhistory",
+  "wikipedia_article": "Pat Mastelotto",
+  "pageid": 44542,
+  "cohort": "Wave 22 \u2014 Vector B: 12-Year Unsourced Discography Clause Mirrored by ClassicRockHistory & Cited Back (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
+  "claim_text": "They recorded four albums, with the fourth, Pull, recorded in 1989\u20131990 but remaining unreleased until late 2010.",
+  "core_anchor": "unreleased until late 2010",
+  "timeline": {
+    "t0_origin": {
+      "revid": 474130331,
+      "parentid": 463543863,
+      "timestamp": "2012-01-31T00:40:25Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=474130331&oldid=463543863",
+      "edit_comment": "/* Career */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "They recorded four albums, with the fourth \"[[Pull (album)|Pull]]\", recorded in 1989-1990 but remaining unreleased until late 2010."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1227724296,
+      "timestamp": "2024-06-07T13:13:13Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "They recorded four albums, with the fourth, ''[[Pull (Mr. Mister album)|Pull]]'', recorded in 1989\u20131990 but remaining unreleased until late 2010."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2024-06-09",
+      "verified_true_pub_date_iso": "2024-06-09",
+      "url": "https://www.classicrockhistory.com/complete-list-of-mr-mister-albums-and-songs",
+      "title": "Complete List Of Mr. Mister Albums And Songs",
+      "publisher_or_work": "ClassicRockHistory.com",
+      "verbatim_echo_quote": "Pull is the fourth studio album by Mr. Mister, recorded in 1989-1990 but released in 2010 by Little Dume Recordings. The album was recorded at various studios in Los Angeles, including Ocean Way Recording, and co-produced by Mr. Mister and Paul DeVilliers. Although recorded during the band\u2019s original run, it remained unreleased until 2010.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1259690770,
+      "timestamp": "2024-11-26T15:11:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1259690770&oldid=1259689123",
+      "edit_comment": "/* Early years and Mr. Mister */Citation for Mr. Mister",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 12.36,
+    "launder_delay_days_t1_to_t2": 170,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W22-04",
+    "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-25T11:40:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2010-11-23",
+    "prior_art_citations": [
+      "Little Dume Recordings liner notes for Mr. Mister, Pull (released November 23, 2010) and Richard Page interview with Popdose (August 11, 2010), confirming 1989\u20131990 recording sessions with co-producer Paul DeVilliers and late-2010 release."
+    ],
+    "summary": "Deep revision bisection back to Pat Mastelotto's 2002 creation isolated revid 474130331 (2012-01-31, parent 463543863) as the exact edit that expanded 'They recorded four albums, with the fourth remaining unreleased' into the unsourced sentence 'They recorded four albums, with the fourth \"Pull\", recorded in 1989-1990 but remaining unreleased until late 2010.' That sentence remained completely uncited for 12.36 years through T1-1d (revid 1227724296, 2024-06-07). Two days later, on 2024-06-09, Brian Kachejian's ClassicRockHistory.com listicle synthesized Wikipedia's Pull (Mr. Mister album) infobox/lead and Pat Mastelotto wording almost clause-for-clause ('fourth studio album by Mr. Mister, recorded in 1989-1990... Ocean Way Recording... Paul DeVilliers... it remained unreleased until 2010') without inline sources, and on 2024-11-26 (revid 1259690770) an editor cited ClassicRockHistory.com directly onto Pat Mastelotto's 2012 sentence, where it remains live at HEAD (oldid=1392132142)."
+  },
+  "sha256_fingerprint": "19b6237cdf96e270ecd258f6c16d7a84565ac25fb9fd413bcbe74a8f4ed74152"
+}

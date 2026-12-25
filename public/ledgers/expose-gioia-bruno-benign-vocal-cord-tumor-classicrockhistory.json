@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0139",
+  "slug": "expose-gioia-bruno-benign-vocal-cord-tumor-classicrockhistory",
+  "wikipedia_article": "Expos\u00e9 (group)",
+  "pageid": 210506,
+  "cohort": "Wave 22 \u2014 Vector B: 16-Year Unsourced Band-Lineup Narrative Echoed by Music Listicle & Cited Back (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
+  "claim_text": "In 1990, while touring with Expos\u00e9, Bruno began having throat problems, which was later linked to a benign tumor on her vocal cords. Ultimately, Bruno could not sing for several years and was replaced by Kelly Moneymaker in 1992.",
+  "core_anchor": "benign tumor on her vocal cords",
+  "timeline": {
+    "t0_origin": {
+      "revid": 9274143,
+      "parentid": 9260169,
+      "timestamp": "2005-01-10T18:05:29Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=9274143&oldid=9260169",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In the middle of [[1990]], Bruno began having throat problems which soon turned out to be a benign tumor in her vocal cords. The group took time off from their schedule in hopes that she would recover. But her health only worsened, and she was finally replaced by [[Kelly Moneymaker]] in [[1992]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1009429124,
+      "timestamp": "2021-02-28T15:11:50Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In August 1990, while touring with Expos\u00e9, Bruno began having throat problems\u2014later linked to a benign tumor on her vocal cords\u2014which caused the group to cut the tour short. The group took time off from their schedule in hopes that she would recover. Ultimately, Bruno lost her voice, and could not sing at all for several years\u2014she also had to keep talking to a minimum. She was replaced by [[Kelly Moneymaker]] in 1992."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2021-03-29",
+      "verified_true_pub_date_iso": "2021-03-29",
+      "url": "https://www.classicrockhistory.com/top-10-expose-songs/",
+      "title": "Top 10 Expos\u00e9 Songs",
+      "publisher_or_work": "ClassicRockHistory.com",
+      "verbatim_echo_quote": "After the success of both of these albums, Gioia Bruno was forced to leave the group due to vocal problems caused by a benign tumor on her vocals chords. Singer Kelly Moneymaker replaced Gioia Bruno for the group\u2019s third album which was nowhere as successful as the group\u2019s first two albums.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1269569546,
+      "timestamp": "2025-01-15T09:06:01Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1269569546&oldid=1269472782",
+      "edit_comment": "added 2 references",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 16.22,
+    "launder_delay_days_t1_to_t2": 1388,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W22-03",
+    "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-25T11:37:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1992-10-01",
+    "prior_art_citations": [
+      "1992 Arista Records promotional biographies and contemporary pop press noting Kelly Moneymaker replacing Gioia Bruno for Expos\u00e9's 1992 self-titled third album; corroborated by Gioia Bruno's first-person retrospective interview (Rediscover the 80s, 2020-09) describing a benign tumor inside her left vocal cord."
+    ],
+    "summary": "Revision diff verification confirmed that revid 9274143 (2005-01-10, parent 9260169) introduced the unsourced three-sentence account linking Gioia Bruno's 1990 throat problems to 'a benign tumor in her vocal cords' and her 1992 replacement by Kelly Moneymaker. Over the next sixteen years, that exact phrasing ('throat problems... benign tumor on/in her vocal cords... replaced by Kelly Moneymaker') was copied verbatim across Songfacts, radio station capsules (NJ 101.5, 2015), and Last.fm while remaining totally unsourced on Wikipedia at T1-1d (revid 1009429124, 2021-02-28). On 2021-03-29 (dateModified 93 minutes after datePublished, HTTP 200), Emily Fagan's ClassicRockHistory.com listicle 'Top 10 Expos\u00e9 Songs' echoed the exact sequence ('vocal problems caused by a benign tumor on her vocals chords [sic]. Singer Kelly Moneymaker replaced Gioia Bruno') with zero inline attribution, and on 2025-01-15 (revid 1269569546) an editor attached ClassicRockHistory.com as the sole footnote for the 20-year-old paragraph, still live at HEAD (oldid=1387449092)."
+  },
+  "sha256_fingerprint": "a6c2aea9d7b4d1bd95e3ac49a6a899a30c1430a379a000ba7c76a665e47617d3"
+}
