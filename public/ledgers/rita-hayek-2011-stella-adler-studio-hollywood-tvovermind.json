@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0142",
+  "slug": "rita-hayek-2011-stella-adler-studio-hollywood-tvovermind",
+  "wikipedia_article": "Rita Hayek",
+  "pageid": 25617020,
+  "cohort": "Wave 23 \u2014 Vector C: 7-Year Unsourced Bio Addition Garbled by TVOvermind & Used to Clear [citation needed] (Wikipedia -> TVOvermind -> Wikipedia)",
+  "claim_text": "In 2011, she took acting courses at the Stella Adler Studio of Acting in Hollywood.",
+  "core_anchor": "Stella Adler Studio of Acting",
+  "timeline": {
+    "t0_origin": {
+      "revid": 415269053,
+      "parentid": 405751071,
+      "timestamp": "2011-02-22T05:01:43Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=415269053&oldid=405751071",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 2011 She attended intensive acting courses at the Stella Adler studio of acting in Hollywood."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 792747583,
+      "timestamp": "2017-07-28T12:10:23Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Hayek (Hayek is Arabic for \"Weaver\") studied acting at the Institut National des Beaux Arts (National Institute Of Fine Arts or INBA), at Beirut Lebanese University. In 2011, she took acting courses at the Stella Adler Studio of Acting in Hollywood."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-01-29",
+      "verified_true_pub_date_iso": "2018-01-29",
+      "url": "https://tvovermind.com/five-things-didnt-know-rita-hayek/",
+      "title": "Five Things You Didn't Know About Rita Hayek",
+      "publisher_or_work": "TVOvermind",
+      "verbatim_echo_quote": "Not only is Hayek a native of Lebanon, but she actually launched her acting career by attending the National Des Beaux-Arts school at Beirut Lebanese University. She also studied acting at the Stella Adler Studio of Acting once she arrived in Hollywood.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 855463040,
+      "timestamp": "2018-08-18T13:44:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=855463040&oldid=855462682",
+      "edit_comment": "/* Biography */",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 6.94,
+    "launder_delay_days_t1_to_t2": 201,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W23-01",
+    "auditor_role": "Wave 23 Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-26T01:28:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Pre-2011-02-22 archival searches across English, French, and Arabic press ('Rita Hayek' / '\u0631\u064a\u062a\u0627 \u062d\u0627\u064a\u0643' + 'Stella Adler' / '\u0633\u062a\u064a\u0644\u0627 \u0623\u062f\u0644\u0631') returned zero pre-T0 results; revid 415269053 inserted 'In 2011 She attended intensive acting courses at the Stella Adler studio of acting in Hollywood' in February 2011 without any reference. At T1-1d (revid 792747583, 2017-07-28), the unsourced sentence immediately followed Wikipedia's idiosyncratic phrasing 'studied acting at the Institut National des Beaux Arts... at Beirut Lebanese University.' On 2018-01-29, TVOvermind ('Five Things You Didn't Know About Rita Hayek', HTTP 200) compressed and garbled that exact two-sentence pair into 'attending the National Des Beaux-Arts school at Beirut Lebanese University. She also studied acting at the Stella Adler Studio of Acting once she arrived in Hollywood.' After a May 2018 maintenance pass tagged the sentence {{Citation needed|date= May 2018}} (present in parent revid 855462682), revid 855463040 (2018-08-18) cleared the tag by citing TVOvermind, where it remains live at HEAD (oldid=1357262594)."
+  },
+  "sha256_fingerprint": "255f9047acd360fc7ea09ecc2eb7bcb7708d0f3ba1653bd6fde87abdc64be8be"
+}

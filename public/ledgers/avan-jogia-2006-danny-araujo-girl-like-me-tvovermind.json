@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0145",
+  "slug": "avan-jogia-2006-danny-araujo-girl-like-me-tvovermind",
+  "wikipedia_article": "Avan Jogia",
+  "pageid": 19197013,
+  "cohort": "Wave 23 \u2014 Vector C: Full-Article Five-Item Listicle Scrape Cited Back onto 9-Year Unsourced Debut Sentence (Wikipedia -> TVOvermind -> Wikipedia)",
+  "claim_text": "His first role came in 2006, when he portrayed Danny Araujo\u2013the younger brother of teenage transgender woman Gwen Araujo\u2013in the biographical television film A Girl Like Me: The Gwen Araujo Story, directed by Agnieszka Holland.",
+  "core_anchor": "portrayed Danny Araujo",
+  "timeline": {
+    "t0_origin": {
+      "revid": 236603062,
+      "parentid": 236602219,
+      "timestamp": "2008-09-06T06:13:03Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=236603062&oldid=236602219",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Avan Jogia''' (born February 9, 1992) in [[w:Vancouver, British Columbia|Vancouver, British Columbia]],is a [[Canadian]] [[actor]] who first began acting in 2006, as Danny Araujo in [[A Girl Like Me:The Gwen Araujo Story]] Directed by Oscar nominated  [[Agieszka Holland]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 790329277,
+      "timestamp": "2017-07-13T01:18:24Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Jogia first came to prominence with his portrayal of Danny Araujo in the 2006 biographical television film ''[[A Girl Like Me: The Gwen Araujo Story]]''. After moving to the United States in his late teens, he had landed various television roles ... His first role came in 2006, when he portrayed Danny Araujo\u2013the younger brother of  teenage [[transgender]] woman [[Murder of Gwen Araujo|Gwen Araujo]]\u2013in the biographical television film ''[[A Girl Like Me: The Gwen Araujo Story]]'', directed by [[Agnieszka Holland]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-07-16",
+      "verified_true_pub_date_iso": "2017-07-16",
+      "url": "https://tvovermind.com/five-things-didnt-know-avan-jogia/",
+      "title": "Five Things You Didn't Know About Avan Jogia",
+      "publisher_or_work": "TVOvermind",
+      "verbatim_echo_quote": "He first became a prominent figure in 2006 when he portrayed Danny Araujo in \u2018A Girl Like Me: The Gwen Araujo Story\u2019. ... The actor, who is a dual citizen of Canada and the United Kingdom, moved to the United States during his teens. It was at this stage in his life that Jogia began getting small roles in television.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 917313067,
+      "timestamp": "2019-09-23T07:59:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=917313067&oldid=915846766",
+      "edit_comment": "/* Early life */",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 8.86,
+    "launder_delay_days_t1_to_t2": 799,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W23-04",
+    "auditor_role": "Wave 23 Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-26T01:28:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2006-06-19",
+    "prior_art_citations": [
+      "Lifetime Television broadcast credits for A Girl Like Me: The Gwen Araujo Story (premiered June 19, 2006, directed by Agnieszka Holland), crediting Avan Jogia as Danny Araujo."
+    ],
+    "summary": "Revision bisection confirmed revid 236603062 (2008-09-06, parent 236602219) introduced the unsourced debut credit ('first began acting in 2006, as Danny Araujo in A Girl Like Me:The Gwen Araujo Story Directed by Oscar nominated Agieszka Holland'). At T1-1d (revid 790329277, 2017-07-13), both the lead ('Jogia first came to prominence with his portrayal of Danny Araujo... After moving to the United States in his late teens, he had landed various television roles') and the Career debut sentence remained unsourced. Three days later, on 2017-07-16, Aiden Mason's TVOvermind listicle ('Five Things You Didn't Know About Avan Jogia', HTTP 200) paraphrased the entire opening paragraph sentence-for-sentence ('first became a prominent figure in 2006 when he portrayed Danny Araujo... moved to the United States during his teens... began getting small roles in television') and drew items 2, 4, and 5 from the same revision ('Straight But Not Narrow', 'Andre Pochon', 'Heather Wilk', 'Tim Curry' in 'Muppet Treasure Island', 'Gujarati' / 'Hinduism' / 'spiritual'). On 2019-09-23 (revid 917313067), an editor wired TVOvermind directly onto the unsourced 2006 Danny Araujo debut sentence, where it remains live at HEAD (oldid=1392659590)."
+  },
+  "sha256_fingerprint": "98261ffdf2f001c802cdb94d0ba9d89dffb543d350b48a18eb96106cb18b89da"
+}

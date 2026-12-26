@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0147",
+  "slug": "world-map-lake-klejtrup-stone-shaped-like-jutland-amusingplanet",
+  "wikipedia_article": "World Map at Lake Klejtrup",
+  "pageid": 3262732,
+  "cohort": "Wave 24 \u2014 Vector A: 10-Year Unsourced Founding Clause Echoed by Blog Explicitly Crediting 'Sources: Wikipedia' & Cited Back for a Decade (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "claim_text": "In 1943, S\u00f8ren Poulsen, the creator of the World Map, was working on the drainage of the surrounding meadows. He found a stone shaped like Jutland, which inspired him to create a small world of his own.",
+  "core_anchor": "create a small world of his own",
+  "timeline": {
+    "t0_origin": {
+      "revid": 29471315,
+      "parentid": 0,
+      "timestamp": "2005-11-28T10:45:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=29471315",
+      "edit_comment": "",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 1943, in connection with the drainage of the surrounding meadows, the finding of a stone, shaped like Jutland, inspired S\u00f8ren Poulsen to create a small world of his own."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 559187420,
+      "timestamp": "2013-06-10T06:57:55Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In 1943, [[S\u00f8ren Poulsen]], the creator of the World Map, was working on the drainage of the surrounding meadows. He found a stone shaped like [[Jutland]], which inspired him to create a small world of his own."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-11-21",
+      "verified_true_pub_date_iso": "2015-11-21",
+      "url": "https://www.amusingplanet.com/2015/11/the-world-map-at-lake-klejtrup.html",
+      "title": "The World Map at Lake Klejtrup",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "In 1943, S\u00f8ren Poulsen was working on the drainage of the surrounding meadows when he found a stone shaped like Jutland, inspiring him to create a small world of his own. ... Sources: Wikipedia via Atlas Obscura",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 738566594,
+      "timestamp": "2016-09-09T18:59:35Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=738566594&oldid=692693858",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 9.98,
+    "launder_delay_days_t1_to_t2": 293,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W24-02",
+    "auditor_role": "Wave 24 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-26T02:34:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1969-01-01",
+    "prior_art_citations": [
+      "Danish local history and Verdenskortet ved Klejtrup S\u00f8 park brochures (Hobro, Denmark, established by S\u00f8ren Poulsen 1944\u20131969), recounting Poulsen unearthing a Jutland-shaped stone during 1943 meadow drainage; pre-2005 English web searches show zero indexed hits for Wikipedia's exact translated phrasing 'create a small world of his own'."
+    ],
+    "summary": "Tracing World Map at Lake Klejtrup back to parentid=0 revealed that the unsourced English phrasing ('drainage of the surrounding meadows... stone, shaped like Jutland, inspired S\u00f8ren Poulsen to create a small world of his own') entered at article creation (revid 29471315, 2005-11-28) and was lightly smoothed on 2006-01-09 (revid 34537413), remaining completely unsourced through T1-1d (revid 559187420, 2013-06-10). Nearly ten years after T0, on 2015-11-21, Kaushik Patowary's Amusing Planet post (HTTP 200) merged the two sentences nearly word-for-word ('working on the drainage of the surrounding meadows when he found a stone shaped like Jutland, inspiring him to create a small world of his own') and explicitly printed 'Sources: Wikipedia via Atlas Obscura' (hyperlinking World_Map_at_Lake_Klejtrup on en.wikipedia.org) at the bottom of the article. On 2016-09-09 (revid 738566594), an editor attached Amusing Planet directly onto that sentence, where it has remained live at HEAD (oldid=1361441420) for over a decade."
+  },
+  "sha256_fingerprint": "0593e26fa5f3513c9b4eeb255164f2b76e5c772766f0c2cf8d4cdbc11aaa495b"
+}

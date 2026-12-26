@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0144",
+  "slug": "x-american-band-country-at-war-new-life-modern-rock-classicrockhistory",
+  "wikipedia_article": "X (American band)",
+  "pageid": 34191,
+  "cohort": "Wave 23 \u2014 Vector B: 18-Year Dual Chart-Peak Clause & 7-Year [citation needed] Tag Cleared via ClassicRockHistory (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
+  "claim_text": "Despite this, it failed to become a hit, although two of its songs, \"Country at War\" and \"New Life,\" peaked at numbers 15 and 26 on the Billboard Modern Rock charts, respectively.",
+  "core_anchor": "peaked at numbers 15 and 26 on the Billboard Modern Rock charts",
+  "timeline": {
+    "t0_origin": {
+      "revid": 251908076,
+      "parentid": 251850238,
+      "timestamp": "2008-11-15T04:46:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=251908076&oldid=251850238",
+      "edit_comment": "/* History */ expanded history section",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Despite this, it failed to become a hit, although two of its songs, ''Country at War'' and ''New Life'' peaked at numbers 15 and 26 on the Billboard Modern Rock charts, respectively."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 909207324,
+      "timestamp": "2019-08-03T21:36:56Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Despite this, it failed to become a hit, although two of its songs, \"Country at War\" and \"New Life,\" peaked at numbers 15 and 26 on the Billboard Modern Rock charts, respectively.{{citation needed|date=May 2019}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2019-08-04",
+      "verified_true_pub_date_iso": "2019-08-04",
+      "url": "https://www.classicrockhistory.com/top-10-x-songs-musical-group/",
+      "title": "Top 10 X Songs (Musical Group)",
+      "publisher_or_work": "ClassicRockHistory.com",
+      "verbatim_echo_quote": "# 9 \u2013 New Life: \u201cNew Life\u201d hit number twenty six on the Billboard Modern Rock Tracks chart. \u201cNew Life\u201d has a more indie and alternative rock sound than X\u2019s earlier straight punk rock songs. ... # 8 \u2013 Country At War: \u201cCountry at War\u201d peaked at number fifteen on the Billboard Modern Rock Tracks chart.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1374701874,
+      "timestamp": "2026-09-13T16:35:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1374701874&oldid=1372793353",
+      "edit_comment": "/*1993\u20131995: First reunion, ''Hey Zeus!'' and ''Unclogged''*/ Billboard Modern Rock chart",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 10.72,
+    "launder_delay_days_t1_to_t2": 2597,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W23-03",
+    "auditor_role": "Wave 23 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-26T01:28:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1993-07-01",
+    "prior_art_citations": [
+      "1993 Billboard Modern Rock Tracks print chart listings for X's Mercury/Big Life album Hey Zeus! ('Country at War' and 'New Life', summer 1993); online searches show zero pre-2008 digitized web pages pairing the #15 and #26 peaks outside Wikipedia and its mirrors."
+    ],
+    "summary": "Revision diffing confirmed revid 251908076 (2008-11-15, parent 251850238) introduced the unsourced Hey Zeus! chart sentence ('two of its songs, Country at War and New Life peaked at numbers 15 and 26 on the Billboard Modern Rock charts, respectively') right after describing the album's 'alternative rock sound'. In May 2019 the sentence was tagged {{citation needed|date=May 2019}}, present in snapshot revid 909207324 on 2019-08-03T21:36:56Z. Fifteen hours later, on 2019-08-04T13:19:22+00:00, Jack Blare's ClassicRockHistory.com listicle 'Top 10 X Songs (Musical Group)' (HTTP 200) ranked #9 'New Life' ('hit number twenty six on the Billboard Modern Rock Tracks chart... more indie and alternative rock sound') and #8 'Country At War' ('peaked at number fifteen on the Billboard Modern Rock Tracks chart') back-to-back with zero primary chart references. Seven years later, on 2026-09-13 (revid 1374701874), an editor removed {{citation needed|date=May 2019}} by citing ClassicRockHistory.com, which remains live at HEAD (oldid=1391553215)."
+  },
+  "sha256_fingerprint": "44305e54b0dc271f2129cb1a04f7544ff0710b0ad4b4099be67b820145bd90c2"
+}

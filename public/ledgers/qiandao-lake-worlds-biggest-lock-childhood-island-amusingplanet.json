@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0146",
+  "slug": "qiandao-lake-worlds-biggest-lock-childhood-island-amusingplanet",
+  "wikipedia_article": "Qiandao Lake",
+  "pageid": 1827473,
+  "cohort": "Wave 24 \u2014 Vector A: 24-Word Verbatim Parenthetical ('Supposedly the World's Biggest Lock') Copied by Wikipedia-Citing Blog & Laundered as 'Reportedly' (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "claim_text": "Its more popular attractions include Bird Island, Snake Island, Monkey Island, Lock Island (reportedly featuring the world's biggest lock), and the Island to Remind You of Your Childhood.",
+  "core_anchor": "world's biggest lock",
+  "timeline": {
+    "t0_origin": {
+      "revid": 66545144,
+      "parentid": 44346858,
+      "timestamp": "2006-07-29T17:00:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=66545144&oldid=44346858",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "its more popular attractions include Bird Island, Snake Island, Lock Island (featuring supposedly the world's biggest lock), and, bizarrely enough, the Island to Remind You of Your Childhood."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 475657391,
+      "timestamp": "2012-02-07T22:41:17Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Its more popular attractions include Bird Island, Snake Island, Monkey Island, Lock Island (featuring supposedly the world's biggest lock), and the Island to Remind You of Your Childhood."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2012-05-30",
+      "verified_true_pub_date_iso": "2012-05-30",
+      "url": "https://www.amusingplanet.com/2012/05/qiandao-lake-thousand-island-lake-and.html",
+      "title": "Qiandao Lake: The Thousand Island Lake and Ancient Submerged Cities",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "Bird Island, Snake Island, Monkey Island, Lock Island (featuring supposedly the world's biggest lock), and the Island to Remind You of Your Childhood. ... Sources: 1, 2, 3, 4 [en.wikipedia.org/wiki/Qiandao_Lake], 5, 6",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1061578780,
+      "timestamp": "2021-12-22T15:22:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1061578780&oldid=1060195254",
+      "edit_comment": "/* Geography */ /* Submerged city of Shi Cheng */ Added citations",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 5.84,
+    "launder_delay_days_t1_to_t2": 3493,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W24-01",
+    "auditor_role": "Wave 24 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-26T02:34:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Pre-2006 archival searches returned zero hits for 'world's biggest lock' at Qiandao Lake; an October 27, 2004 Chinese Embassy tourism brief mentioned 'an island that will bring you back to your childhood' using unrelated wording and made zero mention of Lock Island or any world-record lock."
+    ],
+    "summary": "Revision diffing confirmed revid 66545144 (2006-07-29, parent 44346858) introduced the unsourced clause 'Bird Island, Snake Island, Lock Island (featuring supposedly the world's biggest lock), and, bizarrely enough, the Island to Remind You of Your Childhood' (expanded with 'Monkey Island' by T1-1d revid 475657391 on 2012-02-07). On 2012-05-30, Kaushik Patowary's Amusing Planet article (HTTP 200) copied all 24 consecutive words character-for-character\u2014including the parenthetical '(featuring supposedly the world's biggest lock)'\u2014and explicitly linked https://en.wikipedia.org/wiki/Qiandao_Lake as Source 4 in its footer. Nearly ten years later, on 2021-12-22 (revid 1061578780), an editor attached Amusing Planet directly to that sentence (subsequently smoothed to 'reportedly featuring the world's biggest lock'), where it remains live at HEAD (oldid=1385234513)."
+  },
+  "sha256_fingerprint": "639f2c46d63598f29f56feedf6aec4ee82f71c78a89d2f107daedfd687fbb8e8"
+}

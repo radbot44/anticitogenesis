@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0143",
+  "slug": "pataphysics-pataphor-coined-by-pablo-lopez-listverse",
+  "wikipedia_article": "'Pataphysics",
+  "pageid": 175149,
+  "cohort": "Wave 23 \u2014 Vector C: Nine-Word Verbatim Coinage Clause Echoed by Listverse & Cited Back (Wikipedia -> Listverse -> Wikipedia)",
+  "claim_text": "The pataphor is a term coined by writer and musician Pablo Lopez, for an unusually extended metaphor based on Alfred Jarry's 'science' of 'pataphysics'.",
+  "core_anchor": "a term coined by writer and musician Pablo Lopez",
+  "timeline": {
+    "t0_origin": {
+      "revid": 147269893,
+      "parentid": 145580728,
+      "timestamp": "2007-07-26T17:44:54Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=147269893&oldid=145580728",
+      "edit_comment": "+pataphor  from the deleted article, please discuss on talk page",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The ''pataphor'' ([[Spanish]]: ''pat\u00e1fora'') is a term coined by writer and musician Pablo Lopez (... \"Paul Avion\"), for an unusually extended metaphor based on Alfred Jarry's \"science\" of 'pataphysics."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 544991214,
+      "timestamp": "2013-03-17T16:36:58Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The ''pataphor'' ({{lang-es|pat\u00e1fora}}, {{lang-fr|pataphore}}), is a term coined by writer and musician Pablo Lopez (... \"Paul Avion\"), for an unusually extended metaphor based on Alfred Jarry's \"science\" of pataphysics."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-03-21",
+      "verified_true_pub_date_iso": "2013-03-21",
+      "url": "https://listverse.com/2013/03/21/10-supremely-nerdy-language-tidbits/",
+      "title": "10 Supremely Nerdy Language Tidbits",
+      "publisher_or_work": "Listverse",
+      "verbatim_echo_quote": "The pataphor, a term coined by writer and musician Pablo Lopez\u2014aka Paul Avion\u2014is an extension of a metaphor, wherein the imagined world where the metaphor actually begins creates its own reality, and other stuff happens in that reality.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 657060507,
+      "timestamp": "2015-04-18T17:35:43Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=657060507&oldid=655594971",
+      "edit_comment": "/* Pataphor */",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 5.65,
+    "launder_delay_days_t1_to_t2": 758,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W23-02",
+    "auditor_role": "Wave 23 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-26T01:28:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1991-05-01",
+    "prior_art_citations": [
+      "Lopez, P. A. (1991), 'Closet 'Pataphysics', Ellipsis: A Journal of Art, Ideas, and Literature, Vol. 19 (University of New Orleans); Cahiers du Coll\u00e8ge de 'Pataphysique n\u00b022 (December 2005); El Clar\u00edn de Chile, 'Pataf\u00edsica y Pat\u00e1foras' (March 2007)."
+    ],
+    "summary": "Revision inspection traced the exact defining clause 'The pataphor... is a term coined by writer and musician Pablo Lopez (\"Paul Avion\"), for an unusually extended metaphor based on Alfred Jarry's \"science\" of 'pataphysics' to revid 147269893 (2007-07-26, parent 145580728, merged from a deleted standalone article with only a self-published personal webpage link and zero independent reliable citations). Four days after revid 544991214 (2013-03-17) preserved that identical wording, Jamie Frater's Listverse article '10 Supremely Nerdy Language Tidbits' (2013-03-21, HTTP 200) lifted nine consecutive words verbatim plus the pseudonym ('The pataphor, a term coined by writer and musician Pablo Lopez\u2014aka Paul Avion'). On 2015-04-18 (revid 657060507), an editor wired Listverse directly onto the opening sentence of ==Pataphor== to supply third-party notability/sourcing, where it remains live at HEAD (oldid=1380308467) for over eleven years."
+  },
+  "sha256_fingerprint": "890ab0e1c295630ac17e6119167aaa83ad4b46f211e245df145950c8dcf131ba"
+}
