@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0152",
+  "slug": "art-scholl-top-gun-pitts-s2-spin-crash-listverse",
+  "wikipedia_article": "Art Scholl",
+  "pageid": 2148116,
+  "cohort": "Wave 25 \u2014 Vector C: Listicle Item Titled 'Top Gun Wikipedia Death' With Direct Outbound Wiki Link Cited Back onto Source Biography (Wikipedia -> Listverse -> Wikipedia)",
+  "claim_text": "He died during the filming of Top Gun when his Pitts S-2 camera plane failed to recover from a spin and plunged into the Pacific Ocean.",
+  "core_anchor": "Pitts S-2",
+  "timeline": {
+    "t0_origin": {
+      "revid": 17938072,
+      "parentid": 0,
+      "timestamp": "2005-07-01T04:44:37Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=17938072",
+      "edit_comment": "Art Scholl stub",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "He perished during filming of \"Top Gun\" when his Pitts S-2 camera plane never recovered from an inverted spin and plunged into the Pacific Ocean."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 171418400,
+      "timestamp": "2007-11-14T12:16:35Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "He died during filming of ''[[Top Gun (film)|Top Gun]]'' when his [[Pitts Special|Pitts S-2]] camera plane never recovered from an [[Spin (flight)|inverted flat spin]] and plunged into the [[Pacific Ocean]].  Scholl's last words were \"I have a problem -- I have a real problem.\" The exact cause of the fatal crash remains unknown, as neither the plane, nor Scholl's body, were ever recovered."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2007-12-07",
+      "verified_true_pub_date_iso": "2007-12-07",
+      "url": "https://listverse.com/2007/12/07/top-10-tragic-movie-set-deaths/",
+      "title": "Top 10 Tragic Movie Set Deaths",
+      "publisher_or_work": "Listverse",
+      "verbatim_echo_quote": "8. Top Gun Wikipedia Death: Art Scholl Renowned aerobatic pilot Art Scholl, 53, was hired to do in-flight camera work for the film. ... Scholl entered the spin, but was unable to recover from it and crashed his Pitts S-2 in to the Pacific Ocean off the Southern California coast. The cause of the accident remains unknown.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 641524240,
+      "timestamp": "2015-01-08T03:40:37Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=641524240&oldid=641460113",
+      "edit_comment": "more detail, refs",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 2.44,
+    "launder_delay_days_t1_to_t2": 2589,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W25-03",
+    "auditor_role": "Wave 25 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-26T11:46:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1985-09-18",
+    "prior_art_citations": [
+      "Los Angeles Times ('Famed Stunt Pilot Art Scholl Dies as Plane Plunges Into Sea', September 18, 1985, HTTP 200) and contemporary 1985 wire reports documenting Scholl's September 16, 1985 Pitts S-2A crash off Carlsbad, California during Top Gun aerial photography."
+    ],
+    "summary": "Revision verification confirmed Art Scholl opened unsourced on July 1, 2005 (revid 17938072, parentid=0) stating 'He perished during filming of \"Top Gun\" when his Pitts S-2 camera plane never recovered from an inverted spin and plunged into the Pacific Ocean,' expanded by T1-1d (revid 171418400, 2007-11-14) with 'Renowned aerobatic pilot' framing, 'flat spin', and 'The exact cause of the fatal crash remains unknown.' On December 7, 2007, Listverse published 'Top 10 Tragic Movie Set Deaths' (HTTP 200), embedding an explicit HTML link to en.wikipedia.org/wiki/Art_Scholl right inside the entry header ('8. Top Gun Wikipedia Death: Art Scholl') and paraphrasing the unsourced Wikipedia text. On January 8, 2015 (revid 641524240, parent 641460113, following a source-cleanup tag), an editor wired Listverse back onto Art Scholl, where it currently anchors the crash sentence at HEAD (oldid=1389155762)."
+  },
+  "sha256_fingerprint": "bcbc9d230848f6d1166a215524c00fb7e98d8fa39f641f858954b58b07ee6383"
+}

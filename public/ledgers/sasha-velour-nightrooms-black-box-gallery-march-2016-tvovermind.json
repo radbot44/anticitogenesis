@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0153",
+  "slug": "sasha-velour-nightrooms-black-box-gallery-march-2016-tvovermind",
+  "wikipedia_article": "Sasha Velour",
+  "pageid": 53982783,
+  "cohort": "Wave 25 \u2014 Vector C: 26-Day Rapid-Turnaround Listicle Scrape Cited Back onto Unsourced Solo-Exhibit Claim (Wikipedia -> TVOvermind -> Wikipedia)",
+  "claim_text": "another solo show entitled \"Nightrooms\", was held at the Black Box Gallery (located in Bizarre Bushwick) in Brooklyn in March 2016.",
+  "core_anchor": "Black Box Gallery",
+  "timeline": {
+    "t0_origin": {
+      "revid": 787265240,
+      "parentid": 787264896,
+      "timestamp": "2017-06-24T12:06:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=787265240&oldid=787264896",
+      "edit_comment": "adding career section from previous draft",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "A solo gallery show of her illustration work, \"Nightrooms\", was held at the Black Box Gallery in [[Brooklyn]] in March 2016 and her cut paper work was part of the group show \u201cConey Island Babies, Visual Artists from the Brooklyn Drag Scene\u201d at the Bureau of General Services Queer Division that opened in [[Manhattan]], October 2016."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 790328692,
+      "timestamp": "2017-07-13T01:12:12Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "A solo gallery show of Steinberg's illustration work, \"Nightrooms\", was held at the Black Box Gallery in [[Brooklyn]] in March 2016 and Steinberg's cut paper work was part of the group show \u201cConey Island Babies, Visual Artists from the Brooklyn Drag Scene\u201d at the Bureau of General Services Queer Division that opened in [[Manhattan]], October 2016."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-07-20",
+      "verified_true_pub_date_iso": "2017-07-20",
+      "url": "https://www.tvovermind.com/five-things-didnt-know-sasha-velour/",
+      "title": "Five Things You Didn't Know About Sasha Velour",
+      "publisher_or_work": "TVOvermind",
+      "verbatim_echo_quote": "Furthermore, Velour had a solo gallery to show her illustrative work in March 2016. It was called 'Nightrooms' and was shown at the Black Box Gallery in Brooklyn.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1014555382,
+      "timestamp": "2021-03-27T19:39:30Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1014555382&oldid=1014541960",
+      "edit_comment": "/* Career */ moved illustration and graphic design before rupauls drag race. Minor edits. Added information on second solo gallery show.",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 0.07,
+    "launder_delay_days_t1_to_t2": 1346,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W25-04",
+    "auditor_role": "Wave 25 Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-26T11:46:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2017-06-10",
+    "prior_art_citations": [
+      "Wayback Machine snapshot of sashavelour.com/about/ (2017-06-10, 14 days pre-T0, listing '2016 \"Night Rooms\" (art series for solo gallery exhibit)' without naming 'Black Box Gallery' or 'March 2016'); zero pre-2017-06-24 non-Wikipedia press hits attest 'Nightrooms' at 'Black Box Gallery' in 'March 2016'."
+    ],
+    "summary": "Revision bisection confirmed that Sasha Velour's parent revision 787264896 (2017-06-24T12:03:14Z) lacked any gallery history, and revid 787265240 (12:06:06Z, edit summary 'adding career section from previous draft') added the unsourced sentence 'A solo gallery show of her illustration work, \"Nightrooms\", was held at the Black Box Gallery in [[Brooklyn]] in March 2016.' Twenty-six days later, on July 20, 2017, Aiden Mason's TVOvermind listicle 'Five Things You Didn't Know About Sasha Velour' (HTTP 200) scraped all five list items directly from Wikipedia revid 790328692 (2017-07-13), writing 'Furthermore, Velour had a solo gallery to show her illustrative work in March 2016. It was called \"Nightrooms\" and was shown at the Black Box Gallery in Brooklyn.' On March 27, 2021 (revid 1014555382), Wikipedia attached TVOvermind back onto that exact sentence, where it remains live at HEAD (oldid=1386308756) and has propagated into Russian, French, Spanish, Catalan, and Portuguese Wikipedias."
+  },
+  "sha256_fingerprint": "9dfd202fa789726bc70fa995d4670236ca00507544d72a94f47f0f26f7a84c01"
+}

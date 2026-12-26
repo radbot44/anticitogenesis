@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0151",
+  "slug": "andrew-clemens-summer-vacations-sandpainting-amusing-planet",
+  "wikipedia_article": "Andrew Clemens",
+  "pageid": 12722628,
+  "cohort": "Wave 25 \u2014 Vector A: Twelve-Year [citation needed] Tag Cleared by Verbatim Blog Echo (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "claim_text": "Clemens' sandpainting career blossomed during his summer vacations from the State School, when he would spend time honing his craft.",
+  "core_anchor": "career blossomed during his summer vacations from the State School",
+  "timeline": {
+    "t0_origin": {
+      "revid": 150563781,
+      "parentid": 0,
+      "timestamp": "2007-08-11T08:58:37Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=150563781",
+      "edit_comment": "Created page with ''''Andrew Clemens''' ([[January 29]], [[1852]]-) was a sand artist from the [[U.S. state]] of [[Iowa]]...'",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Clemens [[sand art]] career blossomed during his summer vacations from the State School, when he would spend time honing his craft. He would collect naturally colored grains of sand from an area in [[Pikes Peak State Park]] known as Pictured Rocks."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 621694382,
+      "timestamp": "2014-08-17T23:08:37Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Clemens' [[sandpainting]] career blossomed during his summer vacations from the State School, when he would spend time honing his craft.{{Citation needed|date=October 2012}} He would collect naturally colored grains of [[sand]] from an area in [[Pikes Peak State Park]] known as Pictured Rocks."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-10-21",
+      "verified_true_pub_date_iso": "2014-10-21",
+      "url": "https://www.amusingplanet.com/2014/10/layered-sand-art-by-andrew-clemens.html",
+      "title": "Layered Sand Art by Andrew Clemens",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "Clemens' sandpainting career blossomed at the age of 13 during his summer vacations from the State School. He would collect naturally colored grains of sand from an area in Pikes Peak State Park known as Pictured Rocks, separate the sand grains into piles, by color, and used them to form the basis for his art.",
+      "lexical_echo_level": "NEAR_VERBATIM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1224937875,
+      "timestamp": "2024-05-21T11:41:09Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1224937875&oldid=1204298272",
+      "edit_comment": "Added some information and citations to the Art heading.",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 7.2,
+    "launder_delay_days_t1_to_t2": 3500,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W25-02",
+    "auditor_role": "Wave 25 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-26T11:46:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1945-05-01",
+    "prior_art_citations": [
+      "Marian Carroll Rischmueller, 'McGregor Sand Artist', The Palimpsest (State Historical Society of Iowa, May 1945) and Iowa School for the Deaf archival correspondence compiled by McGregor Public Library (confirming Clemens attended the Iowa Institution for the Education of the Deaf and Dumb during school terms, returned to McGregor in summer, and gathered colored sands from Pictured Rocks)."
+    ],
+    "summary": "Revision inspection verified that Andrew Clemens was created on August 11, 2007 (revid 150563781, parentid=0) with the unsourced sentences 'Clemens [[sand art]] career blossomed during his summer vacations from the State School, when he would spend time honing his craft. He would collect naturally colored grains of sand from an area in [[Pikes Peak State Park]] known as Pictured Rocks.' Flagged with {{Citation needed|date=October 2012}} prior to T1-1d (revid 621694382, 2014-08-17), the entire multi-sentence sequence ('Clemens' sandpainting career blossomed... during his summer vacations from the State School. He would collect naturally colored grains of sand from an area in Pikes Peak State Park known as Pictured Rocks, separate the sand grains into piles, by color...') was lifted nearly word-for-word by Kaushik Patowary on Amusing Planet on October 21, 2014 (HTTP 200) without attributing Wikipedia. Nearly ten years later, on May 21, 2024 (revid 1224937875), an editor replaced {{Citation needed|date=October 2012}} directly with that Amusing Planet URL, which remains live at HEAD (oldid=1389535413)."
+  },
+  "sha256_fingerprint": "9d1d463e6f41ba7b9c0c3abc3c866743a7970f22642952b717deab4efb57213d"
+}

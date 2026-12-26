@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0150",
+  "slug": "biel-water-4-5-kilometres-river-length-amusing-planet",
+  "wikipedia_article": "Biel Water",
+  "pageid": 27719864,
+  "cohort": "Wave 25 \u2014 Vector A: Unsourced River-Length Error Echoed With Explicit Wikipedia Footer Attribution and Cited Back (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "claim_text": "It runs for 4.5 kilometres from the Luggate Burn and the Whittinghame Water, via Stenton, Biel House, West Barns, and finally to Belhaven Bay with its rather unusual bridge, whose ends are submerged at high tide.",
+  "core_anchor": "runs for 4.5 kilometres from the",
+  "timeline": {
+    "t0_origin": {
+      "revid": 368184603,
+      "parentid": 368183779,
+      "timestamp": "2010-06-15T14:49:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=368184603&oldid=368183779",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "It runs for 4.5 metres from the [[Luggate Burn]] and the [[Whittinghame Water]] , via [[Stenton]], [[Biel House]], [[West Barns]], and finally to [[Belhaven Bay]] with its rather unusual bridge."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 589073878,
+      "timestamp": "2014-01-04T02:21:26Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "It runs for 4.5 kilometres from the [[Luggate Burn]] and the [[Whittinghame Water]], via [[Stenton]], [[Biel House]], [[West Barns]], and finally to [[Belhaven Bay]] with its rather unusual bridge."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-04-28",
+      "verified_true_pub_date_iso": "2015-04-28",
+      "url": "https://www.amusingplanet.com/2015/04/the-submerged-bridge-over-biel-water-in.html",
+      "title": "The Submerged Bridge Over Biel Water in Belhaven Bay",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay. ... Sources: VisitScotland / Photos of Edinburg / Wikipedia",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 840004415,
+      "timestamp": "2018-05-07T03:27:27Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=840004415&oldid=667811989",
+      "edit_comment": "add reference to explain why the bridge is unusual. (Otherwise the article describes it as a \"rather unusual bridge\" but with no explanation why.)",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 4.87,
+    "launder_delay_days_t1_to_t2": 1105,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W25-01",
+    "auditor_role": "Wave 25 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-26T11:46:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Forth Rivers Trust ('Biel Water': Catchment Size 77 km2, River Length 22 km) and OpenStreetMap / WaterwayMap hydrological geometry (main stem Biel Water from Luggate Burn / Whittinghame Water confluence to Belhaven Bay ~8.0\u20138.8 km); exhaustive pre-2010 Scottish gazetteer and hydrological searches returned zero attestations of a 4.5 km length prior to Wikipedia revids 368184603 / 368266103."
+    ],
+    "summary": "Revision bisection confirmed that Biel Water's creation stub (revid 368183779, 2010-06-15T14:42:57Z) contained no length figure; six minutes later, revid 368184603 (14:49:10Z) added the unsourced sentence 'It runs for 4.5 metres from the [[Luggate Burn]] and the [[Whittinghame Water]]... and finally to [[Belhaven Bay]] with its rather unusual bridge,' which revid 368266103 (22:46:53Z, edit summary 'Lengthened river') amended from '4.5 metres' to '4.5 kilometres.' On April 28, 2015, Kaushik Patowary's Amusing Planet post echoed that exact sentence ('It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay') and explicitly hyperlinked en.wikipedia.org/wiki/Biel_Water in its footer ('Sources: VisitScotland / Photos of Edinburg / Wikipedia'). On May 7, 2018 (revid 840004415), an editor attached Amusing Planet to the end of that sentence to explain the tidal bridge, inadvertently citing a Wikipedia-derived blog post for Wikipedia's erroneous 4.5 km river length\u2014which remains live at HEAD (oldid=1362492220) and has since spread into STV News (June 12, 2022)."
+  },
+  "sha256_fingerprint": "9cd6fb219fc5b82fb9439f70946fa5837f0621d642c7adfef09ca1dc63bbd476"
+}
