@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0163",
+  "slug": "ring-of-honor-rob-feinstein-trying-to-join-czw-whatculture",
+  "wikipedia_article": "Ring of Honor",
+  "pageid": 1068310,
+  "cohort": "Wave 28 \u2014 Vector C: Unsourced Wrestling Promotion Founding Clause ('After months of trying to join CZW') Echoed by WhatCulture Listicle and Wired Back Onto History Section",
+  "claim_text": "After months of trying to join Combat Zone Wrestling (CZW), RF Video's owner, Rob Feinstein, decided to fill the ECW void by starting his own pro wrestling promotion, and distributing its made-for-DVD/VHS productions exclusively through RF Video.",
+  "core_anchor": "After months of trying to join",
+  "timeline": {
+    "t0_origin": {
+      "revid": 537991019,
+      "parentid": 536570388,
+      "timestamp": "2013-02-13T04:30:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=537991019&oldid=536570388",
+      "edit_comment": "/* History */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "After months of trying to join CZW, RF Video's owner, Rob Feinstein, decided to fill the ECW void by starting his own pro wrestling promotion, and distributing its made-for-DVD/[[VHS]] productions exclusively through RF Video."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 717167847,
+      "timestamp": "2016-04-26T03:47:38Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "After months of trying to join CZW, RF Video's owner, Rob Feinstein, decided to fill the ECW void by starting his own pro wrestling promotion, and distributing its made-for-DVD/VHS productions exclusively through RF Video."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-04-27",
+      "verified_true_pub_date_iso": "2016-04-27",
+      "url": "https://web.archive.org/web/20250812132448/https://whatculture.com/wwe/10-things-you-didnt-know-about-ring-of-honor?page=3",
+      "title": "10 Things You Didn't Know About Ring Of Honor",
+      "publisher_or_work": "WhatCulture",
+      "verbatim_echo_quote": "The most notable was the original Extreme Championship Wrestling, and the downfall of that organisation in 2001 would leave RF needing something new to plug the gap. ECW had been the group's best-seller, but now it was gone. Originally, RF owner Rob Feinstein tried to make links with CZW, but was rebuffed. Going all out, he decided to help start a new wrestling promotion in early-2002, and that's how Ring Of Honor came to be.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1055580419,
+      "timestamp": "2021-11-16T17:49:23Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1055580419&oldid=1055430025",
+      "edit_comment": "citations needed for 'The Era of Honor Begins' and pre-PPV events; Code of Honor",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 3.2,
+    "launder_delay_days_t1_to_t2": 2029,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W28-01",
+    "auditor_role": "Wave 28 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-27T20:29:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2002-02-06",
+    "prior_art_citations": [
+      "Eric Garguilo CZW commentary interview (February 6, 2002) and Bob Magee, 'As I See It' pro-wrestling columns (PWBTS, October 7, 2002 and January 21, 2003), documenting that RF Video already filmed and distributed Combat Zone Wrestling (CZW) tapes prior to Rob Feinstein and Gabe Sapolsky's late-2001 split with CZW owner John Zandig over a proposed buyout deal."
+    ],
+    "summary": "Revision bisection corrected both T0 and T2: while revid 142366535 (2007-07-04) introduced the 'fill the ECW void' clause without mentioning CZW, revid 537991019 (2013-02-13T04:30:05Z) prepended the unsourced clause 'After months of trying to join CZW,' oversimplifying RF Video's existing 2000-2001 CZW video-distribution partnership and late-2001 buyout dispute with John Zandig into an outsider 'trying to join' narrative. Three years later (2016-04-27), Jamie Kennedy's WhatCulture listicle ('10 Things You Didn't Know About Ring Of Honor', page 3) echoed that unsourced Wikipedia framing ('Originally, RF owner Rob Feinstein tried to make links with CZW, but was rebuffed'). Wikipedia first added the WhatCulture URL lower in the History section on 2021-10-28 (revid 1052320512) and moved it directly onto 'exclusively through RF Video.' on 2021-11-16 (revid 1055580419), where it remains the sole citation for the sentence at HEAD (revid 1390440984)."
+  },
+  "sha256_fingerprint": "41cd521ad8f6d6bece382a88101de94f89bf7873a7e51261c973ebd04c3e6c43"
+}

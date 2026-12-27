@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0164",
+  "slug": "acme-corporation-1920s-alphabetized-yellow-pages-todayifoundout",
+  "wikipedia_article": "Acme Corporation",
+  "pageid": 51843,
+  "cohort": "Wave 28 \u2014 Vector C: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Acme_Corporation') Cited Back Onto 1920s Yellow Pages Origin Sentence",
+  "claim_text": "During the 1920s, the word was commonly used in the names of businesses to be listed toward the beginning of alphabetized telephone directories like the yellow pages, and implied being the best.",
+  "core_anchor": "alphabetized]] telephone directories like the [[yellow pages]]",
+  "timeline": {
+    "t0_origin": {
+      "revid": 276707174,
+      "parentid": 276706021,
+      "timestamp": "2009-03-12T08:39:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=276707174&oldid=276706021",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In the 1920s, when categorized business telephone directories (such as the [[Yellow Pages]]) began to be popular, business owners realized that businesses whose names began with \"A\" would get listed at the beginnings of their categories. A name implying that its company was the best was so much the better. The result was a flood of businesses named Ace or Acme"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 545519830,
+      "timestamp": "2013-03-19T21:25:13Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The name Acme became popular for businesses by the 1920s, when [[alphabetized]] business telephone directories such as the [[Yellow Pages]] began to be widespread. There were a flood of businesses named Acme"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-03-25",
+      "verified_true_pub_date_iso": "2013-03-25",
+      "url": "https://www.todayifoundout.com/index.php/2013/03/the-origin-of-the-looney-tunes-acme-name/",
+      "title": "The Origin of the Looney Tune's \"ACME\" Corporation Name",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "In the 1920s alphabetized phone books \u2013 like the Yellow Pages \u2013 were growing in popularity, resulting in businesses re-branding under a different name in order to get to the top of the list and get seen by more people. ACME was a hugely popular choice for a name at the time, since the letters AC are close to the beginning of the alphabet and the definition of the word suggests superiority.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 979567159,
+      "timestamp": "2020-09-21T13:27:32Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=979567159&oldid=967855889",
+      "edit_comment": "/* top */",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 4.04,
+    "launder_delay_days_t1_to_t2": 2737,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W28-02",
+    "auditor_role": "Wave 28 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-27T20:28:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2009-03-24",
+    "prior_art_citations": [
+      "Peggy Stern (dir.), Chuck Jones: Memories of Childhood (Turner Classic Movies premiere March 24, 2009, recording pre-2002 interviews in which Chuck Jones discussed businesses choosing 'Acme' to appear first in telephone directories) and pre-1920s Sears, Roebuck & Co. 'Acme' anvil/hardware catalogs."
+    ],
+    "summary": "HTML inspection of Nicola Quinn's March 25, 2013 Today I Found Out article ('The Origin of the Looney Tune's \"ACME\" Corporation Name') confirmed explicit attribution to Wikipedia: its 'Expand for References' block directly links 'ACME Corporation' -> http://en.wikipedia.org/wiki/Acme_Corporation. Six days before Quinn's post, revid 545519830 (2013-03-19, descending from unsourced T0 revid 276707174 on 2009-03-12) stated: 'The name Acme became popular for businesses by the 1920s, when [[alphabetized]] business telephone directories such as the [[Yellow Pages]] began to be widespread,' with T0 adding 'A name implying that its company was the best was so much the better.' Quinn closely paraphrased every element ('In the 1920s alphabetized phone books \u2013 like the Yellow Pages \u2013 were growing in popularity... and the definition of the word suggests superiority'). Wikipedia cited Today I Found Out back on 2020-09-21 (revid 979567159) and positioned it directly on the 1920s telephone-directories sentence on 2026-08-27 (revid 1371624522), where it remains live at HEAD (revid 1392556742)."
+  },
+  "sha256_fingerprint": "d8f7a34efa8fab5105a9edb758630de710c0eb316593462fbe8858c5258cd6c2"
+}

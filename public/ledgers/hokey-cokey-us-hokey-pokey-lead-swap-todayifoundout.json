@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0166",
+  "slug": "hokey-cokey-us-hokey-pokey-lead-swap-todayifoundout",
+  "wikipedia_article": "Hokey Cokey",
+  "pageid": 377646,
+  "cohort": "Wave 28 \u2014 Vector A: Source-Degradation Swap Replacing BBC America Footnote With Wikipedia-Derived Today I Found Out Explainer ('Expand for References: en.wikipedia.org/wiki/Hokey_cokey')",
+  "claim_text": "The Hokey Cokey (also known as Hokey Pokey in the United States) is a participation dance with a distinctive accompanying tune and lyric structure.",
+  "core_anchor": "Hokey Pokey",
+  "timeline": {
+    "t0_origin": {
+      "revid": 1808339,
+      "parentid": 0,
+      "timestamp": "2003-11-24T14:56:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1808339",
+      "edit_comment": "First stab at an article about the HP.  That's what its all about!",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The '''Hokey Pokey''' is a [[Novelty/Fad dance|novelty dance]] that became popular in the [[USA]] in the [[1950s]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 589567828,
+      "timestamp": "2014-01-07T08:01:37Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The '''hokey cokey''' ([[United Kingdom]]), '''hokey pokey''' ([[United States]], [[Canada]], [[Ireland]], [[Australia]], [[New Zealand]]), also known as '''okey cokey''', or '''cokey cokey''', is a [[participation dance]] with a distinctive accompanying tune and lyric structure."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-01-10",
+      "verified_true_pub_date_iso": "2014-01-10",
+      "url": "https://www.todayifoundout.com/index.php/2014/01/hokey-pokey/",
+      "title": "The Origin of the Hokey Pokey",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "There's no one definitive answer to where the Hokey Pokey (or Hokey Cokey) ultimately derives from. ... after all, it's called 'Hokey Cokey' in the UK. ... Across the pond, supposedly independent of Tabor's or Kennedy's work, in 1944, two musicians from Scranton PA named Robert Degan and Joe Brier made a record of a song called \u2013 wait for it \u2013 'The Hokey Pokey Dance.'",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1315645235,
+      "timestamp": "2025-10-07T21:02:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1315645235&oldid=1312947743",
+      "edit_comment": "Inverting first statement to be generic first and UK specific second.",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 10.13,
+    "launder_delay_days_t1_to_t2": 4288,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W28-04",
+    "auditor_role": "Wave 28 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-27T20:28:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1942-01-01",
+    "prior_art_citations": [
+      "Jimmy Kennedy, 'The Cokey Cokey' (1942 UK sheet music), Robert Degen & Joseph P. Brier, 'The Hokey Pokey Dance' (1944 US copyright; Margalit Fox, 'Robert Degen, Who Had a Hand in the Hokey Pokey, Dies at 104', The New York Times, December 3, 2009), and Fraser McAlpine, BBC America Anglophenia (2012)."
+    ],
+    "summary": "HTML inspection of Kathy Padden's January 10, 2014 Today I Found Out article ('The Origin of the Hokey Pokey') confirmed explicit attribution to Wikipedia: its 'Expand for References' block directly links 'Hokey cokey' -> http://en.wikipedia.org/wiki/Hokey_cokey (published three days after revid 589567828 on 2014-01-07, which carried {{more references|date=December 2013}}) and mirrors Wikipedia's UK/US naming contrast alongside its Hinkum-Booby, Al Tabor, Jimmy Kennedy, and Scranton PA Robert Degen/Joe Brier origin sequence. On 2025-10-07 (revid 1315645235), while reordering the opening lead sentence, an editor removed an independent 2012 BBC America reference and substituted Today I Found Out, which remains live on the opening sentence at HEAD (revid 1391962740)."
+  },
+  "sha256_fingerprint": "502ac60e10670de38655310516ebe67125c4676e0cde1c89523fe35f6e1a0add"
+}

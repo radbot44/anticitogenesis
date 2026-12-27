@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0165",
+  "slug": "broadcast-syndication-right-to-broadcast-lead-definition-todayifoundout",
+  "wikipedia_article": "Broadcast syndication",
+  "pageid": 327785,
+  "cohort": "Wave 28 \u2014 Vector A: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Broadcast_syndication') Wired Back as Sole Footnote on Opening Lead Definition",
+  "claim_text": "Broadcast syndication is the practice of content owners leasing the right to broadcast their content to other television stations or radio stations.",
+  "core_anchor": "right to broadcast",
+  "timeline": {
+    "t0_origin": {
+      "revid": 6881700,
+      "parentid": 6436884,
+      "timestamp": "2004-10-08T21:43:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=6881700&oldid=6436884",
+      "edit_comment": "rewrote to unify the article",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In the television industry, '''television syndication''' is the sale of the right to broadcast [[television program]]s to multiple [[television station]]s.  '''Off-network syndication''' is such a sale of a program that was originally run on [[network television]]: a [[rerun]].  '''First-run syndication''' is such a sale of a program that was designed to be broadcast for the first time as a syndicated show."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 660564863,
+      "timestamp": "2015-05-03T09:42:15Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "In [[broadcasting]], '''syndication''' is the licensing of the right to broadcast [[television program|television]] and [[radio program]]s by multiple [[television station|television]] and [[radio station]]s, without going through a [[broadcast network]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2015-05-04",
+      "verified_true_pub_date_iso": "2015-05-04",
+      "url": "https://www.todayifoundout.com/index.php/2015/05/broadcast-syndication/",
+      "title": "What It Means for a Show to Be Syndicated and How the Practice Got Started",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "Selling the right to broadcast a television or radio program to independent stations, syndication has enabled the modern system of 24/7 broadcasting by providing producers of content with a consistent revenue stream, and stations with enough programming to satisfy their eager audiences. ... First-run syndication refers to shows that have never been aired previously ... Off-network syndication refers to shows that were first aired on network television, and are being broadcast again (aka: re-run)",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1238869228,
+      "timestamp": "2024-08-06T03:25:40Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1238869228&oldid=1237603776",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 10.57,
+    "launder_delay_days_t1_to_t2": 3382,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W28-03",
+    "auditor_role": "Wave 28 Lead Forensic Verification",
+    "reviewed_at": "2026-12-27T20:33:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1997-01-01",
+    "prior_art_citations": [
+      "Horace Newcomb (ed.), Museum of Broadcast Communications Encyclopedia of Television (Chicago: Fitzroy Dearborn, 1997, 'Syndication' entry) and Sydney W. Head & Christopher H. Sterling, Broadcasting in America (Houghton Mifflin)."
+    ],
+    "summary": "Direct HTML inspection of Today I Found Out's May 4, 2015 article ('What It Means for a Show to Be Syndicated and How the Practice Got Started', published 2015-05-04T07:10:42Z) revealed six explicit Wikipedia links in its 'Expand for References' block, including http://en.wikipedia.org/wiki/Broadcast_syndication#History alongside The_Adventures_of_Superman_(radio), List_of_longest-running_U.S._syndicated_television_series, List_of_most-listened-to_radio_programs, Network_affiliate, and Owned-and-operated_station. Twenty-one hours before T1, Broadcast syndication (revid 660564863, 2015-05-03T09:42:15Z, carrying {{refimprove|date=April 2008}} and {{original research|date=February 2011}}, descending from unsourced T0 revid 6881700 on 2004-10-08) opened with 'the licensing of the right to broadcast television and radio programs by multiple television and radio stations' followed by '* First-run syndication refers to...' and '* Off-network syndication...'. Today I Found Out opened with 'Selling the right to broadcast a television or radio program to independent stations...' and 'First-run syndication refers to... Off-network syndication refers to...'. On 2024-08-06 (revid 1238869228, under a {{More citations needed|date=July 2024}} banner), an editor attached Today I Found Out as the sole footnote on Broadcast syndication's opening sentence, where it remains live at HEAD (revid 1393555840)."
+  },
+  "sha256_fingerprint": "85d9c6fc7ede2fe393c35ffc82233252647fe71d137a8517de2bfa5cbd434be0"
+}
