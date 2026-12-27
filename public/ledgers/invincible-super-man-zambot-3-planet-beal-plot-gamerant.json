@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0154",
+  "slug": "invincible-super-man-zambot-3-planet-beal-plot-gamerant",
+  "wikipedia_article": "Invincible Super Man Zambot 3",
+  "pageid": 2228132,
+  "cohort": "Wave 26 \u2014 Vector B: Seventeen-Year Unsourced Anime Plot Paragraph and 'Planet Beal' Romanization Scar Laundered via Game Rant to Clear {{Unsourced}} Tag",
+  "claim_text": "The series focuses on the survivors of the planet Beal, which was wiped out by a mysterious entity known as Gaizok. The few remaining survivors escaped to Earth... While attempting to start a new life, the Jin family prepared for a Gaizok invasion of Earth by building three vehicles which, when combined, form the super robot Zambot 3.",
+  "core_anchor": "planet Beal",
+  "timeline": {
+    "t0_origin": {
+      "revid": 24039462,
+      "parentid": 20840892,
+      "timestamp": "2005-09-26T00:53:07Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=24039462&oldid=20840892",
+      "edit_comment": "Added plot",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "There once existed a planet named Beal, until it was wiped out by a mysterious destructive entity known as Gaizok.  The few remaining survivors escaped to Earth and split into three families, named Jin, Kamie, and Kamikita respectively.  While attempting to start a new life, the collectively known \"Jin Family\" prepares for the inevitable Gaizok invasion on Earth and its giant mechanical beasts known as \"Mecha Boosts\".  In order to defend their new home, they have built three vehicles which when combined form the mighty Zambot 3."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 1107010115,
+      "timestamp": "2022-08-27T17:09:35Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "There once existed a planet named Beal, until it was wiped out by the mysterious entity known as Gaizok.  The few remaining survivors escaped to Earth and split into three families, named Jin, Kamie, and Kamikita respectively.  While attempting to start a new life, the collectively known \"Jin Family\" prepared for the inevitable Gaizok invasion on Earth and its giant mechanical beasts known as \"Mecha Boosts\".  To defend their new home, they built three vehicles which when combined form the mighty Zambot 3."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-09-04",
+      "verified_true_pub_date_iso": "2022-09-04",
+      "url": "https://gamerant.com/forgotten-awesome-1970s-anime/",
+      "title": "10 Forgotten 1970s Anime That Are Awesome",
+      "publisher_or_work": "Game Rant",
+      "verbatim_echo_quote": "When the planet Beal is destroyed by the villainous Gaizok, a few survivors hide away on earth and live as humans. However, the Jin family secretly worked to create machines to fight off Gaizok, ultimately developing three vehicles that combine to form the almighty Zambot 3.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1147832678,
+      "timestamp": "2023-04-02T13:25:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1147832678&oldid=1147831760",
+      "edit_comment": "Adding references, removing tag",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 16.94,
+    "launder_delay_days_t1_to_t2": 210,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W26-01",
+    "auditor_role": "Wave 26 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-27T01:44:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1977-10-08",
+    "prior_art_citations": [
+      "Nippon Sunrise broadcast of Muteki Chojin Zanbotto 3 (October 8, 1977 \u2013 March 25, 1978, ancestral homeworld Biaru-sei / 'Planet Bial'); pre-2005 English Sunrise historical summaries render the planet as 'Bial' rather than 'planet Beal' and do not contain Wikipedia's four-clause plot structure."
+    ],
+    "summary": "Revision bisection confirmed that parent revision 20840892 (2005-08-12) contained no plot section, and revid 24039462 (2005-09-26, edit summary 'Added plot') introduced the completely unsourced four-sentence synopsis ('There once existed a planet named Beal, until it was wiped out by a mysterious destructive entity known as Gaizok. The few remaining survivors escaped to Earth... the collectively known \"Jin Family\" prepares... built three vehicles which when combined form the mighty Zambot 3'). Nearly seventeen years later\u2014while the article carried {{Unsourced|date=May 2019}} at T1-1d (revid 1107010115, 2022-08-27)\u2014Danny Guan's September 4, 2022 Game Rant listicle '10 Forgotten 1970s Anime That Are Awesome' (HTTP 200) compressed those exact four sentences and the 'planet Beal' romanization ('mighty Zambot 3' -> 'almighty Zambot 3'). On April 2, 2023 (revid 1147832678, edit summary 'Adding references, removing tag'), an editor cited Game Rant onto the plot paragraph to retire {{Unsourced|date=May 2019}}, where it remains live at HEAD (oldid=1377356288)."
+  },
+  "sha256_fingerprint": "e4413341ea53a1e58cee6368b4c1768b2f13224fd5e646800f5d6b5ff6bfb990"
+}

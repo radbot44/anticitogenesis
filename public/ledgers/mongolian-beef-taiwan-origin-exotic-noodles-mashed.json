@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0155",
+  "slug": "mongolian-beef-taiwan-origin-exotic-noodles-mashed",
+  "wikipedia_article": "Mongolian beef",
+  "pageid": 5110889,
+  "cohort": "Wave 26 \u2014 Vector C: Unsourced 2006 Culinary Prose + 2018 Mongolian-Barbecue Conflation Laundered via Mashed to Clear [citation needed] on Lead 'Dish From Taiwan' Claim",
+  "claim_text": "Mongolian beef is a dish from Taiwan ... It is also believed to be chosen for marketing purposes to cultivate an exotic appeal around his establishment. After being introduced to the United States, the dish became a staple of Chinese-American cuisine, typically served with steamed rice or crispy fried glass noodles.",
+  "core_anchor": "somewhat misleading",
+  "timeline": {
+    "t0_origin": {
+      "revid": 61361149,
+      "parentid": 58487149,
+      "timestamp": "2006-06-30T12:00:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=61361149&oldid=58487149",
+      "edit_comment": "mongolian cuisine",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The name of this dish is somewhat misleading, because neither the ingredients used (besides the meat) nor the preparation methods applied have anything in common with traditional [[Mongolian cuisine]]. The term \"Mongolian\" is rather meant to imply a vaguely \"exotic\" type of food."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 954835314,
+      "timestamp": "2020-05-04T15:12:29Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The dish is often served over [[steamed rice]], or in the US, over crispy fried [[cellophane noodles]]. Mongolian beef is among the meat dishes developed in Taiwan where [[Chinese barbecue]] restaurants first appeared. Thus, none of the ingredients or the preparation methods are drawn from traditional [[Mongolian cuisine]]"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2020-06-29",
+      "verified_true_pub_date_iso": "2020-06-29",
+      "url": "https://www.mashed.com/222090/the-untold-truth-of-mongolian-beef/",
+      "title": "The Untold Truth Of Mongolian Beef",
+      "publisher_or_work": "Mashed",
+      "verbatim_echo_quote": "The name is somewhat misleading, as this dish doesn't come from Mongolia at all, but is instead a Chinese-Taiwanese creation. Since its introduction to the United States, where it's served atop steamed rice or fried glass noodles, it's become popular in America as well (via Devour Asia). The 'Mongolian' aspect of the name was attributed to the dish because the dish was invented at Mongolian barbecue restaurants in Taiwan, where they first sprung up. ... helped to lend an air of exoticness to the establishment.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1190394441,
+      "timestamp": "2023-12-17T17:09:50Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1190394441&oldid=1190377577",
+      "edit_comment": "Added citation as per request.",
+      "cleared_citation_needed_tag": true
+    },
+    "lag_years_t0_to_t1": 14.0,
+    "launder_delay_days_t1_to_t2": 1266,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W26-02",
+    "auditor_role": "Wave 26 Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-27T01:44:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1990-10-04",
+    "prior_art_citations": [
+      "U.S. Chinese-American restaurant menus (e.g., Nevada State Library archive 1990-10-04 'Mongolian beef, cashew chicken'; The Cadiz Record 1993-07-21) and Gary Marvin Davison & Barbara E. Reed, Culture and Customs of Taiwan (Greenwood, 1998, p. 144, documenting Wu Zhaonan's 1951 Taipei invention of griddle-cooked Mongolian barbecue rather than Chinese-American stir-fried Mongolian beef)."
+    ],
+    "summary": "Revision bisection traced Mongolian beef's unsourced core clauses to June\u2013July 2006: revid 61361149 (2006-06-30, parent 58487149, carrying {{unreferenced}}) introduced 'The name of this dish is somewhat misleading... meant to imply a vaguely \"exotic\" type of food,' and revid 63371323 (2006-07-12) added 'served over crispy fried [[cellophane noodles]].' On May 7, 2018 (revid 840110422), an editor conflated Taipei griddle-cooked Mongolian barbecue (Davison & Reed 1998, p. 144) with stir-fried Mongolian beef ('developed in Taiwan where Mongolian barbecue restaurants first appeared'). On June 29, 2020, Ben Fisher's Mashed article (HTTP 200) echoed all three layers ('The name is somewhat misleading... served atop steamed rice or fried glass noodles... invented at Mongolian barbecue restaurants in Taiwan, where they first sprung up... air of exoticness to the establishment'). On December 17, 2023 (revid 1190394441), Wikipedia wired Mashed onto the lead sentence '''Mongolian beef''' is a dish from [[Taiwan]] to clear {{Citation needed|date=September 2023}}, and revid 1281094952 (2025-03-18) cited Mashed twice more on 'exotic appeal' and 'crispy fried glass noodles'\u2014all three live at HEAD (oldid=1392640433)."
+  },
+  "sha256_fingerprint": "c3b4f399b8291e41b7ba52df63c40b32ff0274245f426718c95f3747f4a0b6fa"
+}

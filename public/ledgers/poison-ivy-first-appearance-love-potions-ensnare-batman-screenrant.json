@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0156",
+  "slug": "poison-ivy-first-appearance-love-potions-ensnare-batman-screenrant",
+  "wikipedia_article": "Poison Ivy (character)",
+  "pageid": 74154,
+  "cohort": "Wave 26 \u2014 Vector B: Unsourced Comic-Book Plot Generalization Merged Onto Batman #181 First Appearance, Echoed Four Days Later by Screen Rant, and Cited Back",
+  "claim_text": "In her first appearance, Ivy is established as having an attraction to Batman, and tries to convince Batman to join her side and creates love potions that ensnare him.",
+  "core_anchor": "love potions that",
+  "timeline": {
+    "t0_origin": {
+      "revid": 57358601,
+      "parentid": 57305708,
+      "timestamp": "2006-06-07T14:32:15Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=57358601&oldid=57305708",
+      "edit_comment": "Put first section into more proper intro",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "She has created love potions that have ensnared Batman, [[Superman]] and other strong-willed individuals."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 803665888,
+      "timestamp": "2017-10-03T21:54:51Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In her first appearance, Poison Ivy tries to convince Batman to join her side and creates love potions that ensnare him."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2017-10-07",
+      "verified_true_pub_date_iso": "2017-10-07",
+      "url": "https://screenrant.com/batman-poison-ivy-facts-trivia/",
+      "title": "16 Things You Didn't Know About Poison Ivy",
+      "publisher_or_work": "Screen Rant",
+      "verbatim_echo_quote": "Created in 1966 by by Robert Kanigher and Sheldon Moldoff, Poison Ivy first appeared in Batman #181. ... In her original meeting with the Dark Knight, she creates love potions to trap him.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 870615354,
+      "timestamp": "2018-11-25T23:48:39Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=870615354&oldid=870469924",
+      "edit_comment": "See article talk page",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 11.33,
+    "launder_delay_days_t1_to_t2": 414,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W26-03",
+    "auditor_role": "Wave 26 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-27T01:44:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1966-06-01",
+    "prior_art_citations": [
+      "Robert Kanigher and Sheldon Moldoff, 'Beware of -- Poison Ivy!', Batman #181 (DC Comics, June 1966); issue synopses (e.g., Atomic Junk Shop 2023-03-01) note Ivy attempts to woo Batman to her side and uses chloroformed lipstick rather than 'love potions', whereas pheromone/potion tropes belong to later storylines merged onto 'In her first appearance' on Wikipedia prior to October 3, 2017."
+    ],
+    "summary": "Full pre-2007 binary bisection across 677 revisions pinpointed revid 57358601 (2006-06-07, parent 57305708) as the unsourced birth of 'She has created love potions that have ensnared Batman.' Re-inserted as a bullet on June 24, 2017 (revid 787290842) and merged onto her 1966 debut by T1-1d (revid 803665888, 2017-10-03: 'In her first appearance, Poison Ivy tries to convince Batman to join her side and creates love potions that ensnare him'), that exact sentence was paraphrased four days later on October 7, 2017 by Britt Poteet's Screen Rant listicle '16 Things You Didn't Know About Poison Ivy' (HTTP 200: 'In her original meeting with the Dark Knight, she creates love potions to trap him'). First introduced to the section on December 7, 2017 (revid 814221907) and attached directly after 'creates love potions that ensnare him.' on November 25, 2018 (revid 870615354, parent 870469924), Screen Rant remains live on that sentence at HEAD (oldid=1393407101)."
+  },
+  "sha256_fingerprint": "8b22692c3f111329a71f885443b82e3cf6653d4ae1661e033ca8a1776901187d"
+}

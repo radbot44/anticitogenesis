@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0157",
+  "slug": "pollution-of-lake-karachay-drought-filled-in-unbelievable-facts",
+  "wikipedia_article": "Pollution of Lake Karachay",
+  "pageid": 41240661,
+  "cohort": "Wave 26 \u2014 Vector A: Sister-Article Cross-Page Loop With Explicit '[sources:wikipedia, dailymail]' Attribution Cited Back onto Pollution of Lake Karachay",
+  "claim_text": "After a drought caused water levels to drop, revealing contaminated silt, which was then wind blown, further polluting surrounding areas, it was decided to completely fill in the lake.",
+  "core_anchor": "completely fill in the lake",
+  "timeline": {
+    "t0_origin": {
+      "revid": 735443820,
+      "parentid": 723209731,
+      "timestamp": "2016-08-20T19:14:41Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=735443820&oldid=723209731",
+      "edit_comment": "Updated the status of the lake, which now appears to have been completely filled in.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 1968, following a drought in the region, the wind carried 185 PBq (5 MCi) of radioactive dust away from the dried area of the lake, irradiating half a million people. ... Between 1978 and 1986, the lake was filled with almost 10,000 hollow concrete blocks to prevent sediments from shifting. In more recent satellite images, the lake now appears to have been completely filled in."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 748599494,
+      "timestamp": "2016-11-09T02:47:25Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In some recent satellite images, the lake appears to have been completely filled in, with no visible water remaining."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-11-21",
+      "verified_true_pub_date_iso": "2016-11-21",
+      "url": "https://www.unbelievable-facts.com/2016/11/lake-karachay.html",
+      "title": "Lake Karachay, the most polluted spot on Earth",
+      "publisher_or_work": "Unbelievable Facts",
+      "verbatim_echo_quote": "In 1968, the area experienced a drought, which caused the dust from the dried lake with 185 PBq to be carried by the wind affecting half a million people. So, between 1978 and 1986, Russian engineers have gradually filled the lake with concrete blocks to prevent airborne contamination. They used over 10,000 hollow concrete blocks to prevent the sediments from shifting. The lake now looks completely filled in with concrete, though still hazardous. [sources:wikipedia, dailymail]",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 902918553,
+      "timestamp": "2019-06-22T07:39:19Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=902918553&oldid=902358316",
+      "edit_comment": "/* History */",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 0.25,
+    "launder_delay_days_t1_to_t2": 943,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W26-04",
+    "auditor_role": "Wave 26 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-27T01:44:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1992-06-01",
+    "prior_art_citations": [
+      "Thomas B. Cochran and Robert S. Norris, NRDC / IEER Plutonium: Deadly Gold of the Nuclear Age (June 1992) and IAEA INIS nuclear-remediation reports documenting the 1967 (not 1968) Lake Karachay drought, windborne radionuclide dispersion, and multi-decade concrete-block capping completed in November 2015."
+    ],
+    "summary": "Blind Red-Team audit verified a sister-article cross-page circular loop between Lake Karachay (pageid=3532030) and Pollution of Lake Karachay (pageid=41240661). On August 20, 2016 (revid 735443820 on Lake Karachay, parent 723209731), an editor appended the unsourced observation 'In more recent satellite images, the lake now appears to have been completely filled in' immediately after the article's '1968, following a drought... 185 PBq... half a million people... Between 1978 and 1986, the lake was filled with almost 10,000 hollow concrete blocks to prevent sediments from shifting' passage. Ninety-three days later, on November 21, 2016, Unbelievable Facts (HTTP 200) copied that exact five-beat paragraph\u2014including Wikipedia's '1968' drought date and 'looks completely filled in' phrasing\u2014ending with the literal bracketed attribution '[sources:wikipedia, dailymail]'. On June 22, 2019 (revid 902918553), an editor summarized Unbelievable Facts onto sister page Pollution of Lake Karachay ('After a drought caused water levels to drop... it was decided to completely fill in the lake'), where it remains live at HEAD (oldid=1354475370)."
+  },
+  "sha256_fingerprint": "389d90fa44f7d49da837ff4b9a40e08c164aedc07e09c8211e69df2ff54790cf"
+}
