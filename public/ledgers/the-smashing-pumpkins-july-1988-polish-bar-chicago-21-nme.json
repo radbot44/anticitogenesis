@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0161",
+  "slug": "the-smashing-pumpkins-july-1988-polish-bar-chicago-21-nme",
+  "wikipedia_article": "The Smashing Pumpkins",
+  "pageid": 31463,
+  "cohort": "Wave 27 \u2014 Vector B: Eleven-Year Unsourced 'Polish Bar Chicago 21' Debut-Gig Prose Scraped Into NME 50-Fact Listicle and Cited Back",
+  "claim_text": "The duo performed live for the first time on July 9, 1988, at the Polish bar Chicago 21.",
+  "core_anchor": "Polish bar Chicago 21",
+  "timeline": {
+    "t0_origin": {
+      "revid": 75292536,
+      "parentid": 75289048,
+      "timestamp": "2006-09-12T14:05:56Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=75292536&oldid=75289048",
+      "edit_comment": "/* Early days: 1988-1991 */  clarify first few shows",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The first performance of The Smashing Pumpkins was on [[July 9]], [[1998]] at the Polish bar Chicago 21.  However, this performance only included Corgan and Iha with a drum machine."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 826647336,
+      "timestamp": "2018-02-20T07:53:31Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The duo performed live for the first time on July 9, 1988 at the Polish bar Chicago 21. This performance included only Corgan on bass and Iha on guitar... with a drum machine."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2018-02-22",
+      "verified_true_pub_date_iso": "2018-02-22",
+      "url": "https://www.nme.com/blogs/nme-blogs/smashing-pumpkins-facts-2246473",
+      "title": "50 incredibly geeky facts about Smashing Pumpkins",
+      "publisher_or_work": "NME",
+      "verbatim_echo_quote": "Smashing Pumpkins' first gig was on 9 July 1988 at a Polish bar called Chicago 21, and the line-up consisted of Corgan on bass, Iha on guitar, and a drum machine.",
+      "lexical_echo_level": "NEAR_VERBATIM"
+    },
+    "t2_launder_attachment": {
+      "revid": 892550546,
+      "timestamp": "2019-04-15T08:51:39Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=892550546&oldid=892331689",
+      "edit_comment": "Added citation",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 11.45,
+    "launder_delay_days_t1_to_t2": 417,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W27-04",
+    "auditor_role": "Wave 27 Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-27T11:48:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1988-07-09",
+    "prior_art_citations": [
+      "Smashing Pumpkins live archive / Mashed Potatoes box-set discography (MusicBrainz release 74e62569-209f-43c2-a5f3-600c7f3d0133 recording '1988-07-09 - Chicago 21 Club; Chicago, IL, US') and Chicago local preservation coverage of 6020 W. Belmont Ave (Nadig Newspapers, 2026-02-13)."
+    ],
+    "summary": "Revision bisection confirmed that parent revision 75289048 (2006-09-12T13:40:29Z) lacked any mention of Chicago 21, and revid 75292536 (14:05:56Z) added the unsourced sentence 'The first performance of The Smashing Pumpkins was on [[July 9]], [[1998]] at the Polish bar Chicago 21. However, this performance only included Corgan and Iha with a drum machine' (year typo corrected to 1988 four hours later in revid 75338412). At T1-1d (revid 826647336, 2018-02-20), the 'July 9, 1988 at the Polish bar Chicago 21' sentence remained completely unsourced. Two days later, on February 22, 2018, Ella Braidwood's NME listicle '50 incredibly geeky facts about Smashing Pumpkins' (HTTP 200) lifted at least six early-career items straight from revid 826647336 ('at a Polish bar called Chicago 21, and the line-up consisted of Corgan on bass, Iha on guitar, and a drum machine', 'show by the Dan Reed Network, where Corgan and Wretzky argued over the merits', 'heavily influenced by The Cure and New Order', 'gothic-rock band called The Marked'). On April 15, 2019 (revid 892550546), an editor cited NME back onto the 'Polish bar Chicago 21' sentence, where it remains live at HEAD (oldid=1393002243)."
+  },
+  "sha256_fingerprint": "81e2e1fd907c1defa6cdd21d504599d15b141988f6b48d13172dd8794ca2b15d"
+}
