@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0168",
+  "slug": "olympic-symbols-olympic-salute-post-wwii-nazi-salute-todayifoundout",
+  "wikipedia_article": "Olympic symbols",
+  "pageid": 731192,
+  "cohort": "Wave 29 \u2014 Vector A: {{Citation needed}}-Tagged Olympic Salute Post-WWII Abandonment Claim Echoed 26 Hours Later by Today I Found Out and Re-Inserted as Sole Source",
+  "claim_text": "The Olympic salute has fallen out of use since World War II because of its resemblance to the Nazi salute.",
+  "core_anchor": "fallen out of use",
+  "timeline": {
+    "t0_origin": {
+      "revid": 168944474,
+      "parentid": 167854311,
+      "timestamp": "2007-11-03T14:18:14Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=168944474&oldid=167854311",
+      "edit_comment": "Olympic salute",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Since the seconsd world war the greeting has been banned because of the Nazi-reference, although no official statement on this is known."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 506178823,
+      "timestamp": "2012-08-07T05:06:43Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "Since the Second World War the greeting has fallen out of use because of the possibility of it being mistaken for the [[Nazi salute]], although no official stance has been taken on the matter by the IOC.{{Citation needed|date=July 2011}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2012-08-08",
+      "verified_true_pub_date_iso": "2012-08-08",
+      "url": "https://www.todayifoundout.com/index.php/2012/08/the-official-olympic-salute-stopped-being-popularly-used-after-wwii-due-to-strongly-resembling-the-heil-hitler-salute/",
+      "title": "The Official Olympic Salute Stopped Being Popularly Used After WWII Due to Strongly Resembling the \"Heil Hitler\" Salute",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "As you might imagine, the Olympic salute fell out of favor after WWII. Despite this, the International Olympic Committee hasn't yet replaced it with a different salute,",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 800670556,
+      "timestamp": "2017-09-14T23:58:45Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=800670556&oldid=799342069",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 4.76,
+    "launder_delay_days_t1_to_t2": 1863,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W29-02",
+    "auditor_role": "Wave 29 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-28T01:24:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2007-01-01",
+    "prior_art_citations": [
+      "Jeremy Schaap, Triumph: The Untold Story of Jesse Owens and Hitler's Olympics (Houghton Mifflin Harcourt, 2007, pp. 163-166, describing 1936 confusion between the French/Canadian Olympic salute and the Nazi salute) and Martin M. Winkler, The Roman Salute: Cinema, History, Ideology (Ohio State University Press, 2009)."
+    ],
+    "summary": "Revision inspection confirmed that while revid 168944474 (2007-11-03) cited olympic-museum.de for the 1924/1936 Olympic posters, its concluding post-WWII abandonment sentence ('Since the seconsd world war the greeting has been banned because of the Nazi-reference, although no official statement on this is known') was completely unsourced. By August 7, 2012 (revid 506178823), that sentence read 'Since the Second World War the greeting has fallen out of use because of the possibility of it being mistaken for the [[Nazi salute]], although no official stance has been taken on the matter by the IOC.{{Citation needed|date=July 2011}}'. Twenty-six hours later (2012-08-08T07:01:06Z), Daven Hiskey published an entire Today I Found Out post built around that tagged sentence, explicitly linking http://en.wikipedia.org/wiki/Olympic_symbols (plus 1936_Summer_Olympics, Jesse_Owens, Nazi_salute, and Roman_salute) in 'Expand for References'. After Wikipedia later deleted the uncited sentence, revid 800670556 (2017-09-14) resurrected it citing Today I Found Out, where it remains the sole citation at HEAD (revid 1389002327)."
+  },
+  "sha256_fingerprint": "7bfb3a4a055da25775b78673890c7e4661a77496554e64020a370195c0ac4aa5"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0171",
+  "slug": "165-university-avenue-startup-incubator-tenant-roster-todayifoundout",
+  "wikipedia_article": "165 University Avenue",
+  "pageid": 904615,
+  "cohort": "Wave 29 \u2014 Vector A: Unsourced Startup Tenant Roster Copied Into Today I Found Out (#1 Reference: en.wikipedia.org/wiki/165_University_Avenue) and Wired Back Onto Lead",
+  "claim_text": "Located near Stanford University, the building has served as an incubator for several noted Silicon Valley companies, including Logitech, Google, PayPal, Danger, Inc (bought by Microsoft), BridgeBio Pharma, BetterWorks, Milo.com (bought by eBay), WePay (acquired by J.P. Morgan) and Yummly (bought by Whirlpool).",
+  "core_anchor": "Logitech]], [[Google]], [[PayPal]], [[Danger",
+  "timeline": {
+    "t0_origin": {
+      "revid": 5242350,
+      "parentid": 0,
+      "timestamp": "2004-08-16T17:00:18Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=5242350",
+      "edit_comment": "",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Located not far from [[Stanford University]] along a shopping corridor, the address 165 University Ave. in [[Palo Alto, California]] is an office that has been home to several successful startup companies during their formative years, including [[Logitech]], [[Google]], [[PayPal]], and Danger (makers of the [[Danger Hiptop]])."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 419194589,
+      "timestamp": "2011-03-16T22:12:57Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Located near [[Stanford University]], the building has served as an [[Business incubator|incubator]] for several noted [[Silicon Valley]] companies, including [[Logitech]], [[Google]], [[PayPal]], [[Danger (company)|Danger, Inc]], [[Milo.com]], [[eye IO]] and [[Yummly]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-05-05",
+      "verified_true_pub_date_iso": "2011-05-05",
+      "url": "https://www.todayifoundout.com/index.php/2011/05/the-luckiest-building-in-silicon-valley/",
+      "title": "The \"Luckiest\" Building in Silicon Valley",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "Located near Stanford University, 165 University Avenue has seen a surprising number of highly successful startups come through its doors in very recent history. The first famous tenant was Logitech, a now world famous producer of computer input devices. Then one after another came Google, PayPal, the mobile phones developer Danger Inc., and the shopping service Milo.com. ... Danger Inc. was acquired by Microsoft in 2008 for a rumored half a billion dollars and Milo.com was acquired by eBay in 2010 for a cool $75 million.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 636280848,
+      "timestamp": "2014-12-02T07:02:59Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=636280848&oldid=615437330",
+      "edit_comment": "clean up",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 6.72,
+    "launder_delay_days_t1_to_t2": 1307,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W29-05",
+    "auditor_role": "Wave 29 Lead Forensic Verification",
+    "reviewed_at": "2026-12-28T01:27:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2002-10-04",
+    "prior_art_citations": [
+      "Stefanie Olsen, 'A building blessed with tech success', CNET News.com (October 4, 2002), Miguel Helft, 'Rental Building's Good Karma Nurtures Success', The New York Times (September 14, 2007), and BBC News, '165 University Ave: Silicon Valley's lucky building' (August 12, 2010)."
+    ],
+    "summary": "Direct HTML inspection of Today I Found Out's May 5, 2011 article ('The \"Luckiest\" Building in Silicon Valley') confirmed that the very first link in its 'Expand for References' block is http://en.wikipedia.org/wiki/165_University_Avenue (alongside en.wikipedia.org/wiki/Danger_(company) and List_of_acquisitions_by_eBay). Seven weeks earlier, revid 419194589 (2011-03-16, carrying zero inline <ref> tags and descending from unsourced creation revid 5242350 on 2004-08-16) opened sentence 2 with 'Located near [[Stanford University]], the building has served as an [[Business incubator|incubator]] for several noted [[Silicon Valley]] companies, including [[Logitech]], [[Google]], [[PayPal]], [[Danger (company)|Danger, Inc]], [[Milo.com]]...'. Today I Found Out copied both 'Located near Stanford University' and the exact five-tenant order (adding Microsoft and eBay buyout notes from the two companion Wikipedia links). On December 2, 2014 (revid 636280848, while {{refimprove|date=June 2012}} sat on the page), an editor wired Today I Found Out onto that tenant sentence\u2014and later editors interpolated post-2011 tenants (BridgeBio Pharma, BetterWorks, and Yummly's 2017 Whirlpool buyout) ahead of the same 2011 Today I Found Out footnote at HEAD (revid 1383599524)."
+  },
+  "sha256_fingerprint": "76f21a3c76f250b6f6dd1fa78273d493a293661f4a535c2c4155d33267b937ec"
+}
