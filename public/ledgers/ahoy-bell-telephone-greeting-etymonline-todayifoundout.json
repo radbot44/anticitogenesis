@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0174",
+  "slug": "ahoy-bell-telephone-greeting-etymonline-todayifoundout",
+  "wikipedia_article": "Ahoy",
+  "pageid": 24521806,
+  "cohort": "Wave 30 \u2014 Vector A: Hijacked Citation Template (<ref name='Online Etymology Dictionary'> / publisher=Etymonline.com) Pointing to Circular Today I Found Out Post",
+  "claim_text": "Alexander Graham Bell initially suggested that the standard greeting when answering a telephone should be 'ahoy', but instead 'hello' (suggested by Thomas Edison) was adopted.",
+  "core_anchor": "standard greeting when answering a telephone",
+  "timeline": {
+    "t0_origin": {
+      "revid": 317010321,
+      "parentid": 0,
+      "timestamp": "2009-09-30T02:22:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=317010321",
+      "edit_comment": "Created page",
+      "created_with_article": true,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "[[Telephone]] inventor [[Alexander Graham Bell]] originally suggested \"ahoy\" be adopted as the standard greeting when answering a telephone, before [[Hello|\"Hello\"]] (suggested by [[Thomas Edison]]) became common."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 451065144,
+      "timestamp": "2011-09-18T01:10:27Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "[[Telephone]] inventor [[Alexander Graham Bell]] originally suggested \"ahoy\" be adopted as the standard greeting when answering a telephone, before \"[[Hello]]\" (suggested by [[Thomas Edison]]) became common.{{Citation needed|date=July 2011}} In [[The Simpsons]], [[Mr Burns]] is usually heard answering the phone with the greeting \"ahoy-hoy\"."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-10-23",
+      "verified_true_pub_date_iso": "2011-10-23",
+      "url": "https://www.todayifoundout.com/index.php/2011/10/saying-ahoy-hoy-was-at-one-time-the-preferred-way-to-answer-the-phone/",
+      "title": "Saying 'Ahoy-Hoy' was at One Time the Preferred Way to Answer the Phone",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "The very brief popularity of this telephone greeting stemmed from the fact the 'ahoy-hoy' was Alexander Graham Bell's preferred way to answer the phone... The most popular theory as to the origin of 'hoy' is that it derives from the Dutch word 'hoi', meaning 'hello'. An alternate widely accepted theory states that it came from the Czech word 'Ahoj', also meaning something to the effect of 'hello'.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 791358897,
+      "timestamp": "2017-07-19T18:51:39Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=791358897&oldid=787925591",
+      "edit_comment": "Bell did not suggest 'ahoy', this is a nautical term and a misconception",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 2.06,
+    "launder_delay_days_t1_to_t2": 2096,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W30-03",
+    "auditor_role": "Wave 30 Independent Blind Red-Team Auditor 1 + Self Verification",
+    "reviewed_at": "2026-12-28T21:40:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1987-12-01",
+    "prior_art_citations": [
+      "Allen Koenigsberg, 'The First Hello!: Thomas Edison, the Phonograph and the Telephone \u2014 Part 2,' Antique Phonograph Monthly 8.1 (December 1987), pp. 3\u20139, and William Grimes, 'The Great Hello Mystery is Solved,' The New York Times (March 5, 1992), documenting Bell's 'Ahoy!' vs. Edison's August 15, 1877 'Hello!' proposal."
+    ],
+    "summary": "Forensic diff and HTML inspection uncovered a double pathology: an explicit same-article circular backlink hidden inside a hijacked citation template masquerading as Etymonline.com. When Ahoy was created on September 30, 2009 (revid 317010321), it asserted unsourced that Bell suggested 'ahoy' before Edison's 'hello'. By September 18, 2011 (T1-1d, revid 451065144), that sentence carried {{Citation needed|date=July 2011}} immediately adjacent to Mr. Burns's Simpsons 'ahoy-hoy' greeting, alongside unsourced Dutch 'hoi' and Czech 'ahoj' paragraphs. Thirty-five days later (October 23, 2011), Daven Hiskey's Today I Found Out post explicitly linked en.wikipedia.org/wiki/Ahoy_(greeting), Hello, Invention_of_the_telephone#Telephone_Pioneers, and Thomas_Alva_Edison in its 'Expand for References' block while echoing the Dutch 'hoi' / Czech 'Ahoj' theories and conflating Bell's 'Ahoy!' with Mr. Burns's 'ahoy-hoy'. On July 19, 2017 (revid 791358897), an editor overwrote the URL inside <ref name='Online Etymology Dictionary'> with Hiskey's Today I Found Out URL\u2014leaving |publisher=Etymonline.com|accessdate=2013-02-01 intact\u2014and mutated Bell's greeting to 'ahoy-hoy'. Although 'ahoy-hoy' was later changed back to 'ahoy', the camouflaged Today I Found Out URL inside <ref name='Online Etymology Dictionary'> (publisher=Etymonline.com) remains live at HEAD (oldid=1391466622)."
+  },
+  "sha256_fingerprint": "87b43010a489446a80c829ab03811a3c094729437dd13c6130e0029621c2f63b"
+}

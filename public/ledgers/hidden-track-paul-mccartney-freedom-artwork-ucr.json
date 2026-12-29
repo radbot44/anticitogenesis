@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0176",
+  "slug": "hidden-track-paul-mccartney-freedom-artwork-ucr",
+  "wikipedia_article": "Hidden track",
+  "pageid": 1503921,
+  "cohort": "Wave 30 \u2014 Vector B: Sister-Article Spin-Off Bullet Laundering Ultimate Classic Rock's Paraphrase of Driving Rain",
+  "claim_text": "'Freedom' by Paul McCartney was a hidden track on the original release of Driving Rain. The track was not meant to be hidden; it was a tribute to 9/11 victims, and McCartney wanted it on the album. The artwork was already finalised, so there was no choice but to make it a hidden track.",
+  "core_anchor": "not meant to be hidden",
+  "timeline": {
+    "t0_origin": {
+      "revid": 651063458,
+      "parentid": 649281908,
+      "timestamp": "2015-03-12T16:05:40Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=651063458&oldid=649281908",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "* [[Freedom (Paul McCartney song)]] by [[Paul McCartney]] was a hidden track on the original release of [[Driving Rain]]. It was later added as a track on the re-release. However, it wasn't meant to be hidden. It was a tribute to 9/11 victims and McCartney wanted it on the album. The artwork was already done, so it was a hidden track."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 737528272,
+      "timestamp": "2016-09-03T12:05:36Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "* \"[[Freedom (Paul McCartney song)|Freedom]]\" by [[Paul McCartney]] was a hidden track on the original release of [[Driving Rain|''Driving Rain'']]. It was later added as a track on the re-release. However, it was not meant to be hidden. It was a tribute to 9/11 victims and McCartney wanted it on the album. The artwork was already done, so it was a hidden track."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-11-12",
+      "verified_true_pub_date_iso": "2016-11-12",
+      "url": "https://ultimateclassicrock.com/paul-mccartney-driving-rain/",
+      "title": "How Paul McCartney Began Building His Next Era on 'Driving Rain'",
+      "publisher_or_work": "Ultimate Classic Rock",
+      "verbatim_echo_quote": "McCartney held back the pressing of the new album in order to include 'Freedom,' appearing as a hidden track (because the artwork had already been produced) that meshed the live version, with a guitar solo by Eric Clapton, with a studio rendition.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 874512795,
+      "timestamp": "2018-12-19T18:59:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=874512795&oldid=874156851",
+      "edit_comment": "some cleanup, added references",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 1.67,
+    "launder_delay_days_t1_to_t2": 767,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W30-05",
+    "auditor_role": "Wave 30 Independent Blind Red-Team Auditor 2 + Self Verification",
+    "reviewed_at": "2026-12-28T21:40:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2001-11-12",
+    "prior_art_citations": [
+      "MPL Communications / Parlophone original November 2001 CD release of Driving Rain (Discogs release 22850393, where Track 16 'Freedom' appears unlisted on initial sleeves before later tracklist printings)."
+    ],
+    "summary": "Companion cross-article case to CASE-0175 (Driving Rain). On March 12, 2015 (revid 651063458, parent 649281908), an editor added an unsourced bullet to Hidden track summarizing sister article Driving Rain's 2005 artwork-printed claim ('However, it wasn't meant to be hidden. It was a tribute to 9/11 victims and McCartney wanted it on the album. The artwork was already done, so it was a hidden track'). After Bryan Wawzenek's November 12, 2016 Ultimate Classic Rock retrospective paraphrased Driving Rain's unsourced parenthetical ('appearing as a hidden track (because the artwork had already been produced)'), revision 874512795 (December 19, 2018, edit summary 'some cleanup, added references') attached Wawzenek's article to Hidden track's unsourced bullet\u2014creating the exact citation template that was later copied back onto Driving Rain on January 27, 2026. Still live at HEAD (oldid=1386330117)."
+  },
+  "sha256_fingerprint": "4e59bbdfa8d993d5436b783fdcbc6d110ca8b50a4ff12d6239d0fed9bf96fc02"
+}

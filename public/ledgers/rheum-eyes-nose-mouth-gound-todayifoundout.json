@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0173",
+  "slug": "rheum-eyes-nose-mouth-gound-todayifoundout",
+  "wikipedia_article": "Rheum",
+  "pageid": 340429,
+  "cohort": "Wave 30 \u2014 Vector A: Unreferenced Lead Definition Paraphrased With Explicit Wikipedia Backlink on Today I Found Out and Cited Back on Two Lead Sentences",
+  "claim_text": "Rheum is thin mucus naturally discharged from the eyes, nose, or mouth during sleep; rheum dries and gathers as a crust in the corners of the eyes or the mouth, on the eyelids, or under the nose.",
+  "core_anchor": "dries and gathers as a crust in the corners of the eyes",
+  "timeline": {
+    "t0_origin": {
+      "revid": 309301253,
+      "parentid": 309296336,
+      "timestamp": "2009-08-21T19:46:56Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=309301253&oldid=309296336",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Rheum''' ({{pron-en|ru\u02d0m}}; from [[Greek language|Greek]] ''rheuma'', a flowing) is thin mucus naturally discharged as a watery substance from the [[eye]]s, [[nose]], or [[mouth]] during sleep (contrast [[mucopurulent discharge]]). Rheum dries and gathers as a crust in the corners of the eyes or mouth, on the eyelids, or under the nose."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 412118831,
+      "timestamp": "2011-02-05T07:47:37Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "{{Unreferenced|date=January 2010}} '''Rheum''' ... is thin mucus naturally discharged as a watery substance from the [[Human eye|eye]]s, [[human nose|nose]] or [[mouth]] during sleep ... Rheum dries and gathers as a crust in the corners of the eyes or mouth, on the eyelids, or under the nose. It is formed by a combination of [[mucus]] (in the case of the eyes, consisting of [[mucin]] discharged from the [[cornea]] or [[conjunctiva]]), [[dried nasal mucus|nasal mucus]], [[blood cell]]s, [[skin|skin cell]]s, or dust."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-02-23",
+      "verified_true_pub_date_iso": "2011-02-24",
+      "url": "https://www.todayifoundout.com/index.php/2011/02/what-the-sleep-in-your-eyes-is/",
+      "title": "What the 'Sleep' In Your Eyes Is",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "'Sleep' is a type of 'rheum', which is the name for discharge from your nose, mouth or eyes during sleep. More specifically, eye rheum is known as 'gound'. Gound is made up of a mixture of dust, blood cells, skin cells, etc. mixed with mucus secreted by the conjunctiva, as well as an oily substance from the meibomian glands.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 496169146,
+      "timestamp": "2012-06-05T20:35:53Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=496169146&oldid=496149208",
+      "edit_comment": "added some sources",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 1.51,
+    "launder_delay_days_t1_to_t2": 467,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W30-02",
+    "auditor_role": "Wave 30 Independent Blind Red-Team Auditor 1 + Self Verification",
+    "reviewed_at": "2026-12-28T21:40:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1847-01-01",
+    "prior_art_citations": [
+      "John Orchard Halliwell, A Dictionary of Archaic and Provincial Words (1847; reprinted 2006, p. 412, defining Old English/dialectal 'gound' as ocular matter) and standard ophthalmic physiology texts on tear-film mucin and meibomian secretions."
+    ],
+    "summary": "Direct HTML and MediaWiki diff verification established an explicit closed-loop backlink between Wikipedia's Rheum article and Daven Hiskey's February 2011 Today I Found Out explainer. On August 21, 2009 (revid 309301253), an editor replaced a tag-ridden eye-only stub (parent 309296336) with an unsourced multi-sentence definition grouping 'eyes, nose, or mouth during sleep', crusting 'in the corners of the eyes or mouth, on the eyelids, or under the nose', 'mucin discharged from the cornea or conjunctiva', 'blood cells, skin cells, or dust', 'gound', and daytime blinking clearance via tears\u2014all still tagged {{Unreferenced|date=January 2010}} at T1-1d (revid 412118831, 2011-02-05). Nineteen days later (article:published_time 2011-02-24T07:00:49+00:00; byline Feb 23, 2011), Hiskey's Today I Found Out article paraphrased that exact sequence clause-for-clause and explicitly linked en.wikipedia.org/wiki/Rheum (plus Mucin, Allergic_conjunctivitis, Meibomian_gland, and Sebaceous_gland) inside its collapsed 'Expand for References' block. On June 5, 2012 (revid 496169146, edit summary 'added some sources'), an editor attached Hiskey's post onto three clauses in Rheum's opening paragraph; two uses of <ref name='hiskey'> remain live in the lead at HEAD (oldid=1380716773)."
+  },
+  "sha256_fingerprint": "f118294fe94c3a2487f6078d710748d91cd0c82953e63201e69978436c15c0c6"
+}

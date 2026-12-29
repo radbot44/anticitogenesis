@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0175",
+  "slug": "driving-rain-freedom-halted-pressing-artwork-ucr",
+  "wikipedia_article": "Driving Rain",
+  "pageid": 804878,
+  "cohort": "Wave 30 \u2014 Vector B: Two-Hop Cross-Article Loop (2005 Driving Rain Parenthetical Paraphrased by Ultimate Classic Rock, Cited on Hidden track in 2018, and Copied Back in 2026)",
+  "claim_text": "McCartney halted the pressing of Driving Rain so that 'Freedom' could appear as a hidden track (since the artwork had already been printed).",
+  "core_anchor": "halted the pressing of ''Driving Rain''",
+  "timeline": {
+    "t0_origin": {
+      "revid": 21407962,
+      "parentid": 19426732,
+      "timestamp": "2005-08-20T03:06:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=21407962&oldid=19426732",
+      "edit_comment": "expanding and improving page",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Impulsively, McCartney halted the pressing of ''Driving Rain'' so that \"Freedom\" could appear as a hidden track (since the artwork had already been printed)."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 748275969,
+      "timestamp": "2016-11-07T10:33:30Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Impulsively, McCartney halted the pressing of ''Driving Rain'' so that \"Freedom\" could appear as a [[hidden track]] (since the artwork had already been printed)."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-11-12",
+      "verified_true_pub_date_iso": "2016-11-12",
+      "url": "https://ultimateclassicrock.com/paul-mccartney-driving-rain/",
+      "title": "How Paul McCartney Began Building His Next Era on 'Driving Rain'",
+      "publisher_or_work": "Ultimate Classic Rock",
+      "verbatim_echo_quote": "McCartney held back the pressing of the new album in order to include 'Freedom,' appearing as a hidden track (because the artwork had already been produced) that meshed the live version, with a guitar solo by Eric Clapton, with a studio rendition.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1335206137,
+      "timestamp": "2026-01-27T23:27:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1335206137&oldid=1332950613",
+      "edit_comment": "Added source for hidden track.",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 11.23,
+    "launder_delay_days_t1_to_t2": 3363,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W30-04",
+    "auditor_role": "Wave 30 Independent Blind Red-Team Auditor 2 + Self Verification",
+    "reviewed_at": "2026-12-28T21:40:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2001-11-12",
+    "prior_art_citations": [
+      "MPL Communications / Parlophone original November 2001 CD release of Driving Rain (Discogs release 22850393, where Track 16 'Freedom' appears unlisted on the printed sleeve as a late post-9/11 addition)."
+    ],
+    "summary": "Revision bisection uncovered a 20.4-year, two-article circular feedback loop linking Driving Rain (pageid 804878) and Hidden track (pageid 1503921). On August 20, 2005 (revid 21407962), an editor added the unsourced sentence 'Impulsively, McCartney halted the pressing of Driving Rain so that \"Freedom\" could appear as a hidden track (since the artwork had already been printed)'\u2014which remained unsourced on Driving Rain for 11.23 years through T1-1d (revid 748275969, 2016-11-07). Five days later, on November 12, 2016 (15th-anniversary retrospective), Bryan Wawzenek's Ultimate Classic Rock article reproduced the exact clause order and parenthetical causal structure: 'McCartney held back the pressing of the new album in order to include \"Freedom,\" appearing as a hidden track (because the artwork had already been produced)'. On December 19, 2018 (revid 874512795), an editor cited Wawzenek on sister article Hidden track (CASE-0176) with |access-date=19 December 2018; seven years later, on January 27, 2026 (revid 1335206137, edit summary 'Added source for hidden track.'), an editor copied that exact <ref> template\u2014still bearing |access-date=19 December 2018\u2014back onto Driving Rain's original 2005 sentence, where it remains live at HEAD (oldid=1381017082)."
+  },
+  "sha256_fingerprint": "29adb087961185f4d6b9049d9240d2b7e9b9d62d54c3e2bede35a1e1708a502a"
+}
