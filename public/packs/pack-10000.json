@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10000",
   "block_start": 10000,
-  "updated_at": "2026-12-16T17:38:28Z",
+  "updated_at": "2026-12-29T17:35:02Z",
   "entries": [
     {
       "cito_id": "CITO-10000",
@@ -23,9 +23,9 @@
       "had_cn_tag": true,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "15.86-year subject-mediated citogenesis loop: unsourced Oct 2005 claim read by subject Patrick 'Rat' Poole on Wikipedia (explicitly admitted in Jan 2017 DIY Conspiracy interview), repeated in Sept 2021 Old Man's Mettle interview, and cited back 43 days later to delete an 8-year-old [citation needed] tag.",
-      "sha256_fingerprint": "ebd6a344875e94adcffcc8f2d657c83d8a7967e41175b6b9808e15ef2ecc1bbe"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The interview discusses who coined the term but leaves the proposed date unresolved.",
+      "sha256_fingerprint": "befb6c42caf15d5bb827ca079a43a05474d08bbe643225712ffbe7b8602ab965"
     },
     {
       "cito_id": "CITO-10001",
@@ -47,8 +47,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Bidirectional listicle loop: The961 (2021-09-07) copied the live unsourced Wikipedia stub's 'Kfar Ahoni' spelling + Phoenician/Aramaic conflation; on 2024-07-30 an editor cited The961 back onto Etymology and imported the circular Phoenician error into History.",
-      "sha256_fingerprint": "295ba186baefe6ebcec5f739789150466546544087b837dd8d04978f4cbc91a1"
+      "summary": "An older article gives us a way to distinguish a familiar translation from the more unusual phrasing that appeared on Wikipedia and later returned as a citation.",
+      "sha256_fingerprint": "8f46b4c58edef74c4cf8377044d11120cfe208285d16ef05e8de2a8b55a7cbc9"
     },
     {
       "cito_id": "CITO-10002",
@@ -62,16 +62,25 @@
       "t1_stated_date": "2023-08-31",
       "t1_verified_date": "2023-08-31",
       "t1_publisher": "Nepean News",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=461497390&diff=prev",
-      "t2_date": "2023-09-25",
-      "t2_revid": 1177072448,
+      "t1_url": "https://nepeannews.com.au/blue-mts-rugby-union-to-contest-nswsru-division-one-grand-final/",
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 11.78,
       "had_cn_tag": true,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "STAGE_1_OPEN_ECHO",
-      "summary": "Unlaundered Stage-1 external echo discovered during PILOT-006 audit: Nepean News (31 Aug 2023) copied Wikipedia's unsourced 2011 Kentwell Cup lead sentence nearly word-for-word while carrying {{citation needed|date=May 2023}} (not yet cited back onto Wikipedia).",
-      "sha256_fingerprint": "a44269212734e21c16bd7224e45bbcc2b1fa76f14be2977068cc9bba62b1aac5"
+      "summary": "Nepean News closely follows the Kentwell Cup introduction and its description of how clubs form. The later Wikipedia reference points to another newspaper.",
+      "sha256_fingerprint": "5fce224dd6fc759a89b03dccc6ab07c3e4a9b7ffe8a49275d59d1e0f737912d9",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "STAGE_1_OPEN_ECHO",
+          "findings": [
+            "Noel Rowsell’s 31 August 2023 report repeats the tagged opening and the geography, education and occupation sequence in revision 1167756153. Revision 1177072448 instead cites Lulham in the Daily Telegraph. No return citation to Rowsell was established."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10003",
@@ -108,7 +117,7 @@
       "t1_stated_date": "2023-09-06",
       "t1_verified_date": "2023-09-06",
       "t1_publisher": "The Daily Telegraph (Sydney)",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=1177072448&diff=prev",
+      "t1_url": "https://www.dailytelegraph.com.au/newslocal/sport/kentwell-cup-subbies-historic-win-from-proud-western-sydney-team-but-minus-biggest-fan/news-story/0c7e6c24c5f65d0cc404f7d9e1fa83fd",
       "t2_date": "2023-09-25",
       "t2_revid": 1177072448,
       "lag_years": 11.8,
@@ -116,8 +125,17 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control (Trap A): 'Subbies' rugby union vernacular attested since 1985 Briars Sporting Club Annual Report and Horton (2009 IJHS); 2023 match report used uncontaminated local shorthand.",
-      "sha256_fingerprint": "d5161b83df93f1c9aab5d120655131b0d650d0a8de01e94e4003a3b7eec46742"
+      "summary": "The nickname “Subbies” appears in a rugby club report more than two decades before the Wikipedia entry.",
+      "sha256_fingerprint": "107d9845fcc5905459fc27c2c927616b57bb9173ee3f5e64dab7a904756480b6",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "TRAP_A_ANACHRONISTIC_CITE",
+          "findings": [
+            "Revision 1177072448 identifies Lulham’s Daily Telegraph report as dt-2023. Access to the article was restricted, so its wording remains untested. Page 5 of the Briars Sporting Club annual report documents the nickname in 1989–90. https://briarssports.com.au/wp-content/uploads/2019/07/The_Briars_Sporting_Club_Limited_Annual_Reports_1989-90.pdf#page=5"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10005",
@@ -174,19 +192,28 @@
       "claim_text": "These developments, sometimes called the Neolithic package, provided the basis for centralized administrations...",
       "t0_date": "2018-04-17",
       "t0_revid": 836904220,
-      "t1_stated_date": "2022-06-01",
-      "t1_verified_date": "2022-06-01",
+      "t1_stated_date": "2022-06-17",
+      "t1_verified_date": "2022-06-17",
       "t1_publisher": "Open Archaeology",
-      "t1_url": "https://en.wikipedia.org/w/index.php?oldid=1173279844&diff=prev",
+      "t1_url": "https://doi.org/10.1515/opar-2020-0204",
       "t2_date": "2023-09-01",
       "t2_revid": 1173279844,
-      "lag_years": 4.12,
+      "lag_years": 4.17,
       "had_cn_tag": false,
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control (Trap A): 'Neolithic package' is ubiquitous pre-1994 archaeological terminology (Czerniak 1994; Cilingiroglu 2005); Nowak (2022) shows zero echo of Wikipedia's surrounding list.",
-      "sha256_fingerprint": "e9634373a407b39891ab2d848c2740e9a4aaf28098bc3b68bce2abcd838ae633"
+      "summary": "Archaeologists used “Neolithic package” in print before the phrase appeared in this Wikipedia passage.",
+      "sha256_fingerprint": "115cd54991bfd42137db8230548fd282558747acd7274dbb0c8ed920e20dfbe6",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "TRAP_A_ANACHRONISTIC_CITE",
+          "findings": [
+            "Revision 1173279844 cites Nowak for the term. Crossref dates online publication to 17 June 2022. Çiler Çilingiroğlu used the same term in 2005, well before revision 836904220. https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-115LERCN?language=eng"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10008",
@@ -322,9 +349,9 @@
       "had_cn_tag": true,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "13-year [citation needed] tag laundered via telephone-game echo: an unsourced Nov 2018 edit shifted 'around 2000' to 'around 2001' on the Cajun (Style) McChicken paragraph; Chowhound (Jan 2025) misread Wikipedia into 'a name change in 2001 from its original title: the Cajun-style McChicken' and was cited back in Sept 2025 to clear {{citation needed|date=August 2012}}.",
-      "sha256_fingerprint": "76c73c72824ddc246cfafab79b03dfff29a9068d0cf960a30198bfbb634ed02f"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Chowhound repeats a year for the name change. Its account does not date the change to the patty.",
+      "sha256_fingerprint": "1986d040b9d5ecaf9baa8950171e4b865022d27889ac79d4decc04c22dacefd3"
     },
     {
       "cito_id": "CITO-10014",
@@ -345,9 +372,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Hollywood trivia citogenesis: a broken-grammar Aug 2014 edit ('due do it's art and style... But left to direct Batman Returns') sat in Stay Tuned's lead for 3.56 years, was embellished into a chronologically impossible Warner Bros. pitch story by Den of Geek (Feb 2018), and was cited back in July 2018 (and cloned onto Tim Burton's unrealized projects).",
-      "sha256_fingerprint": "08dd090745bf11f0cda3731c32f064308a7444c784801b66ffffd529b2dcfd67"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The report describes an invitation. It does not establish that Burton accepted the job or left it to direct Batman Returns.",
+      "sha256_fingerprint": "4dfcc4808294e309f543fc955684fcfe6641e21a4d3e4d21b14f8d431ef08e20"
     },
     {
       "cito_id": "CITO-10015",
@@ -368,9 +395,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "13.52-year historiographical error loop: an unsourced Nov 2008 edit claimed the organized witch-cult idea originated in 'the second half of the 15th century, notoriously expounded in the 1486 Malleus Maleficarum'; Historic Mysteries (May 2022) mangled that line into 'began in 1450 when a Catholic clergyman wrote... Malleus Maleficarum' and was cited back in Dec 2024.",
-      "sha256_fingerprint": "cfa04f7035dedffa2b3bc8d726576ad659e701962444e0bdc9cdb2526b5f6cc2"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The source conflates two events and supplies a date absent from the Wikipedia sentence.",
+      "sha256_fingerprint": "9b1042f3818b5e63e422113f9d80ba91f213f77022c59de374268f55853df1a7"
     },
     {
       "cito_id": "CITO-10016",
@@ -392,8 +419,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "17-word character-for-character circular lift: minted unsourced at Race film creation (March 2006), copied verbatim alongside 6 other sentences by Messy Nessy Chic (Feb 2019, re-slugged Feb 2020), and cited back in Jan 2021 to remove {{citation needed|date=November 2020}}.",
-      "sha256_fingerprint": "66da382f279c808ecbc85e8a903be38d5d81542a126edb0085068601cf69bbc2"
+      "summary": "Created unsourced in March 2006 ('During the height of their popularity, race films were shown in as many as 1,100 theaters around the country'), this exact 17-word sentence was copied character-for-character by Messy Nessy Chic in February 2019 alongside six other Wikipedia passages—then cited back onto Race film in January 2021 to remove a November 2020 [citation needed] tag.",
+      "sha256_fingerprint": "4d025712376dd60589391b510deb1d7ac09779e01cd969d7b41e7fd8f9ac61f4"
     },
     {
       "cito_id": "CITO-10017",
@@ -412,11 +439,11 @@
       "t2_revid": 1221930079,
       "lag_years": 6.35,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Self-declared Wikipedia loop: Messy Nessy Chic (May 2019) summarized Wikipedia's 2013 Hermann von Teschenberg stub and literally hyperlinked 'Wikipedia' (<a href='.../Hermann_von_Teschenberg'>Wikipedia</a>) as its source credit; in May 2024 an editor cited that exact post back onto Hermann von Teschenberg.",
-      "sha256_fingerprint": "da9088e0b116b93ef01b7ee4d5d8eb1218cff62b190d6bc6e339b0495325d8fa"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "A 2019 article links its portrait to the same biography that cited it five years later. The caption leaves the magazine attribution unresolved.",
+      "sha256_fingerprint": "93bda70a7859cd7ec0295c316d639051e3567a0da109d0e9d4bd5908d7fab93e"
     },
     {
       "cito_id": "CITO-10018",
@@ -668,8 +695,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "21.5-year speaker-attribution loop: a 2004/2005 Wikipedia edit misattributed Saeb Salam's Oct 1958 'no victor, no vanquished' unity-cabinet slogan to President Fouad Chehab's inaugural speech as 'The revolution has no winners and no losers'; The961 copied 71 of 75 consecutive words in Nov 2019 and was cited back in Aug 2025.",
-      "sha256_fingerprint": "14f2edcb3cbb052fef3fd89288965dbfc5bfd008d78d91d865de694ab9529287"
+      "summary": "The961 repeated the line and much of its surrounding paragraph. In 2025, Wikipedia used the profile to source the exact words it had attributed to Chehab two decades earlier.",
+      "sha256_fingerprint": "0dd7d56d9f47884bfa9044f035cf1e02d7a3dd19bf5cd0faf3299b639a267c13"
     },
     {
       "cito_id": "CITO-10029",
@@ -690,9 +717,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unrealized-casting citogenesis: a comma-spliced Feb 2011 fan edit claimed Tom Selleck turned down Mitch Buchannon in Baywatch 'because he did not want to be seen as a sex symbol'; Mental Floss (Jan 2020) echoed the Baywatch offer from Wikipedia's bio, and in Dec 2021 Wikipedia cited Mental Floss to launder both sentences.",
-      "sha256_fingerprint": "d47a510d37d991acef233dde5a18bfc8e70f7aff525289149cede2bd8a213633"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The source supports a casting anecdote but omits the purported concern about being a sex symbol.",
+      "sha256_fingerprint": "0dbb212141a660e06278c7bf23de593649ef02cbfa2cd4db5e4ff968709c9ef7"
     },
     {
       "cito_id": "CITO-10030",
@@ -708,14 +735,14 @@
       "t1_publisher": "Betty's Art (guobetty.com)",
       "t1_url": "https://www.guobetty.com/blog/2021/2/6/pied-piper-of-hamelin",
       "t2_date": "2025-04-04",
-      "t2_revid": 1283856848,
+      "t2_revid": 1283856885,
       "lag_years": 17.44,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "21.60-year verbatim blog loop: an unsourced Aug 2003 description of Hamelin's reconstructed stained-glass window was copied inside a 123-word block on guobetty.com (Feb 2021) prefaced 'According to my research from the internet,' and cited back in Apr 2025 to clear {{Failed verification}}.",
-      "sha256_fingerprint": "700ad51da543258e1ba990d541c6b3112dadda6020f23d60aacacff846a18c43"
+      "summary": "Written unsourced in August 2003 ('It features the colorfull figure of the Pied Piper and several figures of children dressed in white'), this sentence was copied inside a 123-word verbatim block by a personal art blog in February 2021 prefaced with the literal disclaimer 'According to my research from the internet,'—and was cited back onto Pied Piper of Hamelin in April 2025 to clear a July 2024 [failed verification] tag.",
+      "sha256_fingerprint": "b4f17dbb839ddde975a69aa193b207a09b746275051f686519050cf09586304d"
     },
     {
       "cito_id": "CITO-10031",
@@ -838,7 +865,7 @@
       "wikipedia_article": "Hell's Kitchen (American TV series)",
       "pageid": 18580803,
       "cohort": "S8_LISTICLE_LAUNDER",
-      "claim_text": "From seasons 4-18, Hell's Kitchen's venue has been located at 8660 Hayden Place in Culver City.",
+      "claim_text": "Hell’s Kitchen used a studio at 8660 Hayden Place in Culver City.",
       "t0_date": "2010-07-29",
       "t0_revid": 376178049,
       "t1_stated_date": "2020-06-18",
@@ -849,11 +876,20 @@
       "t2_revid": 1198950198,
       "lag_years": 9.89,
       "had_cn_tag": true,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Hybrid mirror echo clearing a 13-year {{citation needed|date=November 2010}} tag: Mashed (2020-06-18) explicitly links a 'Courtesy Wikipedia' scrape on Reality TV World and echoes post-2013 Wikipedia phrasing ('moved to Century Studios at 3322 La Cienega Place... 8660 Hayden Place in Culver City'), supplemented by Yelp, before being cited back in Jan 2024.",
-      "sha256_fingerprint": "c53846d510b96d971ca19cc88e459e331523899d3c2a15e42108aad0d627e068"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "Mashed cites different sources for successive filming locations. Its link to a Wikipedia mirror concerns the earlier studio on La Cienega Place.",
+      "sha256_fingerprint": "bb84c160a43573256fa9672f3793b18f74ef249f4be90da75b1d437bbc1a788a",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 376178049 gives the address. Revision 396864130 places season four there and 962873183 carries a citation request. Mashed points to Infinite Kitchen and Yelp for Hayden Place. The return citation in 1198950198 covers seasons 4–18, a range that still needs corroboration."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10037",
@@ -871,12 +907,21 @@
       "t2_date": "2019-07-12",
       "t2_revid": 905972920,
       "lag_years": 6.25,
-      "had_cn_tag": true,
-      "lexical_echo_level": "MEDIUM",
+      "had_cn_tag": false,
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Hybrid folklore echo: while ScaryForKids (2008), Monstropedia (2010), and Yokai Attack! (2008) predate T0, Atlas Obscura (2017) echoed English Wikipedia's parenthetical '(usually [in] the last stall)' and 'Aoi Manto (Blue Cape)' gloss before being cited back five times in July 2019 to clear {{Unreferenced section}}.",
-      "sha256_fingerprint": "e198ebcc954455e293aaabf95961be442a4bdba7ede4d661c67b35d19358d7f3"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "A version of the legend published in 2008 already places the character in the last stall and describes his appearance.",
+      "sha256_fingerprint": "5087da4590f07b0fe688d7eb02babb6435febea3c8e91fdec3ea295e16b77771",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "The Scary for Kids account predates revision 437551566. Revision 780556022 has a section-level sourcing warning. The alias and similar parenthetical details in Atlas Obscura do not establish dependence on that version, later cited in 905972920. https://www.scaryforkids.com/red-cloak/"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10038",
@@ -897,9 +942,18 @@
       "had_cn_tag": true,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Wikipedia + IMDb Trivia cluster echo: originally copied onto Wikipedia in Aug 2006 from a Dec 2004 IMDb Trivia entry and tagged {{Citation needed|date=June 2007}} for 12 years; Den of Geek (June 2018) scraped Wikipedia's adjacent Goldman footnote (garbling 'Which Lie Did I Tell?' as 'What Lie Did I Tell?') and Pitt rumor, then cleared {{Citation needed}} in Aug 2019 without naming Adam Hall or Ransom.",
-      "sha256_fingerprint": "2d3cbdf3fb93c92b7503c5ff520f1a96c42e5616b26e6311597e07eceb2bb718"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Den of Geek links Brad Pitt’s departure to Ron Howard’s departure but leaves the proposed role and Howard’s next project unspecified.",
+      "sha256_fingerprint": "4f068cbfff573d69e8347e4b7e598cdb928b19525d7eea457b24209e95530179",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Compare revisions 69161622 and 829598391 with the citation added in 912600470. The shared detail covers only part of the tagged sentence. A direct trail from IMDb through Wikipedia to Den of Geek remains unproven."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10039",
@@ -1036,8 +1090,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced November 2006 edit on Steve Vai claimed Vai's guitar parts on Ozzy Osbourne's 'My Little Man' (Ozzmosis) were 'replaced by Zakk Wylde'; Ultimate Classic Rock echoed the line almost word-for-word in June 2011 and was cited back in December 2015 to inflate the myth into Vai recording the entire Ozzmosis album.",
-      "sha256_fingerprint": "9092f1c196d7bb905d926f8449d61f26c092ddbae118e10a89c2d4447d075784"
+      "summary": "Steve Vai and Ozzy Osbourne demoed songwriting ideas together in 1994, and Osbourne later recorded one of their co-writes ('My Little Man') from scratch with producer Michael Beinhorn and guitarist Zakk Wylde for 1995's Ozzmosis. Yet an unsourced 2006 Wikipedia edit claiming Vai's recorded guitar tracks were 'replaced by Zakk Wylde' was copied nearly verbatim by Ultimate Classic Rock in June 2011 and cited back in December 2015 to claim Vai recorded the entire Ozzmosis album.",
+      "sha256_fingerprint": "7ef04aa9835b58d8d52e965dc629beef6665f4a2a9777cf6fbac930cd7fc21ef"
     },
     {
       "cito_id": "CITO-10045",
@@ -1059,8 +1113,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced July 2013 prose on Andy Fletcher (musician) calling him 'the tiebreaker' who 'brings the band together' was paraphrased across five consecutive Role-section beats by Far Out Magazine's May 26, 2022 breaking obituary and cited back 17 hours later—81 seconds after a {{cn}} tag was added.",
-      "sha256_fingerprint": "492ca7bd9d6a340d6a48f81d0779183a25727debcfff88b33f9df5b2f7785ede"
+      "summary": "Breaking-news obituaries are one of the fastest engines of citogenesis. For nearly nine years, Andy Fletcher's Wikipedia biography carried an unsourced sentence calling him 'the tiebreaker' and the member who 'brings the band together'—wrapped in unattributed quotation marks. Minutes after his death was announced on May 26, 2022, Far Out Magazine paraphrased five consecutive beats of that section, and an editor cited the obituary back 17 hours later to clear a [citation needed] tag.",
+      "sha256_fingerprint": "1cbd19ea9bc78e64fa2546c88445cfbe15a396ae3e119b8013e38caf5b3b8d09"
     },
     {
       "cito_id": "CITO-10046",
@@ -1128,8 +1182,8 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A September 2012 unsourced claim on Esperanto—explicitly tagged in April 2021 'Needs offline (literature) citation to prevent citogenesis'—was echoed sequentially by TheCollector on January 5, 2024 and cited back via Citation Hunt 107 days later to delete that exact anti-citogenesis warning tag.",
-      "sha256_fingerprint": "0f00f5326e3689ff7939d84669dadf2fcf2bc65c7f8721cba9c8fc704e265730"
+      "summary": "In April 2021, a prescient Wikipedia editor tagged an unsourced 2012 sentence on Esperanto in Fascist Italy with the explicit warning 'reason=Needs offline (literature) citation to prevent citogenesis.' Three years later, TheCollector summarized that exact Wikipedia section in sequence—and 107 days after that, a Citation Hunt edit deleted the anti-citogenesis tag by citing TheCollector right back onto Wikipedia.",
+      "sha256_fingerprint": "4efac1377a67e302385c5e73639fc7c269f3bce47cac3847a2d8792b55c946fe"
     },
     {
       "cito_id": "CITO-10049",
@@ -1151,8 +1205,8 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A March 2014 Wikipedia rewrite on Zdzisław Beksiński stating a T-shaped cross 'was installed for Burning Man' was distorted by TheCollector (May 2021) into 'Burning Man erected a cross in his memory' and cited back in May 2022 to clear a {{fact}} tag while importing 'to honour the artist's memory' onto Wikipedia.",
-      "sha256_fingerprint": "3a33a76ecda21625aca7db433f64e93a7b5b93b581eae8b5e9661267e4377ff5"
+      "summary": "A single attendee photo from Burning Man 2005 showing an unlisted red T-cross on the Nevada playa entered Zdzisław Beksiński's Wikipedia page in 2008, mutated into 'was installed for Burning Man' in 2014, and lost its bare photo link to a cleanup script in 2020. Reading that unreferenced paragraph in May 2021, TheCollector wrote that 'Burning Man erected a cross in his memory'—and a May 2022 edit cited TheCollector back onto Wikipedia while importing the invented memorial clause.",
+      "sha256_fingerprint": "b1b8662d86533cb172fbc88e5856cd0e2ba4c9f4eae22ed97bd639d72c44ba1e"
     },
     {
       "cito_id": "CITO-10050",
@@ -1450,8 +1504,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Nine-year unreferenced Washington, D.C. neighborhood stub ('two small triangular neighborhoods' + direct Carver/Langston eponyms omitting the actual 1938/1945 apartment complexes) was echoed by Mental Floss in 2017 and cited back in #NOV25 to make it a single-source article.",
-      "sha256_fingerprint": "c3b4c20ee5994dd07a82bc77a1775183fc079a69f92157478997a0697c40ae58"
+      "summary": "In Washington, D.C. planning history, Carver-Langston combines two mid-20th-century residential complexes facing each other across Maryland Avenue NE: Langston Terrace Dwellings (1938) and Carver Terrace (1945). English Wikipedia's unsourced 2006–2008 stub erased the apartment complexes and claimed the two neighborhoods were merged because they were too small to stand alone. Mental Floss echoed that exact framing in June 2017 and returned during Wikipedia's #NOV25 backlog drive to clear a 16-year {{Unreferenced}} banner.",
+      "sha256_fingerprint": "ac73d51665368b8aa01c7da215f3598ce07d6c863b261ea5f083352e5a1bf72c"
     },
     {
       "cito_id": "CITO-10063",
@@ -1519,8 +1573,8 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unverified user-submitted IMDb Trivia rumor pasted onto Deep Rising in January 2012 ('Harrison Ford turned down the role of John Finnegan... and the film's budget was later downsized') was paraphrased in Collider's November 2020 retrospective and cited back in October 2022 to clear {{Better source needed|reason=IMDB not a reliable source}}.",
-      "sha256_fingerprint": "7d781b560e9f9a8e9d3bb11e4fe860f00cd7f4b03fb58138befc9308a1f31c0a"
+      "summary": "No contemporary 1990s trade report, studio production packet, or director commentary ever recorded Harrison Ford turning down Stephen Sommers' 1998 monster film Deep Rising or triggering a budget downsizing; the claim first appeared as an anonymous user submission on IMDb Trivia around 2007 and entered Wikipedia in January 2012. After Collider paraphrased Wikipedia's five-beat Production section in November 2020, a Wikipedia editor used Collider in October 2022 to replace the deprecated IMDb link and delete a {{Better source needed}} warning.",
+      "sha256_fingerprint": "632f438170f0cd93a4779c4aff31b9dd899acbce6de17ef695d1eb3363b93d34"
     },
     {
       "cito_id": "CITO-10066",
@@ -1703,8 +1757,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced May 2007 Wikipedia fan translations of two obscure Japanese stage plays ('Hell Rebirth Apocalypse: Advent of the Nirvanic Beauty' and 'Choros Imaginary Living Body') were copied verbatim by CBR in October 2020 and cited back in February 2023—briefly importing CBR's false claim that 2000 lead Mayu Watari was in AKB48.",
-      "sha256_fingerprint": "005ea378f8b6365ff40e5c614d2daa0936a7a0c68bada5bd3a8b442c518bb41a"
+      "summary": "Neither the 1999 Gesshoku Kagekidan stage play nor the two-day 2000 Fantasy Adventure production of Revolutionary Girl Utena ever had an official English title. In May 2007, an unsourced Wikipedia edit stitched together the 11-word rendering 'Revolutionary Girl Utena Hell Rebirth Apocalypse: Advent of the Nirvanic Beauty' and the Greek-spelled 'Revolutionary Girl Utena: Choros Imaginary Living Body'. Thirteen years later, Comic Book Resources lifted both coined titles word-for-word, misidentified 2000 actress Mayu Watari as a member of AKB48 (founded in 2005), and was cited back onto Wikipedia in February 2023.",
+      "sha256_fingerprint": "685eb6f81d3e4e027d14782a692a2111a8aedce5bfbe856e7b99fffe9ff0572a"
     },
     {
       "cito_id": "CITO-10074",
@@ -1749,8 +1803,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2012 claim on Mina, Saudi Arabia inflating Mina's permanent PTFE tent array from 40,000-44,000 units to 'more than 100,000 air-conditioned tents' across '20 km2' was copied by Amusing Planet in 2014 (explicitly crediting 'Source: Wikipedia') and cited back six times in 2020 to clear an August 2019 [citation needed] tag.",
-      "sha256_fingerprint": "e617eb8635eb48b1c9b600760e875fe4298ad92d5961b777992223db5c6a854a"
+      "summary": "Amusing Planet included Wikipedia in its source list. Six years later its article replaced a request for evidence about the tent count.",
+      "sha256_fingerprint": "69fc2ecc2ec60a5892b90fef3a79a223ebebe0cc807cd7a991a55428eb7c1777"
     },
     {
       "cito_id": "CITO-10076",
@@ -1771,9 +1825,9 @@
       "had_cn_tag": true,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Multi-stage unsourced Wikipedia synthesis assigning a 2008 / September 2008 Japanese discontinuation date to the Nintendo e-Reader (borrowed from Game Boy Advance hardware sales cutoffs) was echoed by Game Rant in July 2021 and cited back four times in January 2022 to strip three [citation needed] tags.",
-      "sha256_fingerprint": "a0fead10cfbee9721a91f47d15f6563a27c229ff00ddf58bf8895955b67828a7"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The external article repeats a year. It supplies neither a month nor a connection to the end of Game Boy production.",
+      "sha256_fingerprint": "f019353273a621c9d526c5ac2afdb826e621d9376fa6ad714c753839eca0dc89"
     },
     {
       "cito_id": "CITO-10077",
@@ -1930,11 +1984,20 @@
       "t2_revid": 1380350324,
       "lag_years": 16.11,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Pack-only circular echo: TheGamer's 2020 retrospective derived its biographical narrative from English Wikipedia's unsourced T1-1d state (even misreading Wikipedia's non-monotonic '15, 19, 26, 21' member-age list as 'ages ranged from 15 to 21' and echoing 'Jean Reno flick' from the Wasabi wikilink), and was cited back in October 2026 as the article's sole footnote on the 2004 opening definition sentence.",
-      "sha256_fingerprint": "4284f0d11708e3a162907c85c459dbb2724e146311832f728cefea229592f86b"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "TheGamer credits Wikipedia among several sources. The article’s account of the singers’ ages differs from the Wikipedia biography.",
+      "sha256_fingerprint": "4bfd4169c948363800490e65d9631b7bbc6c413ef573b6f0e5f0d10dd2ecb4fb",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 5482624 introduces the group’s link to Bemani. Revision 973178591 lists ages 15, 19, 26 and 21, while TheGamer reports a range of 15–21. The explicit Wikipedia link concerns the film Wasabi. Revision 1380350324 cites the Bemani description. The source of that description remains unresolved."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10084",
@@ -2057,7 +2120,7 @@
       "wikipedia_article": "Sennichi Department Store Building fire",
       "pageid": 25216148,
       "cohort": "S4_TRANSLATION_SCAR",
-      "claim_text": "Of the 118 fatalities in the May 13, 1972 Sennichi Department Store Building fire, 93 died from 'carbon dioxide poisoning' [sic: carbon monoxide], 3 died from trampling, and 22 of 24 window-jumpers died, with the fire extinguished 'three days later' (misread from 'on the third day').",
+      "claim_text": "The Sennichi fire killed 93 people by carbon monoxide poisoning. An earlier Wikipedia revision and SoraNews24 incorrectly named carbon dioxide.",
       "t0_date": "2011-06-06",
       "t0_revid": 432790441,
       "t1_stated_date": "2013-08-08",
@@ -2070,9 +2133,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "A June 2011 wikification edit on Sennichi Department Store Building fire mis-expanded 'CO poisoning in 93 persons' into '[[carbon dioxide]] poisoning'; SoraNews24 echoed that exact chemical error in August 2013 and was cited back onto Wikipedia in March 2022 as the sole footnote for '93 suffered carbon monoxide poisoning'.",
-      "sha256_fingerprint": "14f3a80a2de1955fca04780797f4b690a3092d9ee48dfdd90793cc0b4b9fd656"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "In 2011 a Wikipedia editor expanded CO to carbon dioxide. SoraNews24 repeated the error in 2013. By the time Wikipedia cited that account for 93 deaths, the article had already said carbon monoxide for more than four years.",
+      "sha256_fingerprint": "c9b079e83a5458546b8e1394cb857f7422e62237956975743115adcdae8bded0"
     },
     {
       "cito_id": "CITO-10090",
@@ -2093,9 +2156,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "A November 2007 unsourced edit on Hear 'n Aid invented a 'January 1, 1986' placeholder release date for the May 1986 heavy-metal charity album; Ultimate Classic Rock echoed 'January 1986' in May 2015, was cited back in July 2024, and triggered a second-order 2026 edit reverting the corrected May 1986 date back to 'New Year's Day 1986'.",
-      "sha256_fingerprint": "7ebede5e51fd315167037a07935cf4d82323ec9135428cafab11f441b73828ab"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The footnote gives January for the LP but was added beside a May date. It cannot verify either precise release day.",
+      "sha256_fingerprint": "8063980aad3808e95e7b98f5e4142e543e7903010da8cdffdf8f0d3a189b128b"
     },
     {
       "cito_id": "CITO-10091",
@@ -2252,11 +2315,20 @@
       "t2_revid": 1254551185,
       "lag_years": 2.17,
       "had_cn_tag": false,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Official Sega/CESA first-party Genesis shipments total 30.75M; Wikipedia's January 2011 WP:ORN synthetic tally (revid 406616449, recreating a rejected Dec 2009 fan-blog sum of regional estimates + licensed clones + Nomad handhelds = 40M) propagated '40 million' into Nintendo Life (2013-03-09, republished 2018-10-29), which was re-cited at revid 1254551185 under hedged 'some sources claim' framing.",
-      "sha256_fingerprint": "c5f7065a6d577b8deb4332eccdaa47bc7d6c65560197cff9634e32dfc6081764"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "The rounded sales figure falls within a range of earlier estimates. It cannot identify where Nintendo Life obtained the number.",
+      "sha256_fingerprint": "19ebf2ec4ee9a3197c13929a065ef4b4aeb2e5e54e1efe196a74f215c45a9c09",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 406616449 includes calculations. Revision 542241118 reports estimates from 37.4 million to more than 41.9 million with notes. Revision 1254551185 attributes the rounded figure to some sources. No distinctive textual match establishes borrowing."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10098",

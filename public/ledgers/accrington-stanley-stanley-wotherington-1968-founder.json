@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 0.38,
     "launder_delay_days_t1_to_t2": 169,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 794374914,
       "parentid": 793932310,
       "timestamp": "2017-08-07T16:38:24Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=794374914&oldid=793932310",
-      "note": "Removed 'by Stanley Wotherington' with summary 'remove name with no sources pre-dating its addition to this Wikipedia page; venue for meeting per club website history page'."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The Wotherington wording was removed and remains absent. Two intervening revisions (812531425 and 812530798) were unavailable."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -64,5 +64,14 @@
     "prior_art_citations": [],
     "summary": "Scan of 299 pre-T0 Wikipedia revisions and pre-2010 Lancashire football histories found zero attestations of 'Stanley Wotherington'. Accrington Stanley's actual 1968 revival took place at a Bold Street Working Men's Club meeting, and the club's 'Stanley' name dates back to Villa Road / Stanley Street in the 1890s rather than an eponymous 1968 founder."
   },
-  "sha256_fingerprint": "abc63510196bf3b29ce7fcda960631fb9a8da6c9c3f21dd9681d2e8222fe228a"
+  "sha256_fingerprint": "a37826d39eb95d01aa366ee65318e66d4da3f71db4a7c4cb3df076b1f706f15c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Local accounts describe a collective effort to revive the club in 1968. The distinctive addition is a named individual founder, Stanley Wotherington. The repeated attribution provides no independent record of his participation."
+      ]
+    }
+  ]
 }

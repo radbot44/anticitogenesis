@@ -19,8 +19,8 @@
       "verbatim_clause": "Impulsively, McCartney halted the pressing of ''Driving Rain'' so that \"Freedom\" could appear as a hidden track (since the artwork had already been printed)."
     },
     "t1_minus_1d_snapshot": {
-      "revid": 748275969,
-      "timestamp": "2016-11-07T10:33:30Z",
+      "revid": 748907794,
+      "timestamp": "2016-11-11T03:01:34Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
       "verbatim_clause": "Impulsively, McCartney halted the pressing of ''Driving Rain'' so that \"Freedom\" could appear as a [[hidden track]] (since the artwork had already been printed)."
@@ -56,7 +56,16 @@
     "prior_art_citations": [
       "MPL Communications / Parlophone original November 2001 CD release of Driving Rain (Discogs release 22850393, where Track 16 'Freedom' appears unlisted on the printed sleeve as a late post-9/11 addition)."
     ],
-    "summary": "Revision bisection uncovered a 20.4-year, two-article circular feedback loop linking Driving Rain (pageid 804878) and Hidden track (pageid 1503921). On August 20, 2005 (revid 21407962), an editor added the unsourced sentence 'Impulsively, McCartney halted the pressing of Driving Rain so that \"Freedom\" could appear as a hidden track (since the artwork had already been printed)'—which remained unsourced on Driving Rain for 11.23 years through T1-1d (revid 748275969, 2016-11-07). Five days later, on November 12, 2016 (15th-anniversary retrospective), Bryan Wawzenek's Ultimate Classic Rock article reproduced the exact clause order and parenthetical causal structure: 'McCartney held back the pressing of the new album in order to include \"Freedom,\" appearing as a hidden track (because the artwork had already been produced)'. On December 19, 2018 (revid 874512795), an editor cited Wawzenek on sister article Hidden track (CASE-0176) with |access-date=19 December 2018; seven years later, on January 27, 2026 (revid 1335206137, edit summary 'Added source for hidden track.'), an editor copied that exact <ref> template—still bearing |access-date=19 December 2018—back onto Driving Rain's original 2005 sentence, where it remains live at HEAD (oldid=1381017082)."
+    "summary": "Revision bisection uncovered a 20.4-year, two-article circular feedback loop linking Driving Rain (pageid 804878) and Hidden track (pageid 1503921). On August 20, 2005 (revid 21407962), an editor added the unsourced sentence 'Impulsively, McCartney halted the pressing of Driving Rain so that \"Freedom\" could appear as a hidden track (since the artwork had already been printed)'—which remained unsourced on Driving Rain for 11.23 years through T1-1d (revid 748907794, 2016-11-11). One day later, on November 12, 2016 (15th-anniversary retrospective), Bryan Wawzenek's Ultimate Classic Rock article reproduced the exact clause order and parenthetical causal structure: 'McCartney held back the pressing of the new album in order to include \"Freedom,\" appearing as a hidden track (because the artwork had already been produced)'. On December 19, 2018 (revid 874512795), an editor cited Wawzenek on sister article Hidden track (CASE-0176) with |access-date=19 December 2018; seven years later, on January 27, 2026 (revid 1335206137, edit summary 'Added source for hidden track.'), an editor copied that exact <ref> template—still bearing |access-date=19 December 2018—back onto Driving Rain's original 2005 sentence, where it remains live at HEAD (oldid=1381017082)."
   },
-  "sha256_fingerprint": "475687ddf05617372390d4c187d583ff67767df55c75ecd4ee15affa718a722f"
+  "sha256_fingerprint": "ed9c643ce5c217cf75c5f732f505663e3866a716e58add5b1078caea0ca7e2d1",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The pre-publication comparison uses revision 748907794 (2016-11-11T03:01:34Z)."
+      ]
+    }
+  ]
 }

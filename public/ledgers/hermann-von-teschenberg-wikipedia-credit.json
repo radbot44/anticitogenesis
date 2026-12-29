@@ -31,8 +31,8 @@
       "url": "https://www.messynessychic.com/2019/05/28/meet-the-winners-of-drag-race-100-years-ago/",
       "title": "Meet the Winners of Drag Race 100 Years Ago",
       "publisher_or_work": "Messy Nessy Chic",
-      "verbatim_echo_quote": "At least he could count on Hermann von Teschenberg, a female transvestite, pal of Oscar Wilde, and staple of the ball scene to always turn out a full look: [Caption:] Hermann von Teschenberg in and out traditional female clothing Wikipedia",
-      "lexical_echo_level": "HIGH"
+      "verbatim_echo_quote": "Hermann von Teschenberg in and out traditional female clothing",
+      "lexical_echo_level": "LOW"
     },
     "t2_launder_attachment": {
       "revid": 1221930079,
@@ -40,13 +40,13 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1221930079&diff=prev",
       "edit_comment": "added inline Messy Nessy Chic footnote to previously unfootnoted stub",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Messy Nessy Chic literally embeds <a href='https://en.wikipedia.org/wiki/Hermann_von_Teschenberg'>Wikipedia</a> in the caption right below Teschenberg's portraits and never mentions the Scientific-Humanitarian Committee magazine (a compound Trap F defect)."
+      "secondary_propagation_note": "The portrait credit links to Wikipedia. The feature never identifies a committee magazine."
     },
     "lag_years_t0_to_t1": 6.35,
     "launder_delay_days_t1_to_t2": 1801
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "REV-0008-01",
     "auditor_role": "Blind Red-Team Auditor Shard 500",
@@ -57,7 +57,17 @@
       "Magnus Hirschfeld, Geschlechtsubergange (1905, serialized in Jahrbuch fur sexuelle Zwischenstufen) & obituary in Jahrbuch 12 (1912).",
       "Charlotte Wolff, Magnus Hirschfeld: A Portrait of a Pioneer in Sexology (1986, pp. 104-105); Bernd-Ulrich Hergemoller, Mann fur Mann: Biographisches Lexikon (1998; 2nd ed. LIT Verlag, 2010, p. 1166 — listed in the T0 Further Reading/Bibliography)."
     ],
-    "summary": "Teschenberg's female-dress portraits in Hirschfeld's Jahrbuch fur sexuelle Zwischenstufen are authentic 1905 primary history (and Hergemoller 2010 p. 1166 was already listed at the bottom of the T0 stub). However, Messy Nessy Chic (2019-05-28) openly derived its blurb and composite portrait directly from en.wikipedia—literally linking <a href='https://en.wikipedia.org/wiki/Hermann_von_Teschenberg'>Wikipedia</a> as its caption credit—and omitted the 'Committee magazine' detail entirely, making the 2024 T2 footnote an explicit self-linked WP:CIRCULAR loop."
+    "summary": "The portrait credit links to Wikipedia. The feature never identifies a committee magazine."
   },
-  "sha256_fingerprint": "68c2e667f174beb5887a0fbf73dfa82135db868a56b521f0e63d553c57132867"
+  "sha256_fingerprint": "feb1e59ba96085030f4eac2ae92897cd69f31981fd52d48221385369602fe0ec",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The portrait caption links to the Wikipedia biography. That credit concerns the image. It gives no support for a claim about the committee’s magazine.",
+        "The portrait credit links to Wikipedia. The feature never identifies a committee magazine."
+      ]
+    }
+  ]
 }

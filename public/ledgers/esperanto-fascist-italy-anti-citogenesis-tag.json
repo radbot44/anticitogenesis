@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 11.28,
     "launder_delay_days_t1_to_t2": 107,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
       "revid": 1391578678,
       "parentid": 1391351393,
       "timestamp": "2026-12-15T02:47:31Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578678&diff=prev",
-      "note": "Removed circular January 2024 TheCollector citation that cleared the 2021 anti-citogenesis warning tag, sourcing directly to Lins (2017) and Divjak (2017)."
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1391578678&oldid=1391351393",
+      "status": "FIXED_ON_WIKIPEDIA",
+      "note": "The phonology comparison and TheCollector link disappeared together."
     }
   },
   "verification_status": "independently_agent_reviewed",

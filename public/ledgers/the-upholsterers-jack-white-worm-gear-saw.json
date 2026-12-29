@@ -62,9 +62,24 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "The Upholsterers, Makers of High Grade Suites, 7-inch 45 RPM single (Sympathy for the Record Industry, SFTRI 611, 2000; Detroit Institute of Arts accession 2009.68): physical sleeve explicitly credits 'Brian Muldoon - Drums, Saw [Worm Gear Saw]' and 'Jack White - Vocals, Guitar, Piano, Mixed By'."
+      "The Upholsterers, Makers of High Grade Suites, 7-inch 45 RPM single (Sympathy for the Record Industry, SFTRI 611, 2000; Detroit Institute of Arts accession 2009.68): physical sleeve explicitly credits 'Brian Muldoon - Drums, Saw [Worm Gear Saw]' and 'Jack White - Vocals, Guitar, Piano, Mixed By'.",
+      {
+        "date": "2010-03-31",
+        "title": "Metro Times, A Hard Day’s Night",
+        "url": "https://www.metrotimes.com/music-2/a-hard-days-night-2197134/",
+        "note": "The account establishes use of a worm-gear saw on a track. It does not assign the saw to Jack White."
+      }
     ],
     "summary": "Open-and-shut CERTIFIED_CITOGENESIS born from a two-step Wikipedia vandal-revert bug and falsified by the physical 2000 7-inch vinyl credits. Wikipedia's original 2007 stub (oldid=106473614) through 2012-11-27 (oldid=525100700) accurately credited Brian Muldoon with drums and worm gear saw. On 2012-11-28 (oldid=525338885), an unsourced vandal edit swapped the two musicians' instruments; on 2013-01-23 (T0, oldid=534421656), a hasty repair swapped only the names 'Muldoon' and 'White', stranding 'and created sounds with a worm gear saw' on Jack White. Nearly a decade later, Far Out Magazine (2022-12-26) copied Wikipedia's inverted sentence and misidentified a heavy carpentry worm-drive framing saw as 'upholstery machinery such as the worm gear saw', before being cited back onto Wikipedia on 2025-08-09 (oldid=1305022106)."
   },
-  "sha256_fingerprint": "b8cc97b47a0d51c8bd0d907474c7786bc414f3b055c2b15917bd0d85a7219889"
+  "sha256_fingerprint": "c8cb266be47de9be9bc8e8665f98f6c8ffed57e6511f27b85011d7a9c0d44efe",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Detroit’s Metro Times discussed the saw on an Upholsterers recording in March 2010. The sleeve credits assign it to Brian Muldoon. What changed in 2013 was the performer credited on Wikipedia, leaving Jack White responsible for the sound in the later account."
+      ]
+    }
+  ]
 }

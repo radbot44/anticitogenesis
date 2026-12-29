@@ -1,33 +1,23 @@
 ---
-title: "Cheez-It: The 26 x 24 mm Rectangular Cracker Loop"
-subtitle: "How an unsourced 2005 metric edit bounced through Thrillist, Mashed, and Quartz to overwrite Wikipedia's own drifted dimensions"
+title: "The two missing millimetres in a Cheez-It"
+subtitle: "Wikipedia called the cracker square when Mashed explained why it was rectangular."
 caseId: "CASE-0061"
 citoId: "CITO-10125"
 ledgerSlug: "cheez-it-rectangular-dimensions"
 wikipediaArticle: "Cheez-It"
-verdict: "CERTIFIED_CITOGENESIS"
+verdict: "NEEDS_REVIEW"
 lagYears: 14.04
 pubDate: 2026-12-17
 author: "Anticitogenesis Forensic Desk (Wave 8)"
-summary: "An unsourced June 2005 Wikipedia edit replaced 'one inch square' with '2.6 by 2.4 cm (1.0 by 0.95 inch)'. Fourteen years later Mashed echoed '26 by 24 millimeters' (linking Thrillist), and Wikipedia cited Mashed in 2021 to restore its own 2005 measurement."
+summary: "An older Wikipedia measurement circulated elsewhere. The immediate snapshot disagrees with Mashed, and the intervening source remains unverified."
 ---
 
-## Forensic Overview
+## Two sets of measurements
 
-On **June 2, 2005** (`revid=15706914`), an unsourced edit to Wikipedia's [Cheez-It](https://en.wikipedia.org/w/index.php?diff=15706914&oldid=14568956) article changed the description from "one inch square crackers" to "roughly 2.6 by 2.4 cm (1.0 by 0.95 inch) crackers." Two months later (`revid=21193850`, August 17, 2005), the dimensions were converted to **26 by 24 mm**.
+A [June 2005 edit](https://en.wikipedia.org/w/index.php?oldid=15706914) described a cracker measuring 2.6 by 2.4 centimetres. A [2016 BugGuide comment](https://www.bugguide.net/node/view/1301970/bgpage) credited Wikipedia for those dimensions. But [the version before the Mashed article](https://en.wikipedia.org/w/index.php?oldid=899589880) gave **26 by 26 millimetres**.
 
-Over the next decade, the exact metric-rectangle trivia diffused across food websites and social media. By May 31, 2019 (`T1-1d`, `revid=899589880`), Wikipedia's own lead had drifted back to `26 by 26 mm` ("the square crackers"). Yet on **June 18, 2019**, [Mashed](https://www.mashed.com/155875/the-untold-truth-of-cheez-it-crackers/) published *"The Untold Truth Of Cheez-It Crackers"*, linking to Thrillist's `"approximately 26 by 24 millimeters"` aside and writing:
+[Mashed](https://www.mashed.com/155875/the-untold-truth-of-cheez-it-crackers/) went with 26 by 24 and linked to Thrillist. The [December 2018 archive listing](https://web.archive.org/web/20181213232504/https://www.thrillist.com/eat/nation/best-cheez-it-flavors) offers a lead, though the text of that capture could not be checked.
 
-> "The size of the original, classic Cheez-It cracker is 26 by 24 millimeters. So technically, it's a rectangle, albeit a subtle one. Despite its rectangular status, the Cheez-It is often wrongfully described as a square-shaped cracker."
+## Where the footnote landed
 
-## The T2 Return Loop & Second-Generation Echo
-
-On **February 11, 2021** (`revid=1006234546`), Wikipedia's lead was reverted from `26 by 26 mm` square back to `26 by 24 mm` rectangular, and a new `==Cracker==` section cited Mashed (`2019-06-18`) at the end of the two-sentence paragraph introducing `"26 by 24 mm rectangles, though they are often believed to be squares."`
-
-As of **December 16, 2026** (`revid=1391858413`), the loop has entered a second generation: the exact `"26 by 24 mm rectangles"` sentence now cites a November 15, 2023 *Quartz* article echoing `"26 x 24 mm (1.0 by 0.94 in), making them technically rectangular"`, while Mashed remains cited right after the following sentence.
-
-## Red-Team Verification
-
-- **Pre-T0 Sweep:** Zero print, newspaper, trade, or web sources prior to June 2, 2005 report `26 by 24 mm` / `2.6 by 2.4 cm` / `1.0 by 0.95 inch` dimensions or describe Cheez-It as rectangular rather than square.
-- **Image Credit Clarification:** Mashed's `"Evan-Amos/Wikipedia"` header credit applies solely to the Wikimedia Commons photograph (`File:Cheez-It-Crackers.jpg`), not an explicit text attribution.
-- **Remediation Note:** Replace circular secondary food blogs (Thrillist, Mashed, Quartz) with an authoritative Kellogg's/Kellanova manufacturer specification or clearly caveat any measured dimensions with manufacturing tolerance.
+The [February 2021 revision](https://en.wikipedia.org/w/index.php?diff=1006234546&oldid=1002389702) called the crackers rectangles. Its Mashed reference followed a second sentence about marketing with real cheese. The older measurement clearly circulated. We still lack the link that would show how it reached Mashed, and the placement of the citation leaves its intended scope uncertain.

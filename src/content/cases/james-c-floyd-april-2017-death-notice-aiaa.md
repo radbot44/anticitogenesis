@@ -26,7 +26,8 @@ No published obituary, newspaper notice, or public registry existed; the edit re
 - **T1-1d (2025-07-15, `revid=1300688913`)**: Unverified `5 April 2017, at the age of 102` text stands live two days before `T1`.
 - **T1 (2025-07-17)**: [*Aerospace America* (AIAA)](https://aerospaceamerica.aiaa.org/aiaa-fellow-floyd-died-in-2017/) publishes `"passed away on 5 April 2017, at the age of 102, though news of his passing was not noted at the time."`
 - **T2 (2025-12-13, `revid=1327337377`)**: Restores the `5 April 2017` death claim inline-cited to *Aerospace America*.
-- **T3 (2026-12-08, `revid=1390265822`)**: Reverts the latest re-insertion under Talk-page consensus and an inline HTML warning (`<!-- The AIAA article is not a reliable source for this information as it was copied from Wikipedia. -->`).
+- **T3 (2026-11-18, [revision 1386440968](https://en.wikipedia.org/w/index.php?diff=1386440968))**: The cited 2017 death date and the AIAA footnote were removed together.
+- **Later removal of the uncited date (2026-12-08, `revid=1390265822`)**: Reverts the latest re-insertion under Talk-page consensus and an inline HTML warning (`<!-- The AIAA article is not a reliable source for this information as it was copied from Wikipedia. -->`).
 
 ## Blind Red-Team Verification
 

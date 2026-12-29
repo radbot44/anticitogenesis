@@ -1,4 +1,5 @@
 export const statusLabels = {
+  NO_RETURN: 'No return citation established',
   LIVE: 'Citation present',
   TAGGED: 'Tagged on Wikipedia',
   PRE_FIXED: 'Removed before audit',
@@ -14,6 +15,7 @@ export function observation(ledger, snapshot) {
   return {
     wikiStatus: state,
     checked: snapshot.checked_at,
+    reviewNote: row.review_note,
     head,
     t3: removal ? {
       ...removal,

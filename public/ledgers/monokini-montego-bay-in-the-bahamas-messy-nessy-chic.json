@@ -57,5 +57,14 @@
     "prior_art_citations": [],
     "summary": "Textbook source-fusion geographic citogenesis. Montego Bay is on the north coast of Jamaica, over 450 miles south of the Bahamas. In parent revision 531893796 (2013-01-08), Wikipedia's Monokini article cited Rachel Shteir's Striptease (2004) for 'with a prostitute from the Bahamas as the original model.' On January 14, 2013 (revid 533098005), an editor incorporated Suzy Kalter's May 25, 1981 People Magazine article ('The photographer on location in Montego Bay finally persuaded an adventurous local...') and accidentally spliced Kalter's 'Montego Bay' onto Shteir's 'the Bahamas' and 'prostitute', inventing the geographically impossible phrase 'on Montego Bay in the Bahamas'—an error absent from Kalter, Shteir, and all pre-2013 literature. Fourteen months later, on March 5, 2014 (published_time 2014-03-05T15:22:59+00:00), Messy Nessy Chic copied Wikipedia's paragraph nearly word-for-word, including 'on Montego Bay in the Bahamas, all five models for the session outright refused to wear the design. The photographer finally persuaded a local prostitute to model it.' When an editor on September 5, 2021 (revid 1042501137) noticed Kalter actually said 'an adventurous local' rather than 'a local prostitute', they inserted Messy Nessy Chic directly after 'on [[Montego Bay]] in the Bahamas,'—where both the impossible geography and its circular footnote remain live at HEAD (oldid=1370025469), after also propagating to Peggy Moffitt (CITO-10453) and Diana Vreeland (CITO-10454)."
   },
-  "sha256_fingerprint": "51f5350eda6de28f4c3cec9002adb8563a67db3cef5a77dd37fa5a15fc851bf5"
+  "sha256_fingerprint": "00813f31ee71ab7d33ae1c4057713ebae3a2133e6c57f5adcf2ae61f3c883338",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Earlier sources supplied conflicting locations for the shoot. Combining Montego Bay with the Bahamas puts a Jamaican city in the wrong country. The external retelling reproduces the same combination alongside the five models’ refusal."
+      ]
+    }
+  ]
 }

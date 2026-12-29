@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 4.58,
     "launder_delay_days_t1_to_t2": 1662,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
       "revid": 1391578178,
       "parentid": 1391061185,
       "timestamp": "2026-12-15T02:44:49Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578178&diff=prev",
-      "note": "Replaced circular Ultimate Classic Rock Ozzmosis replacement claim with Steve Vai's primary February 2023 eonmusic interview and 1995 Ozzmosis liner notes."
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1391578178&oldid=1391061185",
+      "status": "FIXED_ON_WIKIPEDIA",
+      "note": "The account of rewriting and recording the album with Wylde was removed."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -67,5 +67,14 @@
     ],
     "summary": "Pre-2006 checks across Ozzmosis (1995) liner notes and guitar trade press confirm Steve Vai never tracked album guitar parts on Ozzmosis that were erased or 'replaced by Zakk Wylde'. On 2005-09-07 (oldid=22737751), an unsourced Wikipedia edit falsely claimed Vai 'can obly be heard on My Little Man'; on 2006-11-06 (T0, oldid=86017176), an editor corrected Vai's absence on the record by assuming 'His guitar parts were replaced by Zakk Wylde'. Three days after oldid=432421992 (2011-06-03), Ultimate Classic Rock's '10 Things You Didn't Know About Steve Vai' (2011-06-06) echoed seven items in Wikipedia's exact sequence—including 'His guitar parts were all replaced by longtime Ozzy sideman Zakk Wylde'—and was cited back at T2 (oldid=696640153, 2015-12-24) to escalate the claim into Vai recording the whole Ozzmosis album."
   },
-  "sha256_fingerprint": "b1799fdb1037d0f20c680957edba1f1cb74420279c2cca1a616989b608b4ceca"
+  "sha256_fingerprint": "bd399dd65d327c6fcda5183a0df43124fd05dd98145385818be53058eb3ca1d8",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The album credits establish Vai’s writing contribution and Wylde’s playing. They cannot show what happened to earlier recordings. The distinctive addition is the assertion that Wylde replaced Vai’s parts, repeated alongside the account of the writing sessions."
+      ]
+    }
+  ]
 }

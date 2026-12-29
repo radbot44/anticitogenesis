@@ -133,6 +133,8 @@ def stage(root, items, files, allow_historical):
             continue
         if lp.exists() or mp.exists():
             raise ValueError("Occupied slug: " + slug)
+        if data.get("verdict") not in {"CERTIFIED_CITOGENESIS", "CIRCULAR_TEXTUAL_ECHO"}:
+            raise ValueError("New monographs require a documented circular finding")
         if not allow_historical and data["timeline"].get("t3_remediation"):
             raise ValueError("Only live-at-audit cases are eligible")
         case_num += 1

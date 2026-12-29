@@ -25,4 +25,4 @@ When the first English Wikipedia stub for *Pokémon* voice actress **Rachael Lil
 
 ## Red-Team Verification & Current Status
 
-Pre-2005 archival sweeps across IMDb, Anime News Network, and news archives returned zero pre-T0 attestations of a 1978 birth year. Notice also a live **Trap C1** post-hoc silent correction on *The Hollywood Reporter*: its live URL now reads *"Dies at 55"* and *"born on July 8, 1969"*, while the August 12, 2024 Wayback snapshot preserves the original *"Dies at 46"* text. Current Wikipedia HEAD (`revid=1387219872`) records July 8, 1969 (age 55) with an explanatory note documenting the erroneous initial obituaries.
+Pre-2005 archival sweeps across IMDb, Anime News Network, and news archives returned zero pre-T0 attestations of a 1978 birth year. Notice also a live **Trap C1** post-hoc silent correction on *The Hollywood Reporter*: its live URL now reads *"Dies at 55"* and *"born on July 8, 1969"*, while the August 12, 2024 Wayback snapshot preserves the original *"Dies at 46"* text. The later revision (`revid=1387219872`) records July 8, 1969 (age 55) with an explanatory note documenting the erroneous initial obituaries.

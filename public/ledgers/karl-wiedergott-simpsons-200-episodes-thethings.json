@@ -16,7 +16,7 @@
       "edit_comment": "",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "He is noted for his voicework on ''[[The Simpsons]]'' since 1998, supplying \"additional voices\" on more than 200 epiosdes. A working actor throughout his career--on stage, in film, and on television--Wiedergott decided in 2005 to take a break from auditioning and concentrate solely on his work for ''[[The Simpsons]]''."
+      "verbatim_clause": "supplying “additional voices” on more than 200 epiosdes"
     },
     "t1_minus_1d_snapshot": {
       "revid": 937745401,
@@ -59,5 +59,14 @@
     ],
     "summary": "Revision bisection confirmed that parentid=201984634 (2008-03-30) contained only a two-sentence stub; on 2008-03-31T05:32:09Z (revid=202234680, copyedited seven minutes later in revid=202235571 via a self-disclosed personal/family edit), an unsourced expansion introduced 'on more than 200 episodes' and 'on stage, in film, and on television', followed on 2008-04-29T04:21:44Z (revid=208928224) by 'voicing such celebrities as actor John Travolta and former U.S. President Bill Clinton'. Flagged since October 2008 with {{BLP IMDb refimprove|only=yes|date=October 2008}} (oldid=937745401), all four clauses were paraphrased in lockstep by TheThings on 2020-03-13 ('German actor who has worked in television, film, and on stage... more than a decade, providing voice work on over 200 episodes. He even voiced celebrities such as Bill Clinton') and cited back 22 days later at revid=949045127 (2020-04-04) to strip the 2008 BLP maintenance banner. Still live at HEAD (oldid=1384722423)."
   },
-  "sha256_fingerprint": "b6bc496241e2329c8e967524d182bb5fc496e64fae46fc65c636900adb6e454d"
+  "sha256_fingerprint": "2ea2f3a3b8d55881d8881c26f3f091967f18c0fa64e07932a1bb2c422647330a",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Revision 202234680 contains the misspelling “epiosdes”. The celebrity examples followed in revision 208928224."
+      ]
+    }
+  ]
 }

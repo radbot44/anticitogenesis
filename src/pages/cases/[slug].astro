@@ -25,9 +25,10 @@ const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.js
 const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
 const tl = ledger.timeline;
 const wikiArticleUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(ledger.wikipedia_article.replace(/ /g, '_'))}`;
+const circular = ['CERTIFIED_CITOGENESIS', 'CIRCULAR_TEXTUAL_ECHO'].includes(ledger.verdict);
 const isCertified = ledger.verdict === 'CERTIFIED_CITOGENESIS';
 const bridgeYear = tl.intermediate_bridges?.[0]?.date?.slice(0, 4) ?? null;
-const { wikiStatus, checked, head, t3 } = wikiObservation(ledger);
+const { wikiStatus, checked, head, t3, reviewNote } = wikiObservation(ledger);
 const isPreFixed = wikiStatus === 'PRE_FIXED';
 const lag = tl.lag_years_t0_to_t1;
 const delay = tl.launder_delay_days_t1_to_t2;
@@ -48,7 +49,7 @@ const delay = tl.launder_delay_days_t1_to_t2;
           Prior Wiki Cleanup ({t3.timestamp.slice(0, 10)}) &nearr;
         </a>
       ) : (
-        <span class={wikiStatus === 'UNCERTAIN' ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
+        <span class={['UNCERTAIN', 'NO_RETURN'].includes(wikiStatus) ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
       )}
       <div style="margin-left:auto;display:flex;gap:1rem;flex-wrap:wrap;" class="mono">
         <a href={wikiArticleUrl} rel="noopener noreferrer">Wikipedia: {ledger.wikipedia_article} &nearr;</a>
@@ -59,6 +60,7 @@ const delay = tl.launder_delay_days_t1_to_t2;
     {checked && head && <p class="mono" style="font-size:0.85rem;">
       Checked {checked.slice(0, 10)} UTC · <a href={'https://en.wikipedia.org/w/index.php?oldid=' + head.revid}>View the checked revision &nearr;</a>
     </p>}
+    {reviewNote && !t3 && <p class="mono" style="font-size:0.85rem;">{reviewNote}</p>}
     <h1>{entry.data.title}</h1>
     <p>{entry.data.subtitle}</p>
 
@@ -68,20 +70,20 @@ const delay = tl.launder_delay_days_t1_to_t2;
         <HelixGlyph size={19} />
       </div>
       <NucleotideStrip sha256={ledger.sha256_fingerprint} bars={48} />
-      <LineageLoop
+      {circular && <LineageLoop
         t0Year={tl.t0_origin.timestamp.slice(0, 4)}
         t1Year={tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4)}
         t2Year={tl.t2_launder_attachment.timestamp.slice(0, 4)}
         bridgeYear={bridgeYear}
-      />
+      />}
       <div class="seq-footer">
         <div>
-          <span class="seq-metric-lbl">Sat unsourced on Wikipedia</span>
-          <span class="seq-metric-val">{lag == null ? 'Date imprecise' : lag.toFixed(2) + 'y'}</span>
+          <span class="seq-metric-lbl">Time to outside publication</span>
+          <span class="seq-metric-val">{lag == null ? 'Date uncertain' : lag.toFixed(2) + 'y'}</span>
         </div>
         <div>
-          <span class="seq-metric-lbl">Cited back after outside article</span>
-          <span class="seq-metric-val">{delay == null ? 'Date imprecise' : delay + (delay === 1 ? ' day' : ' days')}</span>
+          <span class="seq-metric-lbl">{circular ? 'Time to return citation' : 'Return citation'}</span>
+          <span class="seq-metric-val">{!circular ? 'Loop unconfirmed' : delay == null ? 'Date uncertain' : delay + (delay === 1 ? ' day' : ' days')}</span>
         </div>
         <div>
           <span class="seq-metric-lbl">Finding</span>
@@ -96,10 +98,18 @@ const delay = tl.launder_delay_days_t1_to_t2;
 
   <section class="section" id="paper-trail">
     <h2>The Paper Trail</h2>
+    {ledger.review_history?.map((review: any) => (
+      <section class="card" style="margin:1rem 0;">
+        <h3>Evidence review · {review.date}</h3>
+        {review.previous_verdict !== ledger.verdict &&
+          <p>Reclassified from {humanizeVerdict(review.previous_verdict).toLowerCase()} to {humanizeVerdict(ledger.verdict).toLowerCase()}.</p>}
+        {review.findings.map((finding: string) => <p>{finding}</p>)}
+      </section>
+    ))}
     <div class="timeline">
       <div class="step step-t0">
         <div class="mono" style="color:var(--base-a);">
-          T0 · INSERTION (ADDED UNSOURCED) · {tl.t0_origin.timestamp.slice(0, 10)} · <a href={tl.t0_origin.diff_url} rel="noopener noreferrer">oldid={tl.t0_origin.revid}</a>
+          {tl.t0_origin.wikipedia_article && <>{tl.t0_origin.wikipedia_article} · </>}T0 · {circular ? 'UNSOURCED INSERTION' : 'WIKIPEDIA WORDING'} · {tl.t0_origin.timestamp.slice(0, 10)} · <a href={tl.t0_origin.diff_url} rel="noopener noreferrer">oldid={tl.t0_origin.revid}</a>
         </div>
         <div class="quote-box">{tl.t0_origin.verbatim_clause}</div>
       </div>
@@ -115,22 +125,22 @@ const delay = tl.launder_delay_days_t1_to_t2;
 
       <div class="step step-t1">
         <div class="mono" style="color:var(--base-c);">
-          T1 · OUTSIDE SOURCE · {tl.t1_external_source.verified_true_pub_date_iso} · <a href={tl.t1_external_source.url} rel="noopener noreferrer">{tl.t1_external_source.publisher_or_work}: “{tl.t1_external_source.title}” &nearr;</a>
+          T1 · OUTSIDE SOURCE · {tl.t1_external_source.verified_true_pub_date_iso ?? 'Publication date unverified'} · <a href={tl.t1_external_source.url} rel="noopener noreferrer">{tl.t1_external_source.publisher_or_work}: “{tl.t1_external_source.title}” &nearr;</a>
         </div>
         <div style="font-size:0.87rem;color:var(--muted);margin-top:0.35rem;">
-          Wikipedia snapshot dated {tl.t1_minus_1d_snapshot.timestamp.slice(0, 10)} (<a href={`https://en.wikipedia.org/w/index.php?oldid=${tl.t1_minus_1d_snapshot.revid}`} rel="noopener noreferrer">oldid={tl.t1_minus_1d_snapshot.revid}</a>): <code>{tl.t1_minus_1d_snapshot.verbatim_clause}</code>
+          {tl.t1_minus_1d_snapshot.wikipedia_article ?? ledger.wikipedia_article} comparison dated {tl.t1_minus_1d_snapshot.timestamp.slice(0, 10)} (<a href={`https://en.wikipedia.org/w/index.php?oldid=${tl.t1_minus_1d_snapshot.revid}`} rel="noopener noreferrer">oldid={tl.t1_minus_1d_snapshot.revid}</a>): <code>{tl.t1_minus_1d_snapshot.verbatim_clause}</code>
         </div>
-        <div class="quote-box">{tl.t1_external_source.verbatim_echo_quote}</div>
+        <div class="quote-box">{tl.t1_external_source.verbatim_echo_quote ?? 'No verified excerpt available.'}</div>
       </div>
 
-      <div class="step step-t2">
+      {tl.t2_launder_attachment ? <div class="step step-t2">
         <div class="mono" style="color:var(--base-t);">
-          T2 · REINFECTION (CITED BACK ON WIKIPEDIA) · {tl.t2_launder_attachment.timestamp.slice(0, 10)} · <a href={tl.t2_launder_attachment.diff_url} rel="noopener noreferrer">oldid={tl.t2_launder_attachment.revid}</a>
+          {circular ? 'T2 · RETURN CITATION' : 'REFERENCE UNDER REVIEW'} · {tl.t2_launder_attachment.timestamp.slice(0, 10)} · <a href={tl.t2_launder_attachment.diff_url} rel="noopener noreferrer">oldid={tl.t2_launder_attachment.revid}</a>
         </div>
         <p style="margin:0.45rem 0 0;font-size:0.92rem;color:var(--muted);">
           {tl.t2_launder_attachment.secondary_propagation_note || `Attached ${tl.t1_external_source.publisher_or_work} back onto ${ledger.wikipedia_article} as the footnote.`}
         </p>
-      </div>
+      </div> : <p>No revision establishing a citation back to this claim was found.</p>}
 
       {t3 && (
         <div class={`step ${isPreFixed ? 'step-t3-pre' : 'step-t3'}`}>
@@ -144,7 +154,7 @@ const delay = tl.launder_delay_days_t1_to_t2;
             </div>
           )}
           <p style="margin:0.45rem 0 0;font-size:0.92rem;color:var(--text);">
-            The cited revision changed the reference attached to the claim. Check the diff for the exact change.
+            {tl.t3_remediation?.revid === t3.revid ? tl.t3_remediation.note : 'The edit changed the reference attached to this claim.'}
           </p>
         </div>
       )}
@@ -152,7 +162,7 @@ const delay = tl.launder_delay_days_t1_to_t2;
 
     <div class="card" style="margin-top:1.2rem;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
-        <span class="badge badge-muted">PRE-{tl.t0_origin.timestamp.slice(0, 4)} FACT CHECK</span>
+        <span class="badge badge-muted">SOURCE CHECK</span>
         <span class="mono" style="color:var(--muted);font-size:0.77rem;">SHA-256: {ledger.sha256_fingerprint.slice(0, 12)}…</span>
       </div>
       <p style="margin:0;font-size:0.93rem;">{ledger.red_team_audit.summary}</p>

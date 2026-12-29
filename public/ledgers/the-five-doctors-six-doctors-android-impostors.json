@@ -19,8 +19,8 @@
       "verbatim_clause": "#The working title for this story was ''The Six Doctors''. It would have been written by former [[script editor]] [[Robert Holmes]] and would have featured the [[Cybermen]] and their [[kidnapping]] of the five incarnations of the Doctor; in their attempt to extract a [[Time Lord]] gene to turn themselves into \"Cyberlords\". However, it would turn out that the [[First Doctor]] is actually an [[android]] imposter (the \"Sixth Doctor\" of the title) and the [[Second Doctor]] would have saved the day. However, Holmes dropped out at an early stage and another former script editor, Terrance Dicks, was brought in instead."
     },
     "t1_minus_1d_snapshot": {
-      "revid": 433554457,
-      "timestamp": "2011-06-10T13:27:33Z",
+      "revid": 434954992,
+      "timestamp": "2011-06-18T16:43:22Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
       "verbatim_clause": "*The working title for this story was ''The Six Doctors''. It would have been written by former [[script editor]] [[Robert Holmes (scriptwriter)|Robert Holmes]] and would have featured the [[Cyberman|Cybermen]] and their [[kidnapping]] of the five incarnations of the Doctor; in their attempt to extract [[Time Lord]] DNA to turn themselves into \"Cyberlords\", the twist being that the First Doctor and Susan would actually be [[android (robot)|android]] impostors (the former being the \"Sixth Doctor\" of the title) and the Second Doctor would have saved the day. However, Holmes dropped out at an early stage and another former script editor, Terrance Dicks, was brought in instead."
@@ -59,5 +59,14 @@
     ],
     "summary": "While Robert Holmes's aborted August 1982 BBC outline 'The Six Doctors' and 'Cyberlords' concept are authentic Doctor Who history, primary scholarship and Holmes's typescript explicitly call the First Doctor and Susan duplicates 'cyborgs' / 'cyborg infiltrators' and never use 'DNA' or 'android impostors'. Expanding a 2005-07-23 working-title seed (revid 19456738), revid 23863445 (2005-09-23) and revid 23865332 (24 minutes later) forged the six-clause Wikipedia summary with 'extract Time Lord DNA', 'android impostors', the 9-word parenthetical '(the former being the \"Sixth Doctor\" of the title)', and 'However, Holmes dropped out at an early stage'. Nine days after T1-1d, Den of Geek (2011-06-19) reproduced all six clauses in linear order with every Wikipedia lexical mutation intact, and revid 716650033 (2016-04-22) wired Den of Geek back twice onto the paragraph."
   },
-  "sha256_fingerprint": "e12f6e01be58f56afbeae44e725a1b07bc30053b4ee9b0d3605df986af63fbf2"
+  "sha256_fingerprint": "1863ade2fd39419f7878a84555ca964d54e469c4dbd2972a42e672945ce3ac3e",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The pre-publication comparison uses revision 434954992 (2011-06-18T16:43:22Z)."
+      ]
+    }
+  ]
 }

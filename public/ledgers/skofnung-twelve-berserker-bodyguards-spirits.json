@@ -38,9 +38,9 @@
       "stated_pub_date_iso": "2020-06-22",
       "verified_true_pub_date_iso": "2020-06-22",
       "url": "https://books.google.com/books?vid=ISBN9781476676883",
-      "title": "Encyclopedia of Mythological Objects (p. 143)",
+      "title": "Encyclopedia of Mythological Objects (Skofnung entry)",
       "publisher_or_work": "Theresa Bane (McFarland & Company, ISBN 978-1-4766-7688-3)",
-      "verbatim_echo_quote": "imbued with the spirits of the king's 12 faithful berserker bodyguards",
+      "verbatim_echo_quote": "it was imbued with the souls of the king’s 12 faithful berserker bodyguards.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -54,12 +54,12 @@
     "lag_years_t0_to_t1": 14.03,
     "launder_delay_days_t1_to_t2": 1807,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1375990629,
       "parentid": 1332083694,
       "timestamp": "2026-09-21T08:56:54Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1375990629&oldid=1332083694",
-      "note": "Removed '12 berserker souls' claim and Bane (2020) reference ('this information is plagiarized and likely false')."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The phrase about the king’s spirits was removed from the cited passage."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -71,7 +71,17 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Collation against Old Norse primary texts mentioning Skofnung (Hrólfs saga kraka, Laxdæla saga, Kormáks saga, and Egils saga) as well as Bane's other cited print works (Dean Miller's The Epic Hero, 2000; Jesse Byock's The Saga of King Hrolf Kraki, 2006) confirms zero saga evidence that Skofnung contained the spirits of Hrólf Kraki's twelve berserkers. Bane (2020, p. 143) lifted the exact 11-word phrase via Pendergrass's 2015 Lulu.com book (p. 64), which copied Wikipedia's 2006 creation revision verbatim."
+    "summary": "The sagas examined in the original review gave no matching account of the twelve bodyguards inside the sword. Bane and Wikipedia use different words for their spirits. An intervening retelling is possible, but its role remains uncertain."
   },
-  "sha256_fingerprint": "a61066f58359ff7dd60d9b21ba2e83524646b74969c4d0491bd9297350723f60"
+  "sha256_fingerprint": "acf292a09a0024d972e8cf5cfda12c2f7a1c4a72685a1aeea9e816625bd947e6",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Accounts of the king’s berserkers and legends about the sword predate Wikipedia. The narrower claim is that twelve bodyguards’ spirits inhabited the blade. The later description repeats this formulation without identifying the relevant saga passage.",
+        "The Skofnung entry reads “souls” where Wikipedia uses “spirits.” The entry also lists other sources. The preview confirmed the edition, and the wording comes from a searchable transcription, without independent confirmation of pagination. See https://www.scribd.com/document/703410946/Theresa-Bane-Encyclopedia-of-Mythological-Objects"
+      ]
+    }
+  ]
 }

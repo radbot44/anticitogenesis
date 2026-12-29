@@ -64,5 +64,14 @@
     "prior_art_citations": [],
     "summary": "Pre-T0 Japanese Wikipedia (ja:いとしのムーコ, revid 55823043, 2015-06-10) explicitly described Muco as '[[柴犬]]らしき外見の雌犬' (a female dog resembling a Shiba Inu) modeled on glassblower Seiji Komatsu's dog in Akita Prefecture (秋田県), citing Akita Keizai Shimbun (2011-04-07). The English stub creator on 2015-06-27 conflated Akita Prefecture with an Akita dog without citing any breed source, which Italian anime outlet AnimeClick translated into 'un cane di razza Akita' on 2015-09-13."
   },
-  "sha256_fingerprint": "cbad346d96227c63724475f489b6133b4e1cdc44d2e8189240ba55a4b16d0e52"
+  "sha256_fingerprint": "920717fb47e64ec4d1369996cf74fdc086f43c85c89e2a886f6775c22921c765",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The earlier Japanese description places the dog in Akita Prefecture and likens her appearance to a Shiba Inu. The Italian account follows the English article in treating Akita as the breed. The place name offers a plausible independent route to the same confusion."
+      ]
+    }
+  ]
 }

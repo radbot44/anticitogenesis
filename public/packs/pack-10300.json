@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10300",
   "block_start": 10300,
-  "updated_at": "2026-12-27T14:58:42Z",
+  "updated_at": "2026-12-29T17:35:02Z",
   "entries": [
     {
       "cito_id": "CITO-10300",
@@ -23,9 +23,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 circular echo: Historic Mysteries (2020-10-22, Wayback 20201216170030) explicitly credits Wikipedia mirror 'Wikiwand', cites zero primary sources, and reproduces Wikipedia's exact English wording of Lepa Radić's 1943 scaffold quotes verbatim (later cited back at revid 1005586705 on 2021-02-08), though the English translation also circulated on Wikiquote and 2019 blogs prior to T1.",
-      "sha256_fingerprint": "5be910ff395e3f244c5b3174ab558c1b14e58fd96e4532bad0050aadd97146ff"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "A matching quotation appears in an account that already carried a reference before Historic Mysteries published its story.",
+      "sha256_fingerprint": "951afcd8e9da92ecd0c83a95d5d255d425e78e9f1756fc647149d563a1a2bc17",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 979588627 cites an October 2019 Medium article for the scaffold speech. Historic Mysteries links Wikiwand for the Kingdom of Yugoslavia. That link does not identify the source of the words attributed to Radić. Revision 1005586705 retains Medium alongside Historic Mysteries."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10301",
@@ -254,8 +263,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced October 21, 2006 editorial sentence in Monty Python's lead ('a self-contained comedy team responsible for both writing and performing their work, the Pythons had creative control which allowed them to experiment with form and content, discarding rules of television comedy') was copied nearly word-for-word alongside its preceding stream-of-consciousness paragraph by Far Out Magazine on April 20, 2021, and attached back onto that exact 2006 lead sentence on November 27, 2023.",
-      "sha256_fingerprint": "1588bdc2aa686957c52660bad4af532fc1071e6194ec6aeaa5f5ff9cda4069e6"
+      "summary": "The opening of the Monty Python article and a later Far Out feature move from Terry Gilliam’s animation to creative control in much the same order. Wikipedia cited the feature for that interpretation.",
+      "sha256_fingerprint": "9f5a73c0a228e5ec8ea5f8861bbc66090d1143f1da4b8478675b908d6cc4afc8"
     },
     {
       "cito_id": "CITO-10311",
@@ -586,21 +595,21 @@
       "pageid": 4958245,
       "cohort": "Wave 22 — Vector A: 16-Year [citation needed] Laundering via Explicit Wikipedia-Sourced Explainer (Wikipedia -> A-Z Animals -> Wikipedia)",
       "claim_text": "Juveniles often consume soft-bodied insects and other small invertebrates.",
-      "t0_date": "2006-05-19",
-      "t0_revid": 54083646,
+      "t0_date": "2006-04-30",
+      "t0_revid": 50925275,
       "t1_stated_date": "2022-05-06",
       "t1_verified_date": "2022-05-06",
       "t1_publisher": "A-Z Animals",
       "t1_url": "https://a-z-animals.com/animals/eastern-racer/",
       "t2_date": "2022-07-27",
       "t2_revid": 1100780263,
-      "lag_years": 15.96,
+      "lag_years": 16.02,
       "had_cn_tag": true,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A May 2006 unsourced juvenile-diet clause on Eastern racer ('Juveniles often consume soft-bodied insects...') carried an 11-year-old {{Citation needed|date=April 2011}} tag until A-Z Animals published a May 6, 2022 species page explicitly listing 'Wikipedia / Accessed May 3, 2022' as its first source; 82 days later (revid 1100780263), Wikipedia deleted the [citation needed] tag by citing that A-Z Animals page back onto the sentence, where it remains live at HEAD.",
-      "sha256_fingerprint": "20de1a5d4d3e0624f73d4e9951ac72647b290ce11cd7282627b6738393b214d9"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "A reference about insects and other invertebrates would answer a different question from how often young racers eat crickets and moths.",
+      "sha256_fingerprint": "cafef8daec6f72347187bc898cba646b151b298cd14d2aac5f6e18023fb33474"
     },
     {
       "cito_id": "CITO-10326",
@@ -645,8 +654,8 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced January 10, 2005 narrative on Exposé (group) (revid 9274143) recounting Gioia Bruno's 1990 throat problems, benign vocal-cord tumor, and 1992 replacement by Kelly Moneymaker proliferated across web music bios for 16 years before ClassicRockHistory.com echoed the multi-clause sequence on March 29, 2021 ('benign tumor on her vocals chords [sic]... Singer Kelly Moneymaker replaced Gioia Bruno'); on January 15, 2025 (revid 1269569546), Wikipedia wired ClassicRockHistory.com back onto the 20-year-old paragraph, where it remains live at HEAD.",
-      "sha256_fingerprint": "27c9efe1db9afcae42d9153162c183ec443eaa931eca6356b33ebe97952463b2"
+      "summary": "On January 10, 2005, an editor added an unsourced paragraph to Exposé (group) stating that singer Gioia Bruno developed throat problems in 1990 'which soon turned out to be a benign tumor in her vocal cords' before being replaced by Kelly Moneymaker in 1992. Sixteen years later, ClassicRockHistory.com compressed that unsourced paragraph into a 'Top 10 Exposé Songs' blurb ('vocal problems caused by a benign tumor on her vocals chords'), and in January 2025 an editor attached that listicle as the paragraph's sole citation.",
+      "sha256_fingerprint": "44b6ee36bbf6a1f0bb0641781499acaa51d00297c92a186df7bebaf504a2a4f2"
     },
     {
       "cito_id": "CITO-10328",
@@ -710,12 +719,21 @@
       "t2_date": "2022-08-31",
       "t2_revid": 1107741676,
       "lag_years": 8.09,
-      "had_cn_tag": true,
-      "lexical_echo_level": "HIGH",
+      "had_cn_tag": false,
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 circular echo (excluded from Tier-1 monograph promotion because T0 revid 574709388 carried paragraph-end {{sfn|Alter|2010|p=183-185}}): Grunge (2021-10-28) lifted Wikipedia's 2013 wording 'was almost excluded from the Bible' as its section subhead while grafting Harold Willmington's 2009 Liberty University study sheet onto it, and T2 (revid 1107741676, 2022-08-31) cleared {{when|date=March 2021}} by citing Grunge back.",
-      "sha256_fingerprint": "48b83859f9e8c537fba7ffc1ed79b414baec08d7dfb6dd2168e3a6018402505c"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The late-first-century date entered the article with the Grunge reference. The earlier passage asked when the debate occurred.",
+      "sha256_fingerprint": "c0e6ad0bea5bf29230a6555f79b9629b8cb9ea87003ee35c0c9a6ee0aa118c94",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 574709388 refers to Alter. Revision 1027113226 has a request for a date rather than a citation-needed tag. Revision 1107741676 adds the date and source together. A shared topic heading cannot establish a return citation for the date."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10331",
@@ -943,9 +961,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Inserted unsourced on February 22, 2011 (revid 415269053) with zero pre-T0 English, French, or Arabic press attestation, Rita Hayek's '2011... Stella Adler Studio of Acting in Hollywood' sentence sat uncited until TVOvermind scraped her Wikipedia bio on January 29, 2018—visibly garbling the preceding 'Institut National des Beaux Arts... at Beirut Lebanese University' clause into 'National Des Beaux-Arts school at Beirut Lebanese University'—before T2 (revid 855463040, 2018-08-18) cleared {{Citation needed|date= May 2018}} by citing TVOvermind back, still live at HEAD.",
-      "sha256_fingerprint": "fc7f21bbb9efb4f4d46194b5d50a3661fb50d74e8cd9b415311baa815ce5d477"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The biography mentions acting studies but leaves the year and exact course unverified.",
+      "sha256_fingerprint": "5687b512840a5d34cf301f0503fb3a76798e8b92fdcde8f300464d5003a1b43c"
     },
     {
       "cito_id": "CITO-10341",
@@ -987,11 +1005,11 @@
       "t2_revid": 1374701874,
       "lag_years": 10.72,
       "had_cn_tag": true,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Added unsourced to X (American band) on November 15, 2008 (revid 251908076) and flagged {{citation needed|date=May 2019}}, the dual chart-peak sentence stating Hey Zeus! singles 'Country at War' and 'New Life' peaked at #15 and #26 on Billboard Modern Rock Tracks was echoed 15 hours after snapshot revid 909207324 by a ClassicRockHistory.com listicle (August 4, 2019) with zero cited Billboard archives; on September 13, 2026 (revid 1374701874), Wikipedia cleared the 7-year-old [citation needed] tag by citing ClassicRockHistory.com, still live at HEAD.",
-      "sha256_fingerprint": "52d0dbd4bb1dba35514bcf2dbc944bcd6a8ca4e6db731993907c4f9e9e0a49d2"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "A music site and Wikipedia agree on where two singles peaked. The way each presents the numbers offers little evidence of borrowing.",
+      "sha256_fingerprint": "0602df41062ae7582b2580fb3fbd5a88da06ebfc7bf2bb86f429d2e529dd7453"
     },
     {
       "cito_id": "CITO-10343",
@@ -1029,15 +1047,24 @@
       "t1_verified_date": "2021-12-03",
       "t1_publisher": "ClassicRockHistory.com",
       "t1_url": "https://www.classicrockhistory.com/the-red-jumpsuit-apparatus-songs/",
-      "t2_date": "2024-06-04",
-      "t2_revid": 1227306233,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 12.79,
-      "had_cn_tag": true,
+      "had_cn_tag": false,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 circular echo (held out of Tier-1 monograph promotion due to paragraph-tail footnote placement after an intervening 'Held In His Love' sentence): Added unsourced at revid 271534211 (2009-02-18) despite 'Your Guardian Angel' releasing in July 2006 (7.5 months before the March 1, 2007 Enterprise High School tornado, following a May 2007 benefit-show fan rumor), ClassicRockHistory.com (2021-12-03) echoed Wikipedia with 'It is apparently dedicated to eight high school students from Alabama who all lost their lives when a tornado struck their high school in 2007,' and T2 (revid 1227306233, 2024-06-04) cleared {{citation needed|date=March 2021}} with it.",
-      "sha256_fingerprint": "974f5469523149a7ca0a6d947a9864494eac215797c8c0ec91824ba8a06e2850"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The footnote appears after a second song about the tornado. Its placement leaves the scope of the reference unclear.",
+      "sha256_fingerprint": "8a47a2ccf6510ea396ad04b248f0953d182a02e025672857cb39806c10b67106",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 271534211 names “Your Guardian Angel.” Revision 1054434367 places the citation request after “Held in His Love,” where 1227306233 adds ClassicRockHistory. That source qualifies the dedication as apparent. A direct attachment to the first song was not established."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10345",
@@ -1056,11 +1083,20 @@
       "t2_revid": 1174336563,
       "lag_years": 0.45,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 circular echo (excluded from Tier-1 monograph promotion because T0 revid 1143292539 on 2023-03-06 carried an investrecords.com <ref> that was later stripped before T1-1d revid 1170115207): TVOvermind (2023-08-16) echoed Wikipedia's family cluster ('Swedish immigrant', 'Nola Modine Fairbanks', 'prospector and pioneer Ralph Jacobus Fairbanks') while blending genealogy-site name 'Andrew Daniel Andreassan Modine', and was cited back at revid 1174336563 (2023-09-07).",
-      "sha256_fingerprint": "6621b8ced86051a38557a274436b52e7d02a29150ad67a1d473b33313f0ee0a6"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "The statement about Matthew Modine’s Swedish ancestor appeared with a citation that later disappeared. TVOvermind supplies a fuller genealogy.",
+      "sha256_fingerprint": "151a01ea846bb9d4d9155413cffcf8a059fd64c9ca3987061527670a93de0e9c",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 1143292539 credits Investrecords. Its reference is absent from 1170115207. Revision 1174336563 adds TVOvermind. The shared ancestry detail could have reached both accounts through earlier biographical material."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10346",
@@ -1210,18 +1246,18 @@
       "t0_date": "2006-07-29",
       "t0_revid": 66545144,
       "t1_stated_date": "2012-05-30",
-      "t1_verified_date": "2012-05-30",
+      "t1_verified_date": "2012-05-29",
       "t1_publisher": "Amusing Planet",
       "t1_url": "https://www.amusingplanet.com/2012/05/qiandao-lake-thousand-island-lake-and.html",
       "t2_date": "2021-12-22",
       "t2_revid": 1061578780,
-      "lag_years": 5.84,
+      "lag_years": 5.83,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "On July 29, 2006 (revid 66545144), an editor added an unsourced attraction list to Qiandao Lake claiming Lock Island '(featuring supposedly the world's biggest lock), and, bizarrely enough, the Island to Remind You of Your Childhood.' On May 30, 2012, Amusing Planet copied all 24 consecutive words character-for-character—including Wikipedia's own skeptical parenthetical '(featuring supposedly the world's biggest lock)'—while explicitly linking en.wikipedia.org/wiki/Qiandao_Lake as Source 4 in its footer; on December 22, 2021 (revid 1061578780), Wikipedia cited Amusing Planet back onto that exact sentence ('reportedly featuring the world's biggest lock'), where it remains live at HEAD.",
-      "sha256_fingerprint": "7a018d141306bc9f4f4ff4ffaee55bac5dc925356c7ca6f4723a1c4cefcba0bf"
+      "summary": "A travel feature repeated Wikipedia’s ordered list and the word “supposedly.” Nine years later it was cited as evidence for the record itself.",
+      "sha256_fingerprint": "3282b59bfc880e6c152874d80319c3c8c9c54d096c5eb392abc14323d69805a3"
     },
     {
       "cito_id": "CITO-10353",
@@ -1243,8 +1279,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Created unsourced on November 28, 2005 (revid 29471315) and smoothed on January 9, 2006 (revid 34537413), World Map at Lake Klejtrup's founding sentence ('working on the drainage of the surrounding meadows. He found a stone shaped like Jutland, which inspired him to create a small world of his own') sat uncited for ten years until Amusing Planet echoed 16+ consecutive words on November 21, 2015 with the explicit footer 'Sources: Wikipedia via Atlas Obscura'; on September 9, 2016 (revid 738566594), Wikipedia wired Amusing Planet back onto that exact sentence, where it has remained live for 10 years.",
-      "sha256_fingerprint": "220cb43f12112343ddb6d6b70bbe7d32f4ccf49ddcb6f32594e2455568cf3458"
+      "summary": "A distinctive phrase about Søren Poulsen building a small world of his own connects two versions of the origin story.",
+      "sha256_fingerprint": "f60b07afd1295b8c8e910eed27c8370856d51cb3899bcb117ec1544e82ae0b82"
     },
     {
       "cito_id": "CITO-10354",
@@ -1266,8 +1302,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Added unsourced to Escadaria Selarón on July 23, 2008 (revid 227487112), the 28-word sentence 'At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag' sat uncited for eight years until Amusing Planet copied all 28 words verbatim (Americanizing 'neighbours'/'colours') on June 27, 2016 with an explicit 'Sources: Wikipedia / The Guardian' footer; ten years later, on August 11, 2026 (revid 1368888447), Wikipedia wired Amusing Planet back onto that exact 2008 sentence, still live at HEAD.",
-      "sha256_fingerprint": "e07bd4b1dc8aea024679923e95cc346b19beb4b8d5fb977dd34a778ac9e5311a"
+      "summary": "The story of Jorge Selarón’s neighbors appears in British and American spelling. The later version became Wikipedia’s reference for the earlier one.",
+      "sha256_fingerprint": "5a02e8acdb4e66b3cb4b2b834de2d2366bb1db06434f6bdf823a064b23314b61"
     },
     {
       "cito_id": "CITO-10355",
@@ -1289,8 +1325,8 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Seven days after The Crickets' February 6, 2016 Surf Ballroom concert in Clear Lake, Iowa, an editor added an unsourced three-sentence finale paragraph to The Crickets (revid 704746219, February 13, 2016) noting they billed the show as 'The Crickets & Buddies' and that 'After the show J.I. Allison announced that it was the group's final performance.' Cloned verbatim across music sites for five years, the paragraph was echoed by Grunge.com on May 31, 2021, and on September 25, 2022 (revid 1112354285) Wikipedia wired Grunge.com back onto the 2016 sentence, where it remains live at HEAD.",
-      "sha256_fingerprint": "6e385b90299ba611558e4fb04933ab896a28aa54ff59374c1beb2298cd15c304"
+      "summary": "On February 13, 2016—one week after The Crickets played the Winter Dance Party in Clear Lake, Iowa—an editor added an unsourced paragraph to The Crickets recording that 'The Crickets & Buddies' played the Surf Ballroom and that 'After the show J.I. Allison announced that it was the group's final performance.' Five years later, on May 31, 2021, Grunge.com compressed Wikipedia's exact four-element structure (via an undated LiveAbout intermediary) into a single sentence, and in September 2022 an editor attached Grunge.com back onto Wikipedia's 2016 paragraph.",
+      "sha256_fingerprint": "1062517c9228b434d038f5e6a685d0dac1f81692c55b0c290ca1296cedf96391"
     },
     {
       "cito_id": "CITO-10356",
@@ -1311,9 +1347,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 circular echo (held out of Tier-1 monograph promotion because T0 revid 641251196 on 2015-01-06 was a sourced 1908 Catholic Encyclopedia expansion with <ref name=SV/> at paragraph end): Messy Nessy Chic (2019-03-15) copied 13 consecutive words from Wikipedia with a literal stutter-paste typo ('and for a short time, it became for a short time the seat of a Latin Church bishop'), which revid 1073357632 (2022-02-22) wired back onto the 1249 sentence at HEAD (oldid 1392279522).",
-      "sha256_fingerprint": "45f2c31d4eb26fda2d5fb6d820a1b2b84b70f2be60baf3075c4676782ca47c60"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "A 1908 encyclopedia already identifies the Latin bishop of Damietta and dates the occupation. Wikipedia cited that account when adding the passage.",
+      "sha256_fingerprint": "418779aef9abde04fb5172cdb2d8caab8247d5b8fd42032e5cf54bd629f021af",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 641251196 names Vailhé. Messy Nessy Chic closely follows wording in 880412423 and returns in 1073357632. The underlying account was independently documented. https://www.newadvent.org/cathen/04615b.htm"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10357",
@@ -1332,11 +1377,20 @@
       "t2_revid": 1385865805,
       "lag_years": 0.5,
       "had_cn_tag": true,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 circular echo (excluded from Tier-1 monograph promotion because prose lead revid 1218912593 on 2024-04-14 initially carried a US Sun citation before being tagged {{cn|date=June 2024}} at revid 1248506313): ClassicRockHistory.com (published 2024-10-14, CMS-modified 2026-09-12) echoed all six modern touring/member join years (none of which appear on earthwindandfire.com's official member page) and was cited back at revid 1385865805 (2026-11-15).",
-      "sha256_fingerprint": "942d3cecfe9bb60f4ef29bdcc1b58a2ba518173dc55d9b2ec022eb062e7d1747"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "The roster had an earlier newspaper citation. The band history now includes later updates, complicating a comparison with its 2024 text.",
+      "sha256_fingerprint": "e321cee6467ee2d315a9aa92554168f8562e0c4abe4cd854dfbc608b13da31db",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 1218912593 cites The US Sun. Revision 1248506313 carries a citation request. Revision 1385865805 adds ClassicRockHistory, whose current account includes 2026 material. The shared names and dates do not establish the original source of the roster."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10358",
@@ -1344,7 +1398,7 @@
       "wikipedia_article": "Wilsonville, Oregon",
       "pageid": 150983,
       "cohort": "Wave 24 — Vector C: Tier-2 Cross-Article Biographical Scrape Co-Cited Alongside Local Press",
-      "claim_text": "Actor Henry Thomas is a current resident, having moved there in 2014.",
+      "claim_text": "Actor Henry Thomas lived in Wilsonville, Oregon.",
       "t0_date": "2019-12-14",
       "t0_revid": 930677373,
       "t1_stated_date": "2019-12-15",
@@ -1357,9 +1411,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 cross-article echo: One day after Henry Thomas (revid 930681735, 2019-12-14, citing October 2019 OregonLive coverage) and Wilsonville, Oregon (revid 930677373, unsourced) logged Thomas's Wilsonville residency, TVOvermind (2019-12-15) echoed Henry Thomas's exact marriage/children/2014 Wilsonville paragraph, and revid 1263801703 (2024-12-18) co-cited TVOvermind alongside OregonLive on Wilsonville, Oregon.",
-      "sha256_fingerprint": "2cf288bfd5be15f60d379883dc72321a7dd1f0f11d402149a0cc00fa97d99324"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "TVOvermind resembles Henry Thomas’s biography. That biography already cited OregonLive, and the Wilsonville article initially mentioned only his residence.",
+      "sha256_fingerprint": "16a7e0240d3fe7d7395d2763d20e2cd3167e61e97f72c373de68d0dac180d31b",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Wilsonville revision 930677373 omits the move date. Biography revision 930681735 cites an October 2019 OregonLive report, which could not be checked directly. Revision 1263801703 cites both publications. The source of the 2014 date remains unresolved."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10359",
@@ -1495,9 +1558,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "On June 15, 2010, an editor added an unsourced course-length sentence to Biel Water stating 'It runs for 4.5 metres from the Luggate Burn and the Whittinghame Water... and finally to Belhaven Bay with its rather unusual bridge' (revid 368184603), fixing 'metres' to '4.5 kilometres' eight hours later (revid 368266103)—an unverified figure roughly half the river's true ~8.0–8.8 km main-stem length (22 km catchment). On April 28, 2015, Amusing Planet copied that sentence while explicitly crediting and linking 'Wikipedia' in its footer, and on May 7, 2018 (revid 840004415) Wikipedia attached Amusing Planet back onto the exact sentence, laundering the 4.5 km figure into live HEAD and downstream Scottish press.",
-      "sha256_fingerprint": "9ee7ec0e78832a214f67a9d1ba53ac827b6645f323c580f66ef0eaf0458fcd3e"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "A travel feature repeats the distance and describes the submerged ends of a bridge. Its position at the end of a long Wikipedia sentence makes the two claims easy to confuse.",
+      "sha256_fingerprint": "c0554630b71d6a039b2a241f5924b99766a560a8aaeec0c15e156a60e12defe7"
     },
     {
       "cito_id": "CITO-10365",
@@ -1519,8 +1582,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Created unsourced on August 11, 2007 (revid 150563781) and tagged {{Citation needed|date=October 2012}} for nearly twelve years, Andrew Clemens's biographical prose ('Clemens' sandpainting career blossomed during his summer vacations from the State School... He would collect naturally colored grains of sand from an area in Pikes Peak State Park known as Pictured Rocks') was copied nearly verbatim by Amusing Planet on October 21, 2014, and on May 21, 2024 (revid 1224937875) Wikipedia cited that Amusing Planet post to clear the 2012 [citation needed] tag, where it remains live at HEAD.",
-      "sha256_fingerprint": "a0a65b6a742f4b5d0faf602c8c080d7c28f429a1b5aa69125743dab4c55ad307",
+      "summary": "An Iowa history describes the young artist collecting sand at Pictured Rocks. A later travel article closely resembles Wikipedia’s version of the story and became its citation in 2024.",
+      "sha256_fingerprint": "03cb5a39518ae54c176413624ba160259b41d091c6657f74a975929953fc481f",
       "lexical_echo_detail": "NEAR_VERBATIM"
     },
     {
@@ -1543,8 +1606,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Created unsourced on July 1, 2005 (revid 17938072), Art Scholl's Wikipedia stub ('died during filming of Top Gun when his Pitts S-2 camera plane never recovered from an inverted flat spin and plunged into the Pacific Ocean') was scraped by Listverse on December 7, 2007 under the literal heading '8. Top Gun Wikipedia Death: Art Scholl' (with a direct HTML link to en.wikipedia.org/wiki/Art_Scholl), and on January 8, 2015 (revid 641524240) Wikipedia cited that Listverse item back onto Art Scholl, where it remains live at HEAD.",
-      "sha256_fingerprint": "48b335623c5994450cd9403dd25b5468d6446dd90a8a858954d81b2830cf5663"
+      "summary": "Art Scholl's English Wikipedia biography was created unsourced on July 1, 2005 stating that he died during filming of Top Gun when his Pitts S-2 camera plane failed to recover from an inverted flat spin and plunged into the Pacific Ocean. On December 7, 2007, Listverse published 'Top 10 Tragic Movie Set Deaths,' literally embedding an outbound link labeled 'Wikipedia' to en.wikipedia.org/wiki/Art_Scholl inside Item #8's subheading ('8. Top Gun Wikipedia Death: Art Scholl') while paraphrasing the unsourced article. Seven years later, on January 8, 2015, an editor cited that Listverse item back onto Art Scholl, where it still anchors the crash sentence at HEAD.",
+      "sha256_fingerprint": "d2becb81bc15d5867a74369ad3fef2fb49cf8d3b4347e35f4aeb3848108ad3da"
     },
     {
       "cito_id": "CITO-10367",
@@ -1796,8 +1859,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Combining unsourced 2006 Wikipedia prose ('The name of this dish is somewhat misleading... meant to imply a vaguely \"exotic\" type of food... served over crispy fried cellophane noodles', revids 61361149 / 63371323) with a May 2018 Wikipedia conflation attributing Chinese-American Mongolian beef to Taiwanese Mongolian barbecue restaurants (revid 840110422), Mashed published 'The Untold Truth Of Mongolian Beef' on June 29, 2020; on December 17, 2023 (revid 1190394441) Wikipedia cited Mashed to clear {{Citation needed|date=September 2023}} on 'Mongolian beef is a dish from Taiwan' and reused it twice more in March 2025, where all three citations remain live at HEAD.",
-      "sha256_fingerprint": "22868a77c588d9bfea89d928fb7b7590e8eb394ede4997ae4353c39700e65c0d"
+      "summary": "In June and July 2006, editors added unsourced sentences to Mongolian beef calling its name 'somewhat misleading,' explaining 'Mongolian' as implying a 'vaguely \"exotic\" type of food,' and noting it is 'served over crispy fried cellophane noodles'; in May 2018, another edit conflated Taiwanese Mongolian barbecue (Menggu kaorou) with Chinese-American Mongolian beef ('developed in Taiwan where Mongolian barbecue restaurants first appeared'). On June 29, 2020, Mashed echoed every one of those clauses, and in December 2023 (and again in March 2025) Wikipedia cited Mashed to clear {{Citation needed|date=September 2023}} on 'Mongolian beef is a dish from Taiwan' and anchor its History section at HEAD.",
+      "sha256_fingerprint": "5428206f49b5449815c2ec51fb6539cbc4a134c187d3d4e7311d6ca6e1a539d0"
     },
     {
       "cito_id": "CITO-10378",
@@ -1858,15 +1921,24 @@
       "t1_verified_date": "2023-01-17",
       "t1_publisher": "Historic Mysteries",
       "t1_url": "https://www.historicmysteries.com/history/prince-sado/30050/",
-      "t2_date": "2023-10-08",
-      "t2_revid": 1179242429,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 14.84,
       "had_cn_tag": false,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Logged at Tier-2 by Blind Red-Team audit: Robbie Mitchell's January 17, 2023 Historic Mysteries article closely paraphrases Wikipedia's unsourced March 14, 2008 two-part structure ('During the 19th century, there were rumors that Prince Sado had not been mentally ill, but had been framed; however, these rumors are contradicted by his wife... in The Memoirs of Lady Hyegyeong', revid 198217083) and was cited back at revid 1179242429 (October 8, 2023), while also listing JaHyun Kim Haboush's UC Press translation in its bibliography.",
-      "sha256_fingerprint": "d646ef37783daa787ccb603e5f877423e6dd980be3b48f58ea55d472cb537067"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The Historic Mysteries reference follows a newly added assessment of the conspiracy theory. The older passage describes nineteenth-century rumours and a memoir.",
+      "sha256_fingerprint": "7d3dfa7267626ca43dd0b58947c48a5aca6064d32ac7aaad461ae9c951434fc9",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Compare 198217083 and 1133371009 with 1179242429. The new sentence attributes a conclusion to historians. Historic Mysteries also discusses the memoir, but the placement fails to establish a return citation on the earlier claim."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10381",
@@ -2048,9 +2120,9 @@
       "had_cn_tag": true,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Added unsourced to XETV-TDT on January 2, 2008 ('became, in effect, the first station in North America to carry an infomercial, which consisted of a one-hour advertisement of listings of local houses for sale', revid 181642524) and copied eight minutes later into sister article Infomercial (revid 181644905)—despite 1949–1950 Vitamix paid TV infomercials predating XETV's 1970s broadcasts by two decades—Wikipedia's claim sat tagged {{Citation needed|date=April 2008}} until Neatorama echoed it on April 10, 2012 with an explicit 'Sources: Wikipedia #1' link to Infomercial, which XETV-TDT cited back on September 16, 2012 (revid 512973857) to clear the 2008 tag, remaining live at HEAD.",
-      "sha256_fingerprint": "1d549170fcb09e45ee2e680742469643d33243f55ac4255bf5162d1521f5e4cd"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Neatorama calls a San Diego real-estate program the first modern-style infomercial. The station article makes a broader claim about all of North America.",
+      "sha256_fingerprint": "59f3dbc03768d56e6efa0d317df0936df78a82690cc8282e8f6ccc837ce3445e"
     },
     {
       "cito_id": "CITO-10389",
@@ -2058,22 +2130,22 @@
       "wikipedia_article": "Said the actress to the bishop",
       "pageid": 4800533,
       "cohort": "Wave 27 — Vector A: Unsourced 1928 Novel-Debut Claim Copied by Today I Found Out With Explicit Wikipedia Reference Link and Cited Back for Sixteen Years",
-      "claim_text": "The phrase first appears in full in the second Saint novel Enter the Saint, published in 1930; abbreviations of both the phrase ('as the actress said on an auspicious occasion') and of the alternative version ('as the bishop said') appear in the 1928 Meet the Tiger.",
+      "claim_text": "The full expression first appeared in the 1928 Saint novel Meet the Tiger.",
       "t0_date": "2006-11-27",
       "t0_revid": 90475722,
-      "t1_stated_date": "2010-12-30",
-      "t1_verified_date": "2010-05-23",
+      "t1_stated_date": "2010-05-21",
+      "t1_verified_date": "2010-05-21",
       "t1_publisher": "Today I Found Out",
-      "t1_url": "https://www.todayifoundout.com/index.php/2010/12/the-british-equivalent-of-thats-what-she-said/",
+      "t1_url": "https://web.archive.org/web/20101225004629/http://www.todayifoundout.com//index.php//2010//05//the-british-equivalent-of-thats-what-she-said//",
       "t2_date": "2010-12-18",
       "t2_revid": 402969779,
-      "lag_years": 3.49,
+      "lag_years": 3.48,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Added unsourced to Said the actress to the bishop on November 27, 2006 ('The phrase first appears in the inaugural Saint novel Meet - The Tiger! which was published in 1928', revid 90475722—even though the full phrase actually first appeared in Leslie Charteris's 1930 Enter the Saint), Wikipedia's claim was copied in May 2010 by Today I Found Out (republished December 30, 2010) with an explicit 'Expand for References: Said the Actress to the Bishop' link to Wikipedia, cited back on December 18, 2010 (revid 402969779), called out by a blog commenter in 2014, and still retained at HEAD sixteen years later.",
-      "sha256_fingerprint": "bcaaad000fba51a92a5037eb0204f8f50fba3ca3b30e81e1e569f2fc52e0dc53"
+      "summary": "Today I Found Out linked to Wikipedia while attributing the phrase to a 1928 novel. Wikipedia cited the May article before the publisher reissued it in December.",
+      "sha256_fingerprint": "c65a63e2f2eb13b9fcd69032413f7dbe644839abae548b4f35aaa287231d87de"
     },
     {
       "cito_id": "CITO-10390",
@@ -2129,22 +2201,22 @@
       "wikipedia_article": "Camila Cabello",
       "pageid": 37607535,
       "cohort": "Wave 27 — Vector B: Infobox Pipe-Link Display Label ('[[Habana del Este|Eastern Havana]]') Leaked Into NME Listicle and Cited Back as 'Better Source'",
-      "claim_text": "Karla Camila Cabello Estrabao was born on March 3, 1997, in Cojímar, within the Habana del Este district of Havana, Cuba, to Alejandro Cabello and Sinuhe Estrabao.",
+      "claim_text": "The birthplace field for Camila Cabello identified Cojímar in Habana del Este, displayed in English as Eastern Havana.",
       "t0_date": "2017-10-11",
       "t0_revid": 804925533,
       "t1_stated_date": "2018-03-06",
       "t1_verified_date": "2018-03-06",
       "t1_publisher": "NME",
       "t1_url": "https://www.nme.com/blogs/camila-cabello-facts-2252388",
-      "t2_date": "2019-02-06",
-      "t2_revid": 882069877,
+      "t2_date": "2019-09-14",
+      "t2_revid": 915580539,
       "lag_years": 0.4,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Five months after an editor inserted the unsourced pipe-link display alias '|Eastern Havana' into Camila Cabello's Wikipedia infobox ('| birth_place = [[Cojimar]], [[Habana del Este|Eastern Havana]], Cuba', revid 804925533, October 11, 2017), Ella Braidwood's March 6, 2018 NME listicle '21 geeky facts about Camila Cabello' leaked that exact display string ('Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997'); on February 6, 2019 (revid 882069877, edit summary 'Replaced with better source'), Wikipedia replaced Cabello's primary birthday tweet with NME, which remains live on her birthplace sentence at HEAD.",
-      "sha256_fingerprint": "648edb754c52303b39636b65cf14bcc9152669c2ae4cdf9033068ba7305a602e"
+      "summary": "NME echoed an English label that Wikipedia displayed for Camila Cabello’s birthplace. Wikipedia cited the feature for her birthday in February 2019. The reference reached the birthplace field seven months later.",
+      "sha256_fingerprint": "be30a50cfcbf3d8dbb7c6defe505438e7c09c5653a34f0176fbd02d8a6f388a8"
     },
     {
       "cito_id": "CITO-10393",
@@ -2153,21 +2225,30 @@
       "pageid": 2170780,
       "cohort": "Wave 27 — Tier-2 Circular Textual Echo: Unsourced 2012 Single-Digit Graduation-Year Fix (1991 -> 1993) Echoed by TVOvermind and Cited Back",
       "claim_text": "He graduated in 1993 with a bachelor's degree in Civil Engineering.",
-      "t0_date": "2005-07-05",
-      "t0_revid": 18163794,
+      "t0_date": "2012-05-03",
+      "t0_revid": 490472692,
       "t1_stated_date": "2017-09-13",
       "t1_verified_date": "2017-09-13",
       "t1_publisher": "TVOvermind",
       "t1_url": "https://tvovermind.com/five-things-didnt-know-cameron-mathison/",
       "t2_date": "2018-01-11",
       "t2_revid": 819782632,
-      "lag_years": 12.19,
+      "lag_years": 5.36,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Logged at Tier-2 by Blind Red-Team audit: introduced unsourced on July 5, 2005 as 'graduating in 1991 with a Bachelor's Degree in Civil Engineering' (revid 18163794) and amended unsourced to '1993' on May 3, 2012 (revid 490472692)—a year later confirmed by McGill University Athletics—Wikipedia's exact sentence ('He graduated in 1993 with a bachelor's degree in Civil Engineering') was echoed by Timothy Hickey's September 13, 2017 TVOvermind listicle and cited back on January 11, 2018 (revid 819782632).",
-      "sha256_fingerprint": "f144334083973897a15baa36ca9dd1b9f8374798fe3affcafdee5445c356d5fc"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "The original biography gave a different graduation year. TVOvermind gives the later year but omits the degree level.",
+      "sha256_fingerprint": "a657d80e5f2bf52aa13c98a70139a76ee4ccce1c99b1af7cc4926e2321d2c5a7",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revisions 18163794 and 490243271 say 1991. Revision 490472692 changes the year to 1993. Compare 756441083 with TVOvermind, added in 819782632. The common education details do not demonstrate borrowing."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10394",

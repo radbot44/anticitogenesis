@@ -1,6 +1,6 @@
 ---
-title: "Mina's '100,000 Air-Conditioned Tents' Quantitative Citogenesis Loop"
-subtitle: "An unsourced 2.5x tent-count inflation copied by Amusing Planet with 'Source: Wikipedia' and cited back six times"
+title: "How many air-conditioned tents are there in Mina?"
+subtitle: "A travel article paired a count of more than 100,000 tents with the same valley area given on Wikipedia."
 caseId: "CASE-0042"
 citoId: "CITO-10075"
 ledgerSlug: "mina-saudi-arabia-100000-tents"
@@ -9,27 +9,17 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 2.17
 pubDate: 2026-12-15
 author: "Joshua Callahan"
-summary: "Unsourced 2012 claim on Mina, Saudi Arabia inflating Mina's permanent PTFE tent array from 40,000-44,000 units to 'more than 100,000 air-conditioned tents' across '20 km2' was copied by Amusing Planet in 2014 (explicitly crediting 'Source: Wikipedia') and cited back six times in 2020 to clear an August 2019 [citation needed] tag."
+summary: "Amusing Planet included Wikipedia in its source list. Six years later its article replaced a request for evidence about the tent count."
 ---
 
-## Forensic Overview
+## Two figures that traveled together
 
-English Wikipedia's `Mina, Saudi Arabia` article states that Mina covers approximately `20 km²` and houses `'more than 100,000 air-conditioned tents'` made of Teflon-coated fiberglass accommodating up to 3 million Hajj pilgrims. Architectural dossiers from SL Rasch GmbH—the engineering firm that designed and built Mina's permanent PTFE tent city in 1997–1998—document `40,000` tent units (with 2003–2004 wire reports citing `44,000` tents) inside a `650-hectare` (`6.5 km²`) valley.
+[On June 2, 2012](https://en.wikipedia.org/w/index.php?oldid=495597904), Wikipedia gained a figure of 100,000 air-conditioned tents in Mina. [Six minutes later](https://en.wikipedia.org/w/index.php?oldid=495598599), the count became *more than* 100,000 and the article gave the area as approximately 20 square kilometers. [A March 2014 revision](https://en.wikipedia.org/w/index.php?oldid=598245638) still lacked a citation for the count.
 
-## Chronological Bisection (`T0 -> T1 -> T2`)
+In August 2014, [*Amusing Planet*](https://www.amusingplanet.com/2014/08/mina-city-of-tents.html) used both numbers and much the same description of the temporary accommodation. Even the unusual capitalization of “Holy city of Mecca” recurs. The article credits Wikipedia, Arab News and Sunni Forum without assigning individual figures to them.
 
-- **`T0` (Unsourced Wikipedia Origin)**: Inserted unsourced at revision `495597904` (`2012-06-02T10:35:42Z`, diff: https://en.wikipedia.org/w/index.php?diff=495597904&oldid=495596701) as `'There are 100,000 air-conditioned tents which provide temporary accommodation to visiting pilgrims'`, and expanded six minutes later (`revid=495598599`) to `'more than 100,000 air-conditioned tents'` and `'approximately 20 km2'`. Completely absent from parent revision `495596701` and unsourced at `T1-1d` (`revid=598245638`, `2014-03-05T12:08:08Z`).
-- **`T1` (External Publication Echo)**: Echoed 2.17 years later on `2014-08-05` by *Amusing Planet* in *'Mina, The City of Tents'* (https://www.amusingplanet.com/2014/08/mina-city-of-tents.html), writing `'Inside the 20 square km valley... There are more than 100,000 air-conditioned tents in Mina providing temporary accommodation to 3 million pilgrims'` and explicitly printing `'Source: Wikipedia / Arabnews / Sunni Forum'` in its footer.
-- **`T2` (Circular Citation Attachment)**: Wired back onto `Mina, Saudi Arabia` 2,194 days later at revision `971737007` (`2020-08-07T22:19:27Z`, diff: https://en.wikipedia.org/w/index.php?diff=971737007&oldid=968610324), deleting `{{citation needed|date=August 2019}}` on the `100,000 air-conditioned tents` sentence and citing *Amusing Planet* multiple times across the article.
+## What would settle the count?
 
-## Smoking-Gun Circular Tracer
+[In August 2020](https://en.wikipedia.org/w/index.php?oldid=971737007), the travel article replaced a request for a source on the tents. Its reference list and wording make it a poor independent check on the figure.
 
-Alongside its explicit `'Source: Wikipedia'` footer credit, *Amusing Planet* copied Wikipedia's exact mixed-case capitalization scar `'to the east of the Holy city of Mecca'`, the inflated `'20 square km'` valley figure, and the verbatim clause `'more than 100,000 air-conditioned tents ... providing temporary accommodation'`.
-
-## Blind Red-Team Archival Falsification
-
-Tracing the `700 degrees Celsius` Teflon specification added six minutes after `T0` pinpoints the exact pre-`T0` newspaper piece consulted by the June 2012 contributor: Anwar Al-Sayed's *'Mina – the city of white tents'* (*Arab News*, November 18, 2009), which reports `650 hectares` (`6.5 km²`) and zero `100,000` figure. Physically, `100,000` standard `8 x 8 m` (`64 m²`) tents would require `6.40 km²` of solid roof area without streets, mountains, or corridors—exceeding Mina's ~`2.56 km²` buildable floor where SL Rasch GmbH installed `40,000` units.
-
-## Wikipedia Remediation Note
-
-Remove `<ref name=':0'>` (*Amusing Planet*, `WP:CIRCULAR` explicit Wikipedia credit) across all six inline citations on `Mina, Saudi Arabia` (`HEAD` `revid=1380918311`) and replace the tent count and valley area with SL Rasch GmbH's architectural specifications (`40,000`–`44,000` PTFE-coated fiberglass tents) and official Hajj Ministry / *Arab News* (`650 hectares`) figures.
+Comparing counts requires a consistent date and unit. A contractor’s count of permanent tents for a particular building project may cover a different area or period from an estimate of all tents used during the Hajj. The shared wording cannot resolve that difference.

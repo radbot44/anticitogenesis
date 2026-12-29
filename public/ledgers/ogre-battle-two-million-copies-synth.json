@@ -57,5 +57,14 @@
     "prior_art_citations": [],
     "summary": "Exhaustive English and Japanese archival searches across Square Enix, Famitsu, IGN, and GameSpot prior to 2019-03-02 found zero publisher announcements or press reports stating a 2 million franchise sales total. Parent revision 885412714 (2019-02-27) read 'over 1.9 million copies worldwide' (hand-summed 1,944,419); at T0 (885882939), an editor added a 10th row to bump the WP:SYNTH sum to 2,081,160. On 2021-10-26, TheGamer copied both the bespoke 'over two million copies worlwide' [sic] milestone and Wikipedia's Japan-vs-US wikitable split, and Wikipedia cited TheGamer back 28 days later."
   },
-  "sha256_fingerprint": "f47b14feefcc10f38d0c32a4f6a4f1d7b325b43a91f381081593d42be54c80ba"
+  "sha256_fingerprint": "a59450615bfdf40413842604ef5fc763224bc4d1518c23ecaa6bb54f93787f4c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Individual game sales could be added independently, but no earlier publisher total emerged for this particular series figure. TheGamer repeats the two-million estimate with a geographic qualification. It supplies no breakdown from which to check the sum."
+      ]
+    }
+  ]
 }

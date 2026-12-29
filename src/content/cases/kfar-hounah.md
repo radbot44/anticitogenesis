@@ -1,6 +1,6 @@
 ---
-title: "Kfar Hounah: The Bidirectional Phoenician-Aramaic Listicle Loop"
-subtitle: "How an unsourced 2020 stub's spelling and linguistic conflation jumped into a 2021 travel listicle and bounced back into two Wikipedia sections in 2024"
+title: "Kfar Hounah and the village of young siblings"
+subtitle: "The961 explained the village’s name twice. Only its second account pairs “Kfar Ahoni” with Phoenician history."
 caseId: "CASE-0002"
 citoId: "CITO-10001"
 ledgerSlug: "kfar-hounah"
@@ -9,18 +9,17 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 1.24
 pubDate: 2026-12-14
 author: "Joshua Callahan"
-summary: "While Syriac kfar ahune ('village of the young brothers') dates to Anis Frayha (1956), a June 2020 unsourced Wikipedia stub introduced the spelling 'Kfar Ahoni' paired with an erroneous 'Aramaic and Pheonician [sic]' conflation. A September 2021 The961 roadtrip listicle copied that exact framing, and in July 2024 a cleanup editor cited The961 back onto Etymology while importing its circular Phoenician-Aramaic error into History."
+summary: "An older article gives us a way to distinguish a familiar translation from the more unusual phrasing that appeared on Wikipedia and later returned as a citation."
 ---
 
-## Forensic Overview
+## Two accounts from the same publisher
 
-Not every circular-reporting incident invents a town or deity out of thin air. Frequently, an unsourced Wikipedia stub garbles a real scholarly kernel into a distinctive linguistic or factual hybrid, a secondary listicle site copies the garbled Wikipedia phrasing verbatim, and a later cleanup editor cites the listicle back onto Wikipedia—both laundering the unsourced prose and amplifying the error into new sections.
+On April 6, 2020, *The961* explained Kfarhouna as the village of young siblings, deriving the name from Syriac. The English Wikipedia article did not yet exist. That earlier publication rules out the simplest explanation for the overlap. The magazine already knew the translation.
 
-## Natural Control Experiment on *The961*
+[The new Wikipedia article](https://en.wikipedia.org/w/index.php?oldid=961886597) of June 10 added a different combination of details. It gave the spelling *Kfar Ahoni*, connected the name with both Aramaic and Phoenician, and attributed the explanation to local legend. [The September 2021 revision](https://en.wikipedia.org/w/index.php?oldid=1042817775) still lacked a citation for it.
 
-**CASE-0002 (`Kfar Hounah`)** features a rare natural baseline control within the exact same external publication (*The961*):
+## What came back
 
-1. **Pre-Wikipedia Control (`2020-04-06`)**: Two months *before* the English Wikipedia stub existed, *The961* published *"The Syriac Roots of The Names of Lebanese Cities"*, writing simply: `"KFARHOUNA. The Village of Young Siblings. The Syriac 'ahouné' means young siblings."`—aligned with Anis Frayha's 1956 Lebanese toponymic dictionary (*Mu'jam asma' al-mudun wa-al-qura al-Lubnaniyah*), with **no** mention of `"Phoenician"`, **no** `"Aramaic"` label, and **no** romanization `"Kfar Ahoni"`.
-2. **June 10, 2020 (`T0`, `oldid=961886597`)**: The English Wikipedia stub was created unsourced (and remained live verbatim on `2021-09-06`, six hours before `T1`, at `oldid=1042817775`) stating: *"The name of this town comes from the Aramaic and Pheonician [sic] 'Kfar Ahoni', which means 'young brothers' village' according to local legend"*, alongside *"80 kilometres away from the capital Beirut"* and *"altitude ranges between 1100 and 1400 metres"*.
-3. **September 7, 2021 (`T1`, 1.24 years after `T0`)**: *The961* published *"23 Reasons To Take A Roadtrip To Kfarhouna In Lebanon"*, fusing its 2020 gloss with Wikipedia's unsourced `'Kfar Ahoni'` spelling, Phoenician-Aramaic non-sequitur (Phoenician is Canaanite, not Aramaic), and lead measurements: *"goes back to the Phoenician times, hence its Aramaic name, originally Kfar Ahoni, meaning The Village of Young Siblings. Kfarhouna, also called Kfar Hoûné, is located some 80 km from Beirut at 1100-1300 meters above sea level."*
-4. **July 30, 2024 (`T2`, `oldid=1237568073` & `oldid=1237568527`)**: A Wikipedia cleanup editor attached *The961*'s 2021 roadtrip listicle as the sole `<ref>` on `== Etymology ==` (leaving `"according to local legend"` completely unsupported), and **three minutes later** imported *The961*'s circular line back into `== History ==` (*"The history of the village begins in the Phoenician period, which might explain the Aramaic name."*).
+In a [September 7, 2021 travel feature](https://www.the961.com/reasons-for-roadtrip-to-kfarhouna-lebanon/), *The961* kept its earlier translation but added the unusual spelling and linked the village’s Phoenician past to its Aramaic name. The article also places the village about 80 km from Beirut, though its upper elevation differs from Wikipedia’s.
+
+On July 30, 2024, [a new footnote](https://en.wikipedia.org/w/index.php?oldid=1237568073) cited the travel feature for the etymology. [Another edit](https://en.wikipedia.org/w/index.php?oldid=1237568527) carried the proposed connection into the history section. The second article helps trace the wording, but it supplies no account of who told the local legend or how the two languages figure in it.

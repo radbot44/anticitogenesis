@@ -31,7 +31,7 @@
       "url": "https://poc2.co.uk/2018/10/09/dr-sameera-moussa-nuclear-medicine/",
       "title": "Dr. Sameera Moussa – Nuclear Medicine",
       "publisher_or_work": "POC Squared",
-      "verbatim_echo_quote": "Dr. Sameera Moussa was granted several awards posthumously, as her work was invaluable. These include: Being honoured by the Egyptian Army ... In 1998, while celebrating Egyptian Woman Day, it was decided to establish a cultural solace in her birthplace bearing her name. ... [1] – Wikipedia – en.wikipedia.org/wiki/Sameera_Moussa",
+      "verbatim_echo_quote": "In 1998, while celebrating Egyptian Woman Day, it was decided to establish a cultural solace in her birthplace bearing her name.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -57,5 +57,14 @@
     "prior_art_citations": [],
     "summary": "Verified live HTTP 200 on poc2.co.uk (2018-10-09). Although Sameera Moussa genuinely received posthumous Egyptian state honors (Order of Science and Arts, First Class, 1981), POC Squared explicitly lists en.wikipedia.org/wiki/Sameera_Moussa as Reference [1] at the bottom of its post and copies all six unsourced Wikipedia bullet points verbatim—including Wikipedia's distinctive malapropism 'establish a cultural solace in her birthplace' (mistranslating Arabic qasr thaqafa, 'cultural palace'). Both the ungrammatical lead-in ('In recognition to her efforts, she was granted many awards') and the circular poc2.co.uk reference remain live at HEAD (oldid=1384563129)."
   },
-  "sha256_fingerprint": "6451ba6a908a337a85a8ef5b3a5e1e5919fea145c366fe24557b73a2276aa29a"
+  "sha256_fingerprint": "65cdf5610a4cbd52c2cdaee6f94a750aa50b98be1f88f6e0ebcffe72044b996c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The article repeats the unusual phrase “cultural solace.” Reference 1 identifies Wikipedia’s Sameera Moussa entry without assigning this sentence to a specific source."
+      ]
+    }
+  ]
 }

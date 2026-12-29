@@ -32,7 +32,7 @@
       "title": "Meet the Only Resident of America's Smallest Town",
       "publisher_or_work": "TIME NewsFeed (Everett Rosenfeld)",
       "verbatim_echo_quote": "Founded in 1866, Buford at one time hosted a population of 2,000 — mostly railroad workers. But at an elevation of 8,000 feet near the top of a mountain, it is not exactly convenient.",
-      "lexical_echo_level": "HIGH"
+      "lexical_echo_level": "MEDIUM"
     },
     "t2_launder_attachment": {
       "revid": 485841697,
@@ -40,21 +40,13 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=485841697&oldid=485832529",
       "edit_comment": "add some details to infobox, cite new ref, other changes",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Attached <ref name='smalltime'/> (TIME NewsFeed, 2011-07-20) directly to both 'founded in 1866' and 'boasted a population of 2000'. Still live at HEAD (revid=1388709976, 2026-11-29) on 'The original town was founded in 1866' with {{Circular reporting|date=April 2020}}."
+      "secondary_propagation_note": "The 2007 version combines the 1866 date and a workforce of 2,000. Only the workforce figure survived in the July 2011 comparison. TIME later paired the details, but its route to the missing year is unclear."
     },
     "lag_years_t0_to_t1": 4.17,
-    "launder_delay_days_t1_to_t2": 261,
-    "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
-      "revid": 1388709976,
-      "parentid": 1383135722,
-      "timestamp": "2026-11-29T17:19:26Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1388709976&diff=prev",
-      "note": "Circular TIME NewsFeed (Everett Rosenfeld) reference no longer present in live article text at HEAD (oldid=1388709976)."
-    }
+    "launder_delay_days_t1_to_t2": 261
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-W11-B1-04",
     "auditor_role": "Blind Red-Team Falsifier (Wave 11 Batch 1)",
@@ -62,7 +54,18 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Wyoming State Historical Society (WyoHistory.org) and National Park Service records prove Fort John Buford (renamed Fort Sanders in Sept 1866) was established July 4, 1866 three miles south of Laramie—NOT at Buford, Wyoming, where Union Pacific tracks across Sherman Summit were not laid until 1868. Red-Team also corrected T2 from proposed revid 440533791 (which only cited TIME for population 1) to revid 485841697 (2012-04-06), where TIME was attached directly to 'founded in 1866' and 'population of 2000'."
+    "summary": "The 2007 version combines the 1866 date and a workforce of 2,000. Only the workforce figure survived in the July 2011 comparison. TIME later paired the details, but its route to the missing year is unclear."
   },
-  "sha256_fingerprint": "08de6b65a4a25e00689812a5febcbc362eccfb403f1fc83349f54f6c4a31ac55"
+  "sha256_fingerprint": "fda3766c02cf0fb4ac13ce17846ffb04b27731d5bf58d38f3375633370a06a48",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "A different site, Fort John Buford near Laramie, has a documented 1866 history. The pairing of that year with a peak of 2,000 residents at the railroad settlement recurs in TIME. Evidence for the fort cannot establish the settlement’s founding date or population.",
+        "Revision 1388709976 changed population material. The 1866 founding sentence still cites TIME with a circular reporting warning.",
+        "The 2007 version combines the 1866 date and a workforce of 2,000. Only the workforce figure survived in the July 2011 comparison. TIME later paired the details, but its route to the missing year is unclear."
+      ]
+    }
+  ]
 }

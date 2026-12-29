@@ -23,7 +23,9 @@
       "timestamp": "2021-09-18T03:59:21Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "Steer used to be [[vegan]] and Walker was a [[Hunt sabotage|hunt saboteur]]."
+      "verbatim_clause": "Steer used to be [[vegan]] and Walker was a [[Hunt sabotage|hunt saboteur]].",
+      "wikipedia_article": "Carcass (band)",
+      "pageid": 1002734
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2021-09-20",
@@ -40,14 +42,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1222858038&oldid=1176850707",
       "edit_comment": "restarted page, with citations",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Restored the standalone biography from its 2018–2024 Carcass (band) redirect, reviving the 2007 'well known amongst radical activists' prose and citing the 2021 Louder interview directly onto it."
+      "secondary_propagation_note": "Walker confirmed limited participation in response to a question drawn from Wikipedia. The interview cannot substantiate his claimed reputation."
     },
     "lag_years_t0_to_t1": 14.72,
     "launder_delay_days_t1_to_t2": 961,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-WAVE14-0095",
     "auditor_role": "Independent Blind Red-Team Auditor 1",
@@ -55,7 +57,17 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-2007 metal press and Carcass interview searches found zero pre-T0 attestations calling Jeff Walker 'well known amongst radical activists' or a 'hunt saboteur' in Liverpool. In the September 20, 2021 Louder / Metal Hammer interview, interviewer Dave Everley explicitly credited Wikipedia ('According to Wikipedia, you were a hunt saboteur. Is that true?'), and Walker confirmed only brief teenage participation rather than being a prominent radical activist—yet revid 1222858038 (2024-05-08) attached that interview to validate the inflated 2007 Wikipedia sentence, which remains live at HEAD (oldid=1366654539)."
+    "summary": "Walker confirmed limited participation in response to a question drawn from Wikipedia. The interview cannot substantiate his claimed reputation."
   },
-  "sha256_fingerprint": "ce5591c8461a478ac5ed480da39f69fdf43b43ae8d9935a2ccce8265f99251d9"
+  "sha256_fingerprint": "c1228bf86a0867a83ded13a20db64ef9d3c2ab0ff54f444b59616a8b2c2eb63c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The interviewer explicitly asked Walker about a Wikipedia claim. Walker supplied firsthand evidence of brief teenage involvement in hunt sabotage. His reply gives no support for his supposed prominence among Liverpool activists. The distinction matters because the question and the answer have different sources.",
+        "The comparison is on Carcass (band) (page 1002734). The return reference appears on Jeff Walker (musician)."
+      ]
+    }
+  ]
 }

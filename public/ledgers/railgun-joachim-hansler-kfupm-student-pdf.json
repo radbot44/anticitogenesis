@@ -26,12 +26,12 @@
       "verbatim_clause": "During [[World War II]] the idea was revived by Joachim Hänsler of Germany's Ordnance Office, and an electric anti-aircraft gun was proposed."
     },
     "t1_external_source": {
-      "stated_pub_date_iso": "2008-12-24",
-      "verified_true_pub_date_iso": "2008-12-24",
+      "stated_pub_date_iso": null,
+      "verified_true_pub_date_iso": null,
       "url": "https://web.archive.org/web/20160304095823/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf",
       "title": "The Rail Gun (EE 340 Student Research Project Report)",
       "publisher_or_work": "Muad Al Khaldi (King Fahd University of Petroleum and Minerals)",
-      "verbatim_echo_quote": "During World War II the idea was revived by the German scientist Joachim Hänsler and an electric anti-aircraft gun was proposed. ... REFERENCES ... [2] 'Railgun'. <https://en.wikipedia.org/wiki/Railgun>",
+      "verbatim_echo_quote": "During World War II the idea was revived by the German scientist Joachim Hänsler and an electric anti-aircraft gun was proposed.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -40,14 +40,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=677368244&oldid=677352917",
       "edit_comment": "",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Attached faculty.kfupm.edu.sa/.../6-%20Railguns-%20Al-Khaldi.pdf directly onto the Joachim Hänsler sentence; remains live at HEAD (oldid=1391273695) with {{circular inline|reason=cites this article|date=June 2026}} alongside McNab (1999)."
+      "secondary_propagation_note": "December 24, 2008 dates the PDF file. The public posting date and the last Wikipedia revision before posting remain unresolved."
     },
-    "lag_years_t0_to_t1": 0.19,
-    "launder_delay_days_t1_to_t2": 2432,
+    "lag_years_t0_to_t1": null,
+    "launder_delay_days_t1_to_t2": null,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-WAVE14-0098",
     "auditor_role": "Independent Blind Red-Team Auditor 1",
@@ -62,7 +62,17 @@
         "note": "Peer-reviewed pre-2008 historical survey documenting Dr. Joachim Hänsler's 1944 German Ordnance electric-gun proposal (also cited at HEAD as <ref name=':3' />)."
       }
     ],
-    "summary": "Dr. Joachim Hänsler's 1944 Heereswaffenamt electric anti-aircraft gun study is genuinely attested in Ian R. McNab's January 1999 IEEE Transactions on Magnetics paper (35:1, pp. 250–261), ruling out CERTIFIED_CITOGENESIS. However, raw PDF inspection of the archived KFUPM EE 340 student report (Al-Khaldi.pdf, PDF CreationDate 2008-12-24, 69 days after revid 245674192 added the unsourced sentence to Railgun) confirms the student paper copied Wikipedia's prose verbatim and explicitly cited en.wikipedia.org/wiki/Railgun as Reference [2], before revid 677368244 (2015-08-22) wired that student PDF back onto Railgun, where it still co-exists at HEAD (oldid=1391273695)."
+    "summary": "December 24, 2008 dates the PDF file. The public posting date and the last Wikipedia revision before posting remain unresolved."
   },
-  "sha256_fingerprint": "fcc74c3bcececdfee082922b517ce865ff326a0430cea6ec6b9024f4a7bdd532"
+  "sha256_fingerprint": "556269c201bc14c04e5871c33d05d0e97f22ba5ec0d44b602c049fce305cf3d0",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The archived PDF contains this sentence and cites the English Wikipedia Railgun article as reference 2. The PDF creation timestamp alone cannot date its public release.",
+        "December 24, 2008 dates the PDF file. The public posting date and the last Wikipedia revision before posting remain unresolved."
+      ]
+    }
+  ]
 }

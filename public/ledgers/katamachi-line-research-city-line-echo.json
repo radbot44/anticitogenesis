@@ -19,19 +19,19 @@
       "verbatim_clause": "The common name \"Gakkentoshi Line\", literally \"Research City Line\", comes from the [[Kansai Science City]], which is located along the line around the border of Osaka and Nara prefectures."
     },
     "t1_minus_1d_snapshot": {
-      "revid": 228000953,
-      "timestamp": "2008-07-26T12:29:08Z",
+      "revid": 1267562352,
+      "timestamp": "2025-01-05T18:06:07Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
       "verbatim_clause": "The common name \"Gakkentoshi Line\", literally \"Research City Line\", comes from the [[Kansai Science City]]"
     },
     "t1_external_source": {
-      "stated_pub_date_iso": "2026-10-16",
-      "verified_true_pub_date_iso": "2026-10-16",
+      "stated_pub_date_iso": "2026-06-05",
+      "verified_true_pub_date_iso": "2026-06-05",
       "url": "https://japanrailatlas.com/lines/gakkentoshi-line",
       "title": "Gakkentoshi Line (Katamachi Line) — Japan Rail Atlas",
       "publisher_or_work": "Japan Rail Atlas",
-      "verbatim_echo_quote": "The Katamachi Line, officially nicknamed the Gakkentoshi Line (literally \"Research City Line\"), is a commuter rail line and service in the Osaka-Kobe-Kyoto metropolitan area of Japan, owned and operated by the West Japan Railway Company (JR West). ... Sources: Wikipedia (English), Wikipedia (日本語), Wikidata (Q1073379)",
+      "verbatim_echo_quote": "The Katamachi Line, officially nicknamed the Gakkentoshi Line (literally \"Research City Line\")",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -40,13 +40,13 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1383040902",
       "edit_comment": "Attached japanrailatlas.com directly after Kyōbashi Station in Osaka with inline {{Circular reporting|reason=Website cites wikipedia as a source and wording is similar}}",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "HEAD (2026-10-31) retains {{Circular reporting|reason=Website cites wikipedia as a source and wording is similar|date=October 2026}}."
+      "secondary_propagation_note": "The atlas credits Wikipedia and gives the same translation. The footnote covers the line’s endpoints."
     },
-    "lag_years_t0_to_t1": 18.22,
-    "launder_delay_days_t1_to_t2": 15
+    "lag_years_t0_to_t1": 17.86,
+    "launder_delay_days_t1_to_t2": 148
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W9-0066",
     "auditor_role": "Blind Red-Team Auditor (Wave 9)",
@@ -54,7 +54,17 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero pre-2008-07-26 web hits for 'literally Research City Line'. Underlying railway termini and Kansai Science City nickname already existed in parentid=216424258 as 'Science City Line', making this a textbook self-disclosed Wikipedia-mirror circular echo. Japan Rail Atlas (2026-10-16, HTTP 200) explicitly lists 'Wikipedia (English), Wikipedia (日本語), Wikidata (Q1073379)' and states article text is 'written from Wikipedia and Wikidata sources listed on each page.' T2 (2026-10-31) attached it back with {{Circular reporting}}."
+    "summary": "The atlas credits Wikipedia and gives the same translation. The footnote covers the line’s endpoints."
   },
-  "sha256_fingerprint": "bf9644f24bd54369602d912067071c1cbc54cca9a4e238a802f4e5512737f8a9"
+  "sha256_fingerprint": "618161675f24436dd77637af96aa7f768d64c30d710e84d7e0eced7ecff6599b",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The archived page identifies June 5 as publication and October 16 as an update. It credits both English and Japanese Wikipedia and Wikidata. The returning citation sits with the Kyōbashi terminus, separate from the gloss. See https://web.archive.org/web/20261031175656/https://japanrailatlas.com/lines/gakkentoshi-line",
+        "The pre-publication comparison uses revision 1267562352 (2025-01-05T18:06:07Z)."
+      ]
+    }
+  ]
 }

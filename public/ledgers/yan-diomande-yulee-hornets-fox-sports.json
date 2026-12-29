@@ -44,12 +44,12 @@
     "lag_years_t0_to_t1": 0.43,
     "launder_delay_days_t1_to_t2": 193,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1362193327,
       "parentid": 1361899465,
       "timestamp": "2026-07-02T12:39:20Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1362193327&oldid=1361899465",
-      "note": "Removed Yulee Hornets from infobox and prose ('Contested info.') after Talk:Yan Diomande identified revid 1300488514 as unsourced single-edit circular origin."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The Yulee Hornets detail was removed from the cited account."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -63,5 +63,14 @@
     "prior_art_citations": [],
     "summary": "All 13 Wikipedia revisions prior to revid 1300488514 (2025-07-14) contain zero mentions of Yulee, and DME Academy's own December 2023 player feature credits only DME Academy and AS Frenzi. MaxPreps Yulee High School rosters list no Yan Diomande. FOX Sports (2025-12-19) closely mirrors Wikipedia's syntactic structure ('After playing high-school soccer for Yulee Hornets... joined DME Academy')."
   },
-  "sha256_fingerprint": "9b83ee145219d5126ac40306e894b39785617ef8dce6d21bd6788b87ce16ea0f"
+  "sha256_fingerprint": "1bedd8a79c57fc377ca7d0551ed9d58bede439f3acbcd7cb91ce8033c0c01e4c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The academy’s account documents a separate phase of Diomande’s career. The available school rosters do not corroborate Yulee, though roster gaps remain possible. The specific progression from Yulee to DME is the point repeated by FOX Sports."
+      ]
+    }
+  ]
 }

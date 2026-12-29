@@ -31,7 +31,7 @@
       "url": "https://www.neatorama.com/2012/04/10/order-now-the-short-history-of-paid-programing/",
       "title": "Order Now!: The Short History of Paid Programing",
       "publisher_or_work": "Neatorama",
-      "verbatim_echo_quote": "The first modern-styled infomercial ran in the seventies on San Diego's XETV and promoted local homes available for purchase. Because the station was broadcast and licensed out of Tijuana, the FCC's ad regulations had no jurisdiction over their programming. ... Sources: Wikipedia #1 [https://en.wikipedia.org/wiki/Infomercial]",
+      "verbatim_echo_quote": "The first modern-styled infomercial ran in the seventies on San Diego’s XETV and promoted local homes available for purchase.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -39,14 +39,15 @@
       "timestamp": "2012-09-16T20:33:16Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=512973857&oldid=512967573",
       "edit_comment": "/* Transition */ Added refs.",
-      "cleared_citation_needed_tag": true
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "The reference qualifies the priority claim as modern-style. That does not establish the broader North American first claimed by the station entry."
     },
     "lag_years_t0_to_t1": 4.27,
     "launder_delay_days_t1_to_t2": 159,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W27-01",
     "auditor_role": "Wave 27 Independent Blind Red-Team Auditor 1",
@@ -56,7 +57,17 @@
     "prior_art_citations": [
       "Broadcast advertising history contradicts the claim that 1970s XETV was the first station in North America to air an infomercial: William 'Papa' Barnard's Natural Foods Institute (Vitamix) produced and broadcast paid long-form television infomercials with Cinecraft Productions on WEWS-TV Cleveland and U.S. stations in 1949–1950 (two decades prior to XETV's 1970s real-estate broadcasts)."
     ],
-    "summary": "Revision bisection uncovered a closed cross-article citogenesis loop with explicit Wikipedia attribution. On January 2, 2008 at 17:37:53Z (revid 181642524 on XETV-TDT, parent 181327641), an editor added the unsourced claim that XETV 'became, in effect, the first station in North America to carry an infomercial, which consisted of a one-hour advertisement of listings of local houses for sale' due to an 18-minute/hour FCC commercial limit; 8 minutes and 25 seconds later (17:46:18Z, revid 181644905), the same claim was copied unsourced into sister article Infomercial ('during the 1970s ran a one-hour television program every Sunday consisting of advertisements for local homes for sale'). Tagged {{Citation needed|date=April 2008}} on XETV-TDT for over four years, the sister-article text was echoed by Jill Harness on Neatorama on April 10, 2012 (HTTP 200), which explicitly hyperlinked https://en.wikipedia.org/wiki/Infomercial as 'Sources: Wikipedia #1'. On September 16, 2012 (revid 512973857), an editor replaced {{Citation needed|date=April 2008}} on XETV-TDT directly with Neatorama, where it has remained live at HEAD (oldid=1390267371) for over fourteen years."
+    "summary": "The reference qualifies the priority claim as modern-style. That does not establish the broader North American first claimed by the station entry."
   },
-  "sha256_fingerprint": "f189f693c7f2fc7df1cb8164e70ead00c9f6d0e09bb236e405e90f187b876702"
+  "sha256_fingerprint": "de9eb4374d7ffa3ada2d10adfd00164cd25443d2c01456413d1bdf73bd46277d",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Neatorama credits Wikipedia’s Infomercial article, which provides an intermediate route from XETV’s page. Its claim concerns a modern-style infomercial. That is narrower than priority for all such programming across North America.",
+        "Neatorama gives the XETV account and lists three Wikipedia links alongside trade publications. The references do not identify a single source for this passage."
+      ]
+    }
+  ]
 }

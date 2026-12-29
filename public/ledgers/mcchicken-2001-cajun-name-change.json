@@ -40,13 +40,13 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1312348701&diff=prev",
       "edit_comment": "replaced 13-year-old {{citation needed|date=August 2012}} with Chowhound ref",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Cleared a 13-year-old {{citation needed|date=August 2012}} tag using a 2025 Chowhound explainer that garbled Wikipedia's own unsourced 'Cajun (Style) McChicken' / 'around 2001' text and does not even mention the 'milder, softer chicken patty' clause."
+      "secondary_propagation_note": "Chowhound repeats a year for the name change. Its account does not date the change to the patty."
     },
     "lag_years_t0_to_t1": 6.19,
     "launder_delay_days_t1_to_t2": 242
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "REV-0004-01",
     "auditor_role": "Blind Red-Team Auditor Shard 700",
@@ -57,7 +57,16 @@
       "McDonald's 1980 annual product rollout & trade coverage (Nation's Restaurant News / Advertising Age, 1980) — sandwich debuted nationally in 1980 under the name 'McChicken', never 'Cajun-style McChicken'.",
       "MediaWiki revision archaeology (oldid=21811397 on 2005-08-25 -> oldid=252100766 on 2008-11-16 -> oldid=667324631 on 2015-06-17 -> oldid=868849731 on 2018-11-14) — documents step-by-step unsourced accretion and the 2018 'around 2000' -> 'around 2001' mutation."
     ],
-    "summary": "Every element of the sentence evolved via unsourced Wikipedia edits between 2005 and 2018 (with pre-2018 Fandom mirrors still preserving the older 'around 2000' wording). In January 2025 Chowhound misread Wikipedia's parenthetical 'initially marketed as the Cajun (Style) McChicken... changed back to just McChicken around 2001' into the false statement that McChicken underwent 'a name change in 2001 from its original title: the Cajun-style McChicken'; eight months later (oldid=1312348701) Wikipedia cited Chowhound to delete {{citation needed|date=August 2012}}."
+    "summary": "Chowhound repeats a year for the name change. Its account does not date the change to the patty."
   },
-  "sha256_fingerprint": "7c7b0e81f26099346f7974468d4ff43043a8a37af9f6745b361ae94e62175016"
+  "sha256_fingerprint": "bc341a53d862981d91351316bc0fe41d57066d865850685c35a0401c5679ee98",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The menu history and the name change are separate issues. Chowhound repeats 2001, calls the Cajun version the original and gives no date for a change in seasoning or texture. The year alone cannot support the combined story."
+      ]
+    }
+  ]
 }

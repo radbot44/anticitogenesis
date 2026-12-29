@@ -63,5 +63,14 @@
     "prior_art_citations": [],
     "summary": "Historians of 19th-century Pune education note that primary documentation on Fatima Sheikh is sparse and neither her birth date nor her death date is recorded in contemporary archives. Programmatic scan of all 207 pre-T0 Wikipedia revisions (2017 through parent 1085507847) and pre-September 2022 web/print records found zero occurrences of '9 October 1900' or 'October 9, 1900' (notice it merely mirrors the day-of-month '9' from the unverified '9 January 1831' birth date)."
   },
-  "sha256_fingerprint": "1179c1020426e6ef4bd0ef4cf09166476946a3d7a1c149028583d0a3cdf1fac2"
+  "sha256_fingerprint": "4e4fd00682fc8ecd089dde0da184e9711534f22db04cc271562a650bc9845230",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Sources commemorating a January birthday do not establish a date of death. The later account repeats the precise October 9, 1900 date against a sparse documentary record, without identifying a contemporary notice."
+      ]
+    }
+  ]
 }

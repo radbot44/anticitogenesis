@@ -6,7 +6,7 @@ citoId: "CITO-10173"
 ledgerSlug: "spider-man-india-satyajit-ray-stan-lee-meeting"
 wikipediaArticle: "Spider-Man: India"
 verdict: "CERTIFIED_CITOGENESIS"
-lagYears: 2.7
+lagYears: 2.69
 pubDate: "2026-12-19"
 author: "Anticitogenesis Forensic Pipeline (Wave 13)"
 summary: "An unsourced March 2016 edit claiming Oscar-honored filmmaker Satyajit Ray met Stan Lee in New York to conceptualize an Indian Spider-Man was echoed in a November 2018 Hindustan Times tribute, cited back onto Spider-Man: India in January 2020, and purged as citogenesis in July 2023."
@@ -22,7 +22,7 @@ Two and a half years later, following Stan Lee's death in November 2018, *Hindus
 
 ## Chronology (T0 -> T1 -> T2 -> T3)
 
-- **T0 (2016-03-08, `revid=709014832` / `709015007`)**: Unsourced claim crediting Satyajit Ray and a New York meeting with Stan Lee enters *Spider-Man: India* (absent in parent `revid=708480188` and all 260 prior revisions).
+- **T0 (2016-03-08, `revid=709014832` / `709015007`)**: Unsourced claim crediting Satyajit Ray and a New York meeting with Stan Lee enters *Spider-Man: India* (absent in the earlier revision `revid=708480188` and all 260 prior revisions).
 - **T1-1d (2018-09-11, `revid=859042543`)**: Two-sentence Satyajit Ray claim stands uncited two months before Stan Lee's death.
 - **T1 (2018-11-17)**: [*Hindustan Times*](https://www.hindustantimes.com/more-lifestyle/the-stan-lee-legacy-a-tribute-to-the-marvel-man/story-MYmCJtJzGnIeUJOP3TYgwO.html) prints `"Director Satyajit Ray even met Lee in New York to discuss an Indian version of Peter Parker, but plans only materialised after Ray's death."`
 - **T2 (2020-01-22, `revid=937098693`)**: Attaches *Hindustan Times* directly to the Satyajit Ray paragraph.

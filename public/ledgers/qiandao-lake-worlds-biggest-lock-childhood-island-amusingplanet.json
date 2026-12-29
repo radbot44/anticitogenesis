@@ -27,11 +27,11 @@
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2012-05-30",
-      "verified_true_pub_date_iso": "2012-05-30",
+      "verified_true_pub_date_iso": "2012-05-29",
       "url": "https://www.amusingplanet.com/2012/05/qiandao-lake-thousand-island-lake-and.html",
       "title": "Qiandao Lake: The Thousand Island Lake and Ancient Submerged Cities",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "Bird Island, Snake Island, Monkey Island, Lock Island (featuring supposedly the world's biggest lock), and the Island to Remind You of Your Childhood. ... Sources: 1, 2, 3, 4 [en.wikipedia.org/wiki/Qiandao_Lake], 5, 6",
+      "verbatim_echo_quote": "Bird Island, Snake Island, Monkey Island, Lock Island (featuring supposedly the world's biggest lock), and the Island to Remind You of Your Childhood.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -41,8 +41,8 @@
       "edit_comment": "/* Geography */ /* Submerged city of Shi Cheng */ Added citations",
       "cleared_citation_needed_tag": false
     },
-    "lag_years_t0_to_t1": 5.84,
-    "launder_delay_days_t1_to_t2": 3493,
+    "lag_years_t0_to_t1": 5.83,
+    "launder_delay_days_t1_to_t2": 3494,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
@@ -56,7 +56,17 @@
     "prior_art_citations": [
       "Pre-2006 archival searches returned zero hits for 'world's biggest lock' at Qiandao Lake; an October 27, 2004 Chinese Embassy tourism brief mentioned 'an island that will bring you back to your childhood' using unrelated wording and made zero mention of Lock Island or any world-record lock."
     ],
-    "summary": "Revision diffing confirmed revid 66545144 (2006-07-29, parent 44346858) introduced the unsourced clause 'Bird Island, Snake Island, Lock Island (featuring supposedly the world's biggest lock), and, bizarrely enough, the Island to Remind You of Your Childhood' (expanded with 'Monkey Island' by T1-1d revid 475657391 on 2012-02-07). On 2012-05-30, Kaushik Patowary's Amusing Planet article (HTTP 200) copied all 24 consecutive words character-for-character—including the parenthetical '(featuring supposedly the world's biggest lock)'—and explicitly linked https://en.wikipedia.org/wiki/Qiandao_Lake as Source 4 in its footer. Nearly ten years later, on 2021-12-22 (revid 1061578780), an editor attached Amusing Planet directly to that sentence (subsequently smoothed to 'reportedly featuring the world's biggest lock'), where it remains live at HEAD (oldid=1385234513)."
+    "summary": "Individual island names circulate in travel literature. The unusual English rendering of the childhood attraction, its place at the end of the list and the qualification about the giant lock recur together in a post crediting Wikipedia."
   },
-  "sha256_fingerprint": "838202f0be946f8a9a6b1a77ee63ec309c4bfcfbd6424c2ccab1dc5290993465"
+  "sha256_fingerprint": "2deda2cec3c2931a8075f7f8847f81f22a25c53e67f6b71cc622be07727c2969",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Individual island names circulate in travel literature. The unusual English rendering of the childhood attraction, its place at the end of the list and the qualification about the giant lock recur together in a post crediting Wikipedia.",
+        "The publication timestamp falls on May 30 at UTC+05:30 and May 29 in UTC. Source 4 links to Wikipedia’s Qiandao Lake page. See https://web.archive.org/web/20211222153434/https://www.amusingplanet.com/2012/05/qiandao-lake-thousand-island-lake-and.html"
+      ]
+    }
+  ]
 }

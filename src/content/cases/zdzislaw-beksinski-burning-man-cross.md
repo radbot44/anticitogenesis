@@ -6,7 +6,7 @@ citoId: "CITO-10049"
 ledgerSlug: "zdzislaw-beksinski-burning-man-cross"
 wikipediaArticle: "Zdzisław Beksiński"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 7.13
+lagYears: 7.12
 pubDate: 2026-12-14
 author: "Joshua Callahan"
 summary: "A single attendee photo from Burning Man 2005 showing an unlisted red T-cross on the Nevada playa entered Zdzisław Beksiński's Wikipedia page in 2008, mutated into 'was installed for Burning Man' in 2014, and lost its bare photo link to a cleanup script in 2020. Reading that unreferenced paragraph in May 2021, TheCollector wrote that 'Burning Man erected a cross in his memory'—and a May 2022 edit cited TheCollector back onto Wikipedia while importing the invented memorial clause."

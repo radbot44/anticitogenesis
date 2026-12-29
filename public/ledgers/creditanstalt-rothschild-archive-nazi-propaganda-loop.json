@@ -28,15 +28,15 @@
       }
     ],
     "t1_minus_1d_snapshot": {
-      "revid": 1113634275,
-      "timestamp": "2022-10-02T13:41:06Z",
+      "revid": 1128510587,
+      "timestamp": "2022-12-20T14:30:55Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "The CA's bankruptcy and its impact in producing a major global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party: it allowed them to further blame Jews for German and international economic and social troubles."
+      "verbatim_clause": "The Creditanstalt's bankruptcy and its impact in producing a major global banking crisis provided a major propaganda opportunity for [[Adolf Hitler]] and the [[Nazi Party]], allowing them to further blame Jews for German and international economic and social troubles."
     },
     "t1_external_source": {
-      "stated_pub_date_iso": "2023-02-02",
-      "verified_true_pub_date_iso": "2023-02-02",
+      "stated_pub_date_iso": null,
+      "verified_true_pub_date_iso": null,
       "url": "https://web.archive.org/web/20230311210105/https://guide-to-the-archive.rothschildarchive.org/the-vienna-banking-house/depts/the-creditanstalt",
       "title": "The Vienna banking house: The Creditanstalt (Guide to the Archive)",
       "publisher_or_work": "The Rothschild Archive",
@@ -49,14 +49,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1144108193&oldid=1137216423",
       "edit_comment": "update Economist URL; expand Rothschild Archive citation; wikilink to page on 1931 European banking crisis; reword sentence regarding use in Nazi propaganda, replace citation but tag for possible circular referencing",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Replaced the dead buyandhold.com URL with <ref name=RothschildArchive /> directly on the propaganda sentence and appended {{Circular reporting|date=March 2023}}, which still stands unresolved at HEAD (oldid=1390459436)."
+      "secondary_propagation_note": "The sentence is absent in the October 4, 2022 capture and present by February 2, 2023. The page changed between captures. The exact day and source of the wording are unknown."
     },
-    "lag_years_t0_to_t1": 8.88,
-    "launder_delay_days_t1_to_t2": 37,
+    "lag_years_t0_to_t1": null,
+    "launder_delay_days_t1_to_t2": null,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-WAVE14-0096",
     "auditor_role": "Independent Blind Red-Team Auditor 2",
@@ -71,7 +71,18 @@
         "note": "Proves the URL appended at revid 600114890 contained zero occurrences of 'propaganda', 'Jew', 'blame', 'opportunity', 'victory', or 'social troubles'—confirming the sentence was composed entirely on Wikipedia."
       }
     ],
-    "summary": "Blind Red-Team audit of the March 18, 2014 Wayback snapshot of buyandhold.com (the bare link appended when revid 600114890 introduced the claim) confirmed zero occurrences of 'propaganda', 'Jew', 'blame', or 'social troubles' in that source. Sequential Wayback snapshots of guide-to-the-archive.rothschildarchive.org confirm The Rothschild Archive page lacked the sentence through October 4, 2022 and added Wikipedia's December 25, 2014 36-word sentence nearly word-for-word (preserving the exact colon and tail clause) by February 2, 2023—37 days before revid 1144108193 cited RothschildArchive back onto Creditanstalt, where it remains live at HEAD."
+    "summary": "The sentence is absent in the October 4, 2022 capture and present by February 2, 2023. The page changed between captures. The exact day and source of the wording are unknown."
   },
-  "sha256_fingerprint": "5734dc49286da6b90d2b2fcbf079777d4df7f2cfdd36517c512ad0128ccf92cc"
+  "sha256_fingerprint": "6cab0b2c35c9db4fa913b1fa71e7c907c7b3bf6d15515d4210f1546ddb9a7cb2",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Antisemitic rhetoric surrounding the crisis is broader than the specific account of a propaganda opportunity. The Rothschild Archive’s close verbal match is significant, but the first known capture establishes only that the text existed by that date. Earlier publication remains possible.",
+        "The pre-publication comparison uses revision 1128510587 (2022-12-20T14:30:55Z). The attached Buy and Hold column does not substantiate the propaganda statement.",
+        "The sentence is absent in the October 4, 2022 capture and present by February 2, 2023. The page changed between captures. The exact day and source of the wording are unknown."
+      ]
+    }
+  ]
 }

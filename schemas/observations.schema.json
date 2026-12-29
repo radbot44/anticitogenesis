@@ -56,11 +56,16 @@
                 "TAGGED",
                 "PRE_FIXED",
                 "FIXED",
-                "UNCERTAIN"
+                "UNCERTAIN",
+                "NO_RETURN"
               ]
             },
             "removal": {
               "$ref": "#/$defs/revision"
+            },
+            "review_note": {
+              "type": "string",
+              "minLength": 10
             }
           },
           "required": [

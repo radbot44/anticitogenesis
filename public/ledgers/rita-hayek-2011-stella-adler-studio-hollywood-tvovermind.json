@@ -39,14 +39,15 @@
       "timestamp": "2018-08-18T13:44:03Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=855463040&oldid=855462682",
       "edit_comment": "/* Biography */",
-      "cleared_citation_needed_tag": true
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "The biography mentions acting studies but leaves the year and exact course unverified."
     },
     "lag_years_t0_to_t1": 6.94,
     "launder_delay_days_t1_to_t2": 201,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W23-01",
     "auditor_role": "Wave 23 Independent Blind Red-Team Auditor 3",
@@ -54,7 +55,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-2011-02-22 archival searches across English, French, and Arabic press ('Rita Hayek' / 'ريتا حايك' + 'Stella Adler' / 'ستيلا أدلر') returned zero pre-T0 results; revid 415269053 inserted 'In 2011 She attended intensive acting courses at the Stella Adler studio of acting in Hollywood' in February 2011 without any reference. At T1-1d (revid 792747583, 2017-07-28), the unsourced sentence immediately followed Wikipedia's idiosyncratic phrasing 'studied acting at the Institut National des Beaux Arts... at Beirut Lebanese University.' On 2018-01-29, TVOvermind ('Five Things You Didn't Know About Rita Hayek', HTTP 200) compressed and garbled that exact two-sentence pair into 'attending the National Des Beaux-Arts school at Beirut Lebanese University. She also studied acting at the Stella Adler Studio of Acting once she arrived in Hollywood.' After a May 2018 maintenance pass tagged the sentence {{Citation needed|date= May 2018}} (present in parent revid 855462682), revid 855463040 (2018-08-18) cleared the tag by citing TVOvermind, where it remains live at HEAD (oldid=1357262594)."
+    "summary": "The biography mentions acting studies but leaves the year and exact course unverified."
   },
-  "sha256_fingerprint": "a75aa4ef1a7970bb81825eec05a52b0570594e25ea9bb4e65e01ace4e392f3ca"
+  "sha256_fingerprint": "4652416328e0177e568339603c1e343f3b884ba4636c23a5a979fd5ae17de3f1",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The report mentions training in Hollywood but supplies no year. It cannot establish the 2011 date, and the school’s name alone is weak evidence of a direct textual link."
+      ]
+    }
+  ]
 }

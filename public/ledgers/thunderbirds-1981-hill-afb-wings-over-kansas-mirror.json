@@ -16,14 +16,18 @@
       "edit_comment": "/* Accidents */",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "the aircraft continued to fight to stay airborne for about ½ a mile before hitting a large oak tree a barn then sliding across a field and flipping as it traversed an irrigation canal and erupting into a fireball just a few hundred feet from the runways end, no one on the ground was injured even though the wreck occurred adjacent a roadway packed with onlookers."
+      "verbatim_clause": "the aircraft continued to fight to stay airborne for about ½ a mile before hitting a large oak tree a barn then sliding across a field and flipping as it traversed an irrigation canal and erupting into a fireball just a few hundred feet from the runways end, no one on the ground was injured even though the wreck occurred adjacent a roadway packed with onlookers.",
+      "wikipedia_article": "United States Air Force Thunderbirds",
+      "pageid": 182984
     },
     "t1_minus_1d_snapshot": {
       "revid": 86112907,
       "timestamp": "2006-11-06T20:08:43Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "the aircraft continued to fight to stay airborne for about ½ a mile before hitting a large oak tree a barn then sliding across a field and flipping as it traversed an irrigation canal ultimately erupting into a fireball just a few hundred feet from the runways end, no one on the ground was injured even though the wreck occurred adjacent a roadway packed with onlookers."
+      "verbatim_clause": "the aircraft continued to fight to stay airborne for about ½ a mile before hitting a large oak tree a barn then sliding across a field and flipping as it traversed an irrigation canal ultimately erupting into a fireball just a few hundred feet from the runways end, no one on the ground was injured even though the wreck occurred adjacent a roadway packed with onlookers.",
+      "wikipedia_article": "United States Air Force Thunderbirds",
+      "pageid": 182984
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2006-11-14",
@@ -57,5 +61,14 @@
     "prior_art_citations": [],
     "summary": "Cross-article revision bisection traced the 66-word crash description to an unsourced edit on United States Air Force Thunderbirds on 2006-06-10 (revid=57801756). Wayback capture 20061114104936 of wingsoverkansas.com/features/article.asp?id=662 (HTTP 200) explicitly carries the header 'U.S. Air Force Thunderbirds From Wikipedia, the free encyclopedia' and reproduces Wikipedia's exact punctuation and missing-conjunction scars ('hitting a large oak tree a barn', 'runways end', 'adjacent a roadway'). On 2009-10-09 (revid=318813585), an editor imported that mirror verbatim onto List of air show accidents and incidents in the 20th century, where it remains live at HEAD (oldid=1389858118)."
   },
-  "sha256_fingerprint": "4f869ff7d5a97edba1fdb04d4112477a6f8250f5d8a7b254d74af7c45e782ea2"
+  "sha256_fingerprint": "ab0a6f7fd25f483acfd3e7acc933d9390f059b6e25a3bff6031d7c950bbf2cd9",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The origin and comparison are on United States Air Force Thunderbirds (page 182984). The return reference appears on List of air show accidents and incidents in the 20th century."
+      ]
+    }
+  ]
 }

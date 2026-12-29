@@ -18,8 +18,8 @@ export async function getHomeCases() {
       entry,
       ledger,
       t0Year: tl.t0_origin.timestamp.slice(0, 4),
-      t1Year: tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4),
-      t2Year: tl.t2_launder_attachment.timestamp.slice(0, 4),
+      t1Year: tl.t1_external_source.verified_true_pub_date_iso?.slice(0, 4) ?? 'Undated',
+      t2Year: tl.t2_launder_attachment?.timestamp.slice(0, 4),
       publisher: tl.t1_external_source.publisher_or_work,
       ...wikiObservation(ledger),
     };
@@ -33,7 +33,8 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
   const stillLiveOnWikipedia = cases.filter((c) => c.wikiStatus === 'LIVE').length + taggedOnWikipedia;
   const resolvedPreAudit = cases.filter((c) => c.wikiStatus === 'PRE_FIXED').length;
   const certifiedCases = cases.filter((c) => c.entry.data.verdict === 'CERTIFIED_CITOGENESIS').length;
-  const echoCases = cases.length - certifiedCases;
+  const echoCases = cases.filter(c => c.ledger.verdict === 'CIRCULAR_TEXTUAL_ECHO').length;
+  const noReturn = cases.filter(c => c.wikiStatus === 'NO_RETURN').length;
   const {
     certified_citogenesis,
     circular_textual_echo,
@@ -42,7 +43,8 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
   } = catalog.counts;
   return {
     publishedCases: cases.length,
-    liveAtAuditCases: cases.filter(c => c.ledger.timeline.t3_remediation?.status !== 'RESOLVED_PRE_AUDIT').length,
+    noReturn,
+    liveAtAuditCases: cases.filter(c => c.ledger.timeline.t2_launder_attachment && c.ledger.timeline.t3_remediation?.status !== 'RESOLVED_PRE_AUDIT').length,
     checkedAt: snapshot.checked_at,
     needsConfirmation,
     taggedOnWikipedia,

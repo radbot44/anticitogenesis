@@ -11,10 +11,10 @@ Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWik
 
 1. **Tier 1 — Forensic Case Monographs (`/cases/<slug>/`)**:
    - Markdown monographs (`src/content/cases/<slug>.md`) paired 1-to-1 with machine-validated JSON chain-of-custody ledgers (`public/ledgers/<slug>.json`).
-   - Renders the complete `T0 -> T1 -> T2` diff timeline, side-by-side lexical echo comparison (`T1-1d` Wikipedia snapshot vs. `T1` external quote), Red-Team prior-art sweeps, and the latest checked revision.
+   - Renders the available stages of the `T0 -> T1 -> T2` diff timeline, side-by-side lexical echo comparison (`T1-1d` Wikipedia snapshot vs. `T1` external quote), Red-Team prior-art sweeps, and the latest checked revision.
 2. **Tier 2 — Block-Sharded Packs (`/packs/`, `10000+` Namespace)**:
    - Stores up to 100 audited entries per `public/packs/pack-XXXXX.json` shard (compiled into `public/packs/catalog.min.json` by `scripts/validate-packs.mjs --write-catalog`).
-   - Tracks both positive findings (`CERTIFIED_CITOGENESIS`, `CIRCULAR_TEXTUAL_ECHO`, `STAGE_1_OPEN_ECHO`, `TRAP_F_PARTIAL_OR_DRIFTED_REF`) and audited negative controls (`TRAP_A_ANACHRONISTIC_CITE`, `TRAP_C1..C3`, `TRAP_E`) so automated harvesters never re-audit already-falsified claims.
+   - The loop count includes only `CERTIFIED_CITOGENESIS` and `CIRCULAR_TEXTUAL_ECHO`. The log also preserves open echoes, partial or mismatched references, inconclusive cases and excluded leads. See [the Stage 3 reconciliation](docs/stage-3-review.md).
 
 ## Public feeds
 
@@ -47,7 +47,7 @@ To activate unattended auto-publishing:
 
 Research lives in the ledger and pack. Narrative edits live in Markdown. The site uses the latest complete [observation snapshot](public/observations.json) for current status. Historical T3 records remain part of the original audit. Changes to an audit, claim, source, quoted text, snapshot or finding invalidate the research fingerprint and make the old observation ineligible.
 
-The [Wikipedia check](.github/workflows/wikipedia-status.yml) runs daily and can be started manually. It needs no Drive credentials. Run `npm run sync:fixes` for a dry run or append `-- --write` to replace the local snapshot after a complete scan. Add `--refresh` to bypass unchanged revision matches after a parser change. Failed reads leave the last successful snapshot in place and fail the job. Dates on the site refer to that snapshot. A newly published case starts with no current observation.
+The [Wikipedia check](.github/workflows/wikipedia-status.yml) runs daily and can be started manually. It needs no Drive credentials. Run `npm run sync:fixes` for a dry run or append `-- --write` to replace the local snapshot after a complete scan. Add `--refresh` to recompute automated results after a parser change. Direct reviews expire when the checked revision or research fingerprint changes. Failed reads leave the last successful snapshot in place and fail the job. Dates on the site refer to that snapshot. A newly published case starts with no current observation.
 
 - **Present** requires the cited URL in an inline reference at the claim's wording. The count includes tagged references. The tag filter is a subset.
 - **Removed** requires a continuous revision chain from the checked version to an absent revision whose parent contains the attachment. The timestamp of this edit determines the pre-audit or post-audit count. Reappearing references are checked again.

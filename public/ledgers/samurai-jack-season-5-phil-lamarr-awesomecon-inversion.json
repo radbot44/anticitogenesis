@@ -40,21 +40,21 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=761714227&oldid=761635257",
       "edit_comment": "",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Flagged with {{Circular reporting|date=January 2017}} later on 2017-01-24 (revid 761797055) before full removal in revid 761798828."
+      "secondary_propagation_note": "The source mentions AwesomeCon but places the actor’s subsequent comments after the event."
     },
     "lag_years_t0_to_t1": 0.61,
     "launder_delay_days_t1_to_t2": 1,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 761798828,
       "parentid": 761797055,
       "timestamp": "2017-01-24T21:26:14Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=761798828&oldid=761797055",
-      "note": "Removed AwesomeCon 2016 sentence and circular ComicBook.com reference after {{Circular reporting|date=January 2017}} tag."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The disputed AwesomeCon 2016 account was removed."
     }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-WAVE12-0087",
     "auditor_role": "Independent Blind Red-Team Auditor 2",
@@ -62,7 +62,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "All 7 pre-T0 Wikipedia revisions and pre-2016-06-16 entertainment press searches contain zero reports linking Phil LaMarr's Samurai Jack season 5 casting confirmation or non-confirmation to AwesomeCon 2016. Wayback CDX snapshot 20170125154037 of http://comicbook.com/anime/2017/01/23/new-samurai-jack-season-premiere-date-revealed proves true publication on 2017-01-23 (resolving CMS migration redate 2017-09-06 under Trap C1)."
+    "summary": "The source mentions AwesomeCon but places the actor’s subsequent comments after the event."
   },
-  "sha256_fingerprint": "b0a272b78f419ff347e8920ecedac3ba9cce741a4fb9ba8bbf86aa6ea88479ad"
+  "sha256_fingerprint": "9d43c634fdde91dbed599414e2a1b14fbc2d6b112303aa9494f15182d842a747",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The report places a later opportunity to comment after AwesomeCon. It does not establish that LaMarr declined to confirm his role during the panel. The location and timing of the exchange remain uncertain."
+      ]
+    }
+  ]
 }

@@ -6,7 +6,7 @@ citoId: "CITO-10327"
 ledgerSlug: "expose-gioia-bruno-benign-vocal-cord-tumor-classicrockhistory"
 wikipediaArticle: "Exposé (group)"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 16.22
+lagYears: 16.21
 pubDate: "2026-12-25"
 author: "Anticitogenesis Forensic Pipeline (Wave 22)"
 summary: "On January 10, 2005, an editor added an unsourced paragraph to Exposé (group) stating that singer Gioia Bruno developed throat problems in 1990 'which soon turned out to be a benign tumor in her vocal cords' before being replaced by Kelly Moneymaker in 1992. Sixteen years later, ClassicRockHistory.com compressed that unsourced paragraph into a 'Top 10 Exposé Songs' blurb ('vocal problems caused by a benign tumor on her vocals chords'), and in January 2025 an editor attached that listicle as the paragraph's sole citation."
@@ -24,7 +24,7 @@ MediaWiki revision diffs trace the unbroken unsourced lineage from 2005 to 2021:
 
 1. **January 10, 2005 (`T0`)** ([diff=9274143](https://en.wikipedia.org/w/index.php?diff=9274143&oldid=9260169)): Added without citation:
    > *"In the middle of [[1990]], Bruno began having throat problems which soon turned out to be a benign tumor in her vocal cords. The group took time off from their schedule in hopes that she would recover. But her health only worsened, and she was finally replaced by [[Kelly Moneymaker]] in [[1992]]."*
-2. **February 28, 2021 (`T1-1d`)** ([oldid=1009429124](https://en.wikipedia.org/w/index.php?oldid=1009429124)): One month before `T1`, the entire paragraph still carried zero inline citations:
+2. **March 28, 2021 (`T1-1d`)** ([oldid=1014590895](https://en.wikipedia.org/w/index.php?oldid=1014590895)): One day before `T1`, the entire paragraph still carried zero inline citations:
    > *"In August 1990, while touring with Exposé, Bruno began having throat problems—later linked to a benign tumor on her vocal cords—which caused the group to cut the tour short. ... Ultimately, Bruno lost her voice, and could not sing at all for several years—she also had to keep talking to a minimum. She was replaced by [[Kelly Moneymaker]] in 1992."*
 
 ## Listicle Echo in *ClassicRockHistory.com* (`T1`) and Return Citation (`T2`)

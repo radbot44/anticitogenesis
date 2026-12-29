@@ -19,8 +19,8 @@
       "verbatim_clause": "There is also a carved image of people playing a ball game, believed by some to be one of the earliest images of [[football]]."
     },
     "t1_minus_1d_snapshot": {
-      "revid": 881892966,
-      "timestamp": "2019-02-05T14:01:05Z",
+      "revid": 923237114,
+      "timestamp": "2019-10-27T07:44:47Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
       "verbatim_clause": "There is also a carved image of people playing a ball game, believed by some to be one of the earliest images of [[medieval football]]."
@@ -32,7 +32,7 @@
       "title": "40 Unusual Laws in History",
       "publisher_or_work": "History Collection",
       "verbatim_echo_quote": "A game of medieval football was depicted on a misericord at Gloucester Cathedral, England, c.1350. Wikimedia Commons",
-      "lexical_echo_level": "HIGH"
+      "lexical_echo_level": "LOW"
     },
     "t2_launder_attachment": {
       "revid": 1032605316,
@@ -40,14 +40,21 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1032605316&oldid=1024566290",
       "edit_comment": "/* Foundations */",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "T2 pasted the caption text into |quote= while stripping off its trailing two words ('Wikimedia Commons'); even History Collection's CDN JPEG filename ends in '.-wikimedia-commons.jpg'."
+      "secondary_propagation_note": "The caption names the game and credits Wikimedia Commons. It supplies no comparison that could establish the carving’s priority."
     },
     "lag_years_t0_to_t1": 12.75,
     "launder_delay_days_t1_to_t2": 602,
-    "t3_remediation": null
+    "t3_remediation": {
+      "revid": 1392994632,
+      "parentid": 1391415824,
+      "timestamp": "2026-12-23T15:04:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1392994632&oldid=1391415824",
+      "status": "FIXED_ON_WIKIPEDIA",
+      "note": "The claim about the cathedral carving and its History Collection footnote were removed together."
+    }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-WAVE15-20261220-05",
     "auditor_role": "W15 Red-Team Auditor 1",
@@ -55,7 +62,18 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Blind Red-Team bisection pushed T0 back twelve years from the 2019 link tweak (revid=881892966) to its true unsourced birth on 2007-02-14 (revid=108044725). Inspection of live HTTP 200 HTML on historycollection.com/40-unusual-laws-in-history/18/ (2019-11-14) confirms that Gloucester Cathedral never appears in the article prose at all—only inside a single <figcaption> reading 'A game of medieval football was depicted on a misericord at Gloucester Cathedral, England, c.1350. Wikimedia Commons'. On 2021-07-08 (revid=1032605316), Wikipedia cited that Wikimedia-attributed caption back onto Gloucester Cathedral (omitting the words 'Wikimedia Commons' from |quote=), where it remains live at HEAD (oldid=1391415824)."
+    "summary": "The caption names the game and credits Wikimedia Commons. It supplies no comparison that could establish the carving’s priority."
   },
-  "sha256_fingerprint": "368f1e297caf21006c6f25f6e8712398ea3aadedcf55cc4686ece8c213bf3682"
+  "sha256_fingerprint": "81dbb4deb723a2e055321b85bd765d3b3701f7b19db69c32afe2fec5b0eeee52",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The removal diff is revision 1392994632. The claim about the cathedral carving and its History Collection footnote were removed together.",
+        "The pre-publication comparison uses revision 923237114 (2019-10-27T07:44:47Z).",
+        "The caption names the game and credits Wikimedia Commons. It supplies no comparison that could establish the carving’s priority."
+      ]
+    }
+  ]
 }

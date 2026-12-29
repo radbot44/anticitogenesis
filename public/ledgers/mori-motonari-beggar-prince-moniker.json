@@ -59,5 +59,14 @@
     ],
     "summary": "Double cross-wiki laundering loop. On Japanese Wikipedia four days before English T0 (revid=65021935), the modern novel/TV-drama nickname 乞食若殿 (kojiki wakatono, 'beggar young lord' of a minor kokujin branch castle) carried a May 2017 [citation needed] tag. On 2017-08-09 (revid=794660916 & 794660982), an English Wikipedia editor stripped the Japanese warning tag and coined the royal mistranslation 'Beggar Prince'—a title absent from all pre-2017 English Sengoku scholarship (Sansom, Turnbull, Berry, Hall). Promoted to the lead in 2021, 'Beggar Prince' became Tokyo Weekender's headline on 2025-06-30 and was cited back on 2026-11-18 (revid=1386454123) to delete {{By whom|date=September 2026}}."
   },
-  "sha256_fingerprint": "a44ef1a40d2fd81e8ca0825ac26c214ecc7c2a731982238657d63a6299425d66"
+  "sha256_fingerprint": "d1404b0cb79300988d703dfaf3dcdbc3a49c2a0d16909d4a77a1d12933e55cdc",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Revision 1386454123 supplies an explanation for the nickname while removing a request for attribution. The earlier lead contains only the nickname."
+      ]
+    }
+  ]
 }

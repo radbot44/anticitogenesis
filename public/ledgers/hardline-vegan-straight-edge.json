@@ -49,7 +49,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1050423384&diff=prev",
       "edit_comment": "/* History */",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Removed an 8-year-old {{citation needed|date=June 2013}} tag 43 days after the blog interview went online, even though the interview neither predates 2005 nor supports 'by the mid-1980s'."
+      "secondary_propagation_note": "The interview discusses who coined the term but leaves the proposed date unresolved."
     },
     "lag_years_t0_to_t1": 15.86,
     "launder_delay_days_t1_to_t2": 43,
@@ -63,7 +63,7 @@
     }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "REV-0001-01",
     "auditor_role": "Blind Red-Team Auditor Shard A",
@@ -71,7 +71,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero pre-October-2005 print, zine, or web sources credit Patrick 'Rat' Poole with coining 'vegan straight edge' in the mid-1980s (Statement's Prepare For Battle 7\" EP appeared c. 1988-1990 and Poole never identified as straight edge). Poole explicitly stated in Jan 2017 that he first saw the claim on Wikipedia's Hardline page."
+    "summary": "The interview discusses who coined the term but leaves the proposed date unresolved."
   },
-  "sha256_fingerprint": "a99e41cd2299afaa5de6e074cf258651705a7ada36c6d1495082327f0416de0b"
+  "sha256_fingerprint": "da06391f40ff42406796378e423e4a69014c2506a3ce7bd50c08a20d76678b5d",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "In a 2017 DIY Conspiracy interview, Poole acknowledged seeing the attribution on Wikipedia. The later interview records Sean’s recollection and Poole’s own uncertainty. Neither establishes a mid-1980s date. A remembered conversation also leaves a route independent of the encyclopedia open."
+      ]
+    }
+  ]
 }

@@ -16,7 +16,9 @@
       "edit_comment": "Inserted uncited Lady Gaga title origin on Just Dance (video game) (split to Just Dance (video game series) at revid 523004260 on 2012-11-14)",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "The title is derived from the 2008 Lady Gaga song of the same name."
+      "verbatim_clause": "The title is derived from the 2008 Lady Gaga song of the same name.",
+      "wikipedia_article": "Just Dance (video game)",
+      "pageid": 25696562
     },
     "t1_minus_1d_snapshot": {
       "revid": 856619471,
@@ -45,11 +47,12 @@
     "lag_years_t0_to_t1": 6.63,
     "launder_delay_days_t1_to_t2": 112,
     "t3_remediation": {
+      "revid": 1076095078,
+      "parentid": 1075968153,
+      "timestamp": "2022-03-09T09:41:46Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1076095078&oldid=1075968153",
       "status": "RESOLVED_PRE_AUDIT",
-      "revid": 1388101501,
-      "timestamp": "2026-11-26T16:21:18Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1388101501",
-      "note": "Removed from English Wikipedia following Talk-page WP:CITOGENESIS identification; absent at HEAD (revid=1388101501)."
+      "note": "The title derivation and iMore reference were removed together. A later uncited version was removed in revision 1192681496."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -63,5 +66,16 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2012 Ubisoft developer interviews or press releases attribute the Just Dance franchise name to Lady Gaga's 2008 single (which did not even appear in the series until Just Dance 2014, the fifth main installment). iMore (2018-10-19) copied both clauses of Wikipedia's tagged sentence verbatim and was cited back in Feb 2019 to clear {{Citation needed|date=December 2017}}."
   },
-  "sha256_fingerprint": "7794fec0f3e266c33ba42be677f5f4a9edac51bbeedc5e505393f263866b1caa"
+  "sha256_fingerprint": "25c3dde55c79bf427b81304ced032e5e67efd90535a7882a9aa4e2edc95ace71",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The song predates the first game, and its appearance in the fifth installment can be checked separately. The claim that it inspired the series name needs evidence from the developers. The later article preserves the unusual pairing of the two details.",
+        "The removal diff is revision 1076095078. The title derivation and iMore reference were removed together. A later uncited version was removed in revision 1192681496.",
+        "The origin is on Just Dance (video game) (page 25696562). The return reference appears on Just Dance (video game series)."
+      ]
+    }
+  ]
 }

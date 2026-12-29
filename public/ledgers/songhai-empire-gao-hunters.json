@@ -60,5 +60,14 @@
     ],
     "summary": "Zero pre-April-2021 historical or ethnographic sources ever refer to a river-hunting caste called 'the Gao people'. In 2014 an editor copied David C. Conrad (2005, p. 49) unsourced with the ethnonym 'Gow'; on 2021-04-03 (oldid=1015814842) a typo-cleanup pass mutated 'Gow' into the city name 'Gao'. Historic Mysteries (2023-04-26) paraphrased Wikipedia sequentially—reproducing the 'Gao people' mutation—and was cited back on 2026-03-15 (oldid=1343557284) to remove {{citation needed}}."
   },
-  "sha256_fingerprint": "bafd6d711b4282b8d05d7fd13f601ad12799ae4e1cae999b60179560b3079635"
+  "sha256_fingerprint": "f0dddf38a02f6b4dcee1396069a962bc74af6b8173dc66ad188a94623cdede46",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "David Conrad’s history describes Gow hunters taking crocodiles and hippopotamuses. The river-hunting account therefore predates Wikipedia’s 2021 edit. The diagnostic detail is the switch from Gow to Gao, which reappears in Historic Mysteries."
+      ]
+    }
+  ]
 }

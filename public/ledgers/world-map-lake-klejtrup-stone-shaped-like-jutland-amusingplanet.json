@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2015/11/the-world-map-at-lake-klejtrup.html",
       "title": "The World Map at Lake Klejtrup",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "In 1943, Søren Poulsen was working on the drainage of the surrounding meadows when he found a stone shaped like Jutland, inspiring him to create a small world of his own. ... Sources: Wikipedia via Atlas Obscura",
+      "verbatim_echo_quote": "he found a stone shaped like Jutland, inspiring him to create a small world of his own.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -58,5 +58,14 @@
     ],
     "summary": "Tracing World Map at Lake Klejtrup back to parentid=0 revealed that the unsourced English phrasing ('drainage of the surrounding meadows... stone, shaped like Jutland, inspired Søren Poulsen to create a small world of his own') entered at article creation (revid 29471315, 2005-11-28) and was lightly smoothed on 2006-01-09 (revid 34537413), remaining completely unsourced through T1-1d (revid 559187420, 2013-06-10). Nearly ten years after T0, on 2015-11-21, Kaushik Patowary's Amusing Planet post (HTTP 200) merged the two sentences nearly word-for-word ('working on the drainage of the surrounding meadows when he found a stone shaped like Jutland, inspiring him to create a small world of his own') and explicitly printed 'Sources: Wikipedia via Atlas Obscura' (hyperlinking World_Map_at_Lake_Klejtrup on en.wikipedia.org) at the bottom of the article. On 2016-09-09 (revid 738566594), an editor attached Amusing Planet directly onto that sentence, where it has remained live at HEAD (oldid=1361441420) for over a decade."
   },
-  "sha256_fingerprint": "6e587c2c5c5524c4029cdb96f366105560352bb8dad4511ef60ebd9a62a77cc2"
+  "sha256_fingerprint": "d359e90be891f9bfe99a96177159e97d1354c25fa6a87ef4c393f963d5ef6da6",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The account of the Jutland-shaped stone appears in the article. The source credit mentions both Wikipedia and Atlas Obscura."
+      ]
+    }
+  ]
 }

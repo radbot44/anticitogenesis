@@ -45,11 +45,12 @@
     "lag_years_t0_to_t1": 8.09,
     "launder_delay_days_t1_to_t2": 0,
     "t3_remediation": {
+      "revid": 777813017,
+      "parentid": 777778799,
+      "timestamp": "2017-04-29T12:39:18Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=777813017&oldid=777778799",
       "status": "RESOLVED_PRE_AUDIT",
-      "revid": 1378628062,
-      "timestamp": "2026-10-05T09:10:59Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1378628062",
-      "note": "Birth year corrected back to October 7, 1959 (age 57) citing El Mundo de Tehuacán; La Opinión detached from birth_date."
+      "note": "Revision 777753385 removed part of the claim. The 1950 date and La Opinión returned before revision 777813017 changed the year to 1959."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -63,5 +64,15 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2009 lucha libre sources give a 1950 birth year. Established lucha libre databases (Luchawiki, Cagematch) confirm October 7, 1959 (matching his documented October 5, 1975 debut at age 16). La Opinión's own sentence is mathematically self-contradictory, and the 2009 Wikipedia editor acknowledged the 1950 infobox typo on the Talk page."
   },
-  "sha256_fingerprint": "cfc55034a83806dffdec9d3e853e2bd6792ae7df51ec5b79118579dbb0fab3d4"
+  "sha256_fingerprint": "0efe7b572ac126a66f97eeedce7b80e7d88be1fa3094667e892b0aaa4349549b",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "A birth in 1950 and an age of 66 in 2017 can derive from one calculation. They conflict with the account of a teenage debut in 1975. The later obituary repeats the disputed date and does not resolve that discrepancy.",
+        "The removal diff is revision 777813017. Revision 777753385 removed part of the claim. The 1950 date and La Opinión returned before revision 777813017 changed the year to 1959."
+      ]
+    }
+  ]
 }

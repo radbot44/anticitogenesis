@@ -31,7 +31,7 @@
       "url": "https://web.archive.org/web/20170410050914/http://www.mercurynews.com/2011/03/04/trivia-bits-he-started-the-billionaire-mens-club-2/",
       "title": "Trivia Bits: He started the billionaire men's club",
       "publisher_or_work": "The Mercury News (Paul Paquet)",
-      "verbatim_echo_quote": "5. Despite being a product of the Ohio Art Company, what is the state toy of Kansas? A. Barbie B. Etch-a-Sketch C. GI Joe D. Slinky ... 5. B. Kansas made the Etch-a-Sketch its state toy in 1960.",
+      "verbatim_echo_quote": "5. B. Kansas made the Etch-a-Sketch its state toy in 1960.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 2.87,
     "launder_delay_days_t1_to_t2": 2228,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1307760288,
       "parentid": 1307752178,
       "timestamp": "2025-08-25T14:53:41Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1307760288&oldid=1307752178",
-      "note": "Removed bogus Kansas / Etch A Sketch row after Talk:List of U.S. state toys flagged the 2008 unsourced origin."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The Etch A Sketch detail disappeared from the cited passage."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -64,5 +64,15 @@
     "prior_art_citations": [],
     "summary": "All 9 pre-T0 Wikipedia revisions, Kansas Statutes Annotated (Chapter 73 official state symbols), and Kansas Historical Society symbol registries contain zero official state toy for Kansas. Furthermore, the Etch A Sketch only debuted commercially via Ohio Art Company in July 1960, making a 1960 Kansas statutory state-toy designation historically implausible."
   },
-  "sha256_fingerprint": "c064c4822f590cf98c2981ad8033ea0153d331d48781551f0610e5cd7195235f"
+  "sha256_fingerprint": "acdc72548ba202fc4a85d18f06c13f4ddfc77a5aadc67dab72d3d75d594fece2",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The toy’s commercial debut in 1960 is a separate event from official designation in Kansas. The quiz repeats the designation and year. The state symbol records examined do not supply the corresponding law or resolution.",
+        "The archived quiz pairs question 5 with this answer. It establishes what the columnist printed. The quiz supplies no legislative authority for the designation."
+      ]
+    }
+  ]
 }

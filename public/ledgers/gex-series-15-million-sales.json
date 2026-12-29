@@ -64,5 +64,14 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2010 Crystal Dynamics or Eidos press releases attest 15 million series sales for Gex (contemporary fifth-generation sales reports credit the original game with ~1 million units). PSU.com echoed Wikipedia's uncited 2010 figure 17 months later and was cited back in 2015."
   },
-  "sha256_fingerprint": "1c5bef725cad6bff39a5318ac77226b0b5707c5bbae62cfe7d6801eebba5e673"
+  "sha256_fingerprint": "ef2241d5beaa71efdf9b55031dbb2707f508d7760d4be6d6f1017ce27ada88bd",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Reports of sales for the first game give no reliable sum for all games on all platforms. The later report repeats the unusually large 15-million estimate without a publisher announcement or a title-by-title total."
+      ]
+    }
+  ]
 }

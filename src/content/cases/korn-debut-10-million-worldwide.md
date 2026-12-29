@@ -1,29 +1,19 @@
 ---
-title: "Korn (album): The Inflated 10 Million Worldwide Sales Echo"
-subtitle: "How an unsourced 2011 edit outlived RIAA certifications and caught LouderSound echoing Wikipedia's exact lead clause"
+title: "Where did Korn’s ten million come from?"
+subtitle: "A worldwide total and a US sales figure answer different questions."
 caseId: "CASE-0063"
 citoId: "CITO-10127"
 ledgerSlug: "korn-debut-10-million-worldwide"
 wikipediaArticle: "Korn (album)"
-verdict: "CIRCULAR_TEXTUAL_ECHO"
+verdict: "STAGE_1_OPEN_ECHO"
 lagYears: 3.20
 pubDate: 2026-12-17
 author: "Anticitogenesis Forensic Desk (Wave 8)"
-summary: "An unsourced July 2011 Wikipedia edit claimed Korn's 1994 debut had sold 'in excess of 10 million worldwide'. Three years later LouderSound echoed both the nu-metal clause and 'more than 10 million copies worldwide'."
+summary: "Korn’s debut crossed ten million copies in Wikipedia’s account. Three years later a concert announcement paired that number with the same claim about nu metal."
 ---
 
-## Forensic Overview
+In [July 2011](https://en.wikipedia.org/w/index.php?oldid=438876714), Wikipedia put worldwide sales of Korn’s debut above ten million. By the time *Louder* announced a performance of the album in 2014, the sales figure sat beside a second assertion about the band’s role in popularizing nu metal.
 
-On **July 11, 2011** (`revid=438876714`), an unsourced edit inserted `"The album has sold in excess of 10 million worldwide."` into Wikipedia's [Korn (album)](https://en.wikipedia.org/w/index.php?diff=438876714&oldid=437086452) article. By **September 11, 2014** (`T1-1d`, `revid=625046166`), the lead paired that figure with a genre claim: *"The album has now sold over 10 million copies worldwide, and is considered to have popularized the nu metal genre."*
+The announcement carries both details, reversing their order and crediting the record with establishing the genre. The pairing makes the passage worth comparing.
 
-Eleven days later, on **September 22, 2014**, [LouderSound](https://www.loudersound.com/news/korn-to-play-1st-album-live-in-full) echoed both clauses:
-
-> "Korn, released in October 1994, is considered to have established the nu metal genre, and it’s sold more than 10 million copies worldwide to date."
-
-## Falsifying the 2009 NME Snippet Lead
-
-During Pass 1 screening, a Google Search snippet appeared to tie `"10 million copies sold"` to an August 14, 2009 *NME* listicle (*"100 greatest heavy metal albums"*). Direct `HTTP 200` inspection of the live *NME* HTML falsified that lead: Google had spliced adjacent list entries, and entry #35 (*Korn – Korn*) contains no sales figure whatsoever.
-
-## Resolution & HEAD Status
-
-No `T2` loop attached LouderSound back to the `10 million` sentence. As of **December 11, 2026** (`revid=1391020939`), Wikipedia's article reports verified figures only: at least 2.1 million copies in the US by 2003 (citing *Billboard*) and 2× Platinum RIAA certification.
+A later Wikipedia reference to *Billboard* concerns US sales. It cannot settle the worldwide total. No edit has been identified that cites the concert story for the ten million figure.

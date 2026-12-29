@@ -23,7 +23,7 @@
       "timestamp": "2020-09-24T21:38:27Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "* ''少女革命ウテナ魔界転生黙示録編～麗人ニルヴァーナ来駕～'' (''Revolutionary Girl Utena Hell Rebirth Apocalypse ~ Advent of the Nirvanic Beauty''), 1999\n* ''少女革命ウテナ～コロス幻想生命体～'' (''Revolutionary Girl Utena ~ Choros Imaginary Living Body''), 2000"
+      "verbatim_clause": "* ''少女革命ウテナ魔界転生黙示録編～麗人ニルヴァーナ来駕～'' (''Revolutionary Girl Utena Hell Rebirth Apocalypse ~ Advent of the Nirvanic Beauty''), 1999"
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2020-10-10",
@@ -58,5 +58,14 @@
     ],
     "summary": "Neither the 1999 Gesshoku Kagekidan stage play nor the 2-day 2000 Fantasy Adventure stage play ever received an official English title. While Empty Movement's 2002-2004 OST discography coined the partial song/album glosses 'The Advent of Nirvanic Beauty' and 'Imaginary Living Body', English Wikipedia's unsourced May 16, 2007 edit (revid=131201025) assembled the exact 11-word title 'Hell Rebirth Apocalypse: Advent of the Nirvanic Beauty' and Greek-transliterated 'Choros Imaginary Living Body' (alongside production company, dates, and actress Mayu Watari). CBR (2020-10-10) copied all 18 title words verbatim—including 'Choros'—while misidentifying 2000 actress Mayu Watari as an 'AKB48 member' (five years before AKB48 existed), and T2 (revid=1140782721) cited CBR back onto Wikipedia alongside the AKB48 error."
   },
-  "sha256_fingerprint": "d3bcb3b4e7705030021a0e8f2800ec3df64702d6111f3fa97fd97442c9b22db2"
+  "sha256_fingerprint": "36db0cc8105fb6eece031abb8bd0df6b75e1d67ea1f9aa9b58aa76a6ff271f02",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The comparison now quotes the wording in revision 980146881 directly."
+      ]
+    }
+  ]
 }

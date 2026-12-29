@@ -35,12 +35,13 @@
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
-      "revid": 1283856848,
-      "timestamp": "2025-04-04T01:40:11Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1283856848&diff=prev",
-      "edit_comment": "replaced failed Marktkirche verification tag with guobetty.com blog URL",
-      "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Cleared {{Failed verification|date=July 2024}} after 21.60 years by citing a personal art portfolio post that literally opens 'According to my research from the internet,' copies 123 consecutive words from Wikipedia, and hyperlinks en.wikipedia.org/wiki/Pied_Piper_of_Hamelin."
+      "revid": 1283856885,
+      "timestamp": "2025-04-04T01:40:30Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1283856885&oldid=1283856848",
+      "edit_comment": "Revision 1283856848 inserted a malformed ref. The next edit, nineteen seconds later, supplied the working citation.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "The earlier edit removed a failed-verification warning. The next edit made the Guo link a working footnote.",
+      "parentid": 1283856848
     },
     "lag_years_t0_to_t1": 17.44,
     "launder_delay_days_t1_to_t2": 1518,
@@ -64,7 +65,16 @@
     "prior_art_citations": [
       "Hans Dobbertin, Quellensammlung zur Hamelner Rattenfangersage (Gottingen: Schwartz, 1970) — Dobbertin's graphic reconstruction (executed in stained glass in 1984 by Klaus Zimmer for the Marktkirche St. Nicolai, Hamelin) visually depicts a multicolored Piper and white-clad child figures."
     ],
-    "summary": "While Dobbertin's 1970 reconstruction (and Klaus Zimmer's 1984 Marktkirche window) genuinely depicts a multicolored Piper and children in white garments, the German parish page cited on Wikipedia prior to 2025 did not state those visual details in text and was flagged {{Failed verification|date=July 2024}}. Rather than citing Dobbertin (1970), revid=1283856848 (2025-04-04) cleared the tag by citing guobetty.com (2021-02-06), which pasted 123 consecutive words verbatim from revid=1001659032 after writing 'According to my research from the internet,'."
+    "summary": "Revision 1283856848 inserted a malformed ref. The next edit, nineteen seconds later, supplied the working citation. The blog links to Wikipedia and repeats the church passage."
   },
-  "sha256_fingerprint": "50d8f87ca10c89c8c8681bd785213573e78cb23452873c182a0e272f1ed2f155"
+  "sha256_fingerprint": "b50ee00e4ea51f74672c78080b52a4babe022e7b3508a697423bcc1e685ccc0f",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Revision 1283856848 inserted a malformed ref. The next edit, nineteen seconds later, supplied the working citation."
+      ]
+    }
+  ]
 }

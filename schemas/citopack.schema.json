@@ -89,11 +89,17 @@
             "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
           },
           "t2_revid": {
-            "type": "integer",
+            "type": [
+              "integer",
+              "null"
+            ],
             "minimum": 1
           },
           "t2_date": {
-            "type": "string",
+            "type": [
+              "string",
+              "null"
+            ],
             "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
           },
           "t1_url": {
@@ -102,7 +108,10 @@
             "format": "uri"
           },
           "t1_verified_date": {
-            "type": "string",
+            "type": [
+              "string",
+              "null"
+            ],
             "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
           },
           "t1_stated_date": {
@@ -157,6 +166,43 @@
           "sha256_fingerprint": {
             "type": "string",
             "pattern": "^[a-f0-9]{64}$"
+          },
+          "review_history": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "date",
+                "previous_verdict",
+                "findings"
+              ],
+              "properties": {
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "previous_verdict": {
+                  "type": "string",
+                  "enum": [
+                    "CERTIFIED_CITOGENESIS",
+                    "CIRCULAR_TEXTUAL_ECHO",
+                    "STAGE_1_OPEN_ECHO",
+                    "NEEDS_REVIEW",
+                    "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+                    "TRAP_A_ANACHRONISTIC_CITE"
+                  ]
+                },
+                "findings": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "minLength": 10
+                  }
+                }
+              }
+            }
           }
         },
         "if": {
@@ -169,7 +215,10 @@
         "else": {
           "properties": {
             "t1_stated_date": {
-              "type": "string",
+              "type": [
+                "string",
+                "null"
+              ],
               "minLength": 1
             },
             "t1_publisher": {
@@ -188,7 +237,79 @@
               "minLength": 1
             }
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "verdict": {
+                  "enum": [
+                    "CERTIFIED_CITOGENESIS",
+                    "CIRCULAR_TEXTUAL_ECHO"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "t2_revid": {
+                  "type": "integer"
+                },
+                "t2_date": {
+                  "type": "string"
+                },
+                "t1_verified_date": {
+                  "type": "string"
+                },
+                "t1_stated_date": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "verdict": {
+                  "const": "STAGE_1_OPEN_ECHO"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "t2_revid": {
+                  "type": "null"
+                },
+                "t2_date": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "t2_revid": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "t2_date": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "t2_date": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ]
       }
     }
   }

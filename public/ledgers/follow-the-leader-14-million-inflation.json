@@ -50,19 +50,12 @@
       "verbatim_echo_quote": "Scaling the top of the US Billboard 200 upon its release and having since shifted over 14 million copies worldwide, Follow The Leader was evidence that Korn were most definitely, ahem, here to stay.",
       "lexical_echo_level": "HIGH"
     },
-    "t2_launder_attachment": {
-      "revid": 1384229123,
-      "timestamp": "2026-11-07T06:33:55Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1384229123",
-      "edit_comment": "No T2 self-citation loop back into Wikipedia; checkpoint records verified post-cleanup HEAD snapshot citing 5x Platinum RIAA.",
-      "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "No T2 attachment of loudersound.com to the 14 million sentence occurred. Wikipedia talk:List of citogenesis incidents (2024-05-16) documents the exact 3-step inflation chain (405086100 -> 407751765 -> 439709121)."
-    },
+    "t2_launder_attachment": null,
     "lag_years_t0_to_t1": 5.25,
-    "launder_delay_days_t1_to_t2": 3676
+    "launder_delay_days_t1_to_t2": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "STAGE_1_OPEN_ECHO",
   "red_team_audit": {
     "review_id": "RT-W8-0064",
     "auditor_role": "Blind Red-Team Auditor Batch 2 (Wave 8)",
@@ -70,7 +63,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero reliable pre-2011-07-16 sources state Follow the Leader sold 14 million copies. Revision lineage proves footnote-laundering inflation: <ref name='fieldy 118'/> backed 'five million' on 2010-12-31 (revid 405086100), was silently retained when inflated to 'twelve million' on 2011-01-14 (revid 407751765), and retained again when inflated to '14 million' on 2011-07-16 (revid 439709121, T0). LouderSound (2016-10-14, HTTP 200) echoed 'over 14 million copies worldwide' 5.25 years later. HEAD (2026-11-07) is clean (5x Platinum RIAA)."
+    "summary": "Louder repeats fourteen million worldwide. A US certification measures another market. No citation returning that figure to Wikipedia was located."
   },
-  "sha256_fingerprint": "cddd49ce7044ff6d8a43a6ff780d4c5969140d390a4dec2b79a93609e18de4a5"
+  "sha256_fingerprint": "28529594dcbcc2f93c019e7424edfbe0dca1c0b3aca095ea1baca21434fd3a1d",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Revision 1384229123 was an inspection checkpoint. It did not add the external source to this claim."
+      ]
+    }
+  ]
 }

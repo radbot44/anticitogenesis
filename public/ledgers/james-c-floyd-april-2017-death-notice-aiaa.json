@@ -46,11 +46,11 @@
     "launder_delay_days_t1_to_t2": 149,
     "t3_remediation": {
       "status": "RESOLVED_PRE_AUDIT",
-      "revid": 1390265822,
-      "parentid": 1390265690,
-      "timestamp": "2026-12-08T13:08:09Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1390265822&oldid=1390265690",
-      "note": "Removed circularly sourced 2017 death claim; HEAD revid 1391914535 retains inline warning <!-- The AIAA article is not a reliable source for this information as it was copied from Wikipedia. -->."
+      "revid": 1386440968,
+      "parentid": 1386429293,
+      "timestamp": "2026-11-18T15:38:31Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1386440968&oldid=1386429293",
+      "note": "Revision 1386440968 removed the citation and date. Revision 1390265822 later removed an uncited restoration of the date."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -64,5 +64,15 @@
     "prior_art_citations": [],
     "summary": "All 160 Wikipedia revisions from 2017 through July 7, 2025 and pre-T0 Canadian obituary/aviation archives contain zero published reports of a 5 April 2017 death date (at T0, the editor cited only an unpublished private search letter, violating WP:PUBLISHED). Ten days later, Aerospace America published an unattributed obituary notice echoing both the exact DMY date ('5 April 2017, at the age of 102') and the distinctive meta-clause ('though news of his passing was not noted at the time')."
   },
-  "sha256_fingerprint": "b0759aeb42c455edf0f26071a19c5a41bec21e34fe4545f2e0d2641beba79cc1"
+  "sha256_fingerprint": "f6e3862891e293c5f121b5c95af9f8bcd75146a21f21234f1da005084a14dbfa",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The Wikipedia addition invoked private correspondence unavailable for public inspection. The combination of the exact date and the observation that the death went unreported is more distinctive than the date alone. The underlying death record remains a separate question.",
+        "Revision 1386440968 removed the citation and date. Revision 1390265822 later removed an uncited restoration of the date."
+      ]
+    }
+  ]
 }

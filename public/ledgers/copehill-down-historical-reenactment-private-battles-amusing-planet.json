@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2014/02/the-mock-village-of-copehill-down.html",
       "title": "The Mock Village of Copehill Down",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "Access to Copehill Down is generally restricted, however the facility has been used for regular airsoft wargaming by certain British airsoft event organizers and Historical Reenactment societies, which take part in Private Reenactment Battles. [Footer HTML: <p>Sources: <a href='https://en.wikipedia.org/wiki/Copehill_Down'>Wikipedia</a>, Google Sightseeing</p>]",
+      "verbatim_echo_quote": "regular airsoft wargaming by certain British airsoft event organizers and Historical Reenactment societies, which take part in Private Reenactment Battles.",
       "lexical_echo_level": "HIGH",
       "lexical_echo_detail": "EXACT"
     },
@@ -59,5 +59,15 @@
     ],
     "summary": "Adversarial revision inspection confirmed a closed circular loop anchored by two independent forensic watermarks. On December 18, 2010 (revid 403047097, parent 397515742), an editor appended 'and [[Historical Reenactment]] societys, which take part in Private Reenactment Battles' to an unsourced sentence on Copehill Down (edit comment: 'due to there being ww2 reenactments at the area. Hope you don't mind.'). After a spelling fix from 'societys' to 'societies', the pre-T1 snapshot (revid 537780638, 2013-02-11) retained the exact non-standard title-casing 'Historical Reenactment societies, which take part in Private Reenactment Battles.' On February 12, 2014 (datePublished 2014-02-12T13:13:00+05:30; Wayback HTTP 200 on 2014-03-02), Kaushik Patowary's Amusing Planet article reproduced the 30-word sentence nearly word-for-word—preserving the idiosyncratic capitalization 'Historical Reenactment' and 'Private Reenactment Battles'—and explicitly hyperlinked en.wikipedia.org/wiki/Copehill_Down under 'Sources: Wikipedia'. On July 30, 2019 (revid 908519463), an editor attached the Amusing Planet URL directly onto that sentence, where it remains the sole citation at HEAD (oldid=1365012724)."
   },
-  "sha256_fingerprint": "97a6354f3ff24ccb10ede570816e1a86cb72e7d8d905b7e0002896812cc6a937"
+  "sha256_fingerprint": "5ae5ee4ef7cf1d208910293197cad74ad9adc814e166c23edb20394f394e74c2",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Airsoft activity was already mentioned. The later addition about reenactment societies and the unusual capitalization of Private Reenactment Battles is the stronger link. The external text credits Wikipedia and preserves those details.",
+        "The article reproduces the distinctive capitalization in the account of reenactment events. Wikipedia and Google Sightseeing appear in the source list."
+      ]
+    }
+  ]
 }

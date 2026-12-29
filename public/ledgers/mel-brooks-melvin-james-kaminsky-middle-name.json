@@ -57,5 +57,14 @@
     "prior_art_citations": [],
     "summary": "Annual English Wikipedia snapshots from 2002-02-27 (revid 170649) through 2012-09-22 (revid 513962739) contain zero instances of 'Melvin James Kaminsky'. Pre-2012 biographical dictionaries (including the Dictionary of International Biography cited nearby on the page) record only 'Melvin Kaminsky'. The Independent's December 4, 2015 profile copied 'Melvin James Kaminsky' (while also misstating his birth year as 1928 instead of 1926) and was wired back at revid 1112996378 to overturn a cleanup edit."
   },
-  "sha256_fingerprint": "1710744a2343f36af0f1d08982d152c98322d256a72d0c2ceb51a2d8ce88fd3f"
+  "sha256_fingerprint": "106eeeb34b73d2a3b85021f6e461f07519d394dcd769a35c264eee77b562f7f5",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Earlier biographical entries use Melvin Kaminsky. The later profile adds James and also gives a disputed birth year. The unsupported middle name is the point of overlap. Silence in shorter name forms alone cannot establish a legal name."
+      ]
+    }
+  ]
 }

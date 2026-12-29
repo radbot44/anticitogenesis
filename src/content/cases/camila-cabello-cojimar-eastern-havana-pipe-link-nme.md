@@ -1,6 +1,6 @@
 ---
-title: "Leaking an Infobox Pipe-Link Label ('[[Habana del Este|Eastern Havana]]'): How NME's Camila Cabello Listicle Replaced a Primary Source on Wikipedia"
-subtitle: "Five months after an editor piped [[Habana del Este]] to display as 'Eastern Havana' on Camila Cabello, NME copied the rendered string 'Cojimar, Eastern Havana, Cuba' verbatim—and in February 2019 Wikipedia replaced Cabello's own birthday tweet with NME as a 'better source'"
+title: "How “Eastern Havana” travelled from a Wikipedia link to NME"
+subtitle: "A birthplace and a birthday shared a source. Only one of them explains when the wording came back."
 caseId: "CASE-0162"
 citoId: "CITO-10392"
 ledgerSlug: "camila-cabello-cojimar-eastern-havana-pipe-link-nme"
@@ -9,31 +9,23 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 0.40
 pubDate: "2026-12-27"
 author: "Anticitogenesis Forensic Pipeline (Wave 27)"
-summary: "On October 11, 2017, an editor modified Camila Cabello's Wikipedia infobox from '[[Cojimar]], [[Habana del Este]], Cuba' to '[[Cojimar]], [[Habana del Este|Eastern Havana]], Cuba,' introducing the unsourced English display label 'Eastern Havana.' Two days after that exact display string appeared in both the infobox and Early life section on March 4, 2018, NME published '21 geeky facts about Camila Cabello' (March 6, 2018) opening with 'Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997.' On February 6, 2019 (edit summary: 'Replaced with better source'), an editor replaced Cabello's primary birthday tweet with NME, where it remains live at HEAD."
+summary: "NME echoed an English label that Wikipedia displayed for Camila Cabello’s birthplace. Wikipedia cited the feature for her birthday in February 2019. The reference reached the birthplace field seven months later."
 ---
 
-## Forensic Overview
+## A small change to a place name
 
-Custom MediaWiki pipe-link aliases (`[[Target article|Custom display label]]`) act as high-precision watermarks for circular reporting: when an editor translates a proper municipal name (`Habana del Este`) into an ad-hoc English display label (`Eastern Havana`) without citing any source (`T0`), a journalist copying the rendered HTML page sees only `"Cojimar, Eastern Havana, Cuba"` (`T1`)—and a later Wikipedia editor eager to replace a primary social-media link swaps in the prestigious music magazine (`"Replaced with better source"`, `T2`).
+[On October 11, 2017](https://en.wikipedia.org/w/index.php?diff=804925533&oldid=804748968), an editor changed how Camila Cabello’s birthplace appeared in Wikipedia’s biographical box. The link still led to *Habana del Este*. What readers saw changed to *Eastern Havana*. The paragraph about her early life kept the Spanish name.
 
-On `Camila Cabello` (`pageid=37607535`), an editor piped `[[Habana del Este]]` to display as `Eastern Havana` on October 11, 2017 (`T0`), a rendering that subsequently spread into the `Early life` body text (`T1-1d` on March 4, 2018). Two days later, on March 6, 2018 (`T1`)—just twelve days after writing the *Smashing Pumpkins* listicle documented in **CASE-0161**—*NME*'s Ella Braidwood published `"21 geeky facts about Camila Cabello,"` reproducing the exact rendered string `"Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997"` along with Wikipedia's immediately following sentence (`"moved back and forth between Havana and Mexico City... aged five"`), `Greensboro, North Carolina`, and `Billboard` chart counts. On February 6, 2019 (`T2`, **CASE-0162**), an editor deleted Cabello's primary March 3, 2015 `"I AM 18"` tweet and replaced it with *NME* under the edit summary `Replaced with better source`, leaving *NME* wired onto her birth sentence at `HEAD` ([oldid=1393276887](https://en.wikipedia.org/w/index.php?oldid=1393276887)).
+By [March 4, 2018](https://en.wikipedia.org/wiki/Special:PermanentLink/828712334), both the box and the paragraph displayed the English label. The paragraph cited PopSugar and AllMusic. The box carried no reference of its own.
 
-## Five Months of the `"Eastern Havana"` Pipe-Link (`2017`–`2018`)
+## The telling detail is in the next sentence
 
-MediaWiki revision diffs pinpoint the unsourced display-label mutation:
+[An NME feature published on March 6](https://www.nme.com/blogs/camila-cabello-facts-2252388) used the sequence “Cojimar, Eastern Havana, Cuba.” It also followed Wikipedia’s account of travel between Havana and Mexico City before a move to Miami at five.
 
-1. **October 11, 2017 (`T0`)** ([diff=804925533](https://en.wikipedia.org/w/index.php?diff=804925533&oldid=804748968)): Changed `[[Cojimar]], [[Habana del Este]], Cuba` in the infobox without citation to:
-   > *"`| birth_place = [[Cojimar]], [[Habana del Este|Eastern Havana]], Cuba`"*
-2. **March 4, 2018 (`T1-1d`)** ([oldid=828712334](https://en.wikipedia.org/w/index.php?oldid=828712334)): Forty-eight hours before `T1`, displaying `"Cojímar, Eastern Havana, Cuba"` in both the infobox and `==Early life==`, followed immediately by `"For most of her early life, Cabello and her family moved back and forth between Havana and Mexico City... before relocating to Miami, Florida, at age five."`
+That age deserves a closer look. The very same Wikipedia revision quoted Cabello’s [personal essay](https://www.popsugar.com/latina/Camila-Cabello-Her-Cuban-Background-42239921) as saying she was almost seven when she immigrated. [AllMusic’s biography](https://www.allmusic.com/artist/camila-cabello-mn0003392996) gives six. The combination of the translated label and the age of five makes a textual connection plausible. The birthplace itself already had independent coverage.
 
-## Rendered-HTML Echo in *NME* (`T1`) and `"Better Source"` Swap (`T2`)
+## The reference arrived in two steps
 
-On March 6, 2018 (`datePublished: 2018-03-06T11:52:22+00:00`), Ella Braidwood's [21 geeky facts about Camila Cabello](https://www.nme.com/blogs/camila-cabello-facts-2252388) opened Item 1 by fusing Wikipedia's rendered infobox/lead birthplace string with its second `Early life` sentence:
+[On February 6, 2019](https://en.wikipedia.org/w/index.php?diff=882069877&oldid=881797749), NME replaced a citation immediately after Cabello’s birth date. The place of birth was elsewhere on the page and its references were unchanged.
 
-> *"1. She was brought up in Cuba and Mexico — Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997. As a small child, she moved back and forth between Havana and Mexico City with her family before they settled in Miami, Florida, when she was aged five."*
-
-On February 6, 2019 ([diff=882069877](https://en.wikipedia.org/w/index.php?diff=882069877&oldid=881797749), edit summary: `Replaced with better source`), an editor replaced Cabello's primary birthday tweet with *NME*, which was later consolidated onto the opening sentence of `==Early life and education==` alongside *PopSugar* and *AllMusic*.
-
-## Blind Red-Team Audit & Live Status
-
-Cabello's March 3, 1997 birth in Cojímar (a fishing village in Havana's Habana del Este municipality) is independently attested in pre-`T0` biographical profiles such as [Fandango](https://www.fandango.com/people/camila-cabello-843023/biography), Neil Z. Yeung's *AllMusic* biography, and Cabello's October 2016 *PopSugar Latina* essay (`CIRCULAR_TEXTUAL_ECHO`)—which remain co-cited on the sentence at `HEAD` ([oldid=1393276887](https://en.wikipedia.org/w/index.php?oldid=1393276887)) and cover her parents' names (`Alejandro Cabello` and `Sinuhe Estrabao`, whom *NME* never mentions). Because *NME*'s listicle is a derivative scrape of Wikipedia's March 2018 revision, editors should simply remove the redundant *NME* citation and retain the pre-existing *AllMusic* and *PopSugar* references.
+[On September 14](https://en.wikipedia.org/w/index.php?diff=915580539&oldid=915580153), an editor added the same NME article directly to the birthplace field. That field now used *Habana del Este*. The English phrase helps trace the wording outward, while the September footnote documents the return to the geographical claim. [A later revision](https://en.wikipedia.org/wiki/Special:PermanentLink/1393276887) cites NME alongside PopSugar and AllMusic in the early-life paragraph.

@@ -31,8 +31,8 @@
       "url": "https://books.google.com/books?id=fjMqDwAAQBAJ&pg=PT156",
       "title": "Women in Ancient Greece",
       "publisher_or_work": "Paul Chrystal / Fonthill Media Limited",
-      "verbatim_echo_quote": "Cleitagora or Clitagora was a Spartan lyric poet referred to by Aristophanes in his Wasps and his lost play Danaids. She is also variously represented as a Thessalian, and a Lesbian; she was even called a 'female Homer.'",
-      "lexical_echo_level": "HIGH"
+      "verbatim_echo_quote": null,
+      "lexical_echo_level": "NONE"
     },
     "t2_launder_attachment": {
       "revid": 975406515,
@@ -40,21 +40,21 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=975406515&oldid=956167386",
       "edit_comment": "Cleared {{cn|date=June 2017}} using Paul Chrystal (2017)",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Chrystal's 2017 trade monograph lifted Wikipedia's exact clause sequence before T2 wired the book back to clear the June 2017 {{cn}} tag."
+      "secondary_propagation_note": "The attribution to Cleitagora remains unverified in the cited edition of Women in Ancient Greece."
     },
     "lag_years_t0_to_t1": 7.57,
     "launder_delay_days_t1_to_t2": 1156,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1125988916,
+      "parentid": 1104618783,
       "timestamp": "2022-12-06T23:23:08Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1125988916&oldid=1104618783",
-      "note": "Removed on 2022-12-06; remains absent at HEAD (revid=1355727712, 2026-05-23).",
-      "parentid": 1104618783
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The female Homer attribution and book citation were removed. The passage in the book remains unconfirmed."
     }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-W10-B1-01",
     "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 1)",
@@ -62,7 +62,17 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero pre-2009 classical scholarship connects Cleitagora to the epithet 'female Homer', which historically belongs to Anyte of Tegea (Anthologia Palatina 9.26). Chrystal (2017) mirrors Wikipedia's exact three-clause sentence verbatim."
+    "summary": "The attribution to Cleitagora remains unverified in the cited edition of Women in Ancient Greece."
   },
-  "sha256_fingerprint": "8349c913b5acc9dba54e123ffad26984184bca4bbdfe2ee1b623dd2c3ef05488"
+  "sha256_fingerprint": "78d69bf261171bed5253a15e554fd3049940e9105962e54d3aacc33bde2d1923",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Accounts of Greek women poets associate the Homer epithet with Anyte of Tegea. Lists that also mention Cleitagora can make search results ambiguous. The later biography repeats the attribution to Cleitagora without identifying an ancient passage that applies it to her.",
+        "The book listing confirms the 2017 edition. The available preview did not expose PT156, and no independent transcription of Chrystal’s passage could be located. The wording remains unverified."
+      ]
+    }
+  ]
 }

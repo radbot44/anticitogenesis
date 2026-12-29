@@ -6,7 +6,7 @@ citoId: "CITO-10265"
 ledgerSlug: "supersonic-oasis-lowest-peaking-single-rockandrollgarage"
 wikipediaArticle: "Supersonic (Oasis song)"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 1.35
+lagYears: 1.34
 pubDate: "2026-12-22"
 author: "Anticitogenesis Forensic Pipeline (Wave 18)"
 summary: "In September 2017, an unsourced edit to English Wikipedia's Supersonic (Oasis song) article updated an older 2009 fan ranking to call the track Oasis's 'second lowest-peaking single, after Half The World Away which peaked at 56,' followed by an unsourced comparison against three 2000s UK No. 1 singles. On January 18, 2019, Rock and Roll Garage appended two whole paragraphs (92 consecutive words) from Wikipedia's Supersonic article onto a short blurb about Metallica drummer Lars Ulrich—preserving a telltale back-to-back 'released on 11 April 1994' stitch—and in June 2022, Wikipedia cited that Lars Ulrich post back onto Supersonic, where it now supports two separate chart claims."

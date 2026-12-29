@@ -5,7 +5,7 @@
   "wikipedia_article": "Said the actress to the bishop",
   "pageid": 4800533,
   "cohort": "Wave 27 — Vector A: Unsourced 1928 Novel-Debut Claim Copied by Today I Found Out With Explicit Wikipedia Reference Link and Cited Back for Sixteen Years",
-  "claim_text": "The phrase first appears in full in the second Saint novel Enter the Saint, published in 1930; abbreviations of both the phrase ('as the actress said on an auspicious occasion') and of the alternative version ('as the bishop said') appear in the 1928 Meet the Tiger.",
+  "claim_text": "The full expression first appeared in the 1928 Saint novel Meet the Tiger.",
   "core_anchor": "Meet the Tiger",
   "timeline": {
     "t0_origin": {
@@ -19,19 +19,19 @@
       "verbatim_clause": "The phrase first appears in the inaugural Saint novel ''[[Meet - The Tiger!]]'' which was published in 1928."
     },
     "t1_minus_1d_snapshot": {
-      "revid": 358598678,
-      "timestamp": "2010-04-27T07:22:04Z",
+      "revid": 362487477,
+      "timestamp": "2010-05-16T19:58:24Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "The term may have been used as far back as [[Edwardian era|Edwardian times]], but is rarely used in the US, deriving from [[British people|British]] use. ... The phrase first appears in the inaugural Saint novel ''[[Meet - The Tiger!]]'' which was published in 1928."
+      "verbatim_clause": "The phrase first appears in the inaugural Saint novel ''[[Meet - The Tiger!]]'' which was published in 1928."
     },
     "t1_external_source": {
-      "stated_pub_date_iso": "2010-12-30",
-      "verified_true_pub_date_iso": "2010-05-23",
-      "url": "https://www.todayifoundout.com/index.php/2010/12/the-british-equivalent-of-thats-what-she-said/",
+      "stated_pub_date_iso": "2010-05-21",
+      "verified_true_pub_date_iso": "2010-05-21",
+      "url": "https://web.archive.org/web/20101225004629/http://www.todayifoundout.com//index.php//2010//05//the-british-equivalent-of-thats-what-she-said//",
       "title": "The British Equivalent of 'That's What She Said'",
       "publisher_or_work": "Today I Found Out",
-      "verbatim_echo_quote": "This phrase is thought to have its origins as far back as the Edwardian period (around 1901-1910), though it didn't appear in print until 'The Saint' novel Meet the Tiger was published in 1928. ... Expand for References: Said the Actress to the Bishop [http://en.wikipedia.org/wiki/Said_the_actress_to_the_bishop]",
+      "verbatim_echo_quote": "though it didn’t appear in print until “The Saint” novel “Meet the Tiger” was published in 1928.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -41,8 +41,8 @@
       "edit_comment": "/* History and background */",
       "cleared_citation_needed_tag": false
     },
-    "lag_years_t0_to_t1": 3.49,
-    "launder_delay_days_t1_to_t2": 209,
+    "lag_years_t0_to_t1": 3.48,
+    "launder_delay_days_t1_to_t2": 211,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
@@ -56,7 +56,17 @@
     "prior_art_citations": [
       "Leslie Charteris, Meet - The Tiger! (Ward, Lock & Co., 1928, containing truncated allusions 'as the actress said on an auspicious occasion' and 'as the bishop said') and Enter the Saint (Hodder & Stoughton, 1930, containing the full Wellerism), alongside Eric Partridge, A Dictionary of Catch Phrases (Routledge, 1977 / 2nd ed. 1982, p. 31)."
     ],
-    "summary": "Revision inspection verified that revid 90475722 (2006-11-27T18:15:46Z, parent 90475572) added the unsourced sentence 'The phrase first appears in the inaugural Saint novel [[Meet - The Tiger!]] which was published in 1928.' In May 2010 (confirmed by the original /2010/05/ URL path and a May 23, 2010 comment timestamp preserved when Today I Found Out republished the post under /2010/12/ on December 30, 2010, HTTP 200), Daven Hiskey reproduced Wikipedia's Edwardian + 1928 Meet the Tiger claim and explicitly linked http://en.wikipedia.org/wiki/Said_the_actress_to_the_bishop in 'Expand for References:'. On December 18, 2010 (revid 402969779, updated to the /2010/12/ URL in May 2011), Wikipedia cited Today I Found Out back onto the 1928 Meet the Tiger sentence—prompting an August 27, 2014 reader comment on Today I Found Out observing 'Rather odd that your reference is wikipedia and it's reference is this article'—yet <ref name='tifo'> remains live on the sentence at HEAD (oldid=1362128024)."
+    "summary": "The original May article quotes the 1928 attribution and links to Wikipedia. Wikipedia cited that edition in December. Later wording distinguishes the full expression from abbreviated allusions."
   },
-  "sha256_fingerprint": "4ad42a2dc724872ee4a3d8c4c2a72319344059e4f936e0093dec4f2d2196d181"
+  "sha256_fingerprint": "f61e85bad70faf53dcb1316787846448c5e393556fbae385bf415dc3f48b007c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The archived May article displays May 21 and links to Wikipedia. May 23 dates a reader comment. The December reissue came after the returning citation. Previous link: https://www.todayifoundout.com/index.php/2010/12/the-british-equivalent-of-thats-what-she-said/",
+        "The pre-publication comparison uses revision 362487477 (2010-05-16T19:58:24Z)."
+      ]
+    }
+  ]
 }

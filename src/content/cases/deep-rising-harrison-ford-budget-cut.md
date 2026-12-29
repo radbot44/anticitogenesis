@@ -6,7 +6,7 @@ citoId: "CITO-10065"
 ledgerSlug: "deep-rising-harrison-ford-budget-cut"
 wikipediaArticle: "Deep Rising"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 8.86
+lagYears: 8.87
 pubDate: 2026-12-15
 author: "Joshua Callahan"
 summary: "No contemporary 1990s trade report, studio production packet, or director commentary ever recorded Harrison Ford turning down Stephen Sommers' 1998 monster film Deep Rising or triggering a budget downsizing; the claim first appeared as an anonymous user submission on IMDb Trivia around 2007 and entered Wikipedia in January 2012. After Collider paraphrased Wikipedia's five-beat Production section in November 2020, a Wikipedia editor used Collider in October 2022 to replace the deprecated IMDb link and delete a {{Better source needed}} warning."

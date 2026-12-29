@@ -16,7 +16,9 @@
       "edit_comment": "lead expansion on Christian Febiger",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "Known by the moniker 'Old Denmark,' Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later."
+      "verbatim_clause": "Known by the moniker 'Old Denmark,' Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later.",
+      "wikipedia_article": "Christian Febiger",
+      "pageid": 12464130
     },
     "intermediate_bridges": [
       {
@@ -32,7 +34,9 @@
       "timestamp": "2007-09-26T21:41:39Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "Known by the moniker 'Old Denmark,' Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later."
+      "verbatim_clause": "Known by the moniker 'Old Denmark,' Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later.",
+      "wikipedia_article": "Christian Febiger",
+      "pageid": 12464130
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2007-11-19",
@@ -66,5 +70,14 @@
     "prior_art_citations": [],
     "summary": "Cross-article revision bisection confirmed that the two-sentence Christian Febiger summary entered Christian Febiger unsourced on 2007-07-26 (revid=147273865), alongside a companion body sentence (revid=147281528) containing the geographical malapropism 'Treasurer for the Commonwealth of Philadelphia'. The archived fibiger.net page (Wayback 20080515063906, HTTP 200, stamped 'Updated 19 November 2007') explicitly lists 'References: Wikipedia' and reproduces 'Commonwealth of Philadelphia' verbatim. On 2011-01-21 (revid=409248351), an editor pasted Christian Febiger's 2007 lead onto Danish Americans while citing fibiger.net as its external source. Remains live at HEAD (oldid=1390332010)."
   },
-  "sha256_fingerprint": "5a955a9627c6cc37f74c2c1fb7de09f0ac8f9a034aa7892cd10e90a927b9643a"
+  "sha256_fingerprint": "e3553e9d3c74d75ab652b6a962f640803f9574c1fa08e8f96b4517645d71bc64",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The origin and comparison are on Christian Febiger (page 12464130). The return reference appears on Danish Americans."
+      ]
+    }
+  ]
 }

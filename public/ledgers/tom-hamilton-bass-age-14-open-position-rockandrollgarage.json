@@ -39,14 +39,15 @@
       "timestamp": "2023-09-21T08:08:34Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1176370844&oldid=1173255005",
       "edit_comment": "",
-      "cleared_citation_needed_tag": false
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "The distinctive wording reappeared in Aerosmith’s 2020 announcement and in the 2021 article later cited on Wikipedia. Direct borrowing by the latter is uncertain."
     },
     "lag_years_t0_to_t1": 14.32,
     "launder_delay_days_t1_to_t2": 883,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
   "red_team_audit": {
     "review_id": "RT-W18-01",
     "auditor_role": "Wave 18 Independent Blind Red-Team Auditor 2",
@@ -54,7 +55,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Verified exact four-stage unsourced MediaWiki accumulation: revid 49826264 (2006-04-23) introduced switching from guitar at 12 to bass for a local band; revid 96357876 (2006-12-25, parent 96357241) introduced age 14 unsourced; revid 224288547 (2008-07-08) appended 'because they had an open space at that position'; and revid 689379733 (2015-11-06) merged 'when his older brother Scott taught him his first chords at age 12.' Pre-2006 online archival sweeps found zero independent attestations of the age-14 open-position formulation. Rock and Roll Garage (2021-04-21, JSON-LD datePublished and same-day Wayback capture 20210421231825) reproduced all 37 consecutive words verbatim and was cited back at revid 1176370844 (2023-09-21), remaining live at HEAD revid 1387473037."
+    "summary": "The distinctive wording reappeared in Aerosmith’s 2020 announcement and in the 2021 article later cited on Wikipedia. Direct borrowing by the latter is uncertain."
   },
-  "sha256_fingerprint": "a7ccdc0122813f55ed7cc99b7c95370afc879e15dc395b7f246f68334fff6072"
+  "sha256_fingerprint": "58a25b57fe3680c2fc7e9c9f9ec4758d5c3aea2e17db562a71663123f833d63f",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The switch to bass at fourteen appears in 2006, with the vacancy explanation added in 2008 and the brother’s lesson in 2015. Aerosmith’s own June 23, 2020 masterclass announcement reproduces the same sequence before Rock and Roll Garage. The wording recirculated, though the 2021 writer could have used that intervening biography."
+      ]
+    }
+  ]
 }

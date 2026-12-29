@@ -56,5 +56,14 @@
     "prior_art_citations": [],
     "summary": "Verified unsourced origin at revid 777047445 (2017-04-24, absent in parent 776872390). Pre-2017 archival searches returned zero occurrences of 'Mobile Armored Riot Police Section 9': in Masamune Shirow's 1989 Japanese manga Kōkaku Kidōtai, 'THE GHOST IN THE SHELL: MOBILE ARMORED RIOT POLICE' is the series cover subtitle translating Kōkaku Kidōtai, whereas the fictional agency itself is Kōan Kyūka ('Public Security Section 9'). At T1-1d (revid 945233676, 2020-03-12), the unsourced sentence stood immediately after 'In the original film, it is known as the Shell Squad or Security Police Section 9.' On 2020-04-07, CBR copied both sentences together in reverse order, and on 2020-06-08 (revid 961378320) a Wikipedia editor attached that CBR URL onto the unsourced 2017 sentence, where both remain live at HEAD revid 1391839021."
   },
-  "sha256_fingerprint": "141e809d8b3060b651597b47d009a3f5df3dfaafb6cb62d386aeb9a12715971d"
+  "sha256_fingerprint": "48379664db1c31e2fcde2d92db837c53e8e0305a6591c7ebbaa8bd72631ba306",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "A translation of the manga’s Japanese title can explain the rendering Mobile Armored Riot Police. The disputed step is attaching Section 9 and treating the result as the unit’s original name. The later article gives no panel or edition for that usage."
+      ]
+    }
+  ]
 }

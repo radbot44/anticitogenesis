@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10200",
   "block_start": 10200,
-  "updated_at": "2026-12-24T15:54:15Z",
+  "updated_at": "2026-12-29T17:35:02Z",
   "entries": [
     {
       "cito_id": "CITO-10200",
@@ -24,8 +24,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced February 2006 awards section on Sameera Moussa ('In recognition to her efforts, she was granted many awards', followed by a 6-item list containing the typo 'cultural solace' for 'cultural palace') was copied verbatim by POC Squared in October 2018 (explicitly citing Wikipedia as Ref [1]) and cited back onto Sameera Moussa in June 2019, where it remains live at HEAD alongside a {{Citogenesis}} tag.",
-      "sha256_fingerprint": "20c17a68115135eeeb1cd2d8eaffb850570a85116694d689b59faabec29794eb"
+      "summary": "The link back to Wikipedia and an unusual description of a memorial connect the two accounts. The returning citation sits on a broader sentence about honors.",
+      "sha256_fingerprint": "da34030eab8f4e7619f09cc4e2f3e21b8ce536a267d6040c055b35b7b997a5ac"
     },
     {
       "cito_id": "CITO-10201",
@@ -414,9 +414,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced April 2011 addition to (The Best Part of) Breakin' Up claiming the 1964 Ronettes single inspired the 1984 Folgers Coffee slogan 'The best part of waking up, is Folgers in your cup' sat unverified for nearly a decade, was escalated by Classic Rock History in December 2020 into the false claim that the Ronettes song itself 'was used in a very successful Folgers Coffee advertising campaign', and was cited back in April 2021.",
-      "sha256_fingerprint": "d20ba91a838bf0bdbdb4abaec22c21ee0483b972c2d88c511f1a36d257fd953b"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The alleged influence became a claim of actual use. The footnote does not document the jingle’s inspiration.",
+      "sha256_fingerprint": "1d9a4e47c65c0b9906a078fbd36567f3796caaf4af50deeb672226c34fa0730a"
     },
     {
       "cito_id": "CITO-10218",
@@ -424,22 +424,22 @@
       "wikipedia_article": "World of Coca-Cola",
       "pageid": 1414625,
       "cohort": "Wave 15 — Vector A: Date-Mutation Echo & Multi-Ref Metastasis (Wikipedia -> Amusing Planet -> Wikipedia)",
-      "claim_text": "The original World of Coca-Cola was located in downtown Atlanta, Georgia, at 55 Martin Luther King Jr Drive, between the Georgia State Capitol and the Underground Atlanta shopping and entertainment district.",
-      "t0_date": "2009-01-25",
-      "t0_revid": 266402913,
+      "claim_text": "The original World of Coca-Cola museum opened in 1990. Amusing Planet repeated an earlier Wikipedia version giving 1991 and 16 years of operation.",
+      "t0_date": "2010-02-02",
+      "t0_revid": 341573561,
       "t1_stated_date": "2012-08-28",
       "t1_verified_date": "2012-08-28",
       "t1_publisher": "Amusing Planet",
       "t1_url": "https://www.amusingplanet.com/2012/08/the-world-of-coca-cola-museum-in-atlanta.html",
       "t2_date": "2017-02-07",
-      "t2_revid": 764176994,
-      "lag_years": 3.59,
+      "t2_revid": 764180472,
+      "lag_years": 2.57,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced January 2009 paragraph on World of Coca-Cola (correctly giving 1990 and 17 years, plus 'around nine million visitors') was mutated unsourced on Wikipedia in January–February 2010 into the false 'opened in 1991, and remained open for 16 years', copied verbatim—false 1991 date and all—by Amusing Planet in August 2012, and cited back in February 2017 across six live footnotes at HEAD.",
-      "sha256_fingerprint": "7e27d3fa321e2e92ea7e5f7c301152e9eed904662a8a38f472a0cce4cc0f5e7b"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Two edits moved the World of Coca-Cola’s opening from 1990 to 1991 and shortened its run by a year. Amusing Planet repeated both figures. Wikipedia had restored 1990 before it cited the blog for the opening date.",
+      "sha256_fingerprint": "a589d31772a7fd85da22637cbee72199a9e5694d14eae8e41e8a6e22eed80d2d"
     },
     {
       "cito_id": "CITO-10219",
@@ -461,8 +461,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced August 2004 anecdote on Baarle-Hertog ('For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side') was copied verbatim alongside a second non-adjacent Wikipedia sentence by Amusing Planet on November 6, 2012 (explicitly listing 'Sources: Wikipedia'), and cited back 69 days later on January 14, 2013.",
-      "sha256_fingerprint": "cbdc5a1c13d60fed30e80d1171a6e3285b0dd6cc4848cecb00a093bd587cb89f"
+      "summary": "The travel account of Baarle-Hertog follows the revised wording of a restaurant anecdote and names Wikipedia among its sources.",
+      "sha256_fingerprint": "ab58a2f77b19eb4e73cc3f48e3887b783716b6802e2d55a3649fe3ed01bcb3d8"
     },
     {
       "cito_id": "CITO-10220",
@@ -484,8 +484,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced August 2005 bullet on Kirkjubøur carrying the non-native English preposition scar 'the oldest still inhabited wooden house of the world' sat unsourced for over a decade, was copied verbatim into the January 19, 2016 headline of The Vintage News, and was cited back onto that exact bullet in November 2017.",
-      "sha256_fingerprint": "1b1c31b469d0a235a0b3f79c75b596518ac3569ca708eb41895ee61b631c6bad"
+      "summary": "On August 20, 2005, an unsourced bullet added to English Wikipedia's Kirkjubøur article described the medieval Faroese farmhouse Kirkjubøargarður using the non-idiomatic phrasing 'the oldest still inhabited wooden house of the world ... from 11th century.' Over ten years later, on January 19, 2016, The Vintage News pasted that exact nine-word non-native phrase directly into its headline, and on November 19, 2017, a Wikipedia editor cited The Vintage News to verify the bullet.",
+      "sha256_fingerprint": "6c78614de5b316eeb72726e1aedc96370657eb6c73203f5e30d73bf2bd537e95"
     },
     {
       "cito_id": "CITO-10221",
@@ -504,11 +504,11 @@
       "t2_revid": 1032605316,
       "lag_years": 12.75,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced February 2007 claim on Gloucester Cathedral describing a 14th-century misericord as 'one of the earliest images of [medieval] football' is verified at live HEAD by a November 2019 History Collection listicle whose sole mention of Gloucester Cathedral is an image caption explicitly credited to 'Wikimedia Commons'.",
-      "sha256_fingerprint": "7870adbca0633e534d0da705e7c8222a4d5b8b3b058829502ef723eaa5671375"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "A History Collection caption identified a carving at Gloucester Cathedral as medieval football. Wikipedia quoted the caption and left its final credit behind.",
+      "sha256_fingerprint": "5ea032100d663f1aad32cbc786ab8bee067251250af06f46122e970ef4585285"
     },
     {
       "cito_id": "CITO-10222",
@@ -829,8 +829,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A-Z Animals' July 2020 Wallaby profile copied Wikipedia's multi-sentence Etymology and terminology paragraph—led by the [citation needed]-tagged 2014 sentence 'The name wallaby comes from Dharug walabi or waliba'—and was attached back onto Wallaby in July 2023 directly alongside the still-standing [citation needed] tag.",
-      "sha256_fingerprint": "cee34bc997e6f018b0cc277db4513b13427d6fdf6bf29e40f9c311a7c497c598"
+      "summary": "On May 15, 2014, an editor added an unsourced Dharug etymology ('walabi' or 'waliba') to English Wikipedia's Wallaby article. Flagged with [citation needed] in January 2017 alongside four adjacent terminology sentences (1802 'brush-kangaroo', joeys, 'boomers, jacks, and bucks', and 'does, jills, or flyers'), the entire five-sentence sequence was lifted in lockstep order by A-Z Animals on July 25, 2020 and cited back on Wikipedia on July 26, 2023.",
+      "sha256_fingerprint": "fe5b8b25db10fdf1ef9f0f3b4f9009c602920a2396a5e90fb78a8b0d27497c5e"
     },
     {
       "cito_id": "CITO-10236",
@@ -1472,9 +1472,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2006–2015 edits to Aerosmith bassist Tom Hamilton's Wikipedia biography ('Hamilton first started playing guitar when his older brother Scott taught him his first chords at age 12. Tom switched to bass when he was 14 to join a local band because they had an open space at that position.') were copied word-for-word (37 consecutive words) by Rock and Roll Garage on April 21, 2021, and cited back onto Wikipedia on September 21, 2023, where the circular reference remains live at HEAD.",
-      "sha256_fingerprint": "892bd782a1203625ff5f1aa5dbe54b6386a6d0f7682b23682c0389e7362b4d73"
+      "verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "summary": "The distinctive wording reappeared in Aerosmith’s 2020 announcement and in the 2021 article later cited on Wikipedia. Direct borrowing by the latter is uncertain.",
+      "sha256_fingerprint": "21f639559245f3f7fa225dbff18d61da3437b8897ceb6d20cfcb23211d1de5ec"
     },
     {
       "cito_id": "CITO-10264",
@@ -1519,8 +1519,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced September 2017 edit to Oasis's 'Supersonic (Oasis song)' Wikipedia article ranking the track as 'the band's second lowest-peaking single, after Half The World Away which peaked at 56' (alongside an unsourced UK sales comparison) was pasted verbatim inside a 92-word two-paragraph block—complete with a duplicated 'released on 11 April 1994' stitch—at the bottom of a January 2019 Rock and Roll Garage article about Lars Ulrich, which was then cited back onto 'Supersonic (Oasis song)' in June 2022 and remains live on two claims at HEAD.",
-      "sha256_fingerprint": "5966ec69911198d286f1ced48c1a9f1933b0f3272eae999a973b0c03ab60ab55"
+      "summary": "In September 2017, an unsourced edit to English Wikipedia's Supersonic (Oasis song) article updated an older 2009 fan ranking to call the track Oasis's 'second lowest-peaking single, after Half The World Away which peaked at 56,' followed by an unsourced comparison against three 2000s UK No. 1 singles. On January 18, 2019, Rock and Roll Garage appended two whole paragraphs (92 consecutive words) from Wikipedia's Supersonic article onto a short blurb about Metallica drummer Lars Ulrich—preserving a telltale back-to-back 'released on 11 April 1994' stitch—and in June 2022, Wikipedia cited that Lars Ulrich post back onto Supersonic, where it now supports two separate chart claims.",
+      "sha256_fingerprint": "3c9c0df3a7041207695cdaf713a19955f1362ca9fb0c77409bc6c9ffb5f55485"
     },
     {
       "cito_id": "CITO-10266",
@@ -1539,11 +1539,20 @@
       "t2_revid": 1313759388,
       "lag_years": 10.2,
       "had_cn_tag": false,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced since October 2007 on Donny Osmond (revid 162306175); Rock and Roll Garage (2017-12-14) pasted Dweezil Zappa's English Wikipedia biography (revid 813120808) and Zappa Wiki Jawaka verbatim and was cited back onto Donny Osmond on September 28, 2025 (revid 1313759388, live at HEAD 1391472939). Logged as Tier-2 cross-wiki echo because Osmond's 1991 Confessions vocal credit is primary album metadata and T1 copied sister wiki text rather than Donny Osmond's phrasing.",
-      "sha256_fingerprint": "6fbbe3e16f253169c8dc21ba3eb38297b1be8d037f96213057ca249b88f34c3c"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "The Los Angeles Times named Donny Osmond as a guest vocalist on Dweezil Zappa’s recording in 1991.",
+      "sha256_fingerprint": "0190894d02030d16481a524abd5b629ae54cba303cacd08bae5254d7a6294590",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "The contemporary report predates 162306175. The proposed cross-article source, Dweezil Zappa revision 813120808, omits Osmond. Revision 1313759388 adds Rock and Roll Garage. https://www.latimes.com/archives/la-xpm-1991-04-05-ca-1828-story.html"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10267",
@@ -1564,9 +1573,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Rock and Roll Garage's January 2018 isolated-guitar post copied sister Wikipedia article Symphony of Destruction (revid 803019761) nearly word-for-word regarding the edited political-assassination scene and was attached to Dave Mustaine's unsourced April 2006 sentence (revid 47462922) at revid 1090402895 (2022-05-29, live at HEAD 1389303654); MTV's edit of the video was independently reported in The Washington Post (1992-09-30).",
-      "sha256_fingerprint": "a3bc00f5500de393bd0112acd0508f09443f3bff9e0f007ccae1aae0aed37fea"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "The Washington Post reported MTV’s rejection of the original video and the subsequent edits in September 1992.",
+      "sha256_fingerprint": "4f6da28e0b1b78ffebe8189d485de9ae2679e3244534fffcf386a5064f5ad8cf",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Rock and Roll Garage closely parallels the sourced song article in 803019761. The proposed chain crosses to Dave Mustaine’s biography, where 1090402895 adds the citation. The original reporting already describes the assassination scene and edits. https://www.washingtonpost.com/archive/lifestyle/1992/09/30/public-enemys-hazy-history/c6b89fe9-52f3-4559-a9ba-8d080f1283c2/"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10268",
@@ -1587,9 +1605,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Revision 593209587 (2014-01-31) introduced the 'Blue Monday' comparison sourced at birth to David Rowley's All Together Now (2013); uDiscoverMusic (originally published 2015-09-07 per December 2016 Wayback snapshot, later CMS-redated) echoed Wikipedia's exact wording ('the feelings of a hard-working man over each day of the week, whereas Lady Madonna imagines the situation from a woman's perspective') and replaced Rowley's book at revid 873539073 (2018-12-13, 'better source'). Excluded from Tier-1 monograph promotion because unsourced_at_birth is false.",
-      "sha256_fingerprint": "5e915d295645f3dd77501be4d442562b87f40313cc06b29091832ac4d7bfd88c"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "Wikipedia credited the comparison with Fats Domino’s “Blue Monday” to David Rowley’s 2013 book when the passage first appeared.",
+      "sha256_fingerprint": "7df0b1098025e93e5a1639b922ff6c56e07609446dc6ba7928d2420b9d441be7",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Both 593209587 and 679131051 cite Rowley. Revision 873539073 replaces that reference with uDiscover Music. The current page carries a 2025 date, so similar wording there cannot establish what the original 2015 article said."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10269",
@@ -1930,11 +1957,11 @@
       "t2_revid": 1033562118,
       "lag_years": 16.26,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Introduced unsourced on March 20, 2004 (revid 2840224) and refined on September 14, 2008 (revid 238431290) to state that Mick Jagger and David Bowie intended to perform an intercontinental duet 'with Bowie in London and Jagger in Philadelphia', Live Aid's unsourced duet passage—alongside 70+ verbatim words from Live Aid's lead including its exact seven-country broadcast order—was scraped by Far Out Magazine on June 24, 2020 and cited back onto the duet sentence on July 14, 2021 (revid 1033562118), remaining live at HEAD.",
-      "sha256_fingerprint": "948fe7e0cb98ab0665849424b3b4ac48c622f6615c3ec7ca62ed0adf700e3e96"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "Far Out tells the duet story in its own words. Elsewhere in the article, seven countries appear in the same order as in Wikipedia’s account of Live Aid.",
+      "sha256_fingerprint": "35f6cbf03921f1b0621f3496d259b021d48aaebb625a01efec46515a1ac675d8"
     },
     {
       "cito_id": "CITO-10284",
@@ -2288,21 +2315,30 @@
       "pageid": 913228,
       "cohort": "Wave 20 — Vector B: Contaminated Source Flag (Verbatim Lead Paste Alongside Real Interview Quote)",
       "claim_text": "It is one of May's favourite songs.",
-      "t0_date": "2006-07-06",
-      "t0_revid": 62458312,
+      "t0_date": "2006-04-30",
+      "t0_revid": 50895959,
       "t1_stated_date": "2020-10-09",
       "t1_verified_date": "2020-10-09",
       "t1_publisher": "Rock and Roll Garage",
       "t1_url": "https://rockandrollgarage.com/brian-may-reveals-his-favorite-queen-song-of-all-time/",
       "t2_date": "2021-08-24",
       "t2_revid": 1040455665,
-      "lag_years": 14.26,
+      "lag_years": 14.45,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Tier-2 contaminated-source flag: Rock and Roll Garage (2020-10-09) pasted an entire 28-word sentence verbatim from The Miracle (album)'s Wikipedia lead ('The album was recorded as the band recovered from Brian May's marital problems and Freddie Mercury's AIDS diagnosis in 1987 (which was known to the band, though not publicised at the time)', preserving British 'publicised'), though the specifically cited 'one of May's favourite songs' claim independently quoted Brian May's October 2020 Queen YouTube Q&A.",
-      "sha256_fingerprint": "090097cd660c140518903c3cc51e07d9704e4fc1c294e951f0010f10e9a84b63"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Rock and Roll Garage quotes Brian May’s own answer to a question about his favourite song. The apparent textual overlap concerns recording details.",
+      "sha256_fingerprint": "97b09e27edd0661d4cc95197c825d472e631d7189e3cf7eb11df95c099bf6b96",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 50895959 already gives the preference. Revision 62458312 expands May’s name. The Queen question-and-answer material quoted in the source attached by 1040455665 provides a separate basis for the preference."
+          ]
+        }
+      ]
     }
   ]
 }

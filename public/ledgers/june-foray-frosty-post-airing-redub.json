@@ -59,5 +59,14 @@
     ],
     "summary": "Pre-T0 primary Rankin/Bass scholarship falsifies the post-1969 broadcast redubbing claim: June Foray recorded the pre-animation reference track for Karen (later issued on the 1970 MGM soundtrack LP SE-4732 and 2002 Rhino CD), which Rankin/Bass replaced in post-production with child actress Suzanne Davidson prior to the December 7, 1969 CBS television premiere. The post-premiere broadcast re-edit myth originated unsourced on Frosty the Snowman (TV special) at revid 254803444 (2008-11-29) alongside a fabricated yellow-and-orange checkerboard scarf edit, spread to June Foray at revid 319609039 (2009-10-13), carried a June 2012 [citation needed] tag for over five years, was echoed by Mental Floss on 2017-12-22 UTC, and was wired back at revid 858906515 (2018-09-10) to clear the tag."
   },
-  "sha256_fingerprint": "9eea9f52622026b39fd41cc1d9ba3a5d69aa785cdbfc9efb3009aa6fca186722"
+  "sha256_fingerprint": "567eda80dd6148effe6944eef227a04d1cc4099243be5e291e67d5acdfd4035f",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Foray recording a part and her voice reaching the first broadcast are different propositions. Surviving audio can document a performance. Establishing a replacement after transmission requires an identified broadcast copy or production record."
+      ]
+    }
+  ]
 }

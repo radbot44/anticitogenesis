@@ -23,7 +23,7 @@
       "timestamp": "2022-11-18T11:24:52Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "Roads amicably left in 2017, Mathew Harrison joined in 2018 and was replaced by Jarrad Morrice on rhythm guitar and backing vocals in mid-2022."
+      "verbatim_clause": "Roads amicably left in 2017, Mathew Harrison joined in 2018 and after a short tenure was replaced by Jarrad Morrice on rhythm guitar and backing vocals in 2022."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2022-11-26",
@@ -58,5 +58,14 @@
     ],
     "summary": "Revision diffing confirmed revid 1085037533 (2022-04-28, parent 1082654591) added the unsourced three-guitarist succession sentence ('Roads amicably left in 2017, after a short tenure Mathew Harrison was replaced by Jarrad Morrice on rhythm guitar and backing vocals in 2022'). Because Airbourne issued no formal trade-press announcement when Morrice took over live rhythm-guitar duties in 2022, rock outlets carried zero pre-November-2022 coverage of the change, whereas Wikipedia mirrors (Fandom, Music Festival Wizard, Metallian) copied Wikipedia's sentence verbatim. On 2022-11-26 (no dateModified header, HTTP 200), Millie Zeiler's ClassicRockHistory.com listicle 'Top 10 Airbourne Songs' echoed Wikipedia's three-step sequence ('as of 2017, Roads has moved on. He was first replaced by Matthew Harrison before Jarrad Morrice took over in 2022'), and on 2023-07-19 (revid 1166082353) an editor cited Zeiler (co-cited alongside a June 2023 Getty concert photo caption) to verify the 2022 succession, where it remains live at HEAD (oldid=1388142077)."
   },
-  "sha256_fingerprint": "f430263ccdc68493a52dcb788a337635b2507a7e7c1a95d07eda37dc22c53df6"
+  "sha256_fingerprint": "7fc716b9b5c82f696b5724679b14fd3cb295889a6b5905802c08a61db75c9d1a",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The comparison now quotes the wording in revision 1122592791 directly."
+      ]
+    }
+  ]
 }

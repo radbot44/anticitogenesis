@@ -35,11 +35,11 @@
       }
     ],
     "t1_minus_1d_snapshot": {
-      "revid": 392331149,
-      "timestamp": "2010-10-23T02:21:14Z",
+      "revid": 1307029618,
+      "timestamp": "2025-08-21T03:24:27Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "Sidney Brown (born August 21, 1976), known professionally as Omen"
+      "verbatim_clause": "'''Sidney Brown''' (born August 21, 1976), better known as '''Omen'''"
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2025-09-15",
@@ -51,15 +51,16 @@
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
-      "revid": 1311881405,
-      "timestamp": "2025-09-17T12:26:48Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1311881405",
-      "edit_comment": "Attached AllHipHop ref directly to 'Brown was born on August 21, 1976' with inline {{Circular reporting|date=September 2025}}",
+      "revid": 1311767903,
+      "timestamp": "2025-09-16T20:14:40Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1311767903&oldid=1311764121",
+      "edit_comment": "The September 16 edit attached AllHipHop with a circular reporting warning. The September 17 revision changed punctuation.",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "On HEAD (last modified 2026-07-10), {{Circular reporting|date=September 2025}} remains on the body birth-date citation, while infobox and lead still present August 21, 1976."
+      "secondary_propagation_note": "The date was flagged when AllHipHop was first attached in the body. The lead and infobox retain the date.",
+      "parentid": 1311764121
     },
     "lag_years_t0_to_t1": 14.9,
-    "launder_delay_days_t1_to_t2": 2
+    "launder_delay_days_t1_to_t2": 1
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
@@ -70,7 +71,18 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero pre-2010 sources confirm August 21, 1976 (or August 26, 1976) or Harlem origin for Sidney 'Omen' Brown (though Memphis Bleek's 1999 'Everybody' credit is independently attested on Discogs). Unsourced T0 edit (revid=392331149, 2010-10-23) flipped Aug 26 -> Aug 21, 1976 in both Infobox and lead; AllHipHop's September 15, 2025 obituary echoed 'Born August 21, 1976' verbatim alongside the exact Memphis Bleek/Amil sequence, and T2 (revid=1311881405, 2025-09-17) attached AllHipHop directly to that birth date with {{Circular reporting|date=September 2025}}."
+    "summary": "The September 16 edit attached AllHipHop with a circular reporting warning. The September 17 revision changed punctuation. Wikipedia’s day of birth changed from August 26 to August 21 while the month and year stayed fixed. The later biography pairs the revised day with the same career credits. That recurrence leaves the actual birth date unverified."
   },
-  "sha256_fingerprint": "d54e57b85244a3291f5449c7e17755d8966fbf64a4074e033f4f8c87dfe02320"
+  "sha256_fingerprint": "4f90662b9e26041ab7ce0495f39b4993c05cc6c182d47e47ca14692e1bb40cd3",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Wikipedia’s day of birth changed from August 26 to August 21 while the month and year stayed fixed. The later biography pairs the revised day with the same career credits. That recurrence leaves the actual birth date unverified.",
+        "The pre-publication comparison uses revision 1307029618 (2025-08-21T03:24:27Z).",
+        "The September 16 edit attached AllHipHop with a circular reporting warning. The September 17 revision changed punctuation."
+      ]
+    }
+  ]
 }

@@ -10,7 +10,7 @@ const {
   fixedOnWikipedia: fixedCount,
   stillLiveOnWikipedia: stillLiveCount,
   resolvedPreAudit: preFixedCount,
-  checkedAt, needsConfirmation, taggedOnWikipedia,
+  checkedAt, needsConfirmation, taggedOnWikipedia, noReturn,
   certifiedCases,
   echoCases,
   circularLoops: circularTotal,
@@ -69,7 +69,7 @@ const {
         href="#cases"
         class="kpi-card kpi-a kpi-link"
         data-jump-status="FIXED"
-        title={`${fixedCount} cleaned up after Anticitogenesis audit; ${preFixedCount} older loops were already cleaned up on Wikipedia before our audit`}
+        title={`${fixedCount} cleaned up after Anticitogenesis audit; ${preFixedCount} earlier cases were already cleaned up on Wikipedia before our audit`}
       >
         <div class="kpi-val">{fixedCount}</div>
         <div class="kpi-lbl">Fixed After Audit</div>
@@ -117,6 +117,9 @@ const {
             <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="UNCERTAIN">
               Needs confirmation ({needsConfirmation})
             </button>
+            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="NO_RETURN">
+              No return ({noReturn})
+            </button>
             <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="FIXED">
               Fixed ({fixedCount})
             </button>
@@ -138,6 +141,9 @@ const {
             <button class="btn btn-sm" type="button" aria-pressed="false" data-efilter="ECHO">
               Circular Echo ({echoCases})
             </button>
+            <button class="btn btn-sm" type="button" aria-pressed="false" data-efilter="OTHER">
+              Other findings ({cases.length - certifiedCases - echoCases})
+            </button>
           </div>
         </div>
       </div>
@@ -151,7 +157,7 @@ const {
             class="case-card"
             data-search={`${ledger.wikipedia_article} ${publisher} ${ledger.claim_text} ${entry.data.title} ${entry.data.subtitle} ${entry.data.summary}`}
             data-status={wikiStatus}
-            data-verdict={isCertified ? 'CERTIFIED' : 'ECHO'}
+            data-verdict={isCertified ? 'CERTIFIED' : entry.data.verdict === 'CIRCULAR_TEXTUAL_ECHO' ? 'ECHO' : 'OTHER'}
           >
             <div class="case-card-top">
               <h3 class="case-card-title">
@@ -176,7 +182,7 @@ const {
                   Prior Cleanup
                 </a>
               ) : (
-                <span class={wikiStatus === 'UNCERTAIN' ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
+                <span class={['UNCERTAIN', 'NO_RETURN'].includes(wikiStatus) ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
               )}
             </div>
 
@@ -185,13 +191,15 @@ const {
             <div class="case-card-meta">
               <div
                 class="year-trail"
-                title={`Inserted ${t0Year}, echoed by ${publisher} in ${t1Year}, cited back ${t2Year}`}
+                title={`Wikipedia ${t0Year} · ${publisher} · ${t1Year}`}
               >
                 <span class="yt-node"><i class="yt-dot yt-a"></i>{t0Year}</span>
                 <span class="yt-arrow">&rarr;</span>
                 <span class="yt-node"><i class="yt-dot yt-c"></i>{t1Year}</span>
+                {t2Year && <>
                 <span class="yt-arrow">&rarr;</span>
                 <span class="yt-node"><i class="yt-dot yt-t"></i>{t2Year}</span>
+                </>}
                 <span class="yt-lag">{ledger.timeline.lag_years_t0_to_t1 == null ? '—' : ledger.timeline.lag_years_t0_to_t1.toFixed(1) + 'y'}</span>
               </div>
               <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>

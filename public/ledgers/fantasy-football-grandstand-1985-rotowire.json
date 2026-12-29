@@ -56,5 +56,14 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2017-08-30 sources confirm 'Grandstand Sports Services' launching fantasy football leagues online in 1985, Q-Link fantasy football in 1985, or Ken Schoenberg in connection with Grandstand. The only pre-2017 web hit for 'Grandstand Sports Services' is a Dec 1995 AOL wrestling announcement (10 years later). RotoWire (2025-08-23, HTTP 200) lifted Wikipedia's exact idiosyncratic phrasing two days after T1-1d carried {{citation needed|date=October 2020}}, and T2 (2026-09-30) wired it back onto Wikipedia. HEAD (2026-11-11) carries {{Circular reporting|date=October 2026}}."
   },
-  "sha256_fingerprint": "d66e04cbb1335117fb54c46bb9f9a83750b87227f3de4d031a9b405bce0f49c5"
+  "sha256_fingerprint": "f4d8e59686a73a530a143c0abeb705bdac13a80b455b1a0297f03c7c7fb7902f",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Online fantasy leagues existed in several forms. The fingerprint is the specific claim of nationwide priority for Grandstand followed immediately by the history of Fantasy Football Index. The later account supplies no service record establishing the scope of the launch."
+      ]
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "wikipedia_article": "World in Motion...",
   "pageid": 1094913,
   "cohort": "Wave 29 — Vector B: 2006 Unsourced 'FA Vetoed the Title' Claim Echoed by NME '10 Geeky Facts' Listicle and Merged Back Onto Sentence",
-  "claim_text": "The song was originally to be called 'E for England', with lyrics that ran 'E is for England, England starts with E / We'll all be smiling when we're in Italy', but the Football Association vetoed the title, realising that it sounded suspiciously like a reference to the drug ecstasy.",
+  "claim_text": "The Football Association vetoed the proposed title “E for England” because of its association with ecstasy.",
   "core_anchor": "vetoed the title",
   "timeline": {
     "t0_origin": {
@@ -32,21 +32,23 @@
       "title": "World In Motion: 10 Geeky Facts About The New Order Football Classic",
       "publisher_or_work": "NME",
       "verbatim_echo_quote": "7. Keith Allen, who co-wrote 'World In Motion', wanted it to be called 'E for England', with lyrics that ran: 'E is for England, England starts with E / We'll all be smiling when we're in Italy.' The FA vetoed the decision. Looking back at it in 1993, he was diplomatic: 'I think at the time there were certain drug-related overtones that didn't appeal to either Top of the Pops or the record company.'",
-      "lexical_echo_level": "HIGH"
+      "lexical_echo_level": "LOW"
     },
     "t2_launder_attachment": {
       "revid": 1125171548,
       "timestamp": "2022-12-02T15:32:19Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1125171548&oldid=1124812302",
       "edit_comment": "/* top */ makes sense to combine these two lines",
-      "cleared_citation_needed_tag": false
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Revision 683821172 cites NME for Sumner. Revision 683822397 cites it after a separate draft-lyrics sentence. Revision 1125171548 merges those lyrics into the sentence on the proposed title and veto, placing the citation directly after the veto.",
+      "parentid": 1124812302
     },
     "lag_years_t0_to_t1": 9.01,
     "launder_delay_days_t1_to_t2": 2733,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-W29-03",
     "auditor_role": "Wave 29 Independent Blind Red-Team Auditor 2",
@@ -56,7 +58,16 @@
     "prior_art_citations": [
       "Keith Allen 1993 interview (quoted in NME, June 9, 2015: 'I think at the time there were certain drug-related overtones that didn't appeal to either Top of the Pops or the record company'), Keith Allen autobiography Grow Up (2007), and FourFourTwo oral history (June 19, 2024, recounting FA press officer David Bloomfield rejecting the proposed 'E is for England' chorus)."
     ],
-    "summary": "Revision comparison across all 10 items of NME's June 9, 2015 listicle ('World In Motion: 10 Geeky Facts About The New Order Football Classic') against Wikipedia revid 644415608 (2015-01-27) showed five overlapping items (items 3, 4, 5, 7, and 10), including the unsourced June 4, 2006 sentence (revid 56900364): 'Originally it was going to be called \"E for England\" but [[the Football Association]] vetoed the title, worried that it would be taken as a reference to the drug [[Methylenedioxymethamphetamine|ecstasy]].' Strikingly, NME Item 7 states 'The FA vetoed the decision' right before quoting a 1993 Keith Allen interview that actually named 'Top of the Pops or the record company' rather than the FA—demonstrating that NME spliced Wikipedia's 'FA vetoed' framing onto its 1993 archive quote. After entering the article on a Bernard Sumner sentence on October 2, 2015 (revid 683821172), the NME citation was merged directly onto the 2006 'FA vetoed the title' sentence on December 2, 2022 (revid 1125171548), where it remains the sole footnote at HEAD (revid 1393533245)."
+    "summary": "Revision 56900364 first attributes a veto to the FA. NME also names the FA but the 1993 Allen quotation names other parties. Allen later recalled an objection to the chorus from an FA press officer. The short overlap does not prove that NME relied on Wikipedia. A continuous revision check confirmed that 1125171548 moved the citation into the veto sentence."
   },
-  "sha256_fingerprint": "cf7149c6b7be4333a1b0fdf52766beba621f14e58211bd83b531306368483248"
+  "sha256_fingerprint": "f5afc5ef4c1b9c781895d0a18e5587b65b5de1a01ef156b92d8040b31259ccb6",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Revision 683821172 cites NME for Sumner. Revision 683822397 cites it after a separate draft-lyrics sentence. Revision 1125171548 merges those lyrics into the sentence on the proposed title and veto, placing the citation directly after the veto."
+      ]
+    }
+  ]
 }

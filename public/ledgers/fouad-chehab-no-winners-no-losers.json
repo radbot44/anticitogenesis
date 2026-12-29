@@ -31,7 +31,7 @@
       "url": "https://www.the961.com/fouad-chehab-remains-an-immortal-symbol-of-lebanese-pride/",
       "title": "Fouad Chehab Remains an Immortal Symbol of Lebanese Pride",
       "publisher_or_work": "The961",
-      "verbatim_echo_quote": "Widely trusted by the Muslims for his impartiality, Chehab was chosen as the consensus candidate to succeed Chamoun as President of Lebanon to restore peace to the country. On taking office, Chehab declared: \"The revolution has no winners and no losers.\" Following a path of moderation and cooperating closely with the various religious groups, and with both secular and religious forces, Chehab was able to mitigate tensions and bring stability back to the nation.",
+      "verbatim_echo_quote": "On taking office, Chehab declared: “The revolution has no winners and no losers.”",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -67,5 +67,15 @@
     ],
     "summary": "Zero pre-2004 historical sources attribute 'The revolution has no winners and no losers' to Fouad Chehab's September 23, 1958 inaugural address: the famous Arabic formula 'la ghalib wa-la maghlub' ('no victor and no vanquished') was coined weeks later in mid-October 1958 by opposition leader Saeb Salam to end the Kataeb counter-strike. The961 (2019-11-07) copied 71 of 75 consecutive words directly from English Wikipedia (revid=923699947) and was cited back on 2025-08-27 (oldid=1308086015)."
   },
-  "sha256_fingerprint": "784ecd0118e9f74e75005d8e82b3d9b360c273bc63e4f60be9338aed86d2bc0e"
+  "sha256_fingerprint": "e2bc5303dc77f44ecf7dceb989bf8156e4524f1a3004ff594e07198050571272",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The Lebanese reconciliation slogan also circulates under Saeb Salam’s name. The distinctive evidence is the long passage placing the words in Chehab’s mouth on taking office. The later article repeats its wording without identifying a speech transcript.",
+        "The961’s November 2019 article, updated in March 2020, attributes these words to Chehab. The attribution does not establish what he said on taking office."
+      ]
+    }
+  ]
 }

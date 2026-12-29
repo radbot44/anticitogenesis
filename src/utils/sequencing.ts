@@ -36,11 +36,13 @@ export function humanizeVerdict(verdict: string): string {
     case 'CIRCULAR_TEXTUAL_ECHO':
       return 'Circular echo';
     case 'STAGE_1_OPEN_ECHO':
-      return 'Open echo (not yet cited back)';
+      return 'Open echo (no return found)';
     case 'TRAP_F_PARTIAL_OR_DRIFTED_REF':
       return 'Mismatched footnote';
     case 'TRAP_A_ANACHRONISTIC_CITE':
-      return 'Legit pre-T0 fact';
+      return 'Earlier source';
+    case 'NEEDS_REVIEW':
+      return 'Evidence inconclusive';
     default:
       return verdict.replaceAll('_', ' ').toLowerCase();
   }

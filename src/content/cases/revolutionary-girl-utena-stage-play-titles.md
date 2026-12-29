@@ -6,7 +6,7 @@ citoId: "CITO-10073"
 ledgerSlug: "revolutionary-girl-utena-stage-play-titles"
 wikipediaArticle: "Revolutionary Girl Utena"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 13.41
+lagYears: 13.4
 pubDate: 2026-12-15
 author: "Joshua Callahan"
 summary: "Neither the 1999 Gesshoku Kagekidan stage play nor the two-day 2000 Fantasy Adventure production of Revolutionary Girl Utena ever had an official English title. In May 2007, an unsourced Wikipedia edit stitched together the 11-word rendering 'Revolutionary Girl Utena Hell Rebirth Apocalypse: Advent of the Nirvanic Beauty' and the Greek-spelled 'Revolutionary Girl Utena: Choros Imaginary Living Body'. Thirteen years later, Comic Book Resources lifted both coined titles word-for-word, misidentified 2000 actress Mayu Watari as a member of AKB48 (founded in 2005), and was cited back onto Wikipedia in February 2023."

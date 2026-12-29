@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2014/08/mina-city-of-tents.html",
       "title": "Mina, The City of Tents",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "Mina is a small city located inside a low lying valley in the province of Makkh, in western Saudi Arabia, about 8 km to the east of the Holy city of Mecca. Inside the 20 square km valley, tents cover every open space... There are more than 100,000 air-conditioned tents in Mina providing temporary accommodation to 3 million pilgrims... Source: Wikipedia / Arabnews / Sunni Forum",
+      "verbatim_echo_quote": "There are more than 100,000 air-conditioned tents in Mina providing temporary accommodation to 3 million pilgrims",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -60,5 +60,15 @@
     ],
     "summary": "Quantitative citogenesis with explicit 'Source: Wikipedia' credit on the T1 blog. Engineering specifications from SL Rasch GmbH and pre-2012 wire reports confirm Mina's permanent PTFE tent array comprises 40,000 to 44,000 units inside a 650-hectare (6.5 km2) valley (100,000 8x8 m tents would require 6.40 km2 of solid contiguous roofing alone). The '100,000 air-conditioned tents' figure was inserted unsourced at revid 495597904 (2012-06-02T10:35:42Z) and paired six minutes later (revid 495598599) with 'approximately 20 km2'. On 2014-08-05, Amusing Planet copied Wikipedia's sentence, area figure, and mixed-case capitalization quirk ('to the east of the Holy city of Mecca') while printing 'Source: Wikipedia / Arabnews / Sunni Forum'. After an inline August 2019 [citation needed] tag was added (visible in parent revid 968610324), revid 971737007 (2020-08-07) stripped the tag by citing Amusing Planet back six times."
   },
-  "sha256_fingerprint": "d0c21562f3c173aa4a6b2eba01a75d5d793e43ca00f9b510b27c6bce8686c22f"
+  "sha256_fingerprint": "e16dd7b1ac84841959ec2adf2220bf7e8362a222513111dbb61c48cb3243f67c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Mina’s tent city is well documented. Estimates count tents, structures or accommodations on different bases. The article credits Wikipedia and combines the same six-figure count with the coating detail. The alternative inventory cannot settle the count without comparable units.",
+        "The Mina article gives both figures. It credits Wikipedia alongside Arab News and Sunni Forum, leaving the origin of each figure open."
+      ]
+    }
+  ]
 }

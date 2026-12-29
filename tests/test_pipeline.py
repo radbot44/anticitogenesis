@@ -42,6 +42,22 @@ class Monitor(unittest.TestCase):
         self.assertEqual(inspect_text(CLAIM + '<ref name="bird"/>' + "\n" + LINK +
                                      '<ref name="bird">different</ref>', CLAIM, URL)["state"], "UNCERTAIN")
 
+    def test_reviews_expire_when_revision_or_evidence_changes(self):
+        checked = rev(4, LIVE)
+        reviewed = dict(observe(None, CASE, checked, None, 5), state="TAGGED", review_note="Direct comparison.")
+        self.assertEqual(observe(None, CASE, checked, reviewed, 5), reviewed)
+        for case, head in [(dict(CASE, sha256_fingerprint="changed"), checked), (CASE, rev(5, LIVE))]:
+            fresh = observe(None, case, head, reviewed, 5)
+            self.assertEqual(fresh["state"], "LIVE")
+            self.assertNotIn("review_note", fresh)
+        open_echo = dict(CASE, timeline=dict(CASE["timeline"], t2_launder_attachment=None))
+        self.assertEqual(observe(None, open_echo, checked, None, 5)["state"], "NO_RETURN")
+
+    def test_inline_tag_variants_and_titles(self):
+        for tag in ("Circular reporting?", "circular inline"):
+            text = "They called him Mr. Blue." + LINK + "{{" + tag + "|date=May 2024}}"
+            self.assertEqual(inspect_text(text, "called him Mr. Blue", URL)["state"], "TAGGED")
+
     def test_history_boundary_and_reappearance(self):
         head = rev(5, CLAIM)
         for audit, expected in [("2020-01-03T00:00:00Z", "FIXED"), ("2020-01-04T00:00:00Z", "PRE_FIXED")]:

@@ -21,6 +21,7 @@ const VALID_PACK_VERDICTS = new Set([
   'CERTIFIED_CITOGENESIS',
   'CIRCULAR_TEXTUAL_ECHO',
   'STAGE_1_OPEN_ECHO',
+  'NEEDS_REVIEW',
   'TRAP_A_ANACHRONISTIC_CITE',
   'TRAP_B_LIVE_EVENT_LAG',
   'TRAP_C1_CMS_REDATE',
@@ -69,7 +70,10 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false } = {}) {
       const data = JSON.parse(fs.readFileSync(fp, 'utf-8'));
       if (!check(data, ledgerSchema, fn, errors)) continue;
       const row = rows[data.case_id];
-      if (row?.removal && row.fingerprint === data.sha256_fingerprint) {
+      if (row && row.fingerprint === data.sha256_fingerprint &&
+          (row.state === 'NO_RETURN') !== (data.timeline.t2_launder_attachment === null))
+        errors.push(fn + ': observation disagrees with attachment status');
+      if (row?.removal && data.timeline.t2_launder_attachment && row.fingerprint === data.sha256_fingerprint) {
         const { head, removal, state } = row;
         const t2 = data.timeline.t2_launder_attachment;
         if (removal.parentid < t2.revid || removal.parentid >= removal.revid ||
@@ -146,6 +150,7 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false } = {}) {
     counts: {
       certified_citogenesis: allEntries.filter((e) => e.verdict === 'CERTIFIED_CITOGENESIS').length,
       circular_textual_echo: allEntries.filter((e) => e.verdict === 'CIRCULAR_TEXTUAL_ECHO').length,
+      needs_review: allEntries.filter((e) => e.verdict === 'NEEDS_REVIEW').length,
       stage_1_open_echo: allEntries.filter((e) => e.verdict === 'STAGE_1_OPEN_ECHO').length,
       trap_f_hygiene_flags: allEntries.filter((e) => e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF').length,
       negative_controls: allEntries.filter((e) => e.verdict.startsWith('TRAP_') && e.verdict !== 'TRAP_F_PARTIAL_OR_DRIFTED_REF').length,

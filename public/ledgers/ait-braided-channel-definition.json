@@ -58,5 +58,14 @@
     ],
     "summary": "Confirmed CERTIFIED_CITOGENESIS with a 12.85-year T0->T1 lag. Added unsourced at T0 (revid 56112217, 2006-05-31), 'A channel with numerous aits is called a [[braided channel]]' conflated vegetated lowland Thames eyots with transient alluvial braid bars. On 2019-04-05, WorldAtlas ('What Is An Ait? Ait Defintion') paraphrased all five sentences of Wikipedia's Ait lead in exact sequential order, garbling Sentence 4 ('with the sediments further downstream or used to form another ait') and inverting Sentence 5 into 'Certain channels known as braided channels are channels with numerous aits.' At T2 (revid 954018474, 2020-04-30), WorldAtlas was attached directly to the 2006 sentence."
   },
-  "sha256_fingerprint": "3b87a26d95d159171c6235dc5ecc79ce64136a408ccc68fd3e0b91e853aa042e"
+  "sha256_fingerprint": "9be96ce799c578b5328e815d69905940d92cffb58eb093a1d299e43b7e9738a7",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "A cluster of river islands alone does not establish the interlacing channels characteristic of a braided river. The matching sequence from island erosion to downstream deposits and the simplified definition is the distinctive textual link."
+      ]
+    }
+  ]
 }

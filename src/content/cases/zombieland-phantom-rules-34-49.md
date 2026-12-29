@@ -6,7 +6,7 @@ citoId: "CITO-10143"
 ledgerSlug: "zombieland-phantom-rules-34-49"
 wikipediaArticle: "Zombieland"
 verdict: "CERTIFIED_CITOGENESIS"
-lagYears: 7.42
+lagYears: 7.43
 pubDate: "2026-12-18"
 author: "Anticitogenesis Forensic Pipeline (Wave 10)"
 summary: "Unsourced 2011 Wikipedia fan additions to Zombieland's rule list—Rule #34 ('Clean socks') and Rule #49 ('Always have backup')—were copied in an exact 8-rule sequence by Screen Rant in July 2018 and cited back on June 2, 2020 to restore the deleted rules."

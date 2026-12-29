@@ -5,8 +5,8 @@
   "wikipedia_article": "Sennichi Department Store Building fire",
   "pageid": 25216148,
   "cohort": "S4_TRANSLATION_SCAR",
-  "claim_text": "Of the 118 fatalities in the May 13, 1972 Sennichi Department Store Building fire, 93 died from 'carbon dioxide poisoning' [sic: carbon monoxide], 3 died from trampling, and 22 of 24 window-jumpers died, with the fire extinguished 'three days later' (misread from 'on the third day').",
-  "core_anchor": "carbon dioxide]] poisoning in 93 persons",
+  "claim_text": "The Sennichi fire killed 93 people by carbon monoxide poisoning. An earlier Wikipedia revision and SoraNews24 incorrectly named carbon dioxide.",
+  "core_anchor": "93 suffered",
   "timeline": {
     "t0_origin": {
       "revid": 432790441,
@@ -40,13 +40,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1079196077&oldid=1060887238",
       "edit_comment": "/* Causes */ added some sources, details and c/e",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "At T2 (revid 1079196077), the prose wikilink was silently corrected from [[carbon dioxide]] back to [[carbon monoxide]] while attaching SoraNews24 (<ref name=\":0\" />)—which still reads '93 people died from carbon dioxide poisoning'—as the sole inline citation, remaining live at 2026-12-16 HEAD (revid 1390520727)."
+      "secondary_propagation_note": "Revision 1079196077 added SoraNews24 as a named reference after the corrected monoxide clause. The earlier dioxide error had been repaired in 811051521. Revision 1390520727 still shows the mismatch.",
+      "parentid": 1060887238
     },
     "lag_years_t0_to_t1": 2.17,
     "launder_delay_days_t1_to_t2": 3152
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W6-B2-01",
     "auditor_role": "Independent Blind Red-Team Auditor Batch 2",
@@ -57,7 +58,17 @@
       "Ken-ichi Horikawa, JST Failure Knowledge Database Case CD0000133 / English CD1000133 ('The Osaka Sennichi department store building fire', https://www.shippai.org/fkd/en/cfen/CD1000133.html): records ignition at 22:27 on 1972-05-13, extinguishment at 17:30 on 1972-05-15 (third calendar day, 43 hours post-ignition), 118 dead, 81 injured, and '93 persons due to carbon monoxide intoxication, 3 persons dur [sic] to oppresion [thoracic/abdominal compression], 22 persons due to jumping off'.",
       "Japanese Wikipedia ja:千日デパート火災 (revid 28683990 on 2009-10-26 and revid 37789522 on 2011-05-29): records 一酸化炭素中毒 (carbon monoxide poisoning) for 93 victims and 胸腹部圧迫 (chest/abdominal compression) for 3 victims; zero pre-2011 Japanese or English sources ever attributed the 93 deaths to carbon dioxide poisoning."
     ],
-    "summary": "Confirmed CERTIFIED_CITOGENESIS. English Wikipedia's 2009 creation revision (328127179) accurately wrote 'CO poisoning in 93 persons'. At T0 (revid 432790441, 2011-06-06), a wikification edit mis-expanded 'CO' into '[[carbon dioxide]]', and revid 463724354 (2011-12-02) added the speculative gloss '(meaning that they were probably trampled to death)'. SoraNews24 (2013-08-07 UTC / 2013-08-08 JST) copied every element of that Wikipedia mutation bundle ('93 people died from carbon dioxide poisoning', 'trampling', '24 people... Only two... survived', '78 more were injured', and 'three days later'). At T2 (revid 1079196077, 2022-03-25), an editor corrected Wikipedia's prose to '[[carbon monoxide]] poisoning' while citing SoraNews24 (<ref name=\":0\" />) directly on that clause."
+    "summary": "Revision 432790441 expands CO incorrectly. The 2013 report shares the distinctive gas error and several details in 545784462. Revision 811051521 restored monoxide on 19 November 2017, years before 1079196077 cited the story on that corrected clause. Its parent 1060887238 already says monoxide. The account agrees with the number but contradicts the corrected gas."
   },
-  "sha256_fingerprint": "c8012b62a983879f1058645f9be83acd8bf967b223924e4bf75924c67d59495d"
+  "sha256_fingerprint": "23d3f2c08229dfe49ef90c00deea33d2b8b1432c4bb02f8254a30d56e029d3c7",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The earlier account gives CO for 93 victims. In revision 432790441 the abbreviation was expanded to carbon dioxide. The same chemical error and the surrounding breakdown of deaths recur together in the external account.",
+        "Revision 1079196077 added SoraNews24 as a named reference after the corrected monoxide clause. The earlier dioxide error had been repaired in 811051521. Revision 1390520727 still shows the mismatch."
+      ]
+    }
+  ]
 }

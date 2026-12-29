@@ -14,11 +14,11 @@ export function interval(iso) {
 
 export function chronology(t0, t1, t2) {
   const [a, b, c] = [t0, t1, t2].map(interval);
-  if (!a || !b || !c) return { valid: false, ordered: false, lag: null, delay: null };
+  if (!a || (!b && t1 !== null) || (!c && t2 !== null)) return { valid: false, ordered: false, lag: null, delay: null };
   return {
-    valid: true, ordered: a.end < b.start && b.end <= c.start,
-    lag: a.exact && b.exact ? Number(((b.start - a.start) / DAY / 365.2425).toFixed(2)) : null,
-    delay: b.exact && c.exact ? (c.start - b.start) / DAY : null,
+    valid: true, ordered: !!(b && c && a.end < b.start && b.end <= c.start),
+    lag: a.exact && b?.exact ? Number(((b.start - a.start) / DAY / 365.2425).toFixed(2)) : null,
+    delay: b?.exact && c?.exact ? (c.start - b.start) / DAY : null,
   };
 }
 

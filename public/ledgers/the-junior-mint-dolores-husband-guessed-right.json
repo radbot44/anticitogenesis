@@ -23,7 +23,7 @@
       "timestamp": "2020-09-04T05:31:30Z",
       "had_citation_needed_tag": true,
       "unsourced": true,
-      "verbatim_clause": "Jerry runs to the window and yells \"Dolores!\" (rhyming with a common pronunciation of [[clitoris]]{{Cn|date=August 2018}})... According to the \"Inside Look\" from the DVD, the writers had trouble coming up with a name for Jerry's girlfriend, initially settling upon \"Cloris\"... Afterwards, a producer for the show was amused to overhear the audience member's husband saying \"you guessed right!\""
+      "verbatim_clause": "Jerry runs to the window and yells \"Dolores!\" (rhyming with a common pronunciation of [[clitoris]]{{Cn|date=August 2018}})."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2020-10-26",
@@ -59,5 +59,14 @@
     ],
     "summary": "Smoking-gun misattribution circular echo. On the actual 2005 Season 4 DVD featurette, Castle Rock executive Glenn Padnick recalls hearing the warm-up comic say 'Hey, you guessed the right name' to the woman who suggested 'Dolores'. Showbiz Cheat Sheet (2020-10-26) claims 'WikiSein reported', yet archival snapshots confirm WikiSein never mentioned 'Inside Look', never credited Seinfeld with approving the script change, and contained zero mention of a producer, a husband, or the quote 'You guessed right!'—all four of which originated exclusively in English Wikipedia's unsourced 2012-10-25 paragraph (revid 519808018). Seventy-one days later (revid 998441888), Showbiz Cheat Sheet was cited back onto both Plot (clearing {{Cn|date=August 2018}}) and Production."
   },
-  "sha256_fingerprint": "3ea1cbc4e8573b547bd339edbbc88bcd7b1d41b36c4c573fd8cd01a146163f5c"
+  "sha256_fingerprint": "d9cef8458295afac17c70573baf6a1518b73f8563d7b231097e963ccaed4d23c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The comparison now quotes the wording in revision 976649725 directly."
+      ]
+    }
+  ]
 }

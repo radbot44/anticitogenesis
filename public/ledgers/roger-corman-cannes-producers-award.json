@@ -31,7 +31,7 @@
       "url": "https://web.archive.org/web/20240512020254/https://variety.com/2024/film/news/roger-corman-dead-producer-independent-b-movie-1235999591/",
       "title": "Roger Corman, Pioneering Independent Producer and King of B Movies, Dies at 98",
       "publisher_or_work": "Variety (Richard Natale & Tim Gray)",
-      "verbatim_echo_quote": "In 1998, he won the first Producer's Award ever given by the Cannes Film Festival.",
+      "verbatim_echo_quote": "In 1998 he received the first Producers Award ever presented by the Cannes Film Festival.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -40,22 +40,39 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1223891607&oldid=1223890943",
       "edit_comment": "Replaced {{cn|date=May 2024}} with Variety obituary ref and {{Circular reporting?|date=May 2024}}",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Variety's obituary lifted three consecutive Wikipedia sentences verbatim, including the title scar 'Fall of the House of Usher' (actual title House of Usher) and 'a compilation of significant films to be preserved by the Library of Congress'. Still live at HEAD (revid=1391397068, 2026-12-14) with {{Circular reporting?|date=May 2024}}."
+      "secondary_propagation_note": "The award story appears in an earlier-dated TCM essay. The awarding body and the route to Variety remain uncertain."
     },
     "lag_years_t0_to_t1": 13.04,
     "launder_delay_days_t1_to_t2": 3,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-W10-B1-02",
     "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 1)",
     "reviewed_at": "2026-12-18T11:33:00Z",
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
-    "prior_art_citations": [],
-    "summary": "Zero pre-2011 trade press or Cannes Film Festival archive records mention a 'first Producer's Award ever given by the Cannes Film Festival' won by Roger Corman in 1998. Variety's 2024 obituary copied three consecutive Wikipedia sentences including the erroneous film title 'Fall of the House of Usher'."
+    "prior_art_citations": [
+      {
+        "date": "2007-10-22",
+        "title": "Pablo Kjolseth, In the Know (Fast and The Furious) — Trivia, Turner Classic Movies",
+        "url": "https://www.tcm.com/articles/185014/in-the-know-fast-and-the-furious-trivia",
+        "note": "The indexed text places the award at Cannes. An archived copy from before the Wikipedia edit would confirm the dating of this passage."
+      }
+    ],
+    "summary": "The award story appears in an earlier-dated TCM essay. The awarding body and the route to Variety remain uncertain."
   },
-  "sha256_fingerprint": "9f5d44ecfc6bb558d3f7a1d3834b7bc20146112dc4383a46a62f73fefd9e3947"
+  "sha256_fingerprint": "b9ff2a8d9a954d70c6e73f3daecd247f3b2dc6bf586467c6839c2464b0147061",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Pablo Kjolseth’s Turner Classic Movies essay carries an October 22, 2007 byline and already places the first producer’s award at Cannes in 1998. Wikipedia’s 2011 wording makes the festival itself the awarding body. The indexed essay challenges the proposed origin, although its text could not be checked against a pre-2011 capture. The 2024 Variety obituary cannot settle who gave the award.",
+        "The archived Variety obituary says “received” and “presented.” The wording differs from the encyclopedia’s account, although both describe the same award."
+      ]
+    }
+  ]
 }

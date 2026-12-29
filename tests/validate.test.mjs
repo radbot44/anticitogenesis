@@ -144,3 +144,51 @@ test('catalog rebuild cannot restamp a changed quote or ignore same-count drift'
   fs.writeFileSync(file, JSON.stringify(bad));
   assert.ok(validatePacks({rootDir:tmp}).errors.some(e => e.includes('revid')));
 });
+
+test('missing stages never create a closed chronology or fabricated durations', () => {
+  const open = chronology('2020-01-01','2021-01-01',null);
+  assert.equal(open.ordered, false);
+  assert.equal(open.delay, null);
+  assert.equal(open.lag, 1);
+  const undated = chronology('2020-01-01',null,'2021-01-01');
+  assert.deepEqual(undated, {valid:true, ordered:false, lag:null, delay:null});
+  assert.equal(chronology('2020-01-01','invalid',null).valid, false);
+});
+
+test('the audit log partitions every entry and preserves unresolved cases', () => {
+  const {catalog} = validatePacks();
+  assert.equal(Object.values(catalog.counts).reduce((sum, n) => sum + n, 0), catalog.total_entries);
+  for (const entry of catalog.entries) {
+    if (entry.verdict === 'STAGE_1_OPEN_ECHO') {
+      assert.equal(entry.t2_revid, null);
+      assert.equal(entry.t2_date, null);
+    }
+    if (entry.t1_verified_date == null) assert.equal(entry.lag_years, null);
+  }
+});
+
+test('a change of verdict cannot turn missing evidence into a documented loop', t => {
+  const tmp = fs.mkdtempSync(path.join('scratch', 'evidence-'));
+  t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+  const dir = path.join(tmp, 'public', 'ledgers');
+  fs.mkdirSync(dir, { recursive: true });
+  const save = row => {
+    row.sha256_fingerprint = computeCaseFingerprint(row);
+    fs.writeFileSync(path.join(dir, row.slug + '.json'), JSON.stringify(row));
+  };
+  const open = structuredClone(ledger);
+  open.verdict = 'STAGE_1_OPEN_ECHO';
+  open.review_history = [{date:'2026-12-29', previous_verdict:ledger.verdict, findings:['No return found.']}];
+  open.timeline.t2_launder_attachment = null;
+  open.timeline.t3_remediation = null;
+  open.timeline.launder_delay_days_t1_to_t2 = null;
+  save(open);
+  assert.deepEqual(validatePacks({rootDir:tmp,writeCatalog:true}).errors, []);
+  open.verdict = 'CERTIFIED_CITOGENESIS';
+  save(open);
+  assert.ok(validatePacks({rootDir:tmp}).errors.some(e => e.includes('t2_launder_attachment')));
+  const missing = structuredClone(ledger);
+  missing.timeline.t1_external_source.verbatim_echo_quote = null;
+  save(missing);
+  assert.ok(validatePacks({rootDir:tmp}).errors.some(e => e.includes('verbatim_echo_quote')));
+});

@@ -1,15 +1,15 @@
 ---
 title: "Buford, Wyoming's Misplaced 1866 Founding"
-subtitle: "How a 2007 Wikipedia conflation with Fort John Buford near Laramie became TIME Magazine fact and stayed on Wikipedia for 19 years"
+subtitle: "TIME paired a founding date with a population figure. Only one appeared in Wikipedia’s text on the eve of publication."
 caseId: "CASE-0077"
 citoId: "CITO-10148"
 ledgerSlug: "buford-wyoming-1866-time-conflation"
 wikipediaArticle: "Buford, Wyoming"
-verdict: "CERTIFIED_CITOGENESIS"
+verdict: "NEEDS_REVIEW"
 lagYears: 4.17
 pubDate: "2026-12-18"
 author: "Anticitogenesis Forensic Pipeline (Wave 11)"
-summary: "An uncited May 2007 Wikipedia edit conflating Buford, Wyoming with 1866 Fort John Buford/Fort Sanders (near Laramie) and claiming a peak population of 2,000 workers was echoed by TIME NewsFeed in July 2011 and cited back in April 2012, remaining live at HEAD."
+summary: "An early edit put the history of a fort near Laramie in the article about Buford. A later footnote brought the disputed year back and later acquired a circular reporting warning."
 ---
 
 ## Forensic Overview

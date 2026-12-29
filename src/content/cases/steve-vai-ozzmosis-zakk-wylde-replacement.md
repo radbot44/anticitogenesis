@@ -23,7 +23,7 @@ Wikipedia errors often mutate in stages when editors patch a demonstrably false 
    > *"In 1994 Steve Vai began writing and recording with Ozzy Osbourne. Only one track from these sessions 'My Little Man' was released on the 'Ozzmosis' album. Despite Steve penning the track he does not appear on the album. His guitar parts were replaced by Zakk Wylde."*
 3. **June 6, 2011 (`T1`, 4.58 years after `T0`)**: *Ultimate Classic Rock* published `"10 Things You Didn't Know About Steve Vai"`, walking through seven items in the exact sequence of `oldid=432421992` (`2011-06-03`) and lifting the closing eight-word clause almost verbatim:
    > *"He began writing songs with Osbourne for the record in 1994, but the pair reportedly had a falling out. When 'Ozzmosis' was released, 'My Little Man' was the only remaining track co-written with Vai. His guitar parts were all replaced by longtime Ozzy sideman Zakk Wylde."*
-4. **December 24, 2015 (`T2`, `oldid=696640153`, +1,662 days)**: An editor cited *Ultimate Classic Rock* back onto `Steve Vai` while inflating the story even further—claiming Vai *"wrote and recorded the Ozzmosis album"* before the LP was *"re-recorded with Zakk Wylde on guitar"* (a claim still live on `Steve Vai` at `oldid=1391061185`).
+4. **December 24, 2015 (`T2`, `oldid=696640153`, +1,662 days)**: An editor cited *Ultimate Classic Rock* back onto `Steve Vai` while inflating the story even further—claiming Vai *"wrote and recorded the Ozzmosis album"* before the LP was *"re-recorded with Zakk Wylde on guitar"* (a claim recorded on `Steve Vai` at `oldid=1391061185`).
 
 ## Red-Team Prior-Art Verification
 

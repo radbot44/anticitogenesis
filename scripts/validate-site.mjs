@@ -128,7 +128,7 @@ export function validateSite(rootDir = ROOT) {
 
     const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
     if (!ledger?.timeline?.t1_external_source || !ledger.red_team_audit ||
-        !['t0_origin','t2_launder_attachment','t1_minus_1d_snapshot'].every(k =>
+        !['t0_origin','t1_minus_1d_snapshot'].every(k =>
           typeof ledger.timeline[k]?.timestamp === 'string')) {
       errors.push(mdFile + ': incomplete ledger');
       continue;
@@ -145,7 +145,7 @@ export function validateSite(rootDir = ROOT) {
         .map(key => [key, ledger[key]])),
       t0_revid: t.t0_origin?.revid, t0_date: t.t0_origin?.timestamp?.slice(0, 10),
       t1_url: t.t1_external_source.url, t1_verified_date: t.t1_external_source.verified_true_pub_date_iso,
-      t2_revid: t.t2_launder_attachment?.revid, t2_date: t.t2_launder_attachment?.timestamp?.slice(0, 10),
+      t2_revid: t.t2_launder_attachment?.revid ?? null, t2_date: t.t2_launder_attachment?.timestamp?.slice(0, 10) ?? null,
       t1_publisher: t.t1_external_source.publisher_or_work,
       t1_stated_date: t.t1_external_source.stated_pub_date_iso,
       had_cn_tag: t.t1_minus_1d_snapshot.had_citation_needed_tag,
@@ -164,24 +164,22 @@ export function validateSite(rootDir = ROOT) {
     if (ledger.verification_status !== 'independently_agent_reviewed' && ledger.verification_status !== 'human_verified') {
       errors.push(`Ledger ${slug}.json: published monograph requires independently_agent_reviewed or human_verified status`);
     }
-    if (ledger.verdict !== 'CERTIFIED_CITOGENESIS' && ledger.verdict !== 'CIRCULAR_TEXTUAL_ECHO') {
-      errors.push(`Ledger ${slug}.json: published monograph must carry CERTIFIED_CITOGENESIS or CIRCULAR_TEXTUAL_ECHO verdict`);
-    }
-
+    const circular = ['CERTIFIED_CITOGENESIS', 'CIRCULAR_TEXTUAL_ECHO'].includes(ledger.verdict);
+    if (!t.t2_launder_attachment && t.t3_remediation) errors.push(mdFile + ': no removal without attachment');
     const t0Iso = (ledger.timeline?.t0_origin?.timestamp || '').slice(0, 10);
     const t1Iso = ledger.timeline.t1_external_source.verified_true_pub_date_iso || '';
     const t2Iso = (ledger.timeline?.t2_launder_attachment?.timestamp || '').slice(0, 10);
     const snap = t.t1_minus_1d_snapshot;
-    if (!snap?.unsourced || snap.timestamp < t.t0_origin?.timestamp || snap.timestamp?.slice(0,10) > t1Iso)
+    if (circular && (!snap?.unsourced || snap.timestamp < t.t0_origin?.timestamp || snap.timestamp.slice(0,10) > t1Iso))
       errors.push(mdFile + ': invalid pre-publication snapshot');
-    if (!t0Iso || !t2Iso || !caseDates(t).ordered) {
+    if (circular && (!t0Iso || !t2Iso || !caseDates(t).ordered)) {
       errors.push(`Ledger ${slug}.json: violates T0 (${t0Iso}) < T1 (${t1Iso}) <= T2 (${t2Iso})`);
     }
-    if (!ledger.timeline?.t0_origin?.unsourced_at_birth) {
+    if (circular && !ledger.timeline?.t0_origin?.unsourced_at_birth) {
       errors.push(`Ledger ${slug}.json: t0_origin.unsourced_at_birth must be true`);
     }
 
-    if (t.t2_launder_attachment.timestamp > ledger.red_team_audit.reviewed_at)
+    if (t.t2_launder_attachment?.timestamp > ledger.red_team_audit.reviewed_at)
       errors.push(mdFile + ': audit before attachment');
     const t3 = ledger.timeline?.t3_remediation;
     if (t3) {

@@ -34,19 +34,12 @@
       "verbatim_echo_quote": "Korn , released in October 1994, is considered to have established the nu metal genre, and it’s sold more than 10 million copies worldwide to date.",
       "lexical_echo_level": "HIGH"
     },
-    "t2_launder_attachment": {
-      "revid": 1391020939,
-      "timestamp": "2026-12-11T23:10:35Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391020939",
-      "edit_comment": "No T2 self-citation loop back into Wikipedia; checkpoint records verified post-cleanup HEAD snapshot citing Billboard (2.1M US, 2x Platinum).",
-      "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "No T2 attachment of loudersound.com to the 10 million sentence occurred. Wikipedia talk:List of citogenesis incidents (2024-05-16) documents oldid=438876714 as the unsourced origin."
-    },
+    "t2_launder_attachment": null,
     "lag_years_t0_to_t1": 3.2,
-    "launder_delay_days_t1_to_t2": 4463
+    "launder_delay_days_t1_to_t2": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "STAGE_1_OPEN_ECHO",
   "red_team_audit": {
     "review_id": "RT-W8-0063",
     "auditor_role": "Blind Red-Team Auditor Batch 2 (Wave 8)",
@@ -54,7 +47,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero reliable pre-2011-07-11 sources state that Korn's 1994 debut sold 10 million copies worldwide. Blind Red-Team directly fetched the August 14, 2009 NME listicle ('100 greatest heavy metal albums', HTTP 200) and falsified Google's search snippet splicing: '10 million copies sold' belonged to an adjacent Diamond-certified album, not entry #35 Korn. LouderSound (2014-09-22, HTTP 200) echoed both clauses of Wikipedia's lead sentence. HEAD (2026-12-11) is clean (2.1M US, 2x Platinum)."
+    "summary": "The ten-million worldwide figure recurred in Louder. The Billboard citation concerns US sales, a different measure."
   },
-  "sha256_fingerprint": "3fd3504ca952c2788b8d9829356c29acc38ca25597650a83a59c660fe8e0b2b7"
+  "sha256_fingerprint": "0fbca6ad6ac1ad1fbb57b9b846bd6d2024948aef57f07b95e92ca2d95647f8f6",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Revision 1391020939 was an inspection checkpoint. It did not add the external source to this claim."
+      ]
+    }
+  ]
 }

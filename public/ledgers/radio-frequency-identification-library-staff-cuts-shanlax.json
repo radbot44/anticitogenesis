@@ -26,12 +26,12 @@
       "verbatim_clause": "where recent surveys have not returned a single library that cut staff because of adding RFID. In fact, library budgets are being reduced for personnel and increased for infrastructure, making it necessary for libraries to add automation to compensate for the reduced staff size."
     },
     "t1_external_source": {
-      "stated_pub_date_iso": "2013-10-01",
-      "verified_true_pub_date_iso": "2013-10-01",
+      "stated_pub_date_iso": "2013-10",
+      "verified_true_pub_date_iso": "2013-10",
       "url": "https://www.researchgate.net/publication/259854363_Implementation_of_RFID_Technology_In_Library_-_Book_Exhausting_and_Retrieval_For_Readers",
       "title": "Implementation Of RFID Technology In Library - Book Exhausting and Retrieval For Readers",
       "publisher_or_work": "P. Chellappandi & S. Sivankalai, Shanlax International Journal of Arts, Science & Humanities, Vol. 1, Issue 2, pp. 25-32",
-      "verbatim_echo_quote": "that has so far not happened in North America where recent surveys have not returned a single library that cut staff because of adding RFID. In fact, library budgets are being reduced for personnel and increased for infrastructure, making it necessary for libraries to add automation to compensate for the reduced staff size.",
+      "verbatim_echo_quote": "recent surveys have not returned a single library that cut staff because of adding RFID",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -42,15 +42,15 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "Appended directly beside an existing {{citation needed|date=November 2020}} tag and remained live for over five years until July 2026."
     },
-    "lag_years_t0_to_t1": 6.64,
-    "launder_delay_days_t1_to_t2": 2736,
+    "lag_years_t0_to_t1": null,
+    "launder_delay_days_t1_to_t2": null,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1365471431,
       "parentid": 1365447010,
       "timestamp": "2026-07-22T17:15:42Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1365471431&oldid=1365447010",
-      "note": "Removed circular journal/book reference with edit summary '/* Libraries */ Remove vanity press book, an example of citogenesis'."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The RFID staffing assertion lost its journal citation."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -62,7 +62,17 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-2007 library-automation literature contains zero attestations of the sweeping claim that 'recent surveys have not returned a single library that cut staff because of adding RFID'. Moreover, the post-2007 Wikipedia copy-edit replacing 'to makeup for' with 'to compensate for' (visible in T1-1d revid 574822532) appears word-for-word in Chellappandi & Sivankalai (October 2013), which lists 'www.wikipedia.org - Library' in its bibliography."
+    "summary": "The later account lists Wikipedia and reproduces the sweeping survey claim along with an intervening change in wording. No specific North American survey is identified to establish which libraries responded or whether any reduced staffing."
   },
-  "sha256_fingerprint": "820d56c1860ba2abd5a9f1ecac8514120708255ccb6528acca08fe435c7a7917"
+  "sha256_fingerprint": "f189276c0cfd1f7a1e866be429e4d2b37220daab9aae7f43028521fc775b71a7",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The later account lists Wikipedia and reproduces the sweeping survey claim along with an intervening change in wording. No specific North American survey is identified to establish which libraries responded or whether any reduced staffing.",
+        "The journal text identifies the October 2013 issue without specifying a publication day. Its bibliography cites Wikipedia’s Library article. It does not attribute this RFID passage specifically."
+      ]
+    }
+  ]
 }

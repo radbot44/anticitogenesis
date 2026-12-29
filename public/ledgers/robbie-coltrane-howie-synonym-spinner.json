@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1116086297&oldid=1116085240",
       "edit_comment": "/* Early life and education */ cite great grandgather and uncle",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "OtakuKart's two-paragraph Early Life section is a mechanical synonym-swapped scrape of Wikipedia ('teacher'->'educator', 'police'->'officer', 'businessman'->'entrepreneur', 'independent school'->'autonomous school', 'deeply unhappy'->'unfortunate', 'accent'->'tone'). Still live at HEAD (revid=1391441480, 2026-12-14) with {{Circular reporting|date=October 2022}}."
+      "secondary_propagation_note": "OtakuKart repeats the two family connections and changes several descriptive terms in the education passage."
     },
     "lag_years_t0_to_t1": 14.88,
     "launder_delay_days_t1_to_t2": 365,
@@ -57,5 +57,15 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2006 online sources linked Robbie Coltrane to Thomas W. Howie or Forbes Howie prior to Wikipedia. OtakuKart (2021-10-14) mechanically synonym-spun Wikipedia's entire Early Life section, and an editor cited OtakuKart on Coltrane's death day (2022-10-14) to source the 15.88-year-old uncited claim."
   },
-  "sha256_fingerprint": "ef7319b2530498411d09427e62d67b207e7bbc807b4b98df31f1de1af740943c"
+  "sha256_fingerprint": "3be471c5275796017b3d290135952e9fe139924a71618280980fa72b172007c6",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The later biography presents both businessmen in the same order, with the kinship terms intact and a change from businessman to entrepreneur. That pattern indicates shared wording. The relationships themselves would require separate genealogical evidence.",
+        "The warning follows Empire on the previous sentence. The OtakuKart citation follows the Howie family claim separately."
+      ]
+    }
+  ]
 }

@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2015/04/the-submerged-bridge-over-biel-water-in.html",
       "title": "The Submerged Bridge Over Biel Water in Belhaven Bay",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay. ... Sources: VisitScotland / Photos of Edinburg / Wikipedia",
+      "verbatim_echo_quote": "It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -39,14 +39,15 @@
       "timestamp": "2018-05-07T03:27:27Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=840004415&oldid=667811989",
       "edit_comment": "add reference to explain why the bridge is unusual. (Otherwise the article describes it as a \"rather unusual bridge\" but with no explanation why.)",
-      "cleared_citation_needed_tag": false
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "The citation followed the added bridge description. Its placement at the end of the expanded sentence leaves the earlier distance claim ambiguous."
     },
     "lag_years_t0_to_t1": 4.87,
     "launder_delay_days_t1_to_t2": 1105,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W25-01",
     "auditor_role": "Wave 25 Independent Blind Red-Team Auditor 1",
@@ -56,7 +57,17 @@
     "prior_art_citations": [
       "Forth Rivers Trust ('Biel Water': Catchment Size 77 km2, River Length 22 km) and OpenStreetMap / WaterwayMap hydrological geometry (main stem Biel Water from Luggate Burn / Whittinghame Water confluence to Belhaven Bay ~8.0–8.8 km); exhaustive pre-2010 Scottish gazetteer and hydrological searches returned zero attestations of a 4.5 km length prior to Wikipedia revids 368184603 / 368266103."
     ],
-    "summary": "Revision bisection confirmed that Biel Water's creation stub (revid 368183779, 2010-06-15T14:42:57Z) contained no length figure; six minutes later, revid 368184603 (14:49:10Z) added the unsourced sentence 'It runs for 4.5 metres from the [[Luggate Burn]] and the [[Whittinghame Water]]... and finally to [[Belhaven Bay]] with its rather unusual bridge,' which revid 368266103 (22:46:53Z, edit summary 'Lengthened river') amended from '4.5 metres' to '4.5 kilometres.' On April 28, 2015, Kaushik Patowary's Amusing Planet post echoed that exact sentence ('It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay') and explicitly hyperlinked en.wikipedia.org/wiki/Biel_Water in its footer ('Sources: VisitScotland / Photos of Edinburg / Wikipedia'). On May 7, 2018 (revid 840004415), an editor attached Amusing Planet to the end of that sentence to explain the tidal bridge, inadvertently citing a Wikipedia-derived blog post for Wikipedia's erroneous 4.5 km river length—which remains live at HEAD (oldid=1362492220) and has since spread into STV News (June 12, 2022)."
+    "summary": "The citation followed the added bridge description. Its placement at the end of the expanded sentence leaves the earlier distance claim ambiguous."
   },
-  "sha256_fingerprint": "ef6905a298758b94b7743076fde078bd1b102551a35ba10afc5a5c4596e1b0dc"
+  "sha256_fingerprint": "3b83e89189caec92c8d482f1b203d7aa65324c490a9cc9f6db650edfc4d68884",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The original entry gave 4.5 metres. Revision 368266103 changed the unit to kilometres later that day, creating the reading repeated in Amusing Planet. The article credits Wikipedia and reproduces the route, which makes it unsuitable as independent confirmation of length.",
+        "The article gives the route and distance together. Wikipedia appears in the source list alongside VisitScotland and Photos of Edinburg."
+      ]
+    }
+  ]
 }

@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2012/11/the-curious-case-of-baarle-nassau-and.html",
       "title": "The Curious Case of Baarle-Nassau and Baarle-Hertog",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "There was a time when according to Dutch laws restaurants had to close earlier. For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side. ... Baarle-Hertog and Baarle-Nassau’s bizarre geography results from a number of equally complex medieval treaties, agreements, land-swaps and sales between the Lords of Breda and the Dukes of Brabant ... Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu",
+      "verbatim_echo_quote": "For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -56,5 +56,14 @@
     "prior_art_citations": [],
     "summary": "Verified unsourced birth on 2004-08-15 (revid=5346306, absent from parent 5221548 and early Baarle-Nassau revisions). Live HTTP 200 on amusingplanet.com (2012-11-06) confirms a 31-word verbatim copy of the two restaurant sentences plus an additional 19-word verbatim copy of the medieval treaties sentence, accompanied by an explicit footer credit 'Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu'. Attached 69 days later on 2013-01-14 (revid=532943910) and still live on the sentence after nearly 14 years at HEAD (oldid=1375646116)."
   },
-  "sha256_fingerprint": "6329b6bbdd3d2cea781a2bbc5a3b33a9d13de3c347df9f5cf8245989e0353144"
+  "sha256_fingerprint": "853c6319270bbc00e90e9050598dc54bc124a6d0fff0dbee5ab4b2a0939341d0",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The restaurant anecdote appears in the article. The source list includes Wikipedia, the BBC and other sites without a separate credit for this paragraph."
+      ]
+    }
+  ]
 }

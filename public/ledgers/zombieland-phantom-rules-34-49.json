@@ -23,7 +23,7 @@
       "timestamp": "2018-07-26T23:25:02Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "| item34_value = 34 | 34 = 'Clean socks' ... | item48_value = 48 | 48 = 'Hygiene' ... | item49_value = 49 | 49 = 'Always have backup'"
+      "verbatim_clause": "| item34_value = 34 | 34 = \"Clean socks\"\n| item48_value = 48 | 48 = \"Hygiene\"\n| item49_value = 49 | 49 = \"Always have backup\""
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2018-07-30",
@@ -57,5 +57,15 @@
     "prior_art_citations": [],
     "summary": "Pre-2011 archival sweeps found zero attestations of Rule #34 ('Clean socks') or Rule #49 ('Always have backup') in the 2009 film, deleted scenes, Blu-ray extras, or official 2009 Sony promo sites (Rule #48 had a link-rotted IMDb trailer ref in 2010). Screen Rant copied Wikipedia's exact 8-item non-film list in 2018, and T2 cited Screen Rant in June 2020 to restore the deleted rules."
   },
-  "sha256_fingerprint": "075ab3bfcccb25cd61b1c8221c0f65f4ace3c2b28f4ce0af9bec6ef81bc5000e"
+  "sha256_fingerprint": "867270ec7a185a72ef807c47a25fb73b157ab457de8dacee70770e982e043034",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "An earlier trailer reference complicates the history of rule 48. The distinctive pair is 34 for clean socks and 49 for backup. The later list repeats both number-and-instruction combinations without locating them in the film or its extras.",
+        "The comparison now quotes the wording in revision 852146213 directly."
+      ]
+    }
+  ]
 }

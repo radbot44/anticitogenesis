@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10100",
   "block_start": 10100,
-  "updated_at": "2026-12-20T12:59:48Z",
+  "updated_at": "2026-12-29T17:35:02Z",
   "entries": [
     {
       "cito_id": "CITO-10100",
@@ -182,11 +182,20 @@
       "t2_revid": 800402615,
       "lag_years": 9.19,
       "had_cn_tag": false,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Pack-only circular echo: Metal Hammer's 2016 listicle mirrored Wikipedia's exact 4-item fact cluster (Ministry's 'Burning Inside', 2001 Grammy, Celebrity Deathmatch, The Last Tour on Earth) and was cited back in 2017, though the underlying musical resemblance is subjective rather than an invented fact.",
-      "sha256_fingerprint": "9605f09ca7f7776fc76c8e300e0c4d0aaef959f7d9b3e4adeb4a37874c28d162"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "Both accounts compare the song to Ministry’s “Burning Inside.” The review offers its own assessment of the vocal and guitar similarities.",
+      "sha256_fingerprint": "9cc571e74d94eed86d4d64013cb45836e78a054b6e503bdcba1912ad51f7d104",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revisions 141746216 and 715219579 precede the Metal Hammer feature cited through TeamRock in 800402615. Shared musical observations and track details alone leave the direction of influence unresolved."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10108",
@@ -598,9 +607,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2005 Wikipedia edit ('2.6 by 2.4 cm') echoed via Thrillist into Mashed (2019-06-18), then re-cited in 2021 to restore Wikipedia's drifted 26x26 square lead (and echoed again by Quartz 2023).",
-      "sha256_fingerprint": "5bed3cbb1019c9e2d107d3b0ff5e4744108c2dfd2ff5baf256737de66727f313"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "An older Wikipedia measurement circulated elsewhere. The immediate snapshot disagrees with Mashed, and the intervening source remains unverified.",
+      "sha256_fingerprint": "b9a693fa757b152d8bec14fedcd7c80f1b90856fcd9a2887f9629d69dea7c28c"
     },
     {
       "cito_id": "CITO-10126",
@@ -615,15 +624,15 @@
       "t1_verified_date": "2012-04-22",
       "t1_publisher": "Ultimate Classic Rock",
       "t1_url": "https://ultimateclassicrock.com/peter-frampton-readers-poll/",
-      "t2_date": "2026-08-01",
-      "t2_revid": 1367230999,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 4.55,
       "had_cn_tag": true,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2007 Personnel edit adding Ringo Starr to Peter Frampton's I'm in You echoed verbatim by Ultimate Classic Rock (2012-04-22) despite an active {{Citation needed}} tag; later removed via LP liner notes.",
-      "sha256_fingerprint": "e0b70c8045cb2de1c90649787e3b2a6eae3e412978e89eb008929bae469d0e62"
+      "verdict": "STAGE_1_OPEN_ECHO",
+      "summary": "Peter Frampton’s 1977 album picked up an extra drummer on Wikipedia in 2007. A later poll included the same famous guest.",
+      "sha256_fingerprint": "396c104265efb251a168b3aa170c85adf01e747a00314bcb2a40df9ec4a7a8d4"
     },
     {
       "cito_id": "CITO-10127",
@@ -638,15 +647,15 @@
       "t1_verified_date": "2014-09-22",
       "t1_publisher": "LouderSound",
       "t1_url": "https://www.loudersound.com/news/korn-to-play-1st-album-live-in-full",
-      "t2_date": "2026-12-11",
-      "t2_revid": 1391020939,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 3.2,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2011 edit ('in excess of 10 million worldwide') echoed by LouderSound (2014-09-22) alongside the nu-metal clause; Red-Team falsified a spliced 2009 NME search snippet.",
-      "sha256_fingerprint": "7f3baf3787bd9dded469a6dab49175c19ffd96370575444fc5e37e75508c6db9"
+      "verdict": "STAGE_1_OPEN_ECHO",
+      "summary": "Korn’s debut crossed ten million copies in Wikipedia’s account. Three years later a concert announcement paired that number with the same claim about nu metal.",
+      "sha256_fingerprint": "7acc7b94e9be4367f3c4c94a798b22ed1cebea64a70020540a38777931f5afea"
     },
     {
       "cito_id": "CITO-10128",
@@ -661,15 +670,15 @@
       "t1_verified_date": "2016-10-14",
       "t1_publisher": "LouderSound",
       "t1_url": "https://www.loudersound.com/features/the-a-z-of-korn",
-      "t2_date": "2026-11-07",
-      "t2_revid": 1384229123,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 5.25,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Footnote-laundering inflation (5M -> 12M -> 14M) under inherited Fieldy (2009) p. 118 reference echoed by LouderSound (2016-10-14); HEAD cleaned up to 5x Platinum RIAA.",
-      "sha256_fingerprint": "1625458bffd3da87053a3fb8927d274caa511d16e144d6a7d33289f1c4b40d27"
+      "verdict": "STAGE_1_OPEN_ECHO",
+      "summary": "The same sales total appears in Wikipedia and a later guide to Korn. The surviving US certification leaves the global question open.",
+      "sha256_fingerprint": "efaf86e240c9c8cdb133e487bbfbcf052bbb4a21739746497b9e17aad4dde091"
     },
     {
       "cito_id": "CITO-10129",
@@ -776,15 +785,15 @@
       "t1_verified_date": "2025-09-15",
       "t1_publisher": "AllHipHop",
       "t1_url": "https://allhiphop.com/news/sidney-omen-brown-grammy-winning-producer-for-beyonce-drake-lil-wayne-dead-at-49/",
-      "t2_date": "2025-09-17",
-      "t2_revid": 1311881405,
+      "t2_date": "2025-09-16",
+      "t2_revid": 1311767903,
       "lag_years": 14.9,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2010 flip of Omen's birth date (Aug 26 -> Aug 21, 1976) echoed verbatim by AllHipHop's Sep 15, 2025 obituary and cited back two days later with {{Circular reporting|date=September 2025}}.",
-      "sha256_fingerprint": "f116c2eca1cfece8b452a11979e19ae9b971be8dc5966132014c2ea644926fe4"
+      "summary": "An unsourced October 2010 edit flipped producer Sidney 'Omen' Brown's Wikipedia birth date from August 26 to August 21, 1976. Fifteen years later AllHipHop's September 15, 2025 obituary echoed 'Born August 21, 1976' verbatim and was cited back onto Wikipedia the next day with a Circular reporting tag.",
+      "sha256_fingerprint": "55211394bc50cf70a015c34fa05b9084ad85a4ebee6807dbcaf332031a4a88cc"
     },
     {
       "cito_id": "CITO-10134",
@@ -795,19 +804,19 @@
       "claim_text": "The Katamachi Line connects Kizu Station in Kyoto Prefecture and Kyōbashi Station in Osaka; its common name 'Gakkentoshi Line', literally 'Research City Line', comes from the Kansai Science City.",
       "t0_date": "2008-07-26",
       "t0_revid": 228000953,
-      "t1_stated_date": "2026-10-16",
-      "t1_verified_date": "2026-10-16",
+      "t1_stated_date": "2026-06-05",
+      "t1_verified_date": "2026-06-05",
       "t1_publisher": "Japan Rail Atlas",
       "t1_url": "https://japanrailatlas.com/lines/gakkentoshi-line",
       "t2_date": "2026-10-31",
       "t2_revid": 1383040902,
-      "lag_years": 18.22,
+      "lag_years": 17.86,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "18.22-year mirror echo: Japan Rail Atlas (2026-10-16) lifted 'literally \"Research City Line\"' and credited Wikipedia/Wikidata in its footer, then was wired back 15 days later with {{Circular reporting}}.",
-      "sha256_fingerprint": "7843c849f190656a8848fcd2f3d6bf3d8abb74b7cdbf00bec2f05662358845b3"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Japan Rail Atlas repeats “Research City Line.” The Wikipedia reference sits beside a station name.",
+      "sha256_fingerprint": "bad988cf2e21e01a2729fa5dfdc83d425425da690061de45d51d6646bf1fe7c8"
     },
     {
       "cito_id": "CITO-10135",
@@ -849,11 +858,11 @@
       "t2_revid": 975406515,
       "lag_years": 7.57,
       "had_cn_tag": true,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2009 Wikipedia claim calling Spartan poet Cleitagora a 'female Homer' (conflating her with Anyte of Tegea) was echoed in Paul Chrystal's 2017 book Women in Ancient Greece and wired back at T2 in 2020 to clear {{cn}}.",
-      "sha256_fingerprint": "94d1a89c7743dc74d68ed95a5de9898e752ac44bb28d604e5c24cc5d5211030d"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "Wikipedia acquired the comparison in 2009 and a book citation eleven years later. The wording in the cited book still needs confirmation.",
+      "sha256_fingerprint": "efe1f5f402694fc65480efc5078b23b29eab772c2ea354e580c32cbe41c587d4"
     },
     {
       "cito_id": "CITO-10137",
@@ -874,9 +883,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2011 Wikipedia claim that Roger Corman won the 'first Producer's Award ever given by the Cannes Film Festival' in 1998 was lifted alongside two adjacent Wikipedia sentences in Variety's May 2024 obituary and cited back 3 days later.",
-      "sha256_fingerprint": "a936457a0aa4289654996a48cdcea38b1d826375908193670c0e333916b8d12f"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "The award story appears in an earlier-dated TCM essay. The awarding body and the route to Variety remain uncertain.",
+      "sha256_fingerprint": "b0df11cfd74ebe918e6d4ad991df08f34e463993148259260da917205475e7a2"
     },
     {
       "cito_id": "CITO-10138",
@@ -895,11 +904,11 @@
       "t2_revid": 1004939835,
       "lag_years": 12.13,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2008 Wikipedia definition of a fallback font as a catch-all 'reserve typeface containing symbols for as many Unicode characters as possible' was explicitly hyperlinked to Wikipedia in a 2020 Figma Blog post and cited back onto the lead in 2021.",
-      "sha256_fingerprint": "89975130fcb0a81778fcdea0e231fbaf6a40b85b15f4f846989f540d2e76cb67"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The two links form a loop, but the two definitions have different scopes. A catch-all at the end of a font chain need not promise any particular level of Unicode coverage.",
+      "sha256_fingerprint": "91af9fa80c57a797ecb687ebd5694ff236a6e7eed6c60038feb98d815eb8e48c"
     },
     {
       "cito_id": "CITO-10139",
@@ -967,8 +976,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2006/2014 Wikipedia lineage claiming Robbie Coltrane was great-grandson of Thomas W. Howie and nephew of Forbes Howie was scraped by an OtakuKart synonym-spinner in Oct 2021 and cited back on Coltrane's death day (Oct 14, 2022); still live at HEAD.",
-      "sha256_fingerprint": "e24c60ae2b5aabe96d2f7dae711e73b09d41149b72dc706d9fb934368d94d720"
+      "summary": "An uncited 2006/2014 Wikipedia claim linking Robbie Coltrane to Scottish businessmen Thomas W. Howie and Forbes Howie was mechanically synonym-spun by OtakuKart in October 2021 and wired back onto Wikipedia on Coltrane's death day (October 14, 2022), where it remains live at HEAD.",
+      "sha256_fingerprint": "3ae6702aa75f01fb53e1c1354c184b935a328bf622964a836da98232c3e51a6f"
     },
     {
       "cito_id": "CITO-10142",
@@ -990,8 +999,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2007/2015 Wikipedia ancestry paragraph for Susan Roces (carrying both {{Dubious}} and {{cn}}) was copied verbatim across 3 sentences—including the non-idiomatic fingerprint 'firstly settled'—by Panay News on May 20, 2022 and cited back 9 hours later.",
-      "sha256_fingerprint": "557da64b5aeaf23e0d0965f250598c855193377f09eed500084dab9fc0144fd6"
+      "summary": "A distinctive phrase links two accounts of Susan Roces’s ancestry. The newspaper’s obituary became a citation for the paragraph within hours of publication.",
+      "sha256_fingerprint": "fb06989abba042a77e97c0c5eb87b81461c6cf054e564ffbe669c763ce39e426"
     },
     {
       "cito_id": "CITO-10143",
@@ -1013,8 +1022,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2011 Wikipedia fan additions to Columbus's Zombieland survival rules—Rule #34 ('Clean socks') and Rule #49 ('Always have backup')—were scraped in an exact 8-rule block by Screen Rant in July 2018 and cited back in June 2020 to restore the deleted rules; still live at HEAD.",
-      "sha256_fingerprint": "3fb1ff3bd41220c5e3047e49c2be433bd0b78763dafd683111b848f906b01b21"
+      "summary": "Unsourced 2011 Wikipedia fan additions to Zombieland's rule list—Rule #34 ('Clean socks') and Rule #49 ('Always have backup')—were copied in an exact 8-rule sequence by Screen Rant in July 2018 and cited back on June 2, 2020 to restore the deleted rules.",
+      "sha256_fingerprint": "e6a6cb7c9d6c72214f40a8b5765c851292ecfbb9d0bc1688089c239aa624393e"
     },
     {
       "cito_id": "CITO-10144",
@@ -1026,18 +1035,27 @@
       "t0_date": "2009-01-29",
       "t0_revid": 267103831,
       "t1_stated_date": "2013-03-12",
-      "t1_verified_date": "2013-03-12",
+      "t1_verified_date": "2013-03-11",
       "t1_publisher": "Hongkiat.com",
       "t1_url": "https://web.archive.org/web/20130313120743id_/http://www.hongkiat.com/blog/popular-gaming-companies-names/",
       "t2_date": "2015-06-22",
       "t2_revid": 668051820,
-      "lag_years": 4.12,
+      "lag_years": 4.11,
       "had_cn_tag": true,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Underlying 3-founder etymology predates en.wiki T0 in Masumi Akagi's Sept 2005 Japanese arcade history (p. 227), but Hongkiat (2013-03-12) lifted en.wiki's unverified English romanizations and Kozuki board-service note and was cited back at T2 (2015-06-22) to clear {{Citation needed|date=August 2009}}.",
-      "sha256_fingerprint": "80525e105d9eb797b5ced1d5ef0e8e01a947648d8474b3ff9bb92d42728a3c26"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "Hongkiat repeats the three names and a detail about Kozuki’s board service. The origin of that pairing remains uncertain.",
+      "sha256_fingerprint": "a166808624621fb99f399f9a2a4d9a3efb95a1c27f8958fad21c2feb01910ceb",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 267103831 lists Miyasako as a possibility. The tagged account in 542997838 resembles Hongkiat, cited in 668051820. Publication metadata dates the article to 11 March 2013 UTC. The proposed earlier source in Akagi’s 2005 book, page 227, could not be checked."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10145",
@@ -1045,7 +1063,7 @@
       "wikipedia_article": "Geometry Dash",
       "pageid": 43230931,
       "cohort": "Wave 10 — Vector B: Verbatim Blockquote Loop",
-      "claim_text": "It is a rhythm-based running game which currently has 20 levels. Each level features unique background music. Other features of the game include a level editor, map packs, user-created levels, secret coins, and a great variety of icons and game modes, as well as user coins and a secret vault in the latest versions.",
+      "claim_text": "Geometry Dash is a 2013 mobile game developed by Sweden-based Robert Topala and published by his company RobTop Games.",
       "t0_date": "2014-07-06",
       "t0_revid": 615846447,
       "t1_stated_date": "2016-08-24",
@@ -1059,8 +1077,17 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "The Atlantic (2016-08-24) explicitly linked to Wikipedia and blockquoted 75 consecutive words verbatim from revid=735914367 (retaining Wikipedia's internal Steam_(software) link); T2 (2018-02-08) then cited The Atlantic back onto Wikipedia's own lead sentence. Game facts predate T0, so classified as CIRCULAR_TEXTUAL_ECHO.",
-      "sha256_fingerprint": "0e4db0e0ff927a771ad35d38124378fc8a99264ff32ba0571553d30530f6033f"
+      "summary": "The Atlantic quoted and linked Wikipedia’s game description. Wikipedia later cited the quotation to support its own account of the developer and publisher.",
+      "sha256_fingerprint": "21c809bff5149d464bf87525335fc25b489a9c6b82a749b0e0a0cf279947d274",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 615846447 introduces the developer and publisher. The Atlantic’s September 2016 archived page reproduces the unsourced lead in 735914367 and credits Wikipedia. Revision 824595358 places the citation on the developer and publisher sentence. The level count changed and falls outside this finding."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10146",
@@ -1125,11 +1152,11 @@
       "t2_revid": 485841697,
       "lag_years": 4.17,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2007 Wikipedia edit conflating Buford, Wyoming with 1866 Fort John Buford/Fort Sanders (near Laramie) and claiming a 'population of 2000 itinerant workers' was echoed by TIME NewsFeed in July 2011 and cited back in April 2012; still live at HEAD.",
-      "sha256_fingerprint": "535367fa8030199aa342b12f4ea878cf85b39968fe3e3d2298fe9a339210dcce"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "An early edit put the history of a fort near Laramie in the article about Buford. A later footnote brought the disputed year back and later acquired a circular reporting warning.",
+      "sha256_fingerprint": "af8da8bb8c550d32c30347c8b0746a9af14565784d8133f8c05e0e783fe0caa9"
     },
     {
       "cito_id": "CITO-10149",
@@ -1174,8 +1201,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2005 Wikipedia stub birth date 'July 8, 1978' for Pokémon voice actress Rachael Lillis (actually born July 8, 1969) triggered a global 'Dies at 46' obituary rush across Variety and The Hollywood Reporter on Aug 12, 2024 and was cited back onto Wikipedia within minutes.",
-      "sha256_fingerprint": "35d6c68a9e919b78523dbf1d98566ca3cd09b94b859c5777a35fd9077213bc8c"
+      "summary": "An uncited August 2005 Wikipedia stub giving voice actress Rachael Lillis's birth date as July 8, 1978 (instead of July 8, 1969) triggered 'Dies at 46' obituaries in Variety and The Hollywood Reporter on August 12, 2024 and was cited back onto Wikipedia seven minutes after THR published.",
+      "sha256_fingerprint": "5e2311a38a67773f1c476efd4fd07fa21a78fd84defeb7c4ffb2f9df6ff01768"
     },
     {
       "cito_id": "CITO-10151",
@@ -1416,19 +1443,19 @@
       "claim_text": "In North America, recent surveys have not returned a single library that cut staff because of adding RFID, and library budgets are being reduced for personnel and increased for infrastructure.",
       "t0_date": "2007-02-11",
       "t0_revid": 107340493,
-      "t1_stated_date": "2013-10-01",
-      "t1_verified_date": "2013-10-01",
+      "t1_stated_date": "2013-10",
+      "t1_verified_date": "2013-10",
       "t1_publisher": "P. Chellappandi & S. Sivankalai, Shanlax International Journal of Arts, Science & Humanities, Vol. 1, Issue 2, pp. 25-32",
       "t1_url": "https://www.researchgate.net/publication/259854363_Implementation_of_RFID_Technology_In_Library_-_Book_Exhausting_and_Retrieval_For_Readers",
       "t2_date": "2021-03-29",
       "t2_revid": 1014801359,
-      "lag_years": 6.64,
+      "lag_years": null,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced February 2007 claim on Radio-frequency identification stating that North American surveys 'have not returned a single library that cut staff because of adding RFID' was copied verbatim into an October 2013 Shanlax journal article, cited back in March 2021, and removed as citogenesis in July 2026.",
-      "sha256_fingerprint": "36ed5256d62d40aeb221554e91945e19e9eb86c32baea9680ac76e775d93208c"
+      "summary": "The passage refers to recent surveys without naming them. A small wording change on Wikipedia helps trace the version that reached the journal.",
+      "sha256_fingerprint": "2ec0390ccc2339fcf8a667730d5099390d5a382166b741ebac833b7402b84a1e"
     },
     {
       "cito_id": "CITO-10162",
@@ -1449,9 +1476,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced June 2018 edit inserting 'Alejandra' into Argentine singer Tini's birth name ('Martina Alejandra Stoessel Muzlera') was echoed by Billboard in August 2019, cited back onto Wikipedia in December 2019, and removed in November 2021.",
-      "sha256_fingerprint": "04964e4cc21063641b30adae3d04e8c754c7584e2db099c40e9cca7d49e5fb88"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "An earlier-dated Brazilian profile calls the English Wikipedia origin into question. The singer’s full name requires independent evidence.",
+      "sha256_fingerprint": "ba65b9dcd9528a777a563b7c996cb2fbf78f8a852fd050beffc6112d9c498146"
     },
     {
       "cito_id": "CITO-10163",
@@ -1541,9 +1568,9 @@
       "had_cn_tag": true,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced June 2016 report on Samurai Jack season 5 claiming Phil LaMarr declined to confirm his return at AwesomeCon 2016 was misread and inverted by ComicBook.com on January 23, 2017, wired back the next day to clear a [citation needed] tag, and removed hours later after a {{Circular reporting}} flag.",
-      "sha256_fingerprint": "f88cf266d8add2f648672c203388cdf48a3c23c7463f462de15ce987da80f522"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The source mentions AwesomeCon but places the actor’s subsequent comments after the event.",
+      "sha256_fingerprint": "13956cb54159199c7dd49d6aa6860f54386c070c8eb10040b0b9d153cef9fa76"
     },
     {
       "cito_id": "CITO-10167",
@@ -1551,22 +1578,31 @@
       "wikipedia_article": "List of best-selling mobile phones",
       "pageid": 18837679,
       "cohort": "Wave 12 — Vector A: Table-Level Circular Echo with Nokia 6600 Ref-Hijack Tracer",
-      "claim_text": "Top-selling Nokia mobile phones table (including vandalized Nokia 6600 = 150 million units row hijacked from Nokia 5230) scraped by TechPinas and cited back on Nokia 1100.",
+      "claim_text": "The Nokia 6600 sold 150 million units.",
       "t0_date": "2013-07-04",
       "t0_revid": 562857299,
       "t1_stated_date": "2014-05-07",
       "t1_verified_date": "2014-05-07",
       "t1_publisher": "TechPinas",
       "t1_url": "https://www.techpinas.com/2014/05/top-10-best-selling-nokia-phones-of-all.html",
-      "t2_date": "2015-12-21",
-      "t2_revid": 696131755,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 0.84,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "At T0 (revid 562857299, 2013-07-04), an edit mutated 'Nokia 5230' into 'Nokia 6600' on a 150-million-unit row (hijacking an existing Telegraph ref; Nokia's 2004 press release reported 2M). TechPinas (2014-05-07) scraped Wikipedia's table verbatim—including 'Nokia 6600 (2003) - 150 Million units sold'—and was cited back onto the Nokia 1100 row at T2 (revid 696131755; tagged {{Circular reporting|date=November 2025}} at HEAD).",
-      "sha256_fingerprint": "7f9b3d113dbeac353705a8c50d64be7123066f0e9206c9a61edb417ce0d16906"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "TechPinas repeats the 150 million figure for the Nokia 6600. The Wikipedia citation belongs to the Nokia 1100 row.",
+      "sha256_fingerprint": "cadfc18dbcf60cb003502bd54914bb72e874e2498c79c7a96fb808265d203f1d",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 562857299 changes 5230 to 6600 while retaining the sales number and Telegraph reference. Revision 607338147 preserves the pairing. Revision 696131755 cites TechPinas only for the 1100. No return citation for the 6600 was established."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10168",
@@ -1726,8 +1762,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced April 2008 table row claiming Kansas made the Etch A Sketch its official state toy in 1960 was turned into a March 2011 Mercury News trivia question, wired back onto Wikipedia in April 2017 to justify the restored hoax, and removed in August 2025.",
-      "sha256_fingerprint": "4c4703bbdc7a08f8f8c9721ed1cff5c7f61f36cd3bfbd105b1f198166e426261"
+      "summary": "The Kansas row disappeared, returned and acquired a citation to a newspaper quiz. The quiz gives no legislative source for the designation.",
+      "sha256_fingerprint": "5a189cbb23817046beca5713f4ed423359761a7068a0a11c6d1d8f30f51d79ae"
     },
     {
       "cito_id": "CITO-10175",
@@ -1818,8 +1854,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced June 2006 claim at the creation of Skofnung asserting the Norse sword was 'imbued with the spirits of the king's 12 faithful berserker bodyguards' migrated through a 2015 self-published sword book into a 2020 McFarland encyclopedia, was cited back in June 2025, and was purged in September 2026.",
-      "sha256_fingerprint": "1031e0b5f1e8ab4f600a1bd1de22e40d2580b0061c75d0f2d5a0ba7d802b4038"
+      "summary": "An unusual description of the sword appeared on Wikipedia in 2006 and later in a reference book that cited an intervening collection. A footnote brought the story back in 2025.",
+      "sha256_fingerprint": "766b88b5fa0ba5a0d0826af4ae5c61a5c4ccbd19fbf300ce159b103c80d280fc"
     },
     {
       "cito_id": "CITO-10179",
@@ -1978,9 +2014,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced Jan 2007 claim that Carcass frontman Jeff Walker was 'well known amongst radical activists, especially for his work as a hunt saboteur' prompted a Sept 2021 Louder interviewer to ask 'According to Wikipedia, you were a hunt saboteur'; in May 2024 that interview was cited back onto the inflated 2007 wording and remains live at HEAD.",
-      "sha256_fingerprint": "8a5403639fe50d9bfcca6549d5a106fad5bead0ae7b571271dc4951da87820fc"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Walker confirmed limited participation in response to a question drawn from Wikipedia. The interview cannot substantiate his claimed reputation.",
+      "sha256_fingerprint": "8546db0483338f730762312f4a5969f69438c74f8f64f9a8646e3d19b8983889"
     },
     {
       "cito_id": "CITO-10186",
@@ -1991,19 +2027,19 @@
       "claim_text": "The Creditanstalt's bankruptcy and its impact in producing a global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party in which they further blamed the Jews for German and international economic and social troubles.",
       "t0_date": "2014-03-18",
       "t0_revid": 600114890,
-      "t1_stated_date": "2023-02-02",
-      "t1_verified_date": "2023-02-02",
+      "t1_stated_date": null,
+      "t1_verified_date": null,
       "t1_publisher": "The Rothschild Archive",
       "t1_url": "https://web.archive.org/web/20230311210105/https://guide-to-the-archive.rothschildarchive.org/the-vienna-banking-house/depts/the-creditanstalt",
       "t2_date": "2023-03-11",
       "t2_revid": 1144108193,
-      "lag_years": 8.88,
+      "lag_years": null,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "A 36-word sentence composed on English Wikipedia's Creditanstalt article in 2014 ('provided a major propaganda opportunity for Adolf Hitler and the Nazi Party: it allowed them to further blame Jews for German and international economic and social troubles') was copied verbatim onto The Rothschild Archive's institutional guide between Oct 2022 and Feb 2023 and cited back onto Wikipedia in March 2023, where it remains live.",
-      "sha256_fingerprint": "e8f89507cb335cd4cd9bf654fd7cba44ff049fee018cfb829cbcce3e87d225d7"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "A guide to the banking crisis shares a distinctive phrase with Wikipedia. In 2023 the guide replaced a broken reference on the same sentence.",
+      "sha256_fingerprint": "153ea57248cd0ac070159bed1befb0002c8f32e4d7bd15f1df8304a976bc45a5"
     },
     {
       "cito_id": "CITO-10187",
@@ -2037,19 +2073,19 @@
       "claim_text": "In 1944, during World War II, Joachim Hänsler of Germany's Ordnance Office proposed the first theoretically viable railgun.",
       "t0_date": "2008-10-16",
       "t0_revid": 245674192,
-      "t1_stated_date": "2008-12-24",
-      "t1_verified_date": "2008-12-24",
+      "t1_stated_date": null,
+      "t1_verified_date": null,
       "t1_publisher": "Muad Al Khaldi (King Fahd University of Petroleum and Minerals)",
       "t1_url": "https://web.archive.org/web/20160304095823/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf",
       "t2_date": "2015-08-22",
       "t2_revid": 677368244,
-      "lag_years": 0.19,
+      "lag_years": null,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced Oct 2008 sentence on Railgun ('During World War II the idea was revived by Joachim Hänsler of Germany's Ordnance Office, and an electric anti-aircraft gun was proposed') was copied verbatim two months later into a Dec 2008 KFUPM undergraduate PDF that explicitly cited en.wikipedia.org/wiki/Railgun as Reference [2]; in Aug 2015 that student PDF was cited back onto Railgun and remains live at HEAD.",
-      "sha256_fingerprint": "2ab4471409e3b39a9e17868cb3034364591703816612f68e15b35eba1dd96a3e"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "A student report and Wikipedia use much the same words to describe Joachim Hänsler’s proposal for an electric anti-aircraft gun. An earlier engineering study offers an independent route to the history.",
+      "sha256_fingerprint": "76c6f38855935af9e5fb724bbf80c670ce8388d080b5c4f3169cbd37d0b1df54"
     },
     {
       "cito_id": "CITO-10189",
@@ -2290,19 +2326,19 @@
       "claim_text": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th National Hockey League All-Star Game in Toronto.",
       "t0_date": "2008-04-04",
       "t0_revid": 203184932,
-      "t1_stated_date": "2024-02-06",
-      "t1_verified_date": "2024-02-06",
+      "t1_stated_date": null,
+      "t1_verified_date": null,
       "t1_publisher": "Sportskeeda",
-      "t1_url": "https://web.archive.org/web/20251008001122/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear",
+      "t1_url": "https://web.archive.org/web/20240615220721/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear",
       "t2_date": "2024-06-15",
       "t2_revid": 1229276966,
-      "lag_years": 15.84,
+      "lag_years": null,
       "had_cn_tag": true,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced April 2008 claim on List of NHL mascots crediting Toronto Maple Leafs mascot Carlton the Bear with chairing a 'first annual Mascot Summit in 2000' sat flagged with [citation needed] for 12 years, mutated via Fandom into the chronological impossibility '69th All-Star Game held in Toronto in 2000', was echoed verbatim by Sportskeeda in February 2024, and was cited back in June 2024 to clear the 12-year tag.",
-      "sha256_fingerprint": "abacf435c99cf271cd88fc17b6a0622f4c9b6047d80a1a1df550c31f2f84bb4e"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "The archive preserves Sportskeeda’s conflicting date and game number just six seconds after Wikipedia added the citation. The trail leaves open how the discrepancy arose.",
+      "sha256_fingerprint": "191bb6e5f23e92ab5e37882422c507f095cfa0321bcc67e1a01a1907895002c9"
     }
   ]
 }

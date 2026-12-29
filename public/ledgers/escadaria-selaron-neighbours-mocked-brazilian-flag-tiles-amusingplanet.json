@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2016/06/the-selaron-steps-of-rio-de-janeiro.html",
       "title": "The Selaron Steps of Rio de Janeiro",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "At first, neighbors mocked him for his choice of colors, as he covered the steps in fragments of blue, green and yellow tiles – the colors of the Brazilian flag, but he remained undeterred. ... Sources: Wikipedia / The Guardian",
+      "verbatim_echo_quote": "At first, neighbors mocked him for his choice of colors",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -58,5 +58,14 @@
     ],
     "summary": "Revision diffing verified that revid 227487112 (2008-07-23, parent 227468980) introduced the unsourced 28-word UK-spelled sentence 'At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag.' Nearly eight years later, with the sentence completely unchanged and unsourced at T1-1d (revid 719586287, 2016-05-10), Kaushik Patowary's Amusing Planet post (2016-06-27, HTTP 200) copied all 28 words in lockstep—merely converting UK 'neighbours'/'colours' to US 'neighbors'/'colors' while keeping the exact en-dash clause—and explicitly hyperlinked Escadaria_Selarón on English Wikipedia in its 'Sources: Wikipedia / The Guardian' footer. Ten years after T1 (and 18 years after T0), revid 1368888447 (2026-08-11, 'added missing citation') attached Amusing Planet directly onto that sentence, where it remains live at HEAD (oldid=1385001627)."
   },
-  "sha256_fingerprint": "5ffbd7fb9b8182b3b6b09274a42e9ad2c18a3eafa4e4e9f4ecc3a88dc3e9b5d9"
+  "sha256_fingerprint": "d7e5063c647694333d239528cdd75e318590d113d8926a9dedb6a73af89ae4f3",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The paragraph describes the neighbors’ mockery and lists blue, green and yellow in that order. The source list credits Wikipedia and The Guardian."
+      ]
+    }
+  ]
 }

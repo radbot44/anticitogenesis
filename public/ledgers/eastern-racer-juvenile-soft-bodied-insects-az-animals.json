@@ -9,14 +9,14 @@
   "core_anchor": "soft-bodied insects",
   "timeline": {
     "t0_origin": {
-      "revid": 54083646,
-      "parentid": 50990190,
-      "timestamp": "2006-05-19T20:12:15Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?diff=54083646&oldid=50990190",
-      "edit_comment": "minor edits",
-      "created_with_article": false,
+      "revid": 50925275,
+      "parentid": 0,
+      "timestamp": "2006-04-30T19:09:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=50925275",
+      "edit_comment": "Article creation with the juvenile diet passage and a list of references.",
+      "created_with_article": true,
       "unsourced_at_birth": true,
-      "verbatim_clause": "Juveniles often consume soft-bodied [[insect]]s, such as [[cricket]]s and [[moth]]s."
+      "verbatim_clause": "Juveniles often consume soft bodied [[insect]]s, such as [[cricket]]s and [[moth]]s."
     },
     "t1_minus_1d_snapshot": {
       "revid": 1081990234,
@@ -39,14 +39,15 @@
       "timestamp": "2022-07-27T17:08:27Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1100780263&oldid=1081990234",
       "edit_comment": "/* Behavior */",
-      "cleared_citation_needed_tag": true
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "The earliest page listed relevant references. The later citation accompanies a broader diet statement and cannot verify the original list of examples."
     },
-    "lag_years_t0_to_t1": 15.96,
+    "lag_years_t0_to_t1": 16.02,
     "launder_delay_days_t1_to_t2": 82,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W22-01",
     "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 1",
@@ -54,9 +55,25 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "2001-10-01",
     "prior_art_citations": [
-      "Shewchuk, C. H., & Austin, J. D. (2001), 'Food habits of the racer (Coluber constrictor mormon) in the northern part of its range', The Herpetological Journal, 11(4), documenting insectivory in juvenile and small Coluber constrictor."
+      "Shewchuk, C. H., & Austin, J. D. (2001), 'Food habits of the racer (Coluber constrictor mormon) in the northern part of its range', The Herpetological Journal, 11(4), documenting insectivory in juvenile and small Coluber constrictor.",
+      {
+        "date": "2002",
+        "title": "A. Hastings, Coluber constrictor, Animal Diversity Web",
+        "url": "https://animaldiversity.org/accounts/Coluber_constrictor/",
+        "note": "The food habits section identifies insects and spiders among juvenile prey. The page credits the account to Hastings in 2002."
+      }
     ],
-    "summary": "Binary bisection across Eastern racer's 2006–2022 history isolated revid 54083646 (2006-05-19, parent 50990190) as the unsourced birth of 'Juveniles often consume soft-bodied insects, such as crickets and moths.' By April 2011 the sentence was tagged {{Citation needed|date=April 2011}}, remaining unsourced at revid 1081990234 (2022-04-10). On 2022-05-06, A-Z Animals published its Eastern Racer profile explicitly listing 'Wikipedia / Accessed May 3, 2022' as its lead source while mirroring both juvenile insect/invertebrate diet and Wikipedia's geographic distribution list ('United States east of the Rocky Mountains... Mexico, Belize, Guatemala'). On 2022-07-27 (revid 1100780263), an editor cleared the 11-year-old [citation needed] tag by attaching A-Z Animals directly to the clause, where it remains live at HEAD (oldid=1387339813)."
+    "summary": "The earliest page listed relevant references. The later citation accompanies a broader diet statement and cannot verify the original list of examples."
   },
-  "sha256_fingerprint": "fbca4eb615880498fc3a89b56bf215100029e90e70b4bad42d1aba9e663338e0"
+  "sha256_fingerprint": "ed9b046f5cb435df00b65b220ed04bc62fa50e9751b94781af1aebc9cceca0cf",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The creation revision 50925275 already names crickets and moths and lists Iowa Herpetology and Michigan’s Animal Diversity Web as general references. The latter describes juvenile insect and spider prey in an account dated 2002. The historical Iowa page could not be inspected. At revision 1100780263 Wikipedia removed the two examples and cited A-Z Animals for a broader diet. The source discusses insects and small invertebrates, leaving the soft-bodied restriction unsupported.",
+        "Revision 54083646 changed the hyphenation. The creation text already names the prey."
+      ]
+    }
+  ]
 }

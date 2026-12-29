@@ -3,7 +3,7 @@
   "checked_at": "2026-12-29T17:35:02Z",
   "cases": {
     "CASE-0001": {
-      "fingerprint": "a99e41cd2299afaa5de6e074cf258651705a7ada36c6d1495082327f0416de0b",
+      "fingerprint": "da06391f40ff42406796378e423e4a69014c2506a3ce7bd50c08a20d76678b5d",
       "head": {
         "revid": 1391540160,
         "parentid": 1383005969,
@@ -17,7 +17,7 @@
       }
     },
     "CASE-0002": {
-      "fingerprint": "c2633aba996f005ae2bf17de9caa2d0dfe0b156199743b0940f37f5b0e7d9cab",
+      "fingerprint": "a341cfcbe504a2d3ae4e3664d01f88c7a4f7a3e6db314d7b69a9d3227224fced",
       "head": {
         "revid": 1378265819,
         "parentid": 1348455568,
@@ -26,16 +26,17 @@
       "state": "LIVE"
     },
     "CASE-0003": {
-      "fingerprint": "bafd6d711b4282b8d05d7fd13f601ad12799ae4e1cae999b60179560b3079635",
+      "fingerprint": "f0dddf38a02f6b4dcee1396069a962bc74af6b8173dc66ad188a94623cdede46",
       "head": {
         "revid": 1392853250,
         "parentid": 1392853084,
         "timestamp": "2026-12-22T15:43:05Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Historic Mysteries remains on the account of Gao’s specialized river hunters. The wording has changed."
     },
     "CASE-0004": {
-      "fingerprint": "7c7b0e81f26099346f7974468d4ff43043a8a37af9f6745b361ae94e62175016",
+      "fingerprint": "bc341a53d862981d91351316bc0fe41d57066d865850685c35a0401c5679ee98",
       "head": {
         "revid": 1385968127,
         "parentid": 1368600817,
@@ -44,16 +45,22 @@
       "state": "LIVE"
     },
     "CASE-0005": {
-      "fingerprint": "bc33cc49d1d34eac8387e41eb1a6e7d08a1e0a8c6cb03146a908dff5155b2f9d",
+      "fingerprint": "d7525f7e223697f7111c2556156b94d75aed5e16cc52a65502deece624329ac4",
       "head": {
         "revid": 1391900362,
         "parentid": 1391539804,
         "timestamp": "2026-12-16T16:00:01Z"
       },
-      "state": "UNCERTAIN"
+      "state": "FIXED",
+      "review_note": "The Tim Burton account and Den of Geek footnote were removed together.",
+      "removal": {
+        "revid": 1391539804,
+        "timestamp": "2026-12-14T22:18:59Z",
+        "parentid": 1381007833
+      }
     },
     "CASE-0006": {
-      "fingerprint": "64e14bf06af74a4b21c069ca6d265bc27c6ec2590ebe255565f3a24176c90147",
+      "fingerprint": "a2a7aa363c7338598ec32e10e6f076d026efcb27275350896f2b584861a579c9",
       "head": {
         "revid": 1369358874,
         "parentid": 1358084702,
@@ -68,10 +75,11 @@
         "parentid": 1358411668,
         "timestamp": "2026-07-04T11:12:13Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The Messy Nessy link beside the 1,100-theater figure uses a different dated path for the same article about Race."
     },
     "CASE-0008": {
-      "fingerprint": "68c2e667f174beb5887a0fbf73dfa82135db868a56b521f0e63d553c57132867",
+      "fingerprint": "feb1e59ba96085030f4eac2ae92897cd69f31981fd52d48221385369602fe0ec",
       "head": {
         "revid": 1348420179,
         "parentid": 1305773154,
@@ -98,7 +106,7 @@
       "state": "LIVE"
     },
     "CASE-0011": {
-      "fingerprint": "784ecd0118e9f74e75005d8e82b3d9b360c273bc63e4f60be9338aed86d2bc0e",
+      "fingerprint": "e2bc5303dc77f44ecf7dceb989bf8156e4524f1a3004ff594e07198050571272",
       "head": {
         "revid": 1391539935,
         "parentid": 1375974533,
@@ -112,16 +120,22 @@
       }
     },
     "CASE-0012": {
-      "fingerprint": "07807c662556612757b4b1b3ec242408626523fb783ed5a58d0bfe8f4c138e76",
+      "fingerprint": "deaf90ad36065f15c657bc6b9c95871e9254d17b613d6cfa6676bc6dba5c7828",
       "head": {
         "revid": 1393563010,
         "parentid": 1393080536,
         "timestamp": "2026-12-27T18:00:43Z"
       },
-      "state": "UNCERTAIN"
+      "state": "FIXED",
+      "review_note": "The edit deletes the Mitch Buchannon casting anecdote and its reference.",
+      "removal": {
+        "revid": 1391539716,
+        "timestamp": "2026-12-14T22:17:59Z",
+        "parentid": 1389985357
+      }
     },
     "CASE-0013": {
-      "fingerprint": "50d8f87ca10c89c8c8681bd785213573e78cb23452873c182a0e272f1ed2f155",
+      "fingerprint": "b50ee00e4ea51f74672c78080b52a4babe022e7b3508a697423bcc1e685ccc0f",
       "head": {
         "revid": 1392848844,
         "parentid": 1392811992,
@@ -141,7 +155,8 @@
         "parentid": 1367415934,
         "timestamp": "2026-11-01T01:35:07Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The operating-handle passage still cites the TBM article via its older May 2018 URL."
     },
     "CASE-0015": {
       "fingerprint": "832552d4b925f44f7142a88a460876eff9bc14aabb78af59180cd2109833f201",
@@ -150,7 +165,8 @@
         "parentid": 1387098847,
         "timestamp": "2026-12-09T16:55:50Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The NHK poll result uses a named reference to Tokyo Weekender."
     },
     "CASE-0016": {
       "fingerprint": "59e7f8428d80649505be823af90f9def0c60e7ead7baeb20d48bf0c474101d3d",
@@ -180,7 +196,7 @@
       "state": "LIVE"
     },
     "CASE-0019": {
-      "fingerprint": "b8cc97b47a0d51c8bd0d907474c7786bc414f3b055c2b15917bd0d85a7219889",
+      "fingerprint": "c8cb266be47de9be9bc8e8665f98f6c8ffed57e6511f27b85011d7a9c0d44efe",
       "head": {
         "revid": 1391578065,
         "parentid": 1313108641,
@@ -194,16 +210,22 @@
       }
     },
     "CASE-0020": {
-      "fingerprint": "b1799fdb1037d0f20c680957edba1f1cb74420279c2cca1a616989b608b4ceca",
+      "fingerprint": "bd399dd65d327c6fcda5183a0df43124fd05dd98145385818be53058eb3ca1d8",
       "head": {
         "revid": 1393644405,
         "parentid": 1392827757,
         "timestamp": "2026-12-28T05:29:32Z"
       },
-      "state": "UNCERTAIN"
+      "state": "FIXED",
+      "review_note": "The account of rewriting and recording the album with Wylde was removed.",
+      "removal": {
+        "revid": 1391578178,
+        "timestamp": "2026-12-15T02:44:49Z",
+        "parentid": 1391061185
+      }
     },
     "CASE-0021": {
-      "fingerprint": "5f129bd3367f906b5f5c1ecd45bb1701918b44a4da96741f4708fce1a63dea4e",
+      "fingerprint": "419cc93fc2b33d92ceeb8da0161c94d0d85c5368dd6f67f98fc935befd3356e2",
       "head": {
         "revid": 1391578390,
         "parentid": 1390880808,
@@ -217,7 +239,7 @@
       }
     },
     "CASE-0022": {
-      "fingerprint": "a053f1664e11a6940055fbb153a8129f047e0a915ed74a7083e53e7d8a3854d1",
+      "fingerprint": "70d0d83d79b2a562383278fb607919ee5b9d6aaf9fb552cf6678535cc71f8d66",
       "head": {
         "revid": 1393823870,
         "parentid": 1392836283,
@@ -231,7 +253,7 @@
       }
     },
     "CASE-0023": {
-      "fingerprint": "28323f98d57224cacbde8b7045986f858c00afe38418c3a848883b7ce60a1b4b",
+      "fingerprint": "4bc6d712c24021eac8178889ae8de0363c6dc9632eb26fe0113cf77bb8a615bb",
       "head": {
         "revid": 1381192351,
         "parentid": 1381189406,
@@ -246,7 +268,13 @@
         "parentid": 1392262176,
         "timestamp": "2026-12-29T15:26:55Z"
       },
-      "state": "UNCERTAIN"
+      "state": "FIXED",
+      "review_note": "The phonology comparison and TheCollector link disappeared together.",
+      "removal": {
+        "revid": 1391578678,
+        "timestamp": "2026-12-15T02:47:31Z",
+        "parentid": 1391351393
+      }
     },
     "CASE-0025": {
       "fingerprint": "7d1c8c580ee6056ff6ba471598b6f29e0d9111e3bfa3ac8c2a0580804734ace1",
@@ -264,7 +292,8 @@
         "parentid": 1369343393,
         "timestamp": "2026-12-12T18:06:00Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "The forty-camera figure and the Messy Nessy footnote on Babbage occupy different sentences. Coverage is ambiguous."
     },
     "CASE-0027": {
       "fingerprint": "70c11041acc76252318e568ec9e1f8cd7409a4e5c6141f5449cf3ad9cdeb5cc7",
@@ -273,7 +302,13 @@
         "parentid": 1383081019,
         "timestamp": "2026-12-15T02:48:04Z"
       },
-      "state": "UNCERTAIN"
+      "state": "FIXED",
+      "review_note": "The plots passage lost the cited Japan article.",
+      "removal": {
+        "revid": 1391578767,
+        "timestamp": "2026-12-15T02:48:04Z",
+        "parentid": 1383081019
+      }
     },
     "CASE-0028": {
       "fingerprint": "615c1b1c4ab3599e69d99158fce0ec24cd2d5af5987675015415caa5170ff18c",
@@ -282,7 +317,8 @@
         "parentid": 1371820401,
         "timestamp": "2026-11-27T03:53:23Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Tokyo Weekender still appears with the description of smoking a kiseru at the beginning and end."
     },
     "CASE-0029": {
       "fingerprint": "f60a39a29d068b8f8be0030279f08c76f14e6ee2596cd40c6e7d204a4df59bbc",
@@ -309,10 +345,11 @@
         "parentid": 1384830470,
         "timestamp": "2026-12-10T17:41:34Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The reference beside the Mr. Nesquik box claim resolves to the same Untold Truth article."
     },
     "CASE-0032": {
-      "fingerprint": "7a6896711f09219c079d3d0b6aa7d1d62c24a9f7d1a0280036d492ca524df9f9",
+      "fingerprint": "9fa547f84eeede4705bfc5c98805121ed5e3a476e72a57471b73faf572c5a3cb",
       "head": {
         "revid": 1393567047,
         "parentid": 1393567024,
@@ -321,7 +358,7 @@
       "state": "LIVE"
     },
     "CASE-0033": {
-      "fingerprint": "5a1cace9105a168f93c1b7ae8dcd95bb8000266bff102a16f02aff1605a14817",
+      "fingerprint": "f5650ed64d62478db543d697ea85a2de0eee4e56594d43038c43f3d9568e70ac",
       "head": {
         "revid": 1393346665,
         "parentid": 1392915824,
@@ -345,7 +382,8 @@
         "parentid": 1366981857,
         "timestamp": "2026-07-31T06:08:52Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The food engineer passage links to Historic Mysteries under a different slug."
     },
     "CASE-0036": {
       "fingerprint": "7cb78757cb170d67fc9f22e7b9e97ff367c3ad543524ffb9d61a0210587e3abc",
@@ -354,7 +392,8 @@
         "parentid": 1334715311,
         "timestamp": "2026-08-21T23:46:50Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The Carver passage retains Mental Floss with an encoded nonbreaking space in the link."
     },
     "CASE-0037": {
       "fingerprint": "8e79830f75fc665cc60ed4acb187e6aaec09b48eadab908f93bbc5a157583488",
@@ -366,7 +405,7 @@
       "state": "LIVE"
     },
     "CASE-0038": {
-      "fingerprint": "a44ef1a40d2fd81e8ca0825ac26c214ecc7c2a731982238657d63a6299425d66",
+      "fingerprint": "d1404b0cb79300988d703dfaf3dcdbc3a49c2a0d16909d4a77a1d12933e55cdc",
       "head": {
         "revid": 1386454123,
         "parentid": 1381301540,
@@ -384,7 +423,7 @@
       "state": "LIVE"
     },
     "CASE-0040": {
-      "fingerprint": "d3bcb3b4e7705030021a0e8f2800ec3df64702d6111f3fa97fd97442c9b22db2",
+      "fingerprint": "36db0cc8105fb6eece031abb8bd0df6b75e1d67ea1f9aa9b58aa76a6ff271f02",
       "head": {
         "revid": 1391500913,
         "parentid": 1391365644,
@@ -393,16 +432,17 @@
       "state": "LIVE"
     },
     "CASE-0041": {
-      "fingerprint": "9eea9f52622026b39fd41cc1d9ba3a5d69aa785cdbfc9efb3009aa6fca186722",
+      "fingerprint": "567eda80dd6148effe6944eef227a04d1cc4099243be5e291e67d5acdfd4035f",
       "head": {
         "revid": 1393721223,
         "parentid": 1391307258,
         "timestamp": "2026-12-28T18:18:15Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The redubbing account now names Davidson and retains the same article."
     },
     "CASE-0042": {
-      "fingerprint": "d0c21562f3c173aa4a6b2eba01a75d5d793e43ca00f9b510b27c6bce8686c22f",
+      "fingerprint": "e16dd7b1ac84841959ec2adf2220bf7e8362a222513111dbb61c48cb3243f67c",
       "head": {
         "revid": 1380918311,
         "parentid": 1380918210,
@@ -411,16 +451,17 @@
       "state": "LIVE"
     },
     "CASE-0043": {
-      "fingerprint": "3782dd317d81b665aa2890d7790192b1d63708de1d9f4048b03e8271fffe6e91",
+      "fingerprint": "76fe603c31b4eda3093bfa892f46d1d5afd8f19215c305affcd93fe710036a25",
       "head": {
         "revid": 1381054398,
         "parentid": 1381051669,
         "timestamp": "2026-10-19T18:44:35Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The infobox uses Game Rant for the Japanese end date. The source gives the year alone."
     },
     "CASE-0044": {
-      "fingerprint": "cd42a529d74b90d21697011235da74f0c3ee55e53bfc4a1cb581f617ed8fbff8",
+      "fingerprint": "595ae0d5f4f7542c94f320eb00e4fcc13d685dafa5259a51b6bf9331367d48a8",
       "head": {
         "revid": 1393726786,
         "parentid": 1393210004,
@@ -435,7 +476,8 @@
         "parentid": 1380004091,
         "timestamp": "2026-10-13T05:33:57Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The sugar-to-flakes account uses the older Mental Floss link."
     },
     "CASE-0046": {
       "fingerprint": "40bb227f7fc0f8bc491d989ce6eb95b2c1cb80475203c35d5cd57d6b326066cf",
@@ -447,7 +489,7 @@
       "state": "LIVE"
     },
     "CASE-0047": {
-      "fingerprint": "e12f6e01be58f56afbeae44e725a1b07bc30053b4ee9b0d3605df986af63fbf2",
+      "fingerprint": "1863ade2fd39419f7878a84555ca964d54e469c4dbd2972a42e672945ce3ac3e",
       "head": {
         "revid": 1387237836,
         "parentid": 1385509042,
@@ -456,13 +498,14 @@
       "state": "LIVE"
     },
     "CASE-0048": {
-      "fingerprint": "3ea1cbc4e8573b547bd339edbbc88bcd7b1d41b36c4c573fd8cd01a146163f5c",
+      "fingerprint": "d9cef8458295afac17c70573baf6a1518b73f8563d7b231097e963ccaed4d23c",
       "head": {
         "revid": 1358696134,
         "parentid": 1352286847,
         "timestamp": "2026-06-10T10:08:35Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The reference named :0 on the husband’s correct guess points to Cheat Sheet."
     },
     "CASE-0049": {
       "fingerprint": "865db5d5ea0f55ef52d2962fbe0afba8bb6a5e7736c42ca3f57bdeb095740622",
@@ -474,25 +517,27 @@
       "state": "LIVE"
     },
     "CASE-0050": {
-      "fingerprint": "c8012b62a983879f1058645f9be83acd8bf967b223924e4bf75924c67d59495d",
+      "fingerprint": "23d3f2c08229dfe49ef90c00deea33d2b8b1432c4bb02f8254a30d56e029d3c7",
       "head": {
         "revid": 1390520727,
         "parentid": 1360637632,
         "timestamp": "2026-12-09T19:03:02Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "The cited fire report gives a different gas from the current text. The false figure cannot be treated as a surviving match."
     },
     "CASE-0051": {
-      "fingerprint": "06e97d5517cdd61ab122d17cddc3d8e77fbd57aa7db43044b946e04eda612576",
+      "fingerprint": "a795ace0df87ab3ebea87f66e77292a574850625fe672a5937f66f857758e105",
       "head": {
         "revid": 1392878789,
         "parentid": 1392878752,
         "timestamp": "2026-12-22T19:34:15Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The January 1 wording still has the citation. The article gives only the month of the album release."
     },
     "CASE-0052": {
-      "fingerprint": "3b87a26d95d159171c6235dc5ecc79ce64136a408ccc68fd3e0b91e853aa042e",
+      "fingerprint": "9be96ce799c578b5328e815d69905940d92cffb58eb093a1d299e43b7e9738a7",
       "head": {
         "revid": 1379245087,
         "parentid": 1361662299,
@@ -507,7 +552,8 @@
         "parentid": 1393014393,
         "timestamp": "2026-12-23T18:23:17Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The country list containing Australia and Austria retains The Daily Meal."
     },
     "CASE-0054": {
       "fingerprint": "7d36b7eb3a7e86ede70d9fdc7aadedc2743cae2bda8cd9c323425f0d141fc9f3",
@@ -516,7 +562,8 @@
         "parentid": 1381460326,
         "timestamp": "2026-11-10T05:32:05Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The George Wade Bigner passage retains The Daily Meal."
     },
     "CASE-0055": {
       "fingerprint": "f0002141313babcc62f686cb326737fa86f0fb44aaed643fa94c34ee76a99491",
@@ -525,7 +572,8 @@
         "parentid": 1381796088,
         "timestamp": "2026-10-24T21:34:03Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The missing-teeth detail cites the same article via its shorter historical URL."
     },
     "CASE-0056": {
       "fingerprint": "fa452bbf063783730d652a4c739239b44fa4e3dc0c501cae99e712bbb06a6b38",
@@ -534,7 +582,8 @@
         "parentid": 1390897499,
         "timestamp": "2026-12-27T20:01:59Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The commercial failure description links to the third page of the WhatCulture article."
     },
     "CASE-0057": {
       "fingerprint": "9b6a45f5256f9248b92ab4c7daef587a5d2263d147a68a41db71e56c652169c4",
@@ -543,10 +592,11 @@
         "parentid": 1392022486,
         "timestamp": "2026-12-28T03:46:16Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The Super Bowl IX entry on Mary Tyler Moore retains the Yardbarker link with a fragment."
     },
     "CASE-0058": {
-      "fingerprint": "b8bff0fd27702f1b5c4a439fa238a0269a4f426f100d9bbbf766369072a591a7",
+      "fingerprint": "140b0f106c5d437e2501b354e8a83ba2f92ceb8e585213bd64312a299bc58975",
       "head": {
         "revid": 1391700785,
         "parentid": 1391699161,
@@ -555,7 +605,7 @@
       "state": "LIVE"
     },
     "CASE-0059": {
-      "fingerprint": "f47b14feefcc10f38d0c32a4f6a4f1d7b325b43a91f381081593d42be54c80ba",
+      "fingerprint": "a59450615bfdf40413842604ef5fc763224bc4d1518c23ecaa6bb54f93787f4c",
       "head": {
         "revid": 1385918767,
         "parentid": 1362276321,
@@ -573,43 +623,47 @@
       "state": "LIVE"
     },
     "CASE-0061": {
-      "fingerprint": "a4ad8f265269604a55eca9932af12bdf7fb08a2a71944e4a666296e742d67716",
+      "fingerprint": "4c2fff8a1e69002891fabf962bcbd7ce5a4f126aed6f671817c0b0583ac98e7a",
       "head": {
         "revid": 1393008434,
         "parentid": 1393008421,
         "timestamp": "2026-12-23T17:22:02Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "Quartz is cited on dimensions. Mashed appears later in the marketing passage. Its scope is unclear."
     },
     "CASE-0062": {
-      "fingerprint": "3939f31dd81c0794139abce872bffe990b69dc5626fc10a01521b5156c0fc0ab",
+      "fingerprint": "92fa3981a2fa421f26857dd96efbc65f2ac2436d5dfb9d681ec610bfba1b9044",
       "head": {
         "revid": 1367230999,
         "parentid": 1349677896,
         "timestamp": "2026-08-01T21:20:16Z"
       },
-      "state": "UNCERTAIN"
+      "state": "NO_RETURN",
+      "review_note": "Ultimate Classic Rock names Starr among the guests. Revision 1076625474 removed the credit. No inline citation back to this article was established."
     },
     "CASE-0063": {
-      "fingerprint": "3fd3504ca952c2788b8d9829356c29acc38ca25597650a83a59c660fe8e0b2b7",
+      "fingerprint": "0fbca6ad6ac1ad1fbb57b9b846bd6d2024948aef57f07b95e92ca2d95647f8f6",
       "head": {
         "revid": 1391020939,
         "parentid": 1391018306,
         "timestamp": "2026-12-11T23:10:35Z"
       },
-      "state": "UNCERTAIN"
+      "state": "NO_RETURN",
+      "review_note": "The ten-million worldwide figure recurred in Louder. The Billboard citation concerns US sales, a different measure."
     },
     "CASE-0064": {
-      "fingerprint": "cddd49ce7044ff6d8a43a6ff780d4c5969140d390a4dec2b79a93609e18de4a5",
+      "fingerprint": "28529594dcbcc2f93c019e7424edfbe0dca1c0b3aca095ea1baca21434fd3a1d",
       "head": {
         "revid": 1384229123,
         "parentid": 1381995018,
         "timestamp": "2026-11-07T06:33:55Z"
       },
-      "state": "UNCERTAIN"
+      "state": "NO_RETURN",
+      "review_note": "Louder repeats fourteen million worldwide. A US certification measures another market. No citation returning that figure to Wikipedia was located."
     },
     "CASE-0065": {
-      "fingerprint": "d54e57b85244a3291f5449c7e17755d8966fbf64a4074e033f4f8c87dfe02320",
+      "fingerprint": "4f90662b9e26041ab7ce0495f39b4993c05cc6c182d47e47ca14692e1bb40cd3",
       "head": {
         "revid": 1363484625,
         "parentid": 1353696278,
@@ -618,43 +672,52 @@
       "state": "TAGGED"
     },
     "CASE-0066": {
-      "fingerprint": "bf9644f24bd54369602d912067071c1cbc54cca9a4e238a802f4e5512737f8a9",
+      "fingerprint": "618161675f24436dd77637af96aa7f768d64c30d710e84d7e0eced7ecff6599b",
       "head": {
         "revid": 1383060557,
         "parentid": 1383040902,
         "timestamp": "2026-10-31T19:49:01Z"
       },
-      "state": "UNCERTAIN"
+      "state": "TAGGED",
+      "review_note": "Japan Rail Atlas is tagged at the terminus. The warning and reference are separate from the gloss."
     },
     "CASE-0067": {
-      "fingerprint": "d66e04cbb1335117fb54c46bb9f9a83750b87227f3de4d031a9b405bce0f49c5",
+      "fingerprint": "f4d8e59686a73a530a143c0abeb705bdac13a80b455b1a0297f03c7c7fb7902f",
       "head": {
         "revid": 1385079678,
         "parentid": 1385079489,
         "timestamp": "2026-11-11T19:50:06Z"
       },
-      "state": "UNCERTAIN"
+      "state": "TAGGED",
+      "review_note": "The Grandstand fantasy-league account carries a circularity warning with RotoWire."
     },
     "CASE-0068": {
-      "fingerprint": "8349c913b5acc9dba54e123ffad26984184bca4bbdfe2ee1b623dd2c3ef05488",
+      "fingerprint": "78d69bf261171bed5253a15e554fd3049940e9105962e54d3aacc33bde2d1923",
       "head": {
         "revid": 1355727712,
         "parentid": 1307780000,
         "timestamp": "2026-05-23T15:28:15Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The female Homer attribution and book citation were removed. The passage in the book remains unconfirmed.",
+      "removal": {
+        "revid": 1125988916,
+        "timestamp": "2022-12-06T23:23:08Z",
+        "parentid": 1104618783
+      }
     },
     "CASE-0069": {
-      "fingerprint": "9f5d44ecfc6bb558d3f7a1d3834b7bc20146112dc4383a46a62f73fefd9e3947",
+      "fingerprint": "b9ff2a8d9a954d70c6e73f3daecd247f3b2dc6bf586467c6839c2464b0147061",
       "head": {
         "revid": 1393511865,
         "parentid": 1391397068,
         "timestamp": "2026-12-27T08:52:08Z"
       },
-      "state": "LIVE"
+      "state": "TAGGED",
+      "review_note": "The VarietyObit reference on the producer’s award has a Circular reporting? warning."
     },
     "CASE-0070": {
-      "fingerprint": "adb667ed2ed2883eb72f747ed605a061f391257c3928a09a2e2b41f05a40e3d2",
+      "fingerprint": "355b51788f56db83b20247af914e0bfb8a47925ef534711208d2c950e534e6ce",
       "head": {
         "revid": 1390714583,
         "parentid": 1387918269,
@@ -663,7 +726,7 @@
       "state": "TAGGED"
     },
     "CASE-0071": {
-      "fingerprint": "1c5bef725cad6bff39a5318ac77226b0b5707c5bbae62cfe7d6801eebba5e673",
+      "fingerprint": "ef2241d5beaa71efdf9b55031dbb2707f508d7760d4be6d6f1017ce27ada88bd",
       "head": {
         "revid": 1383410046,
         "parentid": 1379667346,
@@ -677,85 +740,114 @@
       }
     },
     "CASE-0072": {
-      "fingerprint": "cfc55034a83806dffdec9d3e853e2bd6792ae7df51ec5b79118579dbb0fab3d4",
+      "fingerprint": "0efe7b572ac126a66f97eeedce7b80e7d88be1fa3094667e892b0aaa4349549b",
       "head": {
         "revid": 1378628062,
         "parentid": 1366186599,
         "timestamp": "2026-10-05T09:10:59Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "Revision 777753385 removed part of the claim. The 1950 date and La Opinión returned before revision 777813017 changed the year to 1959.",
+      "removal": {
+        "revid": 777813017,
+        "timestamp": "2017-04-29T12:39:18Z",
+        "parentid": 777778799
+      }
     },
     "CASE-0073": {
-      "fingerprint": "ef7319b2530498411d09427e62d67b207e7bbc807b4b98df31f1de1af740943c",
+      "fingerprint": "3be471c5275796017b3d290135952e9fe139924a71618280980fa72b172007c6",
       "head": {
         "revid": 1393322674,
         "parentid": 1391441480,
         "timestamp": "2026-12-26T00:55:04Z"
       },
-      "state": "LIVE"
+      "state": "LIVE",
+      "review_note": "The warning follows Empire on the previous sentence. The OtakuKart citation follows the Howie family claim separately."
     },
     "CASE-0074": {
-      "fingerprint": "061e667b612dec6323d2bc75322031ade97f7887280a79f06218ad6e19dab1c1",
+      "fingerprint": "b48a130fb5192a19459478f532c97bb809ea510dc48f4e0f987aff0cb9e2e956",
       "head": {
         "revid": 1393141377,
         "parentid": 1390869429,
         "timestamp": "2026-12-24T14:44:05Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The French ancestry claim was removed. Panay remained for the birth date. A brief restoration without the disputed citation was reversed in revision 1272121902.",
+      "removal": {
+        "revid": 1089244832,
+        "timestamp": "2022-05-22T18:23:33Z",
+        "parentid": 1089223417
+      }
     },
     "CASE-0075": {
-      "fingerprint": "075ab3bfcccb25cd61b1c8221c0f65f4ace3c2b28f4ce0af9bec6ef81bc5000e",
+      "fingerprint": "867270ec7a185a72ef807c47a25fb73b157ab457de8dacee70770e982e043034",
       "head": {
         "revid": 1390798554,
         "parentid": 1388608748,
         "timestamp": "2026-12-11T00:43:28Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The Screen Rant citation accompanies the clean socks entry in the rules table."
     },
     "CASE-0076": {
-      "fingerprint": "d30e034429056b131e810c5aa9b57e23d67c740b5e666066bc80f35e9ce57f6a",
+      "fingerprint": "d4e47cf370feb38c458dbfaa234ca782e9cbded62aa5a965278447285f19667b",
       "head": {
         "revid": 1388220642,
         "parentid": 1387952346,
         "timestamp": "2026-11-27T03:33:40Z"
       },
-      "state": "UNCERTAIN"
+      "state": "TAGGED",
+      "review_note": "WhichCar is flagged in the paragraph about derestriction signs and 85th percentile speeds."
     },
     "CASE-0077": {
-      "fingerprint": "08de6b65a4a25e00689812a5febcbc362eccfb403f1fc83349f54f6c4a31ac55",
+      "fingerprint": "fda3766c02cf0fb4ac13ce17846ffb04b27731d5bf58d38f3375633370a06a48",
       "head": {
         "revid": 1388709976,
         "parentid": 1383135722,
         "timestamp": "2026-11-29T17:19:26Z"
       },
-      "state": "UNCERTAIN"
+      "state": "TAGGED",
+      "review_note": "Revision 1388709976 changed population material. The 1866 founding sentence still cites TIME with a circular reporting warning."
     },
     "CASE-0078": {
-      "fingerprint": "7794fec0f3e266c33ba42be677f5f4a9edac51bbeedc5e505393f263866b1caa",
+      "fingerprint": "25c3dde55c79bf427b81304ced032e5e67efd90535a7882a9aa4e2edc95ace71",
       "head": {
         "revid": 1388101501,
         "parentid": 1388099598,
         "timestamp": "2026-11-26T16:21:18Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The title derivation and iMore reference were removed together. A later uncited version was removed in revision 1192681496.",
+      "removal": {
+        "revid": 1076095078,
+        "timestamp": "2022-03-09T09:41:46Z",
+        "parentid": 1075968153
+      }
     },
     "CASE-0079": {
-      "fingerprint": "c0c4e29138d1f53173c7d934075379c3edf573fe5cc2451d95ff510cf9764614",
+      "fingerprint": "0f7380156e24e9386ba2623cfd60c9cad026175637599292f9fcb14b2e84c599",
       "head": {
         "revid": 1393406072,
         "parentid": 1387219872,
         "timestamp": "2026-12-26T17:19:10Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The Hollywood Reporter ceased to support the 1978 date here. Further changes to the year continued through revision 1240125814.",
+      "removal": {
+        "revid": 1240027201,
+        "timestamp": "2024-08-13T02:51:36Z",
+        "parentid": 1240027017
+      }
     },
     "CASE-0080": {
-      "fingerprint": "1710744a2343f36af0f1d08982d152c98322d256a72d0c2ceb51a2d8ce88fd3f",
+      "fingerprint": "106eeeb34b73d2a3b85021f6e461f07519d394dcd769a35c264eee77b562f7f5",
       "head": {
         "revid": 1393676876,
         "parentid": 1393526492,
         "timestamp": "2026-12-28T11:06:53Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Pringle’s Independent article a6759956 appears in Early life with the birth name Melvin James Kaminsky. The infobox placement changed."
     },
     "CASE-0081": {
       "fingerprint": "c372a21c4ed2afd6570d3c085333bdaf910575f9b7c382e4f0ab139fb1001773",
@@ -764,91 +856,141 @@
         "parentid": 1387378858,
         "timestamp": "2026-12-21T10:44:55Z"
       },
-      "state": "UNCERTAIN"
+      "state": "TAGGED",
+      "review_note": "The named reference gem resolves to the Freeden DOI in the UCF passage and carries a circularity warning."
     },
     "CASE-0082": {
-      "fingerprint": "820d56c1860ba2abd5a9f1ecac8514120708255ccb6528acca08fe435c7a7917",
+      "fingerprint": "f189276c0cfd1f7a1e866be429e4d2b37220daab9aae7f43028521fc775b71a7",
       "head": {
         "revid": 1393544067,
         "parentid": 1392448948,
         "timestamp": "2026-12-27T15:09:04Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The RFID staffing assertion lost its journal citation.",
+      "removal": {
+        "revid": 1365471431,
+        "timestamp": "2026-07-22T17:15:42Z",
+        "parentid": 1365447010
+      }
     },
     "CASE-0083": {
-      "fingerprint": "3a901ebfa32a5395c39b27e21e10111f9a26d20f5633b7351d8fff9b90daa43b",
+      "fingerprint": "16656f7e21729da7ed1603f823db28303cc88bc347897bd7a5aeeac7e2d8c21f",
       "head": {
         "revid": 1392485354,
         "parentid": 1392484649,
         "timestamp": "2026-12-20T05:06:37Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "Revision 1053384591 removed the middle name. After several restorations, revision 1057841367 ended the pairing of Alejandra with Billboard.",
+      "removal": {
+        "revid": 1057841367,
+        "timestamp": "2021-11-30T00:21:57Z",
+        "parentid": 1057840363
+      }
     },
     "CASE-0084": {
-      "fingerprint": "9b83ee145219d5126ac40306e894b39785617ef8dce6d21bd6788b87ce16ea0f",
+      "fingerprint": "1bedd8a79c57fc377ca7d0551ed9d58bede439f3acbcd7cb91ce8033c0c01e4c",
       "head": {
         "revid": 1393544594,
         "parentid": 1393265270,
         "timestamp": "2026-12-27T15:13:37Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The Yulee Hornets detail was removed from the cited account.",
+      "removal": {
+        "revid": 1362193327,
+        "timestamp": "2026-07-02T12:39:20Z",
+        "parentid": 1361899465
+      }
     },
     "CASE-0085": {
-      "fingerprint": "abc63510196bf3b29ce7fcda960631fb9a8da6c9c3f21dd9681d2e8222fe228a",
+      "fingerprint": "a37826d39eb95d01aa366ee65318e66d4da3f71db4a7c4cb3df076b1f706f15c",
       "head": {
         "revid": 1392035040,
         "parentid": 1388666660,
         "timestamp": "2026-12-17T09:37:53Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "The Wotherington wording was removed and remains absent. Two intervening revisions (812531425 and 812530798) were unavailable."
     },
     "CASE-0086": {
-      "fingerprint": "7db0b924f6412dc2cefa5ba04f2193fb94664a909734ced798636a1a51260011",
+      "fingerprint": "5baa421edb8e1e4d215c1b22672f25ee6b7abfabfa914266140f371ec7f2a0a7",
       "head": {
         "revid": 1389515668,
         "parentid": 1389056844,
         "timestamp": "2026-12-04T04:06:54Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The Haymond wording disappeared from the cited passage.",
+      "removal": {
+        "revid": 1069389769,
+        "timestamp": "2022-02-02T02:42:23Z",
+        "parentid": 1068305221
+      }
     },
     "CASE-0087": {
-      "fingerprint": "b0a272b78f419ff347e8920ecedac3ba9cce741a4fb9ba8bbf86aa6ea88479ad",
+      "fingerprint": "9d43c634fdde91dbed599414e2a1b14fbc2d6b112303aa9494f15182d842a747",
       "head": {
         "revid": 1389831475,
         "parentid": 1389830501,
         "timestamp": "2026-12-05T23:42:34Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The disputed AwesomeCon 2016 account was removed.",
+      "removal": {
+        "revid": 761798828,
+        "timestamp": "2017-01-24T21:26:14Z",
+        "parentid": 761797055
+      }
     },
     "CASE-0088": {
-      "fingerprint": "0d5fdcfed0defece09a8e0c052462ce0808b1d67dcc0c54bddb390b319236aee",
+      "fingerprint": "3e17fe56b79de803b0c0141ee4ec89919eef3eb1e04918a3b1dceef81ea14f36",
       "head": {
         "revid": 1393475796,
         "parentid": 1393473429,
         "timestamp": "2026-12-27T03:18:51Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The Juilliard School of Performing Arts wording was removed.",
+      "removal": {
+        "revid": 992292318,
+        "timestamp": "2020-12-04T14:55:42Z",
+        "parentid": 991078110
+      }
     },
     "CASE-0089": {
-      "fingerprint": "e82bffd31882d4755ddb240c73c58ebf5bb339571807e3818ed66fcda0a58595",
+      "fingerprint": "8c541d7d096ef512660bd4825ded7a76b818b34187e5ff6e478115a4790a0450",
       "head": {
         "revid": 1393374756,
         "parentid": 1393374703,
         "timestamp": "2026-12-26T11:12:25Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The passage about Satyajit Ray and its reference disappeared together.",
+      "removal": {
+        "revid": 1166902128,
+        "timestamp": "2023-07-24T13:13:52Z",
+        "parentid": 1161875565
+      }
     },
     "CASE-0090": {
-      "fingerprint": "c064c4822f590cf98c2981ad8033ea0153d331d48781551f0610e5cd7195235f",
+      "fingerprint": "acdc72548ba202fc4a85d18f06c13f4ddfc77a5aadc67dab72d3d75d594fece2",
       "head": {
         "revid": 1341306121,
         "parentid": 1341223497,
         "timestamp": "2026-03-02T13:11:59Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The Etch A Sketch detail disappeared from the cited passage.",
+      "removal": {
+        "revid": 1307760288,
+        "timestamp": "2025-08-25T14:53:41Z",
+        "parentid": 1307752178
+      }
     },
     "CASE-0091": {
-      "fingerprint": "1179c1020426e6ef4bd0ef4cf09166476946a3d7a1c149028583d0a3cdf1fac2",
+      "fingerprint": "4e4fd00682fc8ecd089dde0da184e9711534f22db04cc271562a650bc9845230",
       "head": {
         "revid": 1371310319,
         "parentid": 1301415245,
@@ -862,7 +1004,7 @@
       }
     },
     "CASE-0092": {
-      "fingerprint": "cbad346d96227c63724475f489b6133b4e1cdc44d2e8189240ba55a4b16d0e52",
+      "fingerprint": "920717fb47e64ec4d1369996cf74fdc086f43c85c89e2a886f6775c22921c765",
       "head": {
         "revid": 1377882742,
         "parentid": 1377882640,
@@ -876,7 +1018,7 @@
       }
     },
     "CASE-0093": {
-      "fingerprint": "b0759aeb42c455edf0f26071a19c5a41bec21e34fe4545f2e0d2641beba79cc1",
+      "fingerprint": "f6e3862891e293c5f121b5c95af9f8bcd75146a21f21234f1da005084a14dbfa",
       "head": {
         "revid": 1391914535,
         "parentid": 1391264347,
@@ -887,19 +1029,26 @@
         "revid": 1386440968,
         "parentid": 1386429293,
         "timestamp": "2026-11-18T15:38:31Z"
-      }
+      },
+      "review_note": "Revision 1386440968 removed the citation and date. Revision 1390265822 later removed an uncited restoration of the date."
     },
     "CASE-0094": {
-      "fingerprint": "a61066f58359ff7dd60d9b21ba2e83524646b74969c4d0491bd9297350723f60",
+      "fingerprint": "acf292a09a0024d972e8cf5cfda12c2f7a1c4a72685a1aeea9e816625bd947e6",
       "head": {
         "revid": 1375990629,
         "parentid": 1332083694,
         "timestamp": "2026-09-21T08:56:54Z"
       },
-      "state": "UNCERTAIN"
+      "state": "PRE_FIXED",
+      "review_note": "The phrase about the king’s spirits was removed from the cited passage.",
+      "removal": {
+        "revid": 1375990629,
+        "timestamp": "2026-09-21T08:56:54Z",
+        "parentid": 1332083694
+      }
     },
     "CASE-0095": {
-      "fingerprint": "ce5591c8461a478ac5ed480da39f69fdf43b43ae8d9935a2ccce8265f99251d9",
+      "fingerprint": "c1228bf86a0867a83ded13a20db64ef9d3c2ab0ff54f444b59616a8b2c2eb63c",
       "head": {
         "revid": 1366654539,
         "parentid": 1343446943,
@@ -908,7 +1057,7 @@
       "state": "LIVE"
     },
     "CASE-0096": {
-      "fingerprint": "5734dc49286da6b90d2b2fcbf079777d4df7f2cfdd36517c512ad0128ccf92cc",
+      "fingerprint": "6cab0b2c35c9db4fa913b1fa71e7c907c7b3bf6d15515d4210f1546ddb9a7cb2",
       "head": {
         "revid": 1390459436,
         "parentid": 1375206248,
@@ -926,13 +1075,14 @@
       "state": "TAGGED"
     },
     "CASE-0098": {
-      "fingerprint": "fcc74c3bcececdfee082922b517ce865ff326a0430cea6ec6b9024f4a7bdd532",
+      "fingerprint": "556269c201bc14c04e5871c33d05d0e97f22ba5ec0d44b602c049fce305cf3d0",
       "head": {
         "revid": 1391273695,
         "parentid": 1390479841,
         "timestamp": "2026-12-13T09:35:02Z"
       },
-      "state": "LIVE"
+      "state": "TAGGED",
+      "review_note": "The Rail Gun reference carries a circular inline warning next to the older engineering citation."
     },
     "CASE-0099": {
       "fingerprint": "0a7907fddeac8382da2802644ac758d1dda7218f7672683698494a1d06019ae6",
@@ -941,7 +1091,8 @@
         "parentid": 1387246937,
         "timestamp": "2026-12-19T19:46:03Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The post-production passage on Photoshop still cites Factinate."
     },
     "CASE-0100": {
       "fingerprint": "0e0422209a0c3054abbec216712f0da68844fc8b9832cb9565bd9bb89cbb59aa",
@@ -950,10 +1101,11 @@
         "parentid": 1360337982,
         "timestamp": "2026-07-01T21:33:25Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "American Songwriter closes the two-sentence passage on New Weird America."
     },
     "CASE-0101": {
-      "fingerprint": "e35376a9f8fd7e8db580a363bfa98464eaed1fabafb22132384853b398440b85",
+      "fingerprint": "c2680bf8a5051e74c32c6fcc8a793ab8973a67284fa48c7fa5a4057bc7f87594",
       "head": {
         "revid": 1393070383,
         "parentid": 1391734563,
@@ -962,7 +1114,7 @@
       "state": "LIVE"
     },
     "CASE-0102": {
-      "fingerprint": "6451ba6a908a337a85a8ef5b3a5e1e5919fea145c366fe24557b73a2276aa29a",
+      "fingerprint": "65cdf5610a4cbd52c2cdaee6f94a750aa50b98be1f88f6e0ebcffe72044b996c",
       "head": {
         "revid": 1384563129,
         "parentid": 1383261442,
@@ -989,16 +1141,17 @@
       "state": "LIVE"
     },
     "CASE-0105": {
-      "fingerprint": "4f869ff7d5a97edba1fdb04d4112477a6f8250f5d8a7b254d74af7c45e782ea2",
+      "fingerprint": "ab0a6f7fd25f483acfd3e7acc933d9390f059b6e25a3bff6031d7c950bbf2cd9",
       "head": {
         "revid": 1389858118,
         "parentid": 1389857924,
         "timestamp": "2026-12-06T03:06:54Z"
       },
-      "state": "UNCERTAIN"
+      "state": "TAGGED",
+      "review_note": "The Thunderbirds paragraph using Wings Over Kansas carries a Citogenesis warning."
     },
     "CASE-0106": {
-      "fingerprint": "5a955a9627c6cc37f74c2c1fb7de09f0ac8f9a034aa7892cd10e90a927b9643a",
+      "fingerprint": "e3553e9d3c74d75ab652b6a962f640803f9574c1fa08e8f96b4517645d71bc64",
       "head": {
         "revid": 1393405595,
         "parentid": 1393405546,
@@ -1007,7 +1160,7 @@
       "state": "TAGGED"
     },
     "CASE-0107": {
-      "fingerprint": "0231af7614cb0138e3d95b71fbf81938cbc1590c7f25ca870098528972a9cf36",
+      "fingerprint": "86628c4383935fe8b3ceaffb71a78334bbaa0039fb8af54f8d079a9172c1409c",
       "head": {
         "revid": 1390679806,
         "parentid": 1369022557,
@@ -1016,22 +1169,24 @@
       "state": "LIVE"
     },
     "CASE-0108": {
-      "fingerprint": "db9d9ca56a58a4f8e5949f6c4f00fecbf8ab5bac190af0e658739569230222e1",
+      "fingerprint": "b4c7d8f3af0b01bfc8e11202ef5cbec952b3e0bbd946d210569d1c9b19cd4639",
       "head": {
         "revid": 1385814277,
         "parentid": 1372679720,
         "timestamp": "2026-11-15T09:32:12Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "The opening year has changed to 1990. The source also appears on the address, so its presence cannot establish survival of the original claim."
     },
     "CASE-0109": {
-      "fingerprint": "6329b6bbdd3d2cea781a2bbc5a3b33a9d13de3c347df9f5cf8245989e0353144",
+      "fingerprint": "853c6319270bbc00e90e9050598dc54bc124a6d0fff0dbee5ab4b2a0939341d0",
       "head": {
         "revid": 1375646116,
         "parentid": 1371947244,
         "timestamp": "2026-09-19T03:20:16Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Amusing Planet appears on the Belgian side of the table. The warning concerns a separate Dutch Wikipedia footnote."
     },
     "CASE-0110": {
       "fingerprint": "1277aa8d825f0ccebbe95e8547c0ac590bed62105cb1f943a40abbbc3d8cbbe9",
@@ -1043,7 +1198,7 @@
       "state": "LIVE"
     },
     "CASE-0111": {
-      "fingerprint": "368f1e297caf21006c6f25f6e8712398ea3aadedcf55cc4686ece8c213bf3682",
+      "fingerprint": "81dbb4deb723a2e055321b85bd765d3b3701f7b19db69c32afe2fec5b0eeee52",
       "head": {
         "revid": 1393163924,
         "parentid": 1393162711,
@@ -1052,9 +1207,10 @@
       "state": "FIXED",
       "removal": {
         "revid": 1392994632,
-        "parentid": 1391415824,
-        "timestamp": "2026-12-23T15:04:16Z"
-      }
+        "timestamp": "2026-12-23T15:04:16Z",
+        "parentid": 1391415824
+      },
+      "review_note": "The claim about the cathedral carving and its History Collection footnote were removed together."
     },
     "CASE-0112": {
       "fingerprint": "fb1049048c74a92a22cf8130b7009a7d68af4b8b1e1cd32c25ba5a9d4b36d9a4",
@@ -1072,10 +1228,11 @@
         "parentid": 1388752169,
         "timestamp": "2026-12-22T15:22:37Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "EssentiallySports remains attached to the Federer and Nadal ranking comparison."
     },
     "CASE-0114": {
-      "fingerprint": "2b089c684d4ed2db4ec91daa56e6fb320a9b284b33161334949c73441b993d4c",
+      "fingerprint": "3b76e9431c02dc071f0d9f760ac991573dc66f2e4943a3fb5d47e464ffed3f18",
       "head": {
         "revid": 1393629847,
         "parentid": 1393629811,
@@ -1084,13 +1241,14 @@
       "state": "LIVE"
     },
     "CASE-0115": {
-      "fingerprint": "a27e75e357d646b78e3a5c4c668e230303e16a6930b0f8eb41dea583ddbc17ba",
+      "fingerprint": "4f62b2750791691040d66c31ddacbce4fd37d5f3b5a1fa67c983171bab11cbb0",
       "head": {
         "revid": 1375066781,
         "parentid": 1375066758,
         "timestamp": "2026-09-15T17:21:47Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Flavorwire accompanies the Phil Chen entry in the MTV table."
     },
     "CASE-0116": {
       "fingerprint": "3d0dd9b0d9ff995a4cac626c056a1743707fc7715a0a7bd5bfc25c55a2d7bd42",
@@ -1120,7 +1278,7 @@
       "state": "LIVE"
     },
     "CASE-0119": {
-      "fingerprint": "ea293aa8ffe7e203db5a076b0a36e4e77b022c99d04e08411bf11e91e5167a3c",
+      "fingerprint": "b6535a982aa466359de01686204656cc9931e46480259e4325a1e0fc0fd9e45d",
       "head": {
         "revid": 1387374117,
         "parentid": 1387107033,
@@ -1129,7 +1287,7 @@
       "state": "LIVE"
     },
     "CASE-0120": {
-      "fingerprint": "b6bc496241e2329c8e967524d182bb5fc496e64fae46fc65c636900adb6e454d",
+      "fingerprint": "2ea2f3a3b8d55881d8881c26f3f091967f18c0fa64e07932a1bb2c422647330a",
       "head": {
         "revid": 1384722423,
         "parentid": 1377124772,
@@ -1147,7 +1305,7 @@
       "state": "LIVE"
     },
     "CASE-0122": {
-      "fingerprint": "a7ccdc0122813f55ed7cc99b7c95370afc879e15dc395b7f246f68334fff6072",
+      "fingerprint": "58a25b57fe3680c2fc7e9c9f9ec4758d5c3aea2e17db562a71663123f833d63f",
       "head": {
         "revid": 1387473037,
         "parentid": 1384256284,
@@ -1201,7 +1359,7 @@
       "state": "LIVE"
     },
     "CASE-0128": {
-      "fingerprint": "b9f47c037bb1b258c1e67f292c4ba65b8cf5cdf0479482a540889633907cbb92",
+      "fingerprint": "9349eb3142f8f2565b880806775c94a2314377602299252d102cc2713a56619c",
       "head": {
         "revid": 1392537610,
         "parentid": 1389224220,
@@ -1210,7 +1368,7 @@
       "state": "LIVE"
     },
     "CASE-0129": {
-      "fingerprint": "141e809d8b3060b651597b47d009a3f5df3dfaafb6cb62d386aeb9a12715971d",
+      "fingerprint": "48379664db1c31e2fcde2d92db837c53e8e0305a6591c7ebbaa8bd72631ba306",
       "head": {
         "revid": 1391839021,
         "parentid": 1391838286,
@@ -1246,7 +1404,7 @@
       "state": "LIVE"
     },
     "CASE-0133": {
-      "fingerprint": "61b3c0d3bd25b35e833e1eec0db9380131e5802820b7b39171fc64e59c7eff47",
+      "fingerprint": "160541a588f7fff3da38423ec80db011cb8cee7bc8599339f047c4c15a79e77a",
       "head": {
         "revid": 1390401155,
         "parentid": 1388479129,
@@ -1282,7 +1440,7 @@
       "state": "LIVE"
     },
     "CASE-0137": {
-      "fingerprint": "fbca4eb615880498fc3a89b56bf215100029e90e70b4bad42d1aba9e663338e0",
+      "fingerprint": "ed9b046f5cb435df00b65b220ed04bc62fa50e9751b94781af1aebc9cceca0cf",
       "head": {
         "revid": 1387339813,
         "parentid": 1387228190,
@@ -1300,13 +1458,14 @@
       "state": "LIVE"
     },
     "CASE-0139": {
-      "fingerprint": "3954e8d99ddce506d9dbc77bcf835d59a58560a2f05d15e205fcea25ac74f72f",
+      "fingerprint": "5e7773a3c783f97de52ccb4fa547c534379de4118d973e8a180aa4dee05176dd",
       "head": {
         "revid": 1387449092,
         "parentid": 1385168647,
         "timestamp": "2026-11-24T00:17:14Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "The ClassicRockHistory citation follows the later replacement account. Its reach back to the tumor claim is unclear."
     },
     "CASE-0140": {
       "fingerprint": "dd7f445cd3168560081ca76853c7ae2792affad3db92d34cd8aa5d542baa30ba",
@@ -1318,7 +1477,7 @@
       "state": "LIVE"
     },
     "CASE-0141": {
-      "fingerprint": "f430263ccdc68493a52dcb788a337635b2507a7e7c1a95d07eda37dc22c53df6",
+      "fingerprint": "7fc716b9b5c82f696b5724679b14fd3cb295889a6b5905802c08a61db75c9d1a",
       "head": {
         "revid": 1388142077,
         "parentid": 1387860539,
@@ -1327,13 +1486,14 @@
       "state": "LIVE"
     },
     "CASE-0142": {
-      "fingerprint": "a75aa4ef1a7970bb81825eec05a52b0570594e25ea9bb4e65e01ace4e392f3ca",
+      "fingerprint": "4652416328e0177e568339603c1e343f3b884ba4636c23a5a979fd5ae17de3f1",
       "head": {
         "revid": 1357262594,
         "parentid": 1334726758,
         "timestamp": "2026-06-01T17:45:57Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "TVOvermind appears beside the Stella Adler Studio training. Its account supplies no year."
     },
     "CASE-0143": {
       "fingerprint": "3f4b294820b25fda8135351b7f9b96877c14a807b2f83dbeacd30e051b63c318",
@@ -1345,7 +1505,7 @@
       "state": "LIVE"
     },
     "CASE-0144": {
-      "fingerprint": "a1ae2542d2abee1c0a96d37a0cc9b50d1e43d999a2de780cd03be46dd0a2b41e",
+      "fingerprint": "d6f2e05a539d41491a10b568f28a69e80f9509e2c20d9046c2c0f95c1399d456",
       "head": {
         "revid": 1391553215,
         "parentid": 1389203846,
@@ -1363,7 +1523,7 @@
       "state": "LIVE"
     },
     "CASE-0146": {
-      "fingerprint": "838202f0be946f8a9a6b1a77ee63ec309c4bfcfbd6424c2ccab1dc5290993465",
+      "fingerprint": "2deda2cec3c2931a8075f7f8847f81f22a25c53e67f6b71cc622be07727c2969",
       "head": {
         "revid": 1385234513,
         "parentid": 1366613555,
@@ -1372,7 +1532,7 @@
       "state": "LIVE"
     },
     "CASE-0147": {
-      "fingerprint": "6e587c2c5c5524c4029cdb96f366105560352bb8dad4511ef60ebd9a62a77cc2",
+      "fingerprint": "d359e90be891f9bfe99a96177159e97d1354c25fa6a87ef4c393f963d5ef6da6",
       "head": {
         "revid": 1361441420,
         "parentid": 1336531822,
@@ -1381,7 +1541,7 @@
       "state": "LIVE"
     },
     "CASE-0148": {
-      "fingerprint": "5ffbd7fb9b8182b3b6b09274a42e9ad2c18a3eafa4e4e9f4ecc3a88dc3e9b5d9",
+      "fingerprint": "d7e5063c647694333d239528cdd75e318590d113d8926a9dedb6a73af89ae4f3",
       "head": {
         "revid": 1385001627,
         "parentid": 1374451644,
@@ -1399,7 +1559,7 @@
       "state": "LIVE"
     },
     "CASE-0150": {
-      "fingerprint": "ef6905a298758b94b7743076fde078bd1b102551a35ba10afc5a5c4596e1b0dc",
+      "fingerprint": "3b83e89189caec92c8d482f1b203d7aa65324c490a9cc9f6db650edfc4d68884",
       "head": {
         "revid": 1362492220,
         "parentid": 1050669797,
@@ -1408,7 +1568,7 @@
       "state": "LIVE"
     },
     "CASE-0151": {
-      "fingerprint": "2ee0dfa71209525c8daddc6e7cc6cc7f55573d0f70421956b91dc27ae751426a",
+      "fingerprint": "5f90204681933f8e4066a8af565e7a1517799f070105d8798cdc5f87eaf6bd46",
       "head": {
         "revid": 1389535413,
         "parentid": 1389535370,
@@ -1441,7 +1601,8 @@
         "parentid": 1377356224,
         "timestamp": "2026-09-29T02:01:41Z"
       },
-      "state": "UNCERTAIN"
+      "state": "UNCERTAIN",
+      "review_note": "Game Rant appears at the end of the robot sentence. Its connection to the planet detail remains ambiguous."
     },
     "CASE-0155": {
       "fingerprint": "82eed82bf8c699a348b4236e65c3e8a778ac2e40cf1ff5bb7df0c223557f32c1",
@@ -1450,7 +1611,8 @@
         "parentid": 1392640273,
         "timestamp": "2026-12-21T05:11:32Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Mashed remains on the Taiwan and marketing passage. The reference covers only part of the wording."
     },
     "CASE-0156": {
       "fingerprint": "7923a889d7bcaa214b4bf3740fbd1865e31802ac6f5079df1c937a6a67605e23",
@@ -1462,7 +1624,7 @@
       "state": "LIVE"
     },
     "CASE-0157": {
-      "fingerprint": "fc5671bdfd9557eb0d7ed6b7a8e0031b5136e26ac6b3532d7529761b5b813b77",
+      "fingerprint": "0a63c6568b36d6c1bba397bba2bce5cceb929ac2e5a88d9dd470c11b1897d837",
       "head": {
         "revid": 1354475370,
         "parentid": 1354472395,
@@ -1471,7 +1633,7 @@
       "state": "LIVE"
     },
     "CASE-0158": {
-      "fingerprint": "f189f693c7f2fc7df1cb8164e70ead00c9f6d0e09bb236e405e90f187b876702",
+      "fingerprint": "de9eb4374d7ffa3ada2d10adfd00164cd25443d2c01456413d1bdf73bd46277d",
       "head": {
         "revid": 1390267371,
         "parentid": 1390267351,
@@ -1480,13 +1642,14 @@
       "state": "LIVE"
     },
     "CASE-0159": {
-      "fingerprint": "4ad42a2dc724872ee4a3d8c4c2a72319344059e4f936e0093dec4f2d2196d181",
+      "fingerprint": "f61e85bad70faf53dcb1316787846448c5e393556fbae385bf415dc3f48b007c",
       "head": {
         "revid": 1362128024,
         "parentid": 1362122237,
         "timestamp": "2026-07-02T02:41:04Z"
       },
-      "state": "LIVE"
+      "state": "UNCERTAIN",
+      "review_note": "The December reissue now follows a narrower statement about allusions in 1928. The full expression is assigned to 1930. The original claim is no longer an exact match."
     },
     "CASE-0160": {
       "fingerprint": "50f57a73281bb82c5ac30e9ce2db5f854b635e780129db87643503dd5627f75e",
@@ -1507,13 +1670,14 @@
       "state": "LIVE"
     },
     "CASE-0162": {
-      "fingerprint": "c328215631a108f8cf834067c79e60106764ca6d954dfc4c86e34c5408954e0f",
+      "fingerprint": "c0926af9f566aba9cfc3e0955945d396f27ea465e230f576f4e773b776f77cba",
       "head": {
         "revid": 1393773520,
         "parentid": 1393772880,
         "timestamp": "2026-12-29T01:04:35Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The birthplace sentence now includes NME among the sources at its end."
     },
     "CASE-0163": {
       "fingerprint": "93ba6ca1bbb09b0cfc40838c85b7230cd05028892f02b0d30fc9c8fbebf3a40e",
@@ -1570,22 +1734,24 @@
       "state": "LIVE"
     },
     "CASE-0169": {
-      "fingerprint": "cf7149c6b7be4333a1b0fdf52766beba621f14e58211bd83b531306368483248",
+      "fingerprint": "f5afc5ef4c1b9c781895d0a18e5587b65b5de1a01ef156b92d8040b31259ccb6",
       "head": {
         "revid": 1393533245,
         "parentid": 1390394986,
         "timestamp": "2026-12-27T13:09:24Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The merged sentence cites NME after the proposed lyrics and the FA veto."
     },
     "CASE-0170": {
-      "fingerprint": "7207264035b9d38fc70620578f8a904635f5ac17c432ee70d6e05bf5fbc052c9",
+      "fingerprint": "dde9a6005b3b687b4bb649418aa6cc5927736b90388dc182875c41af5745dc4f",
       "head": {
         "revid": 1382315969,
         "parentid": 1382315925,
         "timestamp": "2026-10-28T00:20:00Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "Today I Found Out closes the paragraph on the boy, the kite at Morro and the next day’s recovery."
     },
     "CASE-0171": {
       "fingerprint": "6f14d01c78ad0f5d4a2edfb43d18551fe9828028a615e3d5280875a91f48300f",
@@ -1624,7 +1790,7 @@
       "state": "LIVE"
     },
     "CASE-0175": {
-      "fingerprint": "475687ddf05617372390d4c187d583ff67767df55c75ecd4ee15affa718a722f",
+      "fingerprint": "ed9c643ce5c217cf75c5f732f505663e3866a716e58add5b1078caea0ca7e2d1",
       "head": {
         "revid": 1381017082,
         "parentid": 1380893733,
@@ -1639,10 +1805,11 @@
         "parentid": 1381383539,
         "timestamp": "2026-11-17T23:49:57Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The artwork account for Freedom has been reworded and still cites Ultimate Classic Rock."
     },
     "CASE-0177": {
-      "fingerprint": "51f5350eda6de28f4c3cec9002adb8563a67db3cef5a77dd37fa5a15fc851bf5",
+      "fingerprint": "00813f31ee71ab7d33ae1c4057713ebae3a2133e6c57f5adcf2ae61f3c883338",
       "head": {
         "revid": 1370025469,
         "parentid": 1364650571,
@@ -1651,7 +1818,7 @@
       "state": "LIVE"
     },
     "CASE-0178": {
-      "fingerprint": "c5852c2c0ebc1d2fb2f56820ff0a8e3f7103a4daa9f7e7ef6fdf553c3e6bf6c0",
+      "fingerprint": "83b69c793412a7e7c1fae7ce9aba36cd06c84df50dec1a1fe78c7c9ba8843ff3",
       "head": {
         "revid": 1393881544,
         "parentid": 1390415383,
@@ -1678,16 +1845,17 @@
       "state": "LIVE"
     },
     "CASE-0181": {
-      "fingerprint": "97a6354f3ff24ccb10ede570816e1a86cb72e7d8d905b7e0002896812cc6a937",
+      "fingerprint": "5ae5ee4ef7cf1d208910293197cad74ad9adc814e166c23edb20394f394e74c2",
       "head": {
         "revid": 1365012724,
         "parentid": 1338364486,
         "timestamp": "2026-07-19T20:00:19Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The description of private battles and reenactments retains the same reference."
     },
     "CASE-0182": {
-      "fingerprint": "b0c6769838773c8ec43d3edb502d11d3344a8b590a25a72d29fabb957ebc6d29",
+      "fingerprint": "b464614109f90706a906ca45a3cf225d09a2f234979d54153f58005efc0fb304",
       "head": {
         "revid": 1384960707,
         "parentid": 1325004926,
@@ -1696,13 +1864,14 @@
       "state": "LIVE"
     },
     "CASE-0183": {
-      "fingerprint": "d0167e690d04ec65b1c46d88022d28bd1446bdf5dfffef2d17789155c84ce1be",
+      "fingerprint": "2332db52b1d232a5ce8296d4aad4e16fc257c90c2d250363e10a42679a972348",
       "head": {
         "revid": 1374998066,
         "parentid": 1364681557,
         "timestamp": "2026-09-15T07:29:14Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE",
+      "review_note": "The hotel paragraph retains Amusing Planet after the $7,000 figure."
     }
   }
 }

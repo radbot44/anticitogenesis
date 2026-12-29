@@ -32,6 +32,7 @@ import catalog from '../../../public/packs/catalog.min.json';
       <button class="btn" data-filter="CIRCULAR">Recorded loops ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
       <button class="btn" data-filter="OPEN_ECHO">Open Echoes ({catalog.counts.stage_1_open_echo})</button>
       <button class="btn" data-filter="TRAP_F">Mismatched Footnotes ({catalog.counts.trap_f_hygiene_flags})</button>
+      <button class="btn" data-filter="REVIEW">Inconclusive ({catalog.counts.needs_review})</button>
       <button class="btn" data-filter="NEG">Excluded leads ({catalog.counts.negative_controls})</button>
     </div>
   </section>
@@ -56,7 +57,7 @@ import catalog from '../../../public/packs/catalog.min.json';
                 ? 'OPEN_ECHO'
                 : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
                   ? 'TRAP_F'
-                  : 'NEG';
+                  : e.verdict === 'NEEDS_REVIEW' ? 'REVIEW' : 'NEG';
             const badgeClass = e.verdict === 'CERTIFIED_CITOGENESIS'
               ? 'badge-a'
               : e.verdict === 'CIRCULAR_TEXTUAL_ECHO' || e.verdict === 'STAGE_1_OPEN_ECHO'
@@ -75,8 +76,8 @@ import catalog from '../../../public/packs/catalog.min.json';
                 </td>
                 <td class="mono" style="white-space:nowrap;font-size:0.8rem;">
                   <span style="color:var(--base-a);">T0</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
-                  <span style="color:var(--base-c);">T1</span> {new URL(e.t1_url).hostname.endsWith('wikipedia.org') ? e.t1_verified_date : <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date}</a>} {e.lag_years == null ? '' : '(' + e.lag_years + 'y)'}<br />
-                  <span style="color:var(--base-t);">T2</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a>
+                  <span style="color:var(--base-c);">T1</span> {new URL(e.t1_url).hostname.endsWith('wikipedia.org') ? e.t1_verified_date : <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date ?? 'Date unverified'}</a>} {e.lag_years == null ? '' : '(' + e.lag_years + 'y)'}<br />
+                   {e.t2_revid ? <><span style="color:var(--base-t);">{group === 'CIRCULAR' ? 'T2' : 'Ref'}</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a></> : 'No return established'}
                 </td>
                 <td>
                   <span class={`badge ${badgeClass}`}>
@@ -86,6 +87,12 @@ import catalog from '../../../public/packs/catalog.min.json';
                 <td>
                   <div style="margin-bottom:0.28rem;">“{e.claim_text}”</div>
                   <div style="color:var(--muted);font-size:0.83rem;">{e.summary} {e.t1_publisher && <span class="mono">({e.t1_publisher})</span>}</div>
+                  {e.review_history?.map(review => (
+                    <details>
+                      <summary>Evidence review · {review.date}</summary>
+                      {review.findings.map(finding => <p>{finding}</p>)}
+                    </details>
+                  ))}
                 </td>
               </tr>
             );

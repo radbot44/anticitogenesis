@@ -39,29 +39,47 @@
       "timestamp": "2019-12-09T22:47:22Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=930053512&oldid=930053298",
       "edit_comment": "add source for middle name",
-      "cleared_citation_needed_tag": false
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "An earlier-dated Brazilian profile calls the English Wikipedia origin into question. The singer’s full name requires independent evidence."
     },
     "lag_years_t0_to_t1": 1.13,
     "launder_delay_days_t1_to_t2": 125,
     "t3_remediation": {
+      "revid": 1057841367,
+      "parentid": 1057840363,
+      "timestamp": "2021-11-30T00:21:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1057841367&oldid=1057840363",
       "status": "RESOLVED_PRE_AUDIT",
-      "revid": 1053384803,
-      "parentid": 1053384591,
-      "timestamp": "2021-11-03T15:39:59Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1053384803&oldid=1053384591",
-      "note": "Removed 'Alejandra' and added hidden warning comment <!-- Before adding 'Alejandra', see talk page discussion. -->."
+      "note": "Revision 1053384591 removed the middle name. After several restorations, revision 1057841367 ended the pairing of Alejandra with Billboard."
     }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-WAVE12-0083",
     "auditor_role": "Independent Blind Red-Team Auditor 3",
     "reviewed_at": "2026-12-19T11:50:00Z",
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
-    "prior_art_citations": [],
-    "summary": "Programmatic sweep across 1,500 pre-T0 English Wikipedia revisions (2012-05-14 through 2018-06-19 parent 846596784) and Spanish Wikipedia es:Tini Stoessel (revid 108421770, 2018-06-03, reading 'nombre real = Martina Stoessel') confirmed zero occurrences of 'Martina Alejandra' prior to 2018-06-19 (an earlier 2013 substring hit was journalist author=Alejandra Herren). An EthniCelebs profile created 2016-10-17 is a living continuously updated WordPress entry (Trap C2). Wayback snapshot 20190807014530 confirms Billboard's JSON-LD datePublished 2019-08-06T17:35:26-04:00 and exact four-part name echo."
+    "prior_art_citations": [
+      {
+        "date": "2017-07-03",
+        "title": "Globo, EGO, Martina Stoessel",
+        "url": "https://ego.globo.com/famosos/tudo-sobre/martina-stoessel.html",
+        "note": "The full name appears in the profile. The date comes from page-generation comments, and the 2017 archive body remains unconfirmed."
+      }
+    ],
+    "summary": "An earlier-dated Brazilian profile calls the English Wikipedia origin into question. The singer’s full name requires independent evidence."
   },
-  "sha256_fingerprint": "3a901ebfa32a5395c39b27e21e10111f9a26d20f5633b7351d8fff9b90daa43b"
+  "sha256_fingerprint": "16656f7e21729da7ed1603f823db28303cc88bc347897bd7a5aeeac7e2d8c21f",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Globo’s EGO profile gives the full name including Alejandra. Its HTML bears July 3, 2017 generation timestamps and lists the singer as 20. A Wayback index entry confirms a July 2017 capture, but its body was unavailable and the live file was modified in 2022. This is a credible earlier lead. The available evidence does not establish either an invented name or a borrowing by Billboard.",
+        "The removal diff is revision 1057841367. Revision 1053384591 removed the middle name. After several restorations, revision 1057841367 ended the pairing of Alejandra with Billboard."
+      ]
+    }
+  ]
 }

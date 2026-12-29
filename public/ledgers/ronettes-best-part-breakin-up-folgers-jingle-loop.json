@@ -40,14 +40,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1018918125&oldid=1015707415",
       "edit_comment": "/* Original recording */ add ref",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Live Classic Rock History URL later CMS-redated its JSON-LD datePublished to 2023-12-11, whereas Wayback capture 20210117021927 preserves the original 2020-12-01T18:37:27+00:00 timestamp."
+      "secondary_propagation_note": "The alleged influence became a claim of actual use. The footnote does not document the jingle’s inspiration."
     },
     "lag_years_t0_to_t1": 9.63,
     "launder_delay_days_t1_to_t2": 140,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-WAVE15-20261220-01",
     "auditor_role": "W15 Red-Team Auditor 2",
@@ -55,7 +55,16 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Exhaustive pre-2011 archival sweeps found zero evidence linking the 1964 Phil Spector / Andreoli / Poncia Ronettes single '(The Best Part of) Breakin' Up' to Folgers Coffee's 1984 jingle ('The Best Part of Wakin' Up', an original jingle composed by Leslie Pearl with lyrics by Susan Spiegel Solovay and Bill Vernick). Classic Rock History (published 2020-12-01 per Wayback 20210117021927, HTTP 200) not only copied Wikipedia's unsourced 2011 Folgers claim—preserving Wikipedia's erroneous comma before 'is Folgers in your cup'—but escalated 'being the influence for' into the false claim that the Ronettes melody itself 'was used in a very successful Folgers Coffee advertising campaign'. Still live at HEAD (oldid=1390679806)."
+    "summary": "The alleged influence became a claim of actual use. The footnote does not document the jingle’s inspiration."
   },
-  "sha256_fingerprint": "0231af7614cb0138e3d95b71fbf81938cbc1590c7f25ca870098528972a9cf36"
+  "sha256_fingerprint": "86628c4383935fe8b3ceaffb71a78334bbaa0039fb8af54f8d079a9172c1409c",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The encyclopedia proposed an influence. The later account says the song itself was used in a Folgers campaign. That stronger claim would require a recording or advertising credit, and similarity between two titles cannot supply it."
+      ]
+    }
+  ]
 }

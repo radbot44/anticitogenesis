@@ -31,7 +31,7 @@
       "url": "https://www.todayifoundout.com/index.php/2017/08/curious-case-lead-mask-deaths/",
       "title": "The Curious Case of the Lead Mask Deaths",
       "publisher_or_work": "Today I Found Out",
-      "verbatim_echo_quote": "On August 21, 1966, after receiving a tip of dead bodies high on a rugged hill in southeastern Brazil, authorities discovered two formally dressed male corpses in waterproof coats, partly covered with grass and each wearing eye masks made of lead. ... Miguel Jose Viana and Manoel Pereira da Cruz were respectable citizens with young families who worked together as electronics technicians in the town of Campos dos Goytacazes near Rio de Janeiro. On August 17, 1966, the two set out ostensibly to gather electronics supplies for their work, and at 2:30 pm, they got on a bus to a nearby town, Nietroi",
+      "verbatim_echo_quote": "On August 17, 1966, the two set out ostensibly to gather electronics supplies for their work",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -58,5 +58,14 @@
     ],
     "summary": "Direct HTML inspection of Today I Found Out's August 29, 2017 article ('The Curious Case of the Lead Mask Deaths') confirmed an explicit link to https://en.wikipedia.org/wiki/Lead_Masks_Case inside its collapsed 'Expand for References' block. Eight weeks prior, revid 788835372 (2017-07-03, carrying {{refimprove|date=March 2015|talk=Questionable sources}} and descending from completely unsourced creation revid 158160333 on 2007-09-16) presented two completely uncited Events paragraphs detailing the August 20, 1966 Morro do Vintem kite-flier report, next-day ascent over difficult terrain, waterproof coats partly covered by grass, zero signs of trauma/struggle, Campos dos Goytacazes electronics technicians, and August 17 2:30 pm bus arrival in Niteroi. Today I Found Out reproduced that exact detail order. On June 3, 2019 (revid 900170682), an editor attached Today I Found Out to both Events paragraphs, where <ref name='todayifoundout.com'> remains live twice at HEAD (revid 1382315969)."
   },
-  "sha256_fingerprint": "7207264035b9d38fc70620578f8a904635f5ac17c432ee70d6e05bf5fbc052c9"
+  "sha256_fingerprint": "dde9a6005b3b687b4bb649418aa6cc5927736b90388dc182875c41af5745dc4f",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The account gives the August 17 journey and an August 21 discovery. It spells the destination “Nietrói” and lists Wikipedia’s Lead Masks Case in the references."
+      ]
+    }
+  ]
 }

@@ -6,7 +6,7 @@ citoId: "CITO-10220"
 ledgerSlug: "kirkjubour-wooden-house-of-the-world-vintage-news"
 wikipediaArticle: "Kirkjubøur"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 10.42
+lagYears: 10.41
 pubDate: "2026-12-20"
 author: "Anticitogenesis Forensic Pipeline (Wave 15)"
 summary: "On August 20, 2005, an unsourced bullet added to English Wikipedia's Kirkjubøur article described the medieval Faroese farmhouse Kirkjubøargarður using the non-idiomatic phrasing 'the oldest still inhabited wooden house of the world ... from 11th century.' Over ten years later, on January 19, 2016, The Vintage News pasted that exact nine-word non-native phrase directly into its headline, and on November 19, 2017, a Wikipedia editor cited The Vintage News to verify the bullet."

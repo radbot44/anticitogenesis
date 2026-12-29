@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 1,
     "launder_delay_days_t1_to_t2": 75,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 992292318,
       "parentid": 991078110,
       "timestamp": "2020-12-04T14:55:42Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=992292318&oldid=991078110",
-      "note": "Removed sentence and Times-News citation ('rm apparent [[WP:CITOGENESIS]], see talk')."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The Juilliard School of Performing Arts wording was removed."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -64,5 +64,14 @@
     "prior_art_citations": [],
     "summary": "All 209 pre-T0 Wikipedia revisions and pre-2008 entertainment archives contain zero mentions of Juilliard, Shylock, or Torvald for Bill Fagerbakke (who studied theater at the University of Idaho and Southern Methodist University). Moreover, 'Juilliard School of Performing Arts' is not the conservatory's real name ('The Juilliard School'), nor does Juilliard issue critical acting acclaim—proving Steve Crump's March 19, 2009 column copied Wikipedia's copy-edited prank verbatim."
   },
-  "sha256_fingerprint": "0d5fdcfed0defece09a8e0c052462ce0808b1d67dcc0c54bddb390b319236aee"
+  "sha256_fingerprint": "3e17fe56b79de803b0c0141ee4ec89919eef3eb1e04918a3b1dceef81ea14f36",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Fagerbakke’s attendance at other schools cannot exclude praise from Juilliard. The unusual institutional name and its link to particular Shakespeare and Ibsen roles recur together. A contemporary review or award notice would be needed to substantiate the acclaim."
+      ]
+    }
+  ]
 }

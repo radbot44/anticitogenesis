@@ -19,11 +19,11 @@
       "verbatim_clause": "In the middle of [[1990]], Bruno began having throat problems which soon turned out to be a benign tumor in her vocal cords. The group took time off from their schedule in hopes that she would recover. But her health only worsened, and she was finally replaced by [[Kelly Moneymaker]] in [[1992]]."
     },
     "t1_minus_1d_snapshot": {
-      "revid": 1009429124,
-      "timestamp": "2021-02-28T15:11:50Z",
+      "revid": 1014590895,
+      "timestamp": "2021-03-28T00:01:50Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "In August 1990, while touring with Exposé, Bruno began having throat problems—later linked to a benign tumor on her vocal cords—which caused the group to cut the tour short. The group took time off from their schedule in hopes that she would recover. Ultimately, Bruno lost her voice, and could not sing at all for several years—she also had to keep talking to a minimum. She was replaced by [[Kelly Moneymaker]] in 1992."
+      "verbatim_clause": "In August 1990, while touring with Exposé, Bruno began having throat problems&mdash;later linked to a benign tumor on her vocal cords&mdash;which caused the group to cut the tour short. The group took time off from their schedule in hopes that she would recover. Ultimately, Bruno lost her voice, and could not sing at all for several years&mdash;she also had to keep talking to a minimum. She was replaced by [[Kelly Moneymaker]] in 1992."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2021-03-29",
@@ -56,7 +56,16 @@
     "prior_art_citations": [
       "1992 Arista Records promotional biographies and contemporary pop press noting Kelly Moneymaker replacing Gioia Bruno for Exposé's 1992 self-titled third album; corroborated by Gioia Bruno's first-person retrospective interview (Rediscover the 80s, 2020-09) describing a benign tumor inside her left vocal cord."
     ],
-    "summary": "Revision diff verification confirmed that revid 9274143 (2005-01-10, parent 9260169) introduced the unsourced three-sentence account linking Gioia Bruno's 1990 throat problems to 'a benign tumor in her vocal cords' and her 1992 replacement by Kelly Moneymaker. Over the next sixteen years, that exact phrasing ('throat problems... benign tumor on/in her vocal cords... replaced by Kelly Moneymaker') was copied verbatim across Songfacts, radio station capsules (NJ 101.5, 2015), and Last.fm while remaining totally unsourced on Wikipedia at T1-1d (revid 1009429124, 2021-02-28). On 2021-03-29 (dateModified 93 minutes after datePublished, HTTP 200), Emily Fagan's ClassicRockHistory.com listicle 'Top 10 Exposé Songs' echoed the exact sequence ('vocal problems caused by a benign tumor on her vocals chords [sic]. Singer Kelly Moneymaker replaced Gioia Bruno') with zero inline attribution, and on 2025-01-15 (revid 1269569546) an editor attached ClassicRockHistory.com as the sole footnote for the 20-year-old paragraph, still live at HEAD (oldid=1387449092)."
+    "summary": "Revision diff verification confirmed that revid 9274143 (2005-01-10, parent 9260169) introduced the unsourced three-sentence account linking Gioia Bruno's 1990 throat problems to 'a benign tumor in her vocal cords' and her 1992 replacement by Kelly Moneymaker. Over the next sixteen years, that exact phrasing ('throat problems... benign tumor on/in her vocal cords... replaced by Kelly Moneymaker') was copied verbatim across Songfacts, radio station capsules (NJ 101.5, 2015), and Last.fm while remaining totally unsourced on Wikipedia at T1-1d (revid 1014590895, 2021-03-28). On 2021-03-29 (dateModified 93 minutes after datePublished, HTTP 200), Emily Fagan's ClassicRockHistory.com listicle 'Top 10 Exposé Songs' echoed the exact sequence ('vocal problems caused by a benign tumor on her vocals chords [sic]. Singer Kelly Moneymaker replaced Gioia Bruno') with zero inline attribution, and on 2025-01-15 (revid 1269569546) an editor attached ClassicRockHistory.com as the sole footnote for the 20-year-old paragraph, still live at HEAD (oldid=1387449092)."
   },
-  "sha256_fingerprint": "3954e8d99ddce506d9dbc77bcf835d59a58560a2f05d15e205fcea25ac74f72f"
+  "sha256_fingerprint": "5e7773a3c783f97de52ccb4fa547c534379de4118d973e8a180aa4dee05176dd",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The pre-publication comparison uses revision 1014590895 (2021-03-28T00:01:50Z)."
+      ]
+    }
+  ]
 }

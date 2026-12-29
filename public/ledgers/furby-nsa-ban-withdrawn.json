@@ -56,5 +56,14 @@
     "prior_art_citations": [],
     "summary": "Backward revision bisection placed true genesis seven days earlier than the May 12 copyedit (revid=662022401) at revid=660900796 (2015-05-05, 'The ban was later withdrawn.'). Declassified 1998-1999 NSA 'FURBIE ALERT' FOIA memos and 1999-2015 reporting confirm the directive enforced a standing ban on personal audio/electronic items in NSA spaces that was never rescinded. Grunge (2020-06-04) absorbed Wikipedia's unsourced Tiger Electronics rebuttal and withdrawal claim and was cited back at T2 (revid=1117469694) to clear {{Citation needed|date=September 2017}}."
   },
-  "sha256_fingerprint": "7a6896711f09219c079d3d0b6aa7d1d62c24a9f7d1a0280036d492ca524df9f9"
+  "sha256_fingerprint": "9fa547f84eeede4705bfc5c98805121ed5e3a476e72a57471b73faf572c5a3cb",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The early warnings concern access to secure spaces. A general rule on electronics and a Furby-specific warning could coexist. The disputed step is the claim that officials later lifted a ban. The later retelling gives no withdrawal notice."
+      ]
+    }
+  ]
 }

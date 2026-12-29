@@ -19,11 +19,11 @@
       "verbatim_clause": "He is also said to be the member that brings the band together and be the \"tiebreaker,\" as he was one of the main factors in helping build a compromise that settled the serious dispute between Gahan and Gore over songwriting duties for ''Playing the Angel.''"
     },
     "t1_minus_1d_snapshot": {
-      "revid": 1089995169,
-      "timestamp": "2022-05-26T19:29:24Z",
+      "revid": 1089740966,
+      "timestamp": "2022-05-25T11:35:51Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "He was also said to be the member who was \"the tiebreaker\" and the one that \"brings the band together\"."
+      "verbatim_clause": "He is also said to be the member who is \"the tiebreaker\" and the one that \"brings the band together\"."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2022-05-26",
@@ -66,5 +66,15 @@
     ],
     "summary": "Exhaustive pre-2013 checks across Depeche Mode biographies, 2005 Playing the Angel interviews, and Wayback CDX logs confirm zero pre-T0 attestations pairing Andy Fletcher with 'the tiebreaker' and 'brings the band together' (an apparent 2008 timestamp on depmode.com was falsified via Wayback CDX, which proved first capture in March 2018 as a Wikipedia mirror). Unsourced prose from 2006-04-07 (oldid=47375745) gained 'the \"tiebreaker\"' at T0 (oldid=563369565, 2013-07-08) and acquired quotation marks around both phrases on 2015-03-22 (oldid=653039559). Minutes after Fletcher's death announcement on 2022-05-26, Far Out Magazine paraphrased five consecutive sentences of Wikipedia's Role section—preserving 'was always said', 'bringing the band together', and the quoted word '\"tiebreaker\"'—and was cited back 17 hours later (oldid=1090108259) to strip a {{cn}} tag."
   },
-  "sha256_fingerprint": "5f129bd3367f906b5f5c1ecd45bb1701918b44a4da96741f4708fce1a63dea4e"
+  "sha256_fingerprint": "419cc93fc2b33d92ceeb8da0161c94d0d85c5368dd6f67f98fc935befd3356e2",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Fletcher’s managerial role was widely described. The more specific link is the pairing of the tiebreaker label with the phrase about bringing the band together. The article repeats both without identifying an interview behind those descriptions.",
+        "The pre-publication comparison uses revision 1089740966 (2022-05-25T11:35:51Z). Publication is dated to the day. A later edit on that day cannot be placed confidently before the article."
+      ]
+    }
+  ]
 }

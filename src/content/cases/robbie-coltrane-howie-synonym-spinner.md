@@ -25,4 +25,4 @@ On November 28, 2006 (`revid=90658723`, refined 89 seconds later in `revid=90658
 
 ## Red-Team Verification & Current Status
 
-Pre-2006 archival sweeps found zero public sources linking Coltrane to Thomas W. Howie or Forbes Howie. The circular OtakuKart reference remains live at current HEAD (`revid=1391441480`, December 14, 2026) alongside a `{{Circular reporting|date=October 2022}}` tag.
+Pre-2006 archival sweeps found zero public sources linking Coltrane to Thomas W. Howie or Forbes Howie. The OtakuKart citation follows the Howie sentence. The circular reporting warning belongs to the preceding reference to *Empire*.

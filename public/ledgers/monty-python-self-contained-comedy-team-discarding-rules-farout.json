@@ -31,7 +31,7 @@
       "url": "https://web.archive.org/web/20250728181953/https://faroutmagazine.co.uk/george-harrison-love-affair-with-monty-python/",
       "title": "George Harrison's remarkable love affair with Monty Python",
       "publisher_or_work": "Far Out Magazine",
-      "verbatim_echo_quote": "the show was loosely structured as a sketch show but featured a highly innovative stream-of-consciousness approach, aided by the absurd animation of Terry Gilliam. In a style indicative of the time, it pushed the boundaries of what was acceptable in style and content. This was not the only ground-breaking element of 'The Pythons'. They were a self-contained team of comics, responsible for the writing and performance of their work. This gave them total creative control, allowing them to experiment with form and content, discarding the rules of television comedy.",
+      "verbatim_echo_quote": "They were a self-contained team of comics, responsible for the writing and performance of their work.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -58,5 +58,14 @@
     ],
     "summary": "Verified true unsourced birth of the lead characterization at revid 82774057 (2006-10-21, parent 82593334 was a normal image edit lacking the clause). Pre-2006 searches for 'self-contained comedy team' and 'experiment with form and content, discarding' paired with 'Monty Python' returned zero matches. Thirteen days before T1, revid 1016532923 (2021-04-07) paired the 'loosely structured as a sketch show... stream-of-consciousness approach aided by Gilliam's animation, it pushed the boundaries of what was acceptable in style and content' sentence immediately above 'A self-contained comedy team responsible for both writing and performing their work, the Pythons had creative control which allowed them to experiment with form and content, discarding rules of television comedy. Following their television work, they began making films, including Monty Python and the Holy Grail (1975).' Far Out Magazine (2021-04-20, verified via Wayback capture 20250728181953) reproduced all three consecutive sentences nearly verbatim, and at T2 revid 1187114342 (2023-11-27, edit summary 'source') Wikipedia attached that Far Out Magazine post directly onto its own 2006 sentence, where it remains live as <ref name='Handmade'> at HEAD revid 1390401155."
   },
-  "sha256_fingerprint": "61b3c0d3bd25b35e833e1eec0db9380131e5802820b7b39171fc64e59c7eff47"
+  "sha256_fingerprint": "160541a588f7fff3da38423ec80db011cb8cee7bc8599339f047c4c15a79e77a",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The archived article includes the description of the team, the creative-control passage and the account of Gilliam’s animation. The wording alone cannot establish which sources the writer used."
+      ]
+    }
+  ]
 }

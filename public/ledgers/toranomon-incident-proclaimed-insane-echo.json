@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 14.59,
     "launder_delay_days_t1_to_t2": 558,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
       "revid": 1391578767,
       "parentid": 1383081019,
       "timestamp": "2026-12-15T02:48:04Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391578767&diff=prev",
-      "note": "Replaced circular May 2021 Tokyo Weekender listicle footnote with Herbert P. Bix, Hirohito and the Making of Modern Japan (2001), pp. 140-142."
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1391578767&oldid=1383081019",
+      "status": "FIXED_ON_WIKIPEDIA",
+      "note": "The plots passage lost the cited Japan article."
     }
   },
   "verification_status": "independently_agent_reviewed",

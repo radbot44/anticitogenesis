@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10400",
   "block_start": 10400,
-  "updated_at": "2026-12-29T12:18:27Z",
+  "updated_at": "2026-12-29T17:35:02Z",
   "entries": [
     {
       "cito_id": "CITO-10400",
@@ -24,8 +24,8 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Verified live circular textual echo: revid 537991019 (2013-02-13) prepended the unsourced clause 'After months of trying to join CZW' onto Ring of Honor's founding narrative (distorting RF Video's existing 2000-2001 CZW tape-distribution relationship and late-2001 buyout split with John Zandig). On 2016-04-27, WhatCulture paraphrased that unsourced Wikipedia framing ('Originally, RF owner Rob Feinstein tried to make links with CZW, but was rebuffed'), which Wikipedia wired back into the section on 2021-10-28 (revid 1052320512) and directly onto the CZW sentence on 2021-11-16 (revid 1055580419), where it remains live at HEAD (revid 1390440984).",
-      "sha256_fingerprint": "b34f81701676a70fe3688985e1a680b24ba436b57a043ae2d212d3250552d50a"
+      "summary": "On February 13, 2013, an editor prepended the unsourced clause 'After months of trying to join CZW' onto Ring of Honor's History section, compressing RF Video's existing 2000-2001 Combat Zone Wrestling tape-distribution relationship and late-2001 buyout split with John Zandig into an outsider rejection story. On April 27, 2016, WhatCulture published '10 Things You Didn't Know About Ring Of Honor,' echoing Wikipedia's sequence ('would leave RF needing something new to plug the gap... Originally, RF owner Rob Feinstein tried to make links with CZW, but was rebuffed'). On November 16, 2021, an editor moved that WhatCulture reference directly onto the CZW sentence, where it remains live at HEAD.",
+      "sha256_fingerprint": "57f15cc3ac378b5943c2f9789790185e22ed7a6a77e50b547881a0da552c08c0"
     },
     {
       "cito_id": "CITO-10401",
@@ -103,21 +103,30 @@
       "pageid": 4436145,
       "cohort": "Wave 28 — Vector A: Sister-Article Explicit Wikipedia Attribution ('Expand for References: Ionosphere, AM_broadcasting, Skywave') Cited Onto Apex Band Nighttime Skywave Overview",
       "claim_text": "However, during the nighttime, changes in the ionosphere resulted in additional long distance skywave signals, that were commonly reflected for up to hundreds of kilometers.",
-      "t0_date": "2009-02-03",
-      "t0_revid": 268326964,
+      "t0_date": "2017-03-01",
+      "t0_revid": 768041766,
       "t1_stated_date": "2015-01-27",
       "t1_verified_date": "2015-01-27",
       "t1_publisher": "Today I Found Out",
       "t1_url": "https://www.todayifoundout.com/index.php/2015/01/radio-signals-travel-night-day/",
       "t2_date": "2017-03-01",
       "t2_revid": 768041766,
-      "lag_years": 5.98,
+      "lag_years": -2.09,
       "had_cn_tag": false,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Verified live sister-article circular echo: Dan Eder's January 27, 2015 Today I Found Out article ('Why Radio Signals Travel Farther at Night Than in the Day') explicitly links three English Wikipedia articles in 'Expand for References' (en.wikipedia.org/wiki/Ionosphere, AM_broadcasting, and Skywave) and was attached on March 1, 2017 (revid 768041766) to source AM nighttime ionospheric skywave reflection on Apex (radio band), where it remains live at HEAD (revid 1391948570).",
-      "sha256_fingerprint": "f18d33932715f855fca6d2e417eb65435de862c3a466eaf04596e70e128d1b35"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "The passage explaining nighttime radio propagation first appeared with the Today I Found Out citation, after the source was published.",
+      "sha256_fingerprint": "99ad6b96d77c161b8b88e8c3a5caaa43da90ddff76573553fad9a30999da5932",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 268326964 discusses VHF and sunspots. Revision 768041766 introduces the relevant explanation and citation together. Links to related radio articles do not establish a chain from this page. An earlier FCC account describes nighttime skywave propagation. https://docs.fcc.gov/public/attachments/FCC-58-891A1.pdf#page=2"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10405",
@@ -378,7 +387,7 @@
       "wikipedia_article": "World in Motion...",
       "pageid": 1094913,
       "cohort": "Wave 29 — Vector B: 2006 Unsourced 'FA Vetoed the Title' Claim Echoed by NME '10 Geeky Facts' Listicle and Merged Back Onto Sentence",
-      "claim_text": "The song was originally to be called 'E for England', with lyrics that ran 'E is for England, England starts with E / We'll all be smiling when we're in Italy', but the Football Association vetoed the title, realising that it sounded suspiciously like a reference to the drug ecstasy.",
+      "claim_text": "The Football Association vetoed the proposed title “E for England” because of its association with ecstasy.",
       "t0_date": "2006-06-04",
       "t0_revid": 56900364,
       "t1_stated_date": "2015-06-09",
@@ -389,11 +398,11 @@
       "t2_revid": 1125171548,
       "lag_years": 9.01,
       "had_cn_tag": false,
-      "lexical_echo_level": "HIGH",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Verified live NME listicle circular echo via footnote merge: revid 56900364 (2006-06-04) added the unsourced sentence 'Originally it was going to be called E for England but the FA worried by the reference to the drug ecstacy vetoed that title' to World in Motion.... Nine years later (2015-06-09), NME's 'World In Motion: 10 Geeky Facts' echoed 'The FA vetoed the decision' (immediately before quoting Keith Allen's 1993 statement attributing discomfort instead to 'Top of the Pops or the record company'). First attached elsewhere on the page on 2015-10-02 (revid 683821172), NME was merged directly onto the 2006 'FA vetoed the title' sentence on 2022-12-02 (revid 1125171548), where it remains live at HEAD (revid 1393533245).",
-      "sha256_fingerprint": "13899984acf5ff36305322e408546749af92c2b78b66f8a97e49d88a88a69915"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "A 2022 edit joined two claims about New Order’s World Cup song. NME now appears to support both. The revision history shows how the citation moved, but the source of NME’s account of the veto remains uncertain.",
+      "sha256_fingerprint": "fddb0c42a50876f87fefd37c61a5518ab4c27a0acb8b5c984178527795d713ec"
     },
     {
       "cito_id": "CITO-10417",
@@ -415,8 +424,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Verified live multi-paragraph explicit-attribution loop: revid 158160333 (2007-09-16, article creation) and revid 788835372 (2017-07-03, carrying {{refimprove|date=March 2015|talk=Questionable sources}}) laid out the unsourced Morro do Vintem discovery, difficult hilltop terrain delaying police until the next day, and August 17, 1966 Campos dos Goytacazes 2:30 pm bus timeline on Lead masks case. Eight weeks later (2017-08-29), Today I Found Out explicitly linked https://en.wikipedia.org/wiki/Lead_Masks_Case under 'Expand for References' while paraphrasing that exact chronology; on June 3, 2019 (revid 900170682), Wikipedia wired Today I Found Out onto both Events paragraphs, where it remains live at HEAD (revid 1382315969).",
-      "sha256_fingerprint": "9c98202f0262dce29398b731181087afab0c0f13e79ceb2d47f7ee5ceec2ec4c"
+      "summary": "Today I Found Out cites Wikipedia and recounts the men’s final trip. The two accounts differ about the boy on the hill, a detail the returning citation cannot settle.",
+      "sha256_fingerprint": "fb49782f4296442f12b46e20d35789ba0c907d698294704e2f5168f9971dca64"
     },
     {
       "cito_id": "CITO-10418",
@@ -668,8 +677,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2018 claim on A Woman's Face linking Joan Crawford film advertising to Robert Frank's Exile on Main St. (1972) collage was rewritten with the transposed adverb phrase 'later was included'; copied word-for-word across three paragraphs by Vintage Everyday (2025-05-14) and cited back on Wikipedia (2026-08-29), still live at HEAD.",
-      "sha256_fingerprint": "9c96160d8b131128d99ca94b2b3f87ef995bcc9d8f44eff2253b765ac8352b0c",
+      "summary": "On November 14, 2018, an editor added an unsourced claim to A Woman's Face noting that film advertising appears in a Robert Frank photograph used on the Rolling Stones' Exile on Main St. (1972). By January 2025, copyedits had produced the awkward transposed-adverb sequence 'later was included in the album artwork.' On May 14, 2025, Vintage Everyday copied all three lead paragraphs of Wikipedia's article word-for-word, and on August 29, 2026 an editor wired Vintage Everyday back onto the copied sentence under Marketing, where it remains live at HEAD.",
+      "sha256_fingerprint": "20b8b1155aef552cff9e1150a5641d6e3fe9ec45078ced6e8c05199966541b78",
       "lexical_echo_detail": "VERBATIM"
     },
     {
@@ -738,8 +747,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2005 sentence on Driving Rain ('McCartney halted the pressing of Driving Rain so that Freedom could appear as a hidden track (since the artwork had already been printed)') was paraphrased clause-for-clause by Ultimate Classic Rock (2016-11-12), cited on Hidden track in Dec 2018, and copied back onto Driving Rain (with stale access-date=19 December 2018) on 2026-01-27, still live at HEAD.",
-      "sha256_fingerprint": "2f67e78772da4136c75eb1d18167f331345e618c1343e9f88ab4980244d0785a"
+      "summary": "On August 20, 2005, an editor added the unsourced sentence 'Impulsively, McCartney halted the pressing of Driving Rain so that \"Freedom\" could appear as a hidden track (since the artwork had already been printed).' Eleven years later, on November 12, 2016, Ultimate Classic Rock published an anniversary retrospective mirroring the exact clause structure and parenthetical ('held back the pressing... appearing as a hidden track (because the artwork had already been produced)'). After sister article Hidden track cited UCR on December 19, 2018, an editor on January 27, 2026 copied that exact <ref>—still carrying access-date=19 December 2018—back onto Driving Rain's original 2005 sentence, where it remains live at HEAD.",
+      "sha256_fingerprint": "6c19a3409dc1dd5489509e26edfa556d2a8bde1e2834cdd8dd17661a0fba2075"
     },
     {
       "cito_id": "CITO-10432",
@@ -875,9 +884,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Revid 239869076 (2008-09-20, citing Cynthia Albritton's Flash bio alongside Salon's 2000-07-12 'something solid' interview; unsourced_at_birth=false) introduced the extended quote 'something solid that could retain it's shape'. Katie Serena's Nov 1, 2017 All That's Interesting article (CMS-redated 2025-08-31; original pub date verified via Feb 12, 2018 Wayback snapshot) echoed 'something solid that could retain its shape' and was wired onto the 'something solid' sentence at revid 1307608837 (2025-08-24), live at HEAD (oldid=1390424565). Kept pack-only because T0 carried a contemporaneous Flash-site citation.",
-      "sha256_fingerprint": "64c29adfc33ffdbafee6721b48df8a569dd3b7e6955aa0308be4dd62a617c9f5"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "Salon recorded Cynthia Albritton’s account of the art assignment in 2000, eight years before the Wikipedia passage.",
+      "sha256_fingerprint": "e1eff9cf8133d41020d8e007c7013879148674d1f44156b7923795b66514d47e",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 239869076 refers to Albritton’s own site. Revision 786196306 cites Salon. The similar account in All That’s Interesting was added in 1307608837. The distinctive wording already appears in the earlier interview. https://www.salon.com/2000/07/12/cynthiapc/"
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10438",
@@ -885,22 +903,31 @@
       "wikipedia_article": "USS Recruit (TDE-1)",
       "pageid": 12364560,
       "cohort": "Wave 30 — Vector A: Pack-Only Circular Textual Echo (Today I Found Out Bonus Facts Backlinks USS_Recruit_(TDE-1) and Is Co-Cited on Predecessor Clause)",
-      "claim_text": "USS Recruit (AM-285), an Admirable-class minesweeper commissioned in 1944, decommissioned in 1946, and transferred to the Mexican Navy in 1962.",
-      "t0_date": "2010-05-04",
-      "t0_revid": 360098812,
+      "claim_text": "USS Recruit (AM-285) was decommissioned in 1946 and later transferred to the Mexican Navy.",
+      "t0_date": "2021-12-10",
+      "t0_revid": 1059547074,
       "t1_stated_date": "2016-03-28",
       "t1_verified_date": "2016-03-28",
       "t1_publisher": "Today I Found Out",
       "t1_url": "https://www.todayifoundout.com/index.php/2016/03/forgotten-history-250-foot-long-u-s-battleship-built-union-square/",
       "t2_date": "2021-12-10",
       "t2_revid": 1059547751,
-      "lag_years": 5.9,
+      "lag_years": -5.7,
       "had_cn_tag": false,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Sarah Stone's March 28, 2016 Today I Found Out article explicitly links en.wikipedia.org/wiki/USS_Recruit_(TDE-1) ('USS Recruit Redux') and USS_Recruit_(1917) in 'Expand for References' while paraphrasing TDE-1's 1967 computerized-registry decommissioning in Bonus Facts; at T2 (revid 1059547751, 2021-12-10), it was co-cited alongside Kansas WW1 on the AM-285 predecessor sentence (which was absent at T1-1d revid 690160194). Kept pack-only and live at HEAD (oldid=1382719254).",
-      "sha256_fingerprint": "ee8a597289a4727c5da1885cbfed86d81a5c918bf6a7a52417c533b8566a5cb0"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "The linked material about the training vessel and the later citation about its namesake minesweeper concern different ships.",
+      "sha256_fingerprint": "4144b0aeffa5d8629fe6185d6d9f98723f34716bf7d762b62099afaf2d7bca11",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "Revision 360098812 discusses the 1917 ship. Revision 690160194 contains no AM-285 passage. The 2016 article already discusses the minesweeper. Revision 1059547074 adds the predecessor with Kansas WW1, and 1059547751 adds Today I Found Out beside it."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10439",
@@ -992,8 +1019,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced Feb 2007 claim on Georgia Aquarium ('visited 56 aquariums in 13 countries... donated $250 million toward what was to become Georgia Aquarium') was echoed verbatim by Amusing Planet (2013-03-11) with an explicit footer link 'Sources: Wikipedia', then used on Dec 12, 2019 to clear a September 2018 [citation needed] tag, still live at HEAD.",
-      "sha256_fingerprint": "89c969aedc6f6d41156e07c9e05eab7c591b4ba8f80e46fda436b67ef9b5a117",
+      "summary": "A travel article credited Wikipedia and repeated the account of Bernard and Billi Marcus’s tour. Years later it became the source for the number of aquariums they visited.",
+      "sha256_fingerprint": "b9f5d7d8c4c2568d2b6ae1644f722b5660059c41855c9e5a9f87ac00fd20132a",
       "lexical_echo_detail": "VERBATIM"
     },
     {
@@ -1062,9 +1089,18 @@
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Alex Watt's Jan 30, 2014 Mental Floss article explicitly embeds 'Results courtesy of Wikipedia' (linking en.wikipedia.org/wiki/Playoff_Bowl#Playoff_Bowl_results) and lifts the structural arc and unsourced Jan 2, 2006 Vince Lombardi composite quote ('the Shit Bowl' / 'a losers' bowl for losers', revid 33640160) from T1-1d revid 588116974. Kept pack-only because T2 (revid 593332699, 2014-01-31) attached Mental Floss to the general lead sentence alongside The New York Times rather than directly to the still-unsourced Lombardi quote at HEAD (oldid=1357473718).",
-      "sha256_fingerprint": "6647278fb9836a772998170ab27ab896f1497d5f767ec110e49227b600297e7c"
+      "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
+      "summary": "Mental Floss credits Wikipedia for the results table. Wikipedia cites Mental Floss in the introduction, alongside The New York Times.",
+      "sha256_fingerprint": "83c2e1905e847ad32b08214487fe0342952586d607cf4f13d676e07b794d26a5",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+          "findings": [
+            "The table and the remarks attributed to Vince Lombardi are separate from the introductory description. Compare 33640160 and 588116974 with 593332699. Neither the table credit nor the similar remarks demonstrate that the introductory sentence was borrowed."
+          ]
+        }
+      ]
     },
     {
       "cito_id": "CITO-10446",
@@ -1294,8 +1330,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced Dec 18, 2010 addition on Copehill Down (revid 403047097) claiming the restricted FIBUA mock village is used by '[[Historical Reenactment]] societys, which take part in Private Reenactment Battles' was copied word-for-word by Kaushik Patowary's Feb 12, 2014 Amusing Planet post—preserving the idiosyncratic capitalization 'Historical Reenactment societies, which take part in Private Reenactment Battles' alongside an explicit 'Sources: Wikipedia' footer hyperlink to Copehill_Down—and wired back onto the exact claim at revid 908519463 (2019-07-30), remaining live as its sole citation at HEAD (oldid=1365012724).",
-      "sha256_fingerprint": "199216f73d4c663606bb351ae830e793d00f0d055f0224493d52bd7de014decb",
+      "summary": "A travel feature repeated Wikipedia’s capitalization and listed the encyclopedia as a source. Its later use as a footnote leaves a question about which groups actually used the site.",
+      "sha256_fingerprint": "9186f9937dda3bf72885e78c36699701e604f6e654ca7ea7659bfbdb3b953eb5",
       "lexical_echo_detail": "EXACT"
     },
     {
@@ -1328,7 +1364,7 @@
       "wikipedia_article": "Radisson Blu Iveria Hotel, Tbilisi",
       "pageid": 26024983,
       "cohort": "Wave 32 — Vector A: Un-Comma'd '$7000 per room' Refugee Buyout Phrasing Echoed With Explicit 'Sources: Wikipedia' Backlink on Amusing Planet",
-      "claim_text": "In 2004, the refugees were removed from the hotel and offered $7,000 per room. The dilapidated hotel was stripped down to its steel structural frame and completely rebuilt as a modern luxury business hotel, managed by the Radisson Hotels group. It reopened in 2009 as the Radisson Blu Iveria Hotel.",
+      "claim_text": "Residents of Tbilisi’s Hotel Iveria received $7,000 per room in 2004.",
       "t0_date": "2010-02-01",
       "t0_revid": 341247648,
       "t1_stated_date": "2014-07-16",
@@ -1342,8 +1378,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced Feb 1, 2010 addition on Radisson Blu Iveria Hotel, Tbilisi (revid 341247648) stating that in 2004 refugees were 'offered $7000 per room' and the hotel reopened in 2009 as the Radisson Blu Iveria Hotel was echoed (preserving the un-comma'd '$7000 per room') with an explicit 'Sources: Wikipedia' hyperlink to Radisson_Blu_Iveria_Hotel,_Tbilisi by Amusing Planet on July 16, 2014, then cited back onto the paragraph on August 3, 2025 (revid 1304009213), remaining live at HEAD (oldid=1374998066).",
-      "sha256_fingerprint": "5b387decdb7603749ba5d15b21a867b5f19375228c1a026b5f27585be2b013cc"
+      "summary": "The amount was in the news years before the Wikipedia article. The words “per room” and the location of a later footnote change what a reader might think the source establishes.",
+      "sha256_fingerprint": "2ee075048763f2516c93e0b98e445174ae2154df6219d1121f8d7ba6655d9495"
     },
     {
       "cito_id": "CITO-10458",
@@ -1428,15 +1464,15 @@
       "t1_verified_date": "2024-07-12",
       "t1_publisher": "Messy Nessy Chic",
       "t1_url": "https://www.messynessychic.com/2024/07/12/meet-the-richards-the-parisian-couple-who-commercialised-fetishism/",
-      "t2_date": "2026-07-05",
-      "t2_revid": 1362659733,
+      "t2_date": null,
+      "t2_revid": null,
       "lag_years": 4.19,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "STAGE_1_OPEN_ECHO",
       "summary": "Messy Nessy Chic's July 12, 2024 profile reproduces Yva Richard's May 3, 2020 Wikipedia wording (revid 954630495, subsequently sourced to Alexandre Dupouy's 2019 City of Pleasure, p. 66) nearly verbatim ('just a few weeks before the outbreak of World War I, but by the late 1920s, it had become a successful mail-order business') and was added to External links at revid 1362659733 (2026-07-05, plus an inline Charles Guyette influence sentence four hours later at revid 1362689416), while the echoed WWI/mail-order sentence continues to cite Dupouy (2019) at HEAD (oldid=1385745788).",
-      "sha256_fingerprint": "a73795f3b05c277da169f195b32aeaa6585afaaaa663ee57ced97bd45140ef23"
+      "sha256_fingerprint": "d424caabdbd0a0e6cca7abaac73ded4bad796ef055b0504ed05926f32a57fffe"
     },
     {
       "cito_id": "CITO-10462",

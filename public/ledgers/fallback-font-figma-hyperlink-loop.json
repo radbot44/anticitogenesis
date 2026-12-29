@@ -29,10 +29,10 @@
       "stated_pub_date_iso": "2020-09-29",
       "verified_true_pub_date_iso": "2020-09-29",
       "url": "https://www.figma.com/blog/when-fonts-fall/",
-      "title": "When fonts fail",
+      "title": "When fonts fall",
       "publisher_or_work": "Figma Blog (Marcin Wichary)",
-      "verbatim_echo_quote": "Explicitly hyperlinks 'fallback fonts' directly to Wikipedia's Fallback_font article while introducing Wikipedia's catch-all pan-Unicode reserve typeface framing.",
-      "lexical_echo_level": "HIGH"
+      "verbatim_echo_quote": "you can always put a catch-all font at the very end of a fallback chain. Such fonts are called, well, fallback fonts",
+      "lexical_echo_level": "LOW"
     },
     "t2_launder_attachment": {
       "revid": 1004939835,
@@ -40,14 +40,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1004939835&oldid=967770038",
       "edit_comment": "Attached Figma Blog post directly to the lead definition sentence",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Still live at HEAD (revid=1390714583, 2026-12-10) tagged with {{Circular reporting|date=November 2026}}."
+      "secondary_propagation_note": "The article discusses a catch-all at the end of a fallback chain. The definition on Wikipedia extends to Unicode coverage. Linking to the definition supplies no independent verification of that broader claim."
     },
     "lag_years_t0_to_t1": 12.13,
     "launder_delay_days_t1_to_t2": 129,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W10-B1-03",
     "auditor_role": "Blind Red-Team Falsifier (Wave 10 Batch 1)",
@@ -57,7 +57,17 @@
     "prior_art_citations": [
       "i18nguy (2003) and W3C WCAG 2.0 working drafts (2005) attested 'fallback font' in the broader CSS/Unicode font-fallback chain sense."
     ],
-    "summary": "Classified as CIRCULAR_TEXTUAL_ECHO because the term 'fallback font' predates 2008 in CSS/Unicode specifications, yet Figma Blog (2020-09-29) explicitly hyperlinked Wikipedia's article for the narrow catch-all sense and T2 (2021-02-05) cited Figma Blog straight back onto Wikipedia's own lead definition."
+    "summary": "The article discusses a catch-all at the end of a fallback chain. The definition on Wikipedia extends to Unicode coverage. Linking to the definition supplies no independent verification of that broader claim."
   },
-  "sha256_fingerprint": "adb667ed2ed2883eb72f747ed605a061f391257c3928a09a2e2b41f05a40e3d2"
+  "sha256_fingerprint": "355b51788f56db83b20247af914e0bfb8a47925ef534711208d2c950e534e6ce",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The January 2021 capture links “fallback fonts” to Wikipedia. The author describes a catch-all at the end of a font chain. The link alone cannot establish dependence for the full Unicode definition. See https://web.archive.org/web/20210128031412/https://www.figma.com/blog/when-fonts-fall/",
+        "The article discusses a catch-all at the end of a fallback chain. The definition on Wikipedia extends to Unicode coverage. Linking to the definition supplies no independent verification of that broader claim."
+      ]
+    }
+  ]
 }

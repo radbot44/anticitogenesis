@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2014/10/layered-sand-art-by-andrew-clemens.html",
       "title": "Layered Sand Art by Andrew Clemens",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "Clemens' sandpainting career blossomed at the age of 13 during his summer vacations from the State School. He would collect naturally colored grains of sand from an area in Pikes Peak State Park known as Pictured Rocks, separate the sand grains into piles, by color, and used them to form the basis for his art.",
+      "verbatim_echo_quote": "Clemens' sandpainting career blossomed at the age of 13 during his summer vacations from the State School.",
       "lexical_echo_level": "HIGH",
       "lexical_echo_detail": "NEAR_VERBATIM"
     },
@@ -59,5 +59,14 @@
     ],
     "summary": "Revision inspection verified that Andrew Clemens was created on August 11, 2007 (revid 150563781, parentid=0) with the unsourced sentences 'Clemens [[sand art]] career blossomed during his summer vacations from the State School, when he would spend time honing his craft. He would collect naturally colored grains of sand from an area in [[Pikes Peak State Park]] known as Pictured Rocks.' Flagged with {{Citation needed|date=October 2012}} prior to T1-1d (revid 621694382, 2014-08-17), the entire multi-sentence sequence ('Clemens' sandpainting career blossomed... during his summer vacations from the State School. He would collect naturally colored grains of sand from an area in Pikes Peak State Park known as Pictured Rocks, separate the sand grains into piles, by color...') was lifted nearly word-for-word by Kaushik Patowary on Amusing Planet on October 21, 2014 (HTTP 200) without attributing Wikipedia. Nearly ten years later, on May 21, 2024 (revid 1224937875), an editor replaced {{Citation needed|date=October 2012}} directly with that Amusing Planet URL, which remains live at HEAD (oldid=1389535413)."
   },
-  "sha256_fingerprint": "2ee0dfa71209525c8daddc6e7cc6cc7f55573d0f70421956b91dc27ae751426a"
+  "sha256_fingerprint": "5f90204681933f8e4066a8af565e7a1517799f070105d8798cdc5f87eaf6bd46",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The age, school vacations and sorting of the sand by color appear in sequence. No explicit Wikipedia credit was found for that passage."
+      ]
+    }
+  ]
 }

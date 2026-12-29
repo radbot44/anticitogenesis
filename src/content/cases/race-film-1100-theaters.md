@@ -6,7 +6,7 @@ citoId: "CITO-10016"
 ledgerSlug: "race-film-1100-theaters"
 wikipediaArticle: "Race film"
 verdict: "CIRCULAR_TEXTUAL_ECHO"
-lagYears: 12.92
+lagYears: 12.91
 pubDate: 2026-12-14
 author: "Joshua Callahan"
 summary: "Created unsourced in March 2006 ('During the height of their popularity, race films were shown in as many as 1,100 theaters around the country'), this exact 17-word sentence was copied character-for-character by Messy Nessy Chic in February 2019 alongside six other Wikipedia passages—then cited back onto Race film in January 2021 to remove a November 2020 [citation needed] tag."

@@ -10,9 +10,9 @@
   "timeline": {
     "t0_origin": {
       "revid": 709015007,
-      "parentid": 708480188,
+      "parentid": 709014832,
       "timestamp": "2016-03-08T18:28:10Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?diff=709015007&oldid=708480188",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=709015007&oldid=709014832",
       "edit_comment": "",
       "created_with_article": false,
       "unsourced_at_birth": true,
@@ -45,12 +45,12 @@
     "lag_years_t0_to_t1": 2.69,
     "launder_delay_days_t1_to_t2": 431,
     "t3_remediation": {
-      "status": "RESOLVED_PRE_AUDIT",
       "revid": 1166902128,
       "parentid": 1161875565,
       "timestamp": "2023-07-24T13:13:52Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1166902128&oldid=1161875565",
-      "note": "Removed Satyajit Ray sentence and Hindustan Times reference ('Original edit was unsourced, and the linked source was published years afterwards... likely WP:CITOGENESIS')."
+      "status": "RESOLVED_PRE_AUDIT",
+      "note": "The passage about Satyajit Ray and its reference disappeared together."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -64,5 +64,15 @@
     "prior_art_citations": [],
     "summary": "All 260 pre-2016 Wikipedia revisions (2005-2016) and contemporaneous 2004 Gotham Entertainment Group launch interviews with co-creators Sharad Devarajan, Suresh Seetharaman, and Jeevan J. Kang contain zero mention of Satyajit Ray. Pre-2016 archival searches for Satyajit Ray and Stan Lee discussing Spider-Man return zero hits, and filmmaker Sandip Ray publicly refuted the rumor."
   },
-  "sha256_fingerprint": "e82bffd31882d4755ddb240c73c58ebf5bb339571807e3818ed66fcda0a58595"
+  "sha256_fingerprint": "8c541d7d096ef512660bd4825ded7a76b818b34187e5ff6e478115a4790a0450",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Launch interviews identify the eventual Spider-Man: India team. Ray’s earlier death by itself cannot exclude a conversation with Lee. The disputed detail is a New York meeting on this project, which Ray’s son has challenged.",
+        "Revision 709014832 introduced Ray as the originator. Its child 709015007 added the alleged meeting with Lee."
+      ]
+    }
+  ]
 }

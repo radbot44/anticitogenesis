@@ -23,7 +23,7 @@
       "timestamp": "2017-08-02T03:41:46Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "This led to the widespread but misleading belief that no limit applied, and that derestriction signs indicated an 'unlimited' limit. This belief, coupled with repeated studies showing 85th percentile speeds in excess of 120 km/h on major routes ... led New South Wales to harmonise its rural default limit to 100 km/h"
+      "verbatim_clause": "This led to the widespread but misleading belief that no limit applied, and that derestriction signs indicated an \"unlimited\" limit."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2018-02-18",
@@ -59,5 +59,15 @@
     ],
     "summary": "Red-Team bisection pushed true T0 back from proposed revid 352940134 (2010-03-30, an unrelated caption tweak) to revid 268184669 (2009-02-03). Classified as monograph-grade CIRCULAR_TEXTUAL_ECHO because NSW's 1978/79 100 km/h rural limit has a historical kernel in CR20 (1980), while WhichCar (2018-02-18) demonstrably lifted Wikipedia's exact four-clause uncited prose and was wired back at T2 (2021-01-06) to restore the deleted section."
   },
-  "sha256_fingerprint": "d30e034429056b131e810c5aa9b57e23d67c740b5e666066bc80f35e9ce57f6a"
+  "sha256_fingerprint": "d4e47cf370feb38c458dbfaa234ca782e9cbded62aa5a965278447285f19667b",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The comparison now quotes the wording in revision 793497997 directly.",
+        "Revision 998754156 restores a previously removed passage with WhichCar. The comparison concerns the interpretation of the signs."
+      ]
+    }
+  ]
 }

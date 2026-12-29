@@ -57,5 +57,14 @@
     "prior_art_citations": [],
     "summary": "Binary search across all 204 Flounder revisions from 2006-01-07 to 2008-01-02 confirmed revid=181623657 (2008-01-02T16:18:34Z) is the exact genesis of the '30 million flounder' global population claim (parentid=180702365 has zero matches; the adding editor self-applied {{Fact|date=December 2007}}). Wayback Machine snapshot 20100211235216 of a-z-animals.com/animals/flounder/ contains zero mention of '30 million', confirming the figure entered A-Z Animals only in its November 8, 2019 rewrite (after mirroring through 2018 fishing blogs that copied Wikipedia's '[citation needed]' tag verbatim). Biologically, 30 million individual fish across the world's oceans is orders of magnitude too low for commercial flatfish guilds whose single-species annual landings routinely exceed tens of millions of pounds. Still live at HEAD (oldid=1391917595)."
   },
-  "sha256_fingerprint": "2b089c684d4ed2db4ec91daa56e6fb320a9b284b33161334949c73441b993d4c"
+  "sha256_fingerprint": "3b76e9431c02dc071f0d9f760ac991573dc66f2e4943a3fb5d47e464ffed3f18",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Catch totals and estimates for individual fisheries cannot establish a worldwide count of living flounder. The later account repeats the rounded 30-million estimate without identifying its survey, species coverage or calculation."
+      ]
+    }
+  ]
 }

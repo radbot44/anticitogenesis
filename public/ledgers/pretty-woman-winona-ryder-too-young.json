@@ -56,5 +56,14 @@
     "prior_art_citations": [],
     "summary": "Exhaustive pre-2009 sweeps across Garry Marshall's 1995 memoir Wake Me When It's Funny, 2005 15th Anniversary DVD reviews, pre-2009 Winona Ryder interviews, and all nine Wayback snapshots of IMDb Pretty Woman Trivia (2005-02-20 through 2008-12-29) return zero mention of Winona Ryder auditioning for Pretty Woman. Revision forensic analysis of revids 343685832..343688767 (2010-02-13) proves a subsequent editor reworded revid 299131015's unsourced 2009-06-28 interpolation to invent the phrasing 'turned down because Marshall felt she was \"too young\"' while slapping a blanket DVD tag onto pre-existing text. After punctuation splitting left Ryder's sentence uncited, Collider (2019-04-25; preserved in the 2019-10-18 Wayback snapshot prior to a 2025 Valnet CMS gallery strip) echoed Wikipedia's dual-actress causal clause verbatim and was cited back at revid 1149662861 (2023-04-13)."
   },
-  "sha256_fingerprint": "cd42a529d74b90d21697011235da74f0c3ee55e53bfc4a1cb581f617ed8fbff8"
+  "sha256_fingerprint": "595ae0d5f4f7542c94f320eb00e4fcc13d685dafa5259a51b6bf9331367d48a8",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The pairing of Ryder and Connelly precedes the addition of Marshall’s reason for turning them down. The later report combines both. A general reference to DVD commentary leaves the specific explanation unverified without the relevant passage."
+      ]
+    }
+  ]
 }

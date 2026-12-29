@@ -35,12 +35,12 @@
       "verbatim_clause": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th [[National Hockey League All-Star Game]] in Toronto.{{Citation needed|date=April 2012}}"
     },
     "t1_external_source": {
-      "stated_pub_date_iso": "2024-02-06",
-      "verified_true_pub_date_iso": "2024-02-06",
-      "url": "https://web.archive.org/web/20251008001122/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear",
+      "stated_pub_date_iso": null,
+      "verified_true_pub_date_iso": null,
+      "url": "https://web.archive.org/web/20240615220721/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear",
       "title": "Who is Toronto Maple Leafs mascot Carlton The Bear?",
       "publisher_or_work": "Sportskeeda",
-      "verbatim_echo_quote": "Carlton was also named chair of the first annual Mascot Summit, which was held during the National Hockey League's 69th All-Star Game held in Toronto in 2000.",
+      "verbatim_echo_quote": "the National Hockey League's 69th All-Star Game held in Toronto in 2000.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -49,14 +49,14 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1229276966&oldid=1227212663",
       "edit_comment": "resolving 4 citations, removing 5 unsourced statements",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Also echoed into official McFarlane Toys NHL 8-inch Carlton the Bear vinyl figure packaging copy ('Carlton was also named chair of the first annual Mascot Summit which took place at the NHL All-Star Game in 2000')."
+      "secondary_propagation_note": "February 6, 2024 is an update date. The available June capture follows the Wikipedia edit by six seconds. Neither observation dates first publication of this passage."
     },
-    "lag_years_t0_to_t1": 15.84,
-    "launder_delay_days_t1_to_t2": 130,
+    "lag_years_t0_to_t1": null,
+    "launder_delay_days_t1_to_t2": null,
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-WAVE14-20261220-01",
     "auditor_role": "Blind Red-Team Auditor 2",
@@ -64,7 +64,18 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Exhaustive pre-2008 archival sweeps and complete revision bisection of both List of NHL mascots and the standalone Carlton the Bear stub (53 revisions from 2005-08-06) found zero pre-T0 evidence for a 'first annual Mascot Summit' chaired by Carlton in 2000. Downstream propagation displays a decisive chronological mutation tracer: toronto-maple-leafs.fandom.com altered Wikipedia's '50th' to '69th All-Star Game held in Toronto in 2000' (the 69th NHL All-Star Game took place in February 2024), which Sportskeeda (2024-02-06) reproduced verbatim before being cited back onto Wikipedia on 2024-06-15 to remove the 12-year [citation needed] tag. Verified still live at HEAD (oldid=1391734563)."
+    "summary": "February 6, 2024 is an update date. The available June capture follows the Wikipedia edit by six seconds. Neither observation dates first publication of this passage."
   },
-  "sha256_fingerprint": "e35376a9f8fd7e8db580a363bfa98464eaed1fabafb22132384853b398440b85"
+  "sha256_fingerprint": "c2680bf8a5051e74c32c6fcc8a793ab8973a67284fa48c7fa5a4057bc7f87594",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The later article preserves Carlton’s chairmanship, the inaugural summit and the year 2000 while changing the All-Star Game number from 50 to 69. The event number is unreliable. An earlier NHL schedule or release would help establish the mascot’s role.",
+        "The June 2024 capture preserves the Mascot Summit passage in the article and FAQ. The 2025 capture omits it. February 6 is an update date. The capture follows the Wikipedia edit by six seconds and cannot independently establish precedence. Previous link: https://web.archive.org/web/20251008001122/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear",
+        "February 6, 2024 is an update date. The available June capture follows the Wikipedia edit by six seconds. Neither observation dates first publication of this passage."
+      ]
+    }
+  ]
 }

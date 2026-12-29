@@ -40,21 +40,21 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=850936394&diff=prev",
       "edit_comment": "attached Den of Geek citation with inverted date/accessdate parameters",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "The T2 citation swapped date ('July 18, 2018') and accessdate ('February 22, 2018'); that exact inverted-date footnote was subsequently copied onto Wikipedia's 'Tim Burton's unrealized projects' list."
+      "secondary_propagation_note": "The report describes an invitation. It does not establish that Burton accepted the job or left it to direct Batman Returns."
     },
     "lag_years_t0_to_t1": 3.56,
     "launder_delay_days_t1_to_t2": 146,
     "t3_remediation": {
-      "status": "FIXED_ON_WIKIPEDIA",
       "revid": 1391539804,
       "parentid": 1381007833,
       "timestamp": "2026-12-14T22:18:59Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1391539804&diff=prev",
-      "note": "Removed unsourced July 2014 Tim Burton director rumor and circular February 2018 Den of Geek footnote per WP:CIRCULAR."
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1391539804&oldid=1381007833",
+      "status": "FIXED_ON_WIKIPEDIA",
+      "note": "The Tim Burton account and Den of Geek footnote were removed together."
     }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CERTIFIED_CITOGENESIS",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "REV-0005-01",
     "auditor_role": "Blind Red-Team Auditor Shard 600",
@@ -66,7 +66,16 @@
       "Robin Brunet, 'Stay Tuned', Cinefantastique Vol. 23, No. 1 (August 1992, pp. 14-15) — Morgan Creek SVP Larry Katz explicitly names their spring 1990 director shortlist: 'Dante, Zemeckis, Joe Johnston' (omitting Burton).",
       "Marc Shapiro, Starlog #181 (Aug 1992, pp. 77-80) & #182 (Sept 1992, pp. 46-49) and Joseph McBride, Variety (1992-08-17) — 0 mentions of Tim Burton."
     ],
-    "summary": "Contemporary 1990-1992 trade records actively falsify the claim and Den of Geek's embellished Warner Bros. narrative: independent Morgan Creek purchased Stay Tuned on April 20, 1990 (while Burton was filming Edward Scissorhands for Fox), shortlisted Joe Dante, Robert Zemeckis, and Joe Johnston (Cinefantastique Aug 1992), and hired Peter Hyams in spring 1991—months before Warner Bros. acquired domestic distribution rights in July 1991."
+    "summary": "The report describes an invitation. It does not establish that Burton accepted the job or left it to direct Batman Returns."
   },
-  "sha256_fingerprint": "bc33cc49d1d34eac8387e41eb1a6e7d08a1e0a8c6cb03146a908dff5155b2f9d"
+  "sha256_fingerprint": "d7525f7e223697f7111c2556156b94d75aed5e16cc52a65502deece624329ac4",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "Den of Geek describes an invitation that Burton declined. That differs materially from taking the job and then leaving it. The production chronology weakens the account of Warner Bros.’ involvement but cannot exclude an informal approach."
+      ]
+    }
+  ]
 }

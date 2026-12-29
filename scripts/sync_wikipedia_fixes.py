@@ -13,7 +13,7 @@ from wiki import WikiForensicsClient, history, inspect_text, revisions, stamp
 
 def observe(client, case, head, previous, limit):
     tl = case["timeline"]
-    t2 = tl["t2_launder_attachment"]["revid"]
+    attachment = tl["t2_launder_attachment"]
     fingerprint = case["sha256_fingerprint"]
     result = dict(fingerprint=fingerprint, head=stamp(head), state="UNCERTAIN")
 
@@ -25,6 +25,10 @@ def observe(client, case, head, previous, limit):
 
     if previous and previous["fingerprint"] == fingerprint and previous["head"] == result["head"]:
         return previous
+    if attachment is None:
+        result["state"] = "NO_RETURN"
+        return result
+    t2 = attachment["revid"]
     current = state(head)
     if current in {"LIVE", "TAGGED"}:
         result["state"] = current
@@ -68,7 +72,7 @@ def scan(client, cases, previous, limit):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--history-limit", type=int, default=180)
-    parser.add_argument("--refresh", action="store_true", help="Re-evaluate unchanged HEAD revisions too")
+    parser.add_argument("--refresh", action="store_true", help="Re-evaluate automated results, retaining reviews bound to identical evidence and HEAD")
     parser.add_argument("--write", action="store_true", help="Publish a complete observation snapshot locally")
     args = parser.parse_args()
     cases = sorted((json.loads(p.read_text(encoding="utf8")) for p in (ROOT / "public/ledgers").glob("*.json")),
@@ -76,7 +80,9 @@ def main():
     if not cases or args.history_limit < 2:
         parser.error("Need ledgers and at least two revisions")
     output = ROOT / "public/observations.json"
-    previous = json.loads(output.read_text(encoding="utf8"))["cases"] if output.exists() and not args.refresh else {}
+    previous = json.loads(output.read_text(encoding="utf8"))["cases"] if output.exists() else {}
+    if args.refresh:
+        previous = {k: row for k, row in previous.items() if row.get("review_note")}
     start = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     rows = scan(WikiForensicsClient(), cases, previous, args.history_limit)
     if args.write:

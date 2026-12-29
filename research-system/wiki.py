@@ -179,7 +179,7 @@ def build_ref_map(wikitext):
             if not group and body}
 
 
-FLAG = re.compile(r"\{\{\s*(?:circular(?:[ _]+(?:reference|ref|citation|reporting|source))?|circ|circularity|citogenesis|circular[ _]+reference[ _]+inline)\s*(?:\||\})", re.I)
+FLAG = re.compile(r"\{\{\s*(?:circular(?:[ _]+(?:reference|ref|citation|reporting|source))?|circ|circularity|citogenesis|circular[ _]+(?:reference[ _]+)?inline)\??\s*(?:\||\})", re.I)
 CN = re.compile(r"\{\{\s*(?:citation[ _]+needed|cn|fact)\s*(?:\||\})", re.I)
 URL = re.compile(r"(?:https?:)?//[^\s|{}\[\]<>\"']+", re.I)
 
@@ -214,7 +214,7 @@ def inspect_text(text, anchor, url, claim="", *, monitoring=False):
         # Strip wiki links before splitting sentences so initials inside links
         # do not break the attachment. Keep the final sentence's punctuation.
         local = mwparserfromhell.parse(context.split("\n")[-1]).strip_code()
-        sentence = re.split(r"(?<=[!?])\s+|(?<!\b[A-Z]\.)(?<=\.)\s+(?=[A-Z0-9])", local.strip())[-1]
+        sentence = re.split(r"(?<=[!?])\s+|(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bMrs\.)(?<!\bDr\.)(?<=\.)\s+(?=[A-Z0-9])", local.strip())[-1]
         words = " ".join(re.findall(r"\w+", sentence.casefold()))
         if not anchor or " " + anchor + " " not in " " + words + " ":
             continue

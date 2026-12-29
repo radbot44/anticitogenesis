@@ -57,5 +57,14 @@
     "prior_art_citations": [],
     "summary": "Revision bisection confirmed that parentid=498934957 (2012-06-23) contained zero mention of Phil Chen and instead credited The Specials' Neville Staple and Lynval Golding at #57 ('Rat Race') as the first non-white musicians on MTV; revid=502677608 (2012-07-16T20:10:05Z) inserted the unsourced parenthetical '(Phil Chen was the first non-caucasion to appear on MTV)' onto video #3 ('She Won't Dance with Me'). Cross-check of Wikipedia's Phil Chen biography at 2012-07-15 (oldid=500152134) and 2015-07-31 (oldid=659463157) confirmed zero mention of MTV. Pre-2012 archival searches across MTV launch retrospectives and Craig Marks & Rob Tannenbaum's 2011 oral history I Want My MTV returned zero attestations. Flavorwire (2015-08-01) lifted both paired clauses from Wikipedia's #3 table row ('first non-white musician to appear on MTV' + 'artist with the most videos') and was cited back on 2022-03-27 (revid=1079569801). Still live at HEAD (oldid=1375066781)."
   },
-  "sha256_fingerprint": "a27e75e357d646b78e3a5c4c668e230303e16a6930b0f8eb41dea583ddbc17ba"
+  "sha256_fingerprint": "4f62b2750791691040d66c31ddacbce4fd37d5f3b5a1fa67c983171bab11cbb0",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "An MTV running order can establish the position of Stewart’s video. Identifying Chen in it and establishing priority over all earlier appearances require footage as well as personnel credits. The later report repeats the ranking without showing that comparison."
+      ]
+    }
+  ]
 }

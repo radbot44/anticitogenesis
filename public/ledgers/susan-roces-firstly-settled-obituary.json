@@ -31,7 +31,7 @@
       "url": "https://www.panaynews.net/bacolodnon-movie-queen-susan-roces-passes-away/",
       "title": "Bacolodnon 'movie queen' Susan Roces passes away",
       "publisher_or_work": "Panay News",
-      "verbatim_echo_quote": "Roces was born on July 29, 1941 to a French-American mother of Jewish descent and a mestizo father of Spanish and Chinese descent. She was a member of one of the country's biggest clans, the Locsin family of Negros Occidental. The clan's eponymous forebear, Wo Sin Lok, was a peddler from Xiamen who emigrated to the Philippines and firstly settled in Molo, Iloilo City.",
+      "verbatim_echo_quote": "Wo Sin Lok, was a peddler from Xiamen who emigrated to the Philippines and firstly settled in Molo, Iloilo City.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -45,11 +45,12 @@
     "lag_years_t0_to_t1": 14.51,
     "launder_delay_days_t1_to_t2": 1,
     "t3_remediation": {
+      "revid": 1089244832,
+      "parentid": 1089223417,
+      "timestamp": "2022-05-22T18:23:33Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1089244832&oldid=1089223417",
       "status": "RESOLVED_PRE_AUDIT",
-      "revid": 1390869429,
-      "timestamp": "2026-12-11T07:39:55Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1390869429",
-      "note": "Circular ancestry paragraph removed following May 22, 2022 Talk-page WP:CIRCULAR thread; residual Panay News ref remains only on birth date."
+      "note": "The French ancestry claim was removed. Panay remained for the birth date. A brief restoration without the disputed citation was reversed in revision 1272121902."
     }
   },
   "verification_status": "independently_agent_reviewed",
@@ -63,5 +64,16 @@
     "prior_art_citations": [],
     "summary": "Pre-2007 Philippine press sweeps found zero mentions of a 'French-American mother of Jewish descent' (independent genealogical reporting shows her maternal ancestor Adolphe Blum Levy emigrated directly from Alsace, France to Iloilo). Panay News copied three Wikipedia sentences verbatim including the non-idiomatic 'firstly settled' scar and was wired back 9 hours later to clear {{citation needed}}."
   },
-  "sha256_fingerprint": "061e667b612dec6323d2bc75322031ade97f7887280a79f06218ad6e19dab1c1"
+  "sha256_fingerprint": "b48a130fb5192a19459478f532c97bb809ea510dc48f4e0f987aff0cb9e2e956",
+  "review_history": [
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "CERTIFIED_CITOGENESIS",
+      "findings": [
+        "The maternal background accumulated in stages. The earliest wording lacks the Jewish ancestry detail. The unusual phrasing of the family’s settlement history and its position beside the Locsin connection are stronger signs of reuse than any single ancestry label.",
+        "Panay News dates the article May 21 in the Philippines, corresponding to May 20 UTC. The unusual expression “firstly settled” appears in the passage. The surrounding sentences vary.",
+        "The removal diff is revision 1089244832. The French ancestry claim was removed. Panay remained for the birth date. A brief restoration without the disputed citation was reversed in revision 1272121902."
+      ]
+    }
+  ]
 }
