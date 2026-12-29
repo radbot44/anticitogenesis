@@ -51,7 +51,144 @@
           "verdict",
           "summary",
           "sha256_fingerprint"
-        ]
+        ],
+        "properties": {
+          "cito_id": {
+            "type": "string",
+            "pattern": "^CITO-\\d{5}$"
+          },
+          "monograph_slug": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "pageid": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "claim_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "wikipedia_article": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cohort": {
+            "type": "string",
+            "minLength": 1
+          },
+          "t0_revid": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "t0_date": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+          },
+          "t2_revid": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "t2_date": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+          },
+          "t1_url": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$",
+            "format": "uri"
+          },
+          "t1_verified_date": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+          },
+          "t1_stated_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "t1_publisher": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lag_years": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "had_cn_tag": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "lexical_echo_level": {
+            "enum": [
+              "HIGH",
+              "MEDIUM",
+              "LOW",
+              "NONE",
+              null
+            ]
+          },
+          "verification_status": {
+            "enum": [
+              "independently_agent_reviewed",
+              "human_verified",
+              "auto_filtered_deterministic",
+              null
+            ]
+          },
+          "verdict": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "if": {
+          "properties": {
+            "verdict": {
+              "pattern": "^TRAP_"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "t1_stated_date": {
+              "type": "string",
+              "minLength": 1
+            },
+            "t1_publisher": {
+              "type": "string",
+              "minLength": 1
+            },
+            "had_cn_tag": {
+              "type": "boolean"
+            },
+            "lexical_echo_level": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verification_status": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
       }
     }
   }

@@ -1,15 +1,6 @@
-#!/usr/bin/env python3
-"""
-Ingests a `.citopack.zip` bundle into `public/packs/pack-XXXXX.json` (auto-rolling
-100-item shards `pack-10000.json`, `pack-10100.json`, ...) and optional Tier-1
-monographs (`cases/<slug>.md` + `ledgers/<slug>.json`), deduplicating already-ingested
-claims, syncing `citoId` / `caseId` frontmatter, and running Node + Python gates.
-"""
-
+"""Append complete, validated citopacks. Corrections never enter through the outbox."""
 import argparse
-import glob
 import json
-import os
 import re
 import shutil
 import subprocess
@@ -17,197 +8,196 @@ import sys
 import tempfile
 import zipfile
 from datetime import datetime, timezone
+from pathlib import Path
+
+CODE = Path(__file__).resolve().parent
+PARTS = ("public/packs", "public/ledgers", "src/content/cases")
+SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
+UNSIGNED = "0" * 64
 
 
-def scan_existing_packs(packs_dir: str):
-    max_num = 9999
-    seen_keys = {}
-    for fp in sorted(glob.glob(os.path.join(packs_dir, "pack-*.json"))):
-        data = json.load(open(fp, "r", encoding="utf-8"))
-        for e in data.get("entries", []):
-            cid = e.get("cito_id", "")
-            if cid.startswith("CITO-") and cid[5:].isdigit():
-                max_num = max(max_num, int(cid[5:]))
-            dedup_key = (
-                e.get("wikipedia_article", ""),
-                int(e.get("t0_revid", 0)),
-                int(e.get("t2_revid", 0)),
-                e.get("verdict", ""),
-            )
-            seen_keys[dedup_key] = cid
-    return max_num + 1, seen_keys
+def unique(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate JSON key: " + key)
+        result[key] = value
+    return result
 
 
-def scan_existing_cases(ledgers_dir: str):
-    max_case = 0
-    slug_to_case_id = {}
-    for fp in sorted(glob.glob(os.path.join(ledgers_dir, "*.json"))):
-        data = json.load(open(fp, "r", encoding="utf-8"))
-        cid = data.get("case_id", "")
-        slug = data.get("slug", "")
-        if cid.startswith("CASE-") and cid[5:].isdigit():
-            max_case = max(max_case, int(cid[5:]))
-        if slug and cid:
-            slug_to_case_id[slug] = cid
-    return max_case + 1, slug_to_case_id
+def unpack(filename):
+    files = {}
+    with zipfile.ZipFile(filename) as bundle:
+        if sum(member.file_size for member in bundle.infolist()) > 32 * 1024 * 1024:
+            raise ValueError("Bundle exceeds 32 MiB expanded")
+        for info in bundle.infolist():
+            name = info.filename
+            if info.is_dir():
+                continue
+            if name in files or not re.fullmatch(rf"entries\.json|cases/{SLUG}\.md|ledgers/{SLUG}\.json", name):
+                raise ValueError("Duplicate or unexpected bundle member: " + name)
+            raw = bundle.read(info).decode("utf-8-sig").replace("\r\n", "\n")
+            files[name] = json.loads(raw, object_pairs_hook=unique) if name.endswith(".json") else raw
+    items = files.pop("entries.json", None)
+    if isinstance(items, dict):
+        items = items.get("entries")
+    if not isinstance(items, list) or not items or any(not isinstance(x, dict) for x in items):
+        raise ValueError("Expected a nonempty entries.json array")
+    return items, files
 
 
-def sanitize_frontmatter_line(line: str) -> str:
-    m = re.match(r'^([A-Za-z0-9_]+):\s*"(.*)"\s*(\r?\n?)$', line)
-    if not m:
-        return line
-    key, inner, nl = m.group(1), m.group(2), m.group(3) or "\n"
+def identity(item):
+    # Changing a verdict or title cannot create a second record for the same evidence.
+    return (item["pageid"], item["t0_revid"], item["t2_revid"],
+            item["t1_url"].strip(), " ".join(item["claim_text"].casefold().split()))
+
+
+def comparable(row):
+    derived = {"sha256_fingerprint", "cito_id", "case_id", "lag_years", "pack_id"}
+    result = {k: v for k, v in row.items() if k not in derived}
+    if "timeline" in result:
+        result["timeline"] = {k: v for k, v in result["timeline"].items()
+                              if k not in {"lag_years_t0_to_t1", "launder_delay_days_t1_to_t2"}}
+    return result
+
+
+def markdown(raw, case_id, cito_id):
+    header, sep, body = raw.removeprefix("---\n").partition("\n---\n")
+    if not raw.startswith("---\n") or not sep or not body.strip():
+        raise ValueError("Incomplete Markdown")
+    for key, value in [("caseId", case_id), ("citoId", cito_id)]:
+        header, n = re.subn(rf"^{key}:.*$", f'{key}: "{value}"', header, flags=re.M)
+        if n != 1:
+            raise ValueError("Expected one " + key)
+    header = re.sub(r"^lagYears:.*\n?", "", header, flags=re.M)
+    return "---\n" + header.rstrip() + sep + body
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf8"), object_pairs_hook=unique)
+
+
+def save(path, obj):
+    path.write_bytes((json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode())
+
+
+def stage(root, items, files, allow_historical):
+    packs, ledgers, cases = (root / folder for folder in PARTS)
+    shards = {p.stem: load(p) for p in packs.glob("pack-*.json")}
+    existing = {identity(e): e for shard in shards.values() for e in shard["entries"]}
+    last = max((int(e["cito_id"][5:]) for e in existing.values()), default=9999)
+    case_num = max((int(load(p)["case_id"][5:]) for p in ledgers.glob("*.json")), default=0)
+    assigned, used, dirty = [], set(), set()
+    for item in items:
+        if "case_id" in item or "timeline" in item or "pack_id" in item:
+            raise ValueError("Unexpected reserved entry field")
+        key = identity(item)
+        if key in used:
+            raise ValueError("Repeated entry in one bundle")
+        used.add(key)
+        old = existing.get(key)
+        if old:
+            if comparable(old) != comparable(item):
+                raise ValueError("Conflicting replay of " + old["cito_id"])
+            cid = old["cito_id"]
+        else:
+            last += 1
+            cid = f"CITO-{last:05d}"
+            block = last // 100 * 100
+            name = f"pack-{block:05d}"
+            shard = shards.setdefault(name, dict(schema_version="1.0.0", pack_id=name, block_start=block, entries=[]))
+            item.update(cito_id=cid, sha256_fingerprint=UNSIGNED)
+            shard["entries"].append(item)
+            shard["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            assigned.append(cid)
+            dirty.add(name)
+
+        slug = item.get("monograph_slug")
+        if slug is None:
+            continue
+        if not re.fullmatch(SLUG, slug):
+            raise ValueError("Invalid slug")
+        data = files.pop(f"ledgers/{slug}.json")
+        prose = files.pop(f"cases/{slug}.md")
+        if not isinstance(data["timeline"], dict) or "cito_id" in data:
+            raise ValueError("Malformed case ledger")
+        if data["slug"] != slug:
+            raise ValueError("Ledger slug mismatch")
+        lp, mp = ledgers / (slug + ".json"), cases / (slug + ".md")
+        if old:
+            saved = load(lp)
+            if (comparable(saved) != comparable(data) or
+                    markdown(mp.read_text(encoding="utf8"), saved["case_id"], cid) !=
+                    markdown(prose, saved["case_id"], cid)):
+                raise ValueError("Conflicting monograph replay: " + slug)
+            continue
+        if lp.exists() or mp.exists():
+            raise ValueError("Occupied slug: " + slug)
+        if not allow_historical and data["timeline"].get("t3_remediation"):
+            raise ValueError("Only live-at-audit cases are eligible")
+        case_num += 1
+        case_id = f"CASE-{case_num:04d}"
+        assigned.append(case_id)
+        data.update(case_id=case_id, sha256_fingerprint=UNSIGNED)
+        save(lp, data)
+        mp.write_bytes(markdown(prose, case_id, cid).encode())
+    if files:
+        raise ValueError("Unlinked case files")
+    for name in dirty:
+        save(packs / (name + ".json"), shards[name])
+    return assigned
+
+
+def publish(root, staged):
+    """Only replace changed files. Roll back even if the filesystem fails mid-copy."""
+    originals = {}
     try:
-        json.loads(f'"{inner}"')
-        return line
-    except Exception:
-        # Repair unescaped inner double quotes while preserving already-escaped \"
-        placeholder = "\x00ESCAPED_QUOTE\x00"
-        repaired = inner.replace('\\"', placeholder).replace('"', '\\"').replace(placeholder, '\\"')
-        return f'{key}: "{repaired}"{nl}'
-
-
-def sync_markdown_frontmatter(md_path: str, case_id: str | None, cito_id: str | None):
-    lines = open(md_path, "r", encoding="utf-8").read().splitlines(keepends=True)
-    out = []
-    in_fm = False
-    delim_count = 0
-    for line in lines:
-        if line.strip() == "---":
-            delim_count += 1
-            in_fm = delim_count == 1
-        elif in_fm:
-            if case_id and line.startswith("caseId:"):
-                line = f'caseId: "{case_id}"\n'
-            elif cito_id and line.startswith("citoId:"):
-                line = f'citoId: "{cito_id}"\n'
-            else:
-                line = sanitize_frontmatter_line(line)
-        out.append(line)
-    open(md_path, "w", encoding="utf-8").write("".join(out))
-
-
-def ingest_citopack(zip_path: str, repo_dir: str, allow_historical: bool = False) -> int:
-    packs_dir = os.path.join(repo_dir, "public", "packs")
-    ledgers_dir = os.path.join(repo_dir, "public", "ledgers")
-    cases_dir = os.path.join(repo_dir, "src", "content", "cases")
-    os.makedirs(packs_dir, exist_ok=True)
-    os.makedirs(ledgers_dir, exist_ok=True)
-    os.makedirs(cases_dir, exist_ok=True)
-
-    added = 0
-    slug_to_cito = {}
-
-    with tempfile.TemporaryDirectory(prefix="citopack_") as tmp:
-        with zipfile.ZipFile(zip_path, "r") as zf:
-            zf.extractall(tmp)
-
-        next_id, seen_keys = scan_existing_packs(packs_dir)
-        next_case_num, slug_to_case_id = scan_existing_cases(ledgers_dir)
-        used_case_ids = set(slug_to_case_id.values())
-
-        entries_fp = os.path.join(tmp, "entries.json")
-        if os.path.exists(entries_fp):
-            incoming = json.load(open(entries_fp, "r", encoding="utf-8"))
-            if isinstance(incoming, dict):
-                incoming = incoming.get("entries", [])
-
-            for item in incoming:
-                dedup_key = (
-                    item.get("wikipedia_article", ""),
-                    int(item.get("t0_revid", 0)),
-                    int(item.get("t2_revid", 0)),
-                    item.get("verdict", ""),
-                )
-                if dedup_key in seen_keys:
-                    existing_cid = seen_keys[dedup_key]
-                    if item.get("monograph_slug"):
-                        slug_to_cito[item["monograph_slug"]] = existing_cid
-                    print(f"[pack_citopack_outbox] Skipping duplicate pack entry {dedup_key[0]} (already {existing_cid})")
+        for directory in PARTS:
+            for src in (staged / directory).iterdir():
+                if not src.is_file():
                     continue
-
-                num = next_id
-                next_id += 1
-                assigned_cid = f"CITO-{num:05d}"
-                seen_keys[dedup_key] = assigned_cid
-                if item.get("monograph_slug"):
-                    slug_to_cito[item["monograph_slug"]] = assigned_cid
-
-                block_start = (num // 100) * 100
-                pack_id = f"pack-{block_start:05d}"
-                pack_fp = os.path.join(packs_dir, f"{pack_id}.json")
-                if os.path.exists(pack_fp):
-                    pack = json.load(open(pack_fp, "r", encoding="utf-8"))
-                else:
-                    pack = {
-                        "schema_version": "1.0.0",
-                        "pack_id": pack_id,
-                        "block_start": block_start,
-                        "updated_at": "",
-                        "entries": [],
-                    }
-                item["cito_id"] = assigned_cid
-                item.setdefault("sha256_fingerprint", "0" * 64)
-                pack["entries"].append(item)
-                pack["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-                with open(pack_fp, "w", encoding="utf-8") as f:
-                    json.dump(pack, f, indent=2)
-                    f.write("\n")
-                added += 1
-
-        slug_assigned_case = {}
-        for lfp in sorted(glob.glob(os.path.join(tmp, "ledgers", "*.json"))):
-            ldata = json.load(open(lfp, "r", encoding="utf-8"))
-            slug = ldata.get("slug") or os.path.basename(lfp).replace(".json", "")
-            req_cid = ldata.get("case_id", "")
-            is_existing_case = slug in slug_to_case_id
-            if not is_existing_case and not allow_historical and ldata.get("timeline", {}).get("t3_remediation"):
-                raise ValueError(
-                    f"Refusing to ingest pre-fixed new monograph '{slug}': automated waves must target live Wikipedia loops (t3_remediation must be null)."
-                )
-            if is_existing_case:
-                final_case_id = slug_to_case_id[slug]
-            elif not re.match(r"^CASE-\d{4,5}$", req_cid) or req_cid in used_case_ids:
-                final_case_id = f"CASE-{next_case_num:04d}"
-                next_case_num += 1
+                dst = root / directory / src.name
+                before = dst.read_bytes() if dst.exists() else None
+                if before == src.read_bytes():
+                    continue
+                originals[dst] = before
+                src.replace(dst)
+    except BaseException:
+        for dst, before in originals.items():
+            if before is None:
+                dst.unlink(missing_ok=True)
             else:
-                final_case_id = req_cid
-                next_case_num = max(next_case_num, int(final_case_id[5:]) + 1)
-
-            used_case_ids.add(final_case_id)
-            slug_assigned_case[slug] = final_case_id
-            ldata["case_id"] = final_case_id
-            dest_lfp = os.path.join(ledgers_dir, f"{slug}.json")
-            with open(dest_lfp, "w", encoding="utf-8") as f:
-                json.dump(ldata, f, indent=2)
-                f.write("\n")
-
-        for cfp in sorted(glob.glob(os.path.join(tmp, "cases", "*.md"))):
-            slug = os.path.basename(cfp).replace(".md", "")
-            dest_cfp = os.path.join(cases_dir, f"{slug}.md")
-            shutil.copy2(cfp, dest_cfp)
-            sync_markdown_frontmatter(
-                dest_cfp,
-                slug_assigned_case.get(slug),
-                slug_to_cito.get(slug),
-            )
-
-    npx_node = shutil.which("node") or "node"
-    subprocess.run([npx_node, "scripts/validate-packs.mjs", "--write-catalog"], cwd=repo_dir, check=True)
-    subprocess.run([npx_node, "scripts/validate-site.mjs"], cwd=repo_dir, check=True)
-    subprocess.run([sys.executable, "scripts/validate_submission.py"], cwd=repo_dir, check=True)
-    return added
+                dst.write_bytes(before)
+        raise
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("zip_path", help="Path to *.citopack.zip bundle")
-    ap.add_argument("--repo-dir", default=".", help="Repository root")
-    ap.add_argument("--allow-historical", action="store_true", default=False, help="Allow net-new historical monographs with t3_remediation set")
-    args = ap.parse_args()
-    n = ingest_citopack(args.zip_path, os.path.abspath(args.repo_dir), allow_historical=args.allow_historical)
-    print(f"[pack_citopack_outbox] Ingested {n} new pack entries and rebuilt catalog.min.json.")
+def ingest_citopack(zip_path, repo_dir, allow_historical=False):
+    root = Path(repo_dir).resolve()
+    scratch = root / "scratch"
+    scratch.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=scratch) as tmp:
+        staged = Path(tmp)
+        for directory in PARTS:
+            shutil.copytree(root / directory, staged / directory)
+        try:
+            assigned = stage(staged, *unpack(zip_path), allow_historical)
+        except (ValueError, TypeError, AttributeError, KeyError, zipfile.BadZipFile) as exc:
+            raise ValueError(f"Invalid bundle: {exc}") from exc
+        check = subprocess.run(["node", CODE / "stage-bundle.mjs", staged], input=json.dumps(assigned), text=True)
+        if check.returncode == 2:
+            raise ValueError("Bundle failed schema or cross-record validation")
+        check.check_returncode()
+        check = subprocess.run([sys.executable, CODE / "validate_submission.py", "--stage", staged])
+        if check.returncode:
+            raise ValueError("Bundle failed path or frontmatter validation")
+        publish(root, staged)
+        return sum(key.startswith("CITO-") for key in assigned)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("zip_path")
+    parser.add_argument("--repo-dir", default=".")
+    parser.add_argument("--allow-historical", action="store_true")
+    args = parser.parse_args()
+    print("New entries:", ingest_citopack(args.zip_path, args.repo_dir, args.allow_historical))

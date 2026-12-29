@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "case_id": "CASE-0015",
   "slug": "kawa-no-nagare-greatest-japanese-song",
-  "wikipedia_article": "Kawa no Nagare no Y\u014d ni",
+  "wikipedia_article": "Kawa no Nagare no Yō ni",
   "pageid": 6532554,
   "cohort": "S8_LISTICLE_LAUNDER",
   "claim_text": "It was voted the greatest Japanese song of all time during a national poll in 1997 by NHK, with more than 10 million votes.",
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1997-05-01",
     "prior_art_citations": [
-      "NHK BS-2 broadcast records, 1000-man-nin Tohyo BS 20-seiki Nihon no Uta ('10-Million-Person Vote: BS 20th-Century Japanese Songs', 1997) \u2014 'Kawa no Nagare no Yo ni' finished #1 with 437,518 votes (43-man 7518-hyo), ahead of 'Ii Hi Tabidachi' (432,345 votes); '10 million' referred to the overall national poll campaign title, not votes for Misora's single."
+      "NHK BS-2 broadcast records, 1000-man-nin Tohyo BS 20-seiki Nihon no Uta ('10-Million-Person Vote: BS 20th-Century Japanese Songs', 1997) — 'Kawa no Nagare no Yo ni' finished #1 with 437,518 votes (43-man 7518-hyo), ahead of 'Ii Hi Tabidachi' (432,345 votes); '10 million' referred to the overall national poll campaign title, not votes for Misora's single."
     ],
-    "summary": "Misora's 1989 single genuinely placed #1 in NHK BS-2's 1997 '20th-Century Japanese Songs' survey, but with 437,518 votes\u2014not 'more than 10 million votes' (a 2008 Wikipedia mistranslation of the broadcast title '1000-man-nin Tohyo'). Zero pre-2008 English sources use the exact phrase 'voted the greatest Japanese song of all time [during/in] a national poll... by NHK'. Tokyo Weekender (2022-02-07) lifted that wording alongside the exact YouTube video ID d_Ns_B23LT0 from en.wikipedia's External links, and was cited back on 2023-11-24 (oldid=1186643078)."
+    "summary": "Misora's 1989 single genuinely placed #1 in NHK BS-2's 1997 '20th-Century Japanese Songs' survey, but with 437,518 votes—not 'more than 10 million votes' (a 2008 Wikipedia mistranslation of the broadcast title '1000-man-nin Tohyo'). Zero pre-2008 English sources use the exact phrase 'voted the greatest Japanese song of all time [during/in] a national poll... by NHK'. Tokyo Weekender (2022-02-07) lifted that wording alongside the exact YouTube video ID d_Ns_B23LT0 from en.wikipedia's External links, and was cited back on 2023-11-24 (oldid=1186643078)."
   },
-  "sha256_fingerprint": "d5892e2cc4902940de9fc9b5c6f401649de60df201b2b1cfcccc10b70265f192"
+  "sha256_fingerprint": "832552d4b925f44f7142a88a460876eff9bc14aabb78af59180cd2109833f201"
 }

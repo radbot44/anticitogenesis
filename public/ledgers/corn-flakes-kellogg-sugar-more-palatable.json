@@ -54,10 +54,10 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1956",
     "prior_art_citations": [
-      "Horace B. Powell, The Original Has This Signature\u2014W. K. Kellogg (Prentice-Hall, 1956) and Gerald Carson, Cornflake Crusade (Rinehart, 1957) \u2014 documenting W. K. Kellogg adding sugar/malt flavoring in 1906 over J. H. Kellogg's dietary objections.",
-      "Lawrence W. Reed, 'Corn Flakes and Greatness', Mackinac Center for Public Policy (2006-02-16) \u2014 'And when Will added sugar to the flakes, his health faddist brother hit the ceiling.'"
+      "Horace B. Powell, The Original Has This Signature—W. K. Kellogg (Prentice-Hall, 1956) and Gerald Carson, Cornflake Crusade (Rinehart, 1957) — documenting W. K. Kellogg adding sugar/malt flavoring in 1906 over J. H. Kellogg's dietary objections.",
+      "Lawrence W. Reed, 'Corn Flakes and Greatness', Mackinac Center for Public Policy (2006-02-16) — 'And when Will added sugar to the flakes, his health faddist brother hit the ceiling.'"
     ],
     "summary": "While W. K. Kellogg's 1906 addition of sugar to corn flakes is established history, MediaWiki bisection proves the exact 8-word sequence 'add[ed] sugar to the flakes to make them more palatable' originated on Wikipedia via in-place copyediting: revid 15493508 (2005-06-12) inserted 'the addition of sugar to the flakes to make their taste more generally acceptable', which revid 160952636 (2007-09-28) tightened to 'added sugar to the flakes to make them more palatable'. Matt Soniak's Mental Floss article (originally published 2012-12-28 as article/32042 and reprinted verbatim in The Times of India on 2015-08-07 prior to Mental Floss's 2018-03-07 CMS re-date) lifted that exact phrase, and revid 1162741684 (2023-06-30) cited Mental Floss back to strip a June 2021 [citation needed] tag."
   },
-  "sha256_fingerprint": "89ecdd969d0b63b94db14393239e47295619d8fee8a382ec9a39da46b5cb3f1f"
+  "sha256_fingerprint": "4e2f6404a6e1f069ed47849db83ebfe653c4c5ea718835d00e30a0ef98885664"
 }

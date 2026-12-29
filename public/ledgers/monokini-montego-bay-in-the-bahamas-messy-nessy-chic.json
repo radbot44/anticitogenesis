@@ -4,7 +4,7 @@
   "slug": "monokini-montego-bay-in-the-bahamas-messy-nessy-chic",
   "wikipedia_article": "Monokini",
   "pageid": 501699,
-  "cohort": "Wave 31 \u2014 Vector C: Source-Fusion Geographic Chimera ('on Montego Bay in the Bahamas') Echoed by Messy Nessy Chic and Cited Back Onto Impossible Geography",
+  "cohort": "Wave 31 — Vector C: Source-Fusion Geographic Chimera ('on Montego Bay in the Bahamas') Echoed by Messy Nessy Chic and Cited Back Onto Impossible Geography",
   "claim_text": "When a photo shoot was arranged on Montego Bay in the Bahamas, all five models hired for the session refused to wear the design.",
   "core_anchor": "Montego Bay in the Bahamas",
   "timeline": {
@@ -32,7 +32,8 @@
       "title": "The First Monokini: Trying to make the Topless Swimsuit happen in 1964",
       "publisher_or_work": "Messy Nessy Chic",
       "verbatim_echo_quote": "When a photo shoot for his topless swimsuit was arranged on Montego Bay in the Bahamas, all five models for the session outright refused to wear the design. The photographer finally persuaded a local prostitute to model it.",
-      "lexical_echo_level": "VERBATIM"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "VERBATIM"
     },
     "t2_launder_attachment": {
       "revid": 1042501137,
@@ -54,7 +55,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Textbook source-fusion geographic citogenesis. Montego Bay is on the north coast of Jamaica, over 450 miles south of the Bahamas. In parent revision 531893796 (2013-01-08), Wikipedia's Monokini article cited Rachel Shteir's Striptease (2004) for 'with a prostitute from the Bahamas as the original model.' On January 14, 2013 (revid 533098005), an editor incorporated Suzy Kalter's May 25, 1981 People Magazine article ('The photographer on location in Montego Bay finally persuaded an adventurous local...') and accidentally spliced Kalter's 'Montego Bay' onto Shteir's 'the Bahamas' and 'prostitute', inventing the geographically impossible phrase 'on Montego Bay in the Bahamas'\u2014an error absent from Kalter, Shteir, and all pre-2013 literature. Fourteen months later, on March 5, 2014 (published_time 2014-03-05T15:22:59+00:00), Messy Nessy Chic copied Wikipedia's paragraph nearly word-for-word, including 'on Montego Bay in the Bahamas, all five models for the session outright refused to wear the design. The photographer finally persuaded a local prostitute to model it.' When an editor on September 5, 2021 (revid 1042501137) noticed Kalter actually said 'an adventurous local' rather than 'a local prostitute', they inserted Messy Nessy Chic directly after 'on [[Montego Bay]] in the Bahamas,'\u2014where both the impossible geography and its circular footnote remain live at HEAD (oldid=1370025469), after also propagating to Peggy Moffitt (CITO-10453) and Diana Vreeland (CITO-10454)."
+    "summary": "Textbook source-fusion geographic citogenesis. Montego Bay is on the north coast of Jamaica, over 450 miles south of the Bahamas. In parent revision 531893796 (2013-01-08), Wikipedia's Monokini article cited Rachel Shteir's Striptease (2004) for 'with a prostitute from the Bahamas as the original model.' On January 14, 2013 (revid 533098005), an editor incorporated Suzy Kalter's May 25, 1981 People Magazine article ('The photographer on location in Montego Bay finally persuaded an adventurous local...') and accidentally spliced Kalter's 'Montego Bay' onto Shteir's 'the Bahamas' and 'prostitute', inventing the geographically impossible phrase 'on Montego Bay in the Bahamas'—an error absent from Kalter, Shteir, and all pre-2013 literature. Fourteen months later, on March 5, 2014 (published_time 2014-03-05T15:22:59+00:00), Messy Nessy Chic copied Wikipedia's paragraph nearly word-for-word, including 'on Montego Bay in the Bahamas, all five models for the session outright refused to wear the design. The photographer finally persuaded a local prostitute to model it.' When an editor on September 5, 2021 (revid 1042501137) noticed Kalter actually said 'an adventurous local' rather than 'a local prostitute', they inserted Messy Nessy Chic directly after 'on [[Montego Bay]] in the Bahamas,'—where both the impossible geography and its circular footnote remain live at HEAD (oldid=1370025469), after also propagating to Peggy Moffitt (CITO-10453) and Diana Vreeland (CITO-10454)."
   },
-  "sha256_fingerprint": "d2f955c8ea0b4f2c7a06a6b4729277dd9ddae0997654a4ea9a87e90bcbb60332"
+  "sha256_fingerprint": "51f5350eda6de28f4c3cec9002adb8563a67db3cef5a77dd37fa5a15fc851bf5"
 }

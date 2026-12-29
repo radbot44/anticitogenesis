@@ -4,7 +4,7 @@
   "slug": "zombieland-phantom-rules-34-49",
   "wikipedia_article": "Zombieland",
   "pageid": 21835208,
-  "cohort": "Wave 10 \u2014 Vector C: Pop-Culture Listicle Restoration",
+  "cohort": "Wave 10 — Vector C: Pop-Culture Listicle Restoration",
   "claim_text": "Columbus's survival rules include Rule #34 'Clean socks', Rule #48 'Hygiene', and Rule #49 'Always have backup'.",
   "core_anchor": "Rule #34 'Clean socks' ... Rule #49 'Always have backup'",
   "timeline": {
@@ -42,7 +42,7 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "Restored deleted rules #34, #48, and #49 citing Screen Rant as 'easier to WP:VERIFY'. Still live at HEAD (revid=1390798554, 2026-12-11) with Screen Rant as sole citation."
     },
-    "lag_years_t0_to_t1": 7.42,
+    "lag_years_t0_to_t1": 7.43,
     "launder_delay_days_t1_to_t2": 673,
     "t3_remediation": null
   },
@@ -57,5 +57,5 @@
     "prior_art_citations": [],
     "summary": "Pre-2011 archival sweeps found zero attestations of Rule #34 ('Clean socks') or Rule #49 ('Always have backup') in the 2009 film, deleted scenes, Blu-ray extras, or official 2009 Sony promo sites (Rule #48 had a link-rotted IMDb trailer ref in 2010). Screen Rant copied Wikipedia's exact 8-item non-film list in 2018, and T2 cited Screen Rant in June 2020 to restore the deleted rules."
   },
-  "sha256_fingerprint": "010aa0305696822f658dae1bcb8f649c1cf4bddf20b8058f32ddaa0612f22c5e"
+  "sha256_fingerprint": "075ab3bfcccb25cd61b1c8221c0f65f4ace3c2b28f4ce0af9bec6ef81bc5000e"
 }

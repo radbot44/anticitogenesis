@@ -9,7 +9,7 @@
       "monograph_slug": "ring-of-honor-rob-feinstein-trying-to-join-czw-whatculture",
       "wikipedia_article": "Ring of Honor",
       "pageid": 1068310,
-      "cohort": "Wave 28 \u2014 Vector C: Unsourced Wrestling Promotion Founding Clause ('After months of trying to join CZW') Echoed by WhatCulture Listicle and Wired Back Onto History Section",
+      "cohort": "Wave 28 — Vector C: Unsourced Wrestling Promotion Founding Clause ('After months of trying to join CZW') Echoed by WhatCulture Listicle and Wired Back Onto History Section",
       "claim_text": "After months of trying to join Combat Zone Wrestling (CZW), RF Video's owner, Rob Feinstein, decided to fill the ECW void by starting his own pro wrestling promotion, and distributing its made-for-DVD/VHS productions exclusively through RF Video.",
       "t0_date": "2013-02-13",
       "t0_revid": 537991019,
@@ -25,14 +25,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live circular textual echo: revid 537991019 (2013-02-13) prepended the unsourced clause 'After months of trying to join CZW' onto Ring of Honor's founding narrative (distorting RF Video's existing 2000-2001 CZW tape-distribution relationship and late-2001 buyout split with John Zandig). On 2016-04-27, WhatCulture paraphrased that unsourced Wikipedia framing ('Originally, RF owner Rob Feinstein tried to make links with CZW, but was rebuffed'), which Wikipedia wired back into the section on 2021-10-28 (revid 1052320512) and directly onto the CZW sentence on 2021-11-16 (revid 1055580419), where it remains live at HEAD (revid 1390440984).",
-      "sha256_fingerprint": "2adb7459e2983977e20fc1726abaff79f4291480db6b85819b2a7bfe1f0c351f"
+      "sha256_fingerprint": "b34f81701676a70fe3688985e1a680b24ba436b57a043ae2d212d3250552d50a"
     },
     {
       "cito_id": "CITO-10401",
       "monograph_slug": "acme-corporation-1920s-alphabetized-yellow-pages-todayifoundout",
       "wikipedia_article": "Acme Corporation",
       "pageid": 51843,
-      "cohort": "Wave 28 \u2014 Vector C: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Acme_Corporation') Cited Back Onto 1920s Yellow Pages Origin Sentence",
+      "cohort": "Wave 28 — Vector C: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Acme_Corporation') Cited Back Onto 1920s Yellow Pages Origin Sentence",
       "claim_text": "During the 1920s, the word was commonly used in the names of businesses to be listed toward the beginning of alphabetized telephone directories like the yellow pages, and implied being the best.",
       "t0_date": "2009-03-12",
       "t0_revid": 276707174,
@@ -48,14 +48,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live explicit-attribution circular loop: revid 276707174 (2009-03-12, 12 days before Peggy Stern's Chuck Jones: Memories of Childhood premiered on TCM) introduced the unsourced 1920s alphabetized telephone directories / Yellow Pages / 'implying that its company was the best' explanation on Acme Corporation. On 2013-03-25, Today I Found Out explicitly cited and linked en.wikipedia.org/wiki/Acme_Corporation under 'Expand for References' while echoing that 1920s Yellow Pages sentence; Wikipedia cited Today I Found Out back on 2020-09-21 (revid 979567159) and moved it directly onto the 1920s sentence on 2026-08-27 (revid 1371624522), where it remains live at HEAD (revid 1392556742).",
-      "sha256_fingerprint": "56f0ef66199d07b14597a03ef2c9c91c390741f65841306d76cd2a27cf627245"
+      "sha256_fingerprint": "74f1bd1cef974d4e3791f2d21ce8ad7b46b8d4e9e03e48e16a0e2953a90f3c87"
     },
     {
       "cito_id": "CITO-10402",
       "monograph_slug": "broadcast-syndication-right-to-broadcast-lead-definition-todayifoundout",
       "wikipedia_article": "Broadcast syndication",
       "pageid": 327785,
-      "cohort": "Wave 28 \u2014 Vector A: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Broadcast_syndication') Wired Back as Sole Footnote on Opening Lead Definition",
+      "cohort": "Wave 28 — Vector A: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Broadcast_syndication') Wired Back as Sole Footnote on Opening Lead Definition",
       "claim_text": "Broadcast syndication is the practice of content owners leasing the right to broadcast their content to other television stations or radio stations.",
       "t0_date": "2004-10-08",
       "t0_revid": 6881700,
@@ -71,14 +71,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live explicit-attribution circular loop on an opening lead definition: revid 6881700 (2004-10-08) rewrote Broadcast syndication around the unsourced definition 'the sale of the right to broadcast television programs to multiple television stations' plus 'Off-network syndication' and 'First-run syndication'. Twenty-one hours after revid 660564863 (2015-05-03, carrying {{refimprove}} and {{original research}}), Today I Found Out (2015-05-04) opened with 'Selling the right to broadcast a television or radio program to independent stations...' while explicitly linking en.wikipedia.org/wiki/Broadcast_syndication#History (and five other Wikipedia articles) under 'Expand for References'. On 2024-08-06 (revid 1238869228), Wikipedia wired Today I Found Out directly onto Broadcast syndication's opening sentence, where it remains the sole lead footnote at HEAD (revid 1393555840).",
-      "sha256_fingerprint": "1469cdeb54277002a0545eae7436711e2ec272fd30b89def94dffd69656c9567"
+      "sha256_fingerprint": "844f1e910189b9dde6ba5c3b3828218805dfc9afea3aa011e7e0adc725744b90"
     },
     {
       "cito_id": "CITO-10403",
       "monograph_slug": "hokey-cokey-us-hokey-pokey-lead-swap-todayifoundout",
       "wikipedia_article": "Hokey Cokey",
       "pageid": 377646,
-      "cohort": "Wave 28 \u2014 Vector A: Source-Degradation Swap Replacing BBC America Footnote With Wikipedia-Derived Today I Found Out Explainer ('Expand for References: en.wikipedia.org/wiki/Hokey_cokey')",
+      "cohort": "Wave 28 — Vector A: Source-Degradation Swap Replacing BBC America Footnote With Wikipedia-Derived Today I Found Out Explainer ('Expand for References: en.wikipedia.org/wiki/Hokey_cokey')",
       "claim_text": "The Hokey Cokey (also known as Hokey Pokey in the United States) is a participation dance with a distinctive accompanying tune and lyric structure.",
       "t0_date": "2003-11-24",
       "t0_revid": 1808339,
@@ -94,14 +94,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live source-degradation circular loop: revid 1808339 (2003-11-24, article creation) introduced Hokey Pokey as the US name on Hokey Cokey without citation, and revid 589567828 (2014-01-07, carrying {{more references|date=December 2013}}) contrasted UK 'hokey cokey' with US 'hokey pokey' atop the Hinkum-Booby / Al Tabor / Jimmy Kennedy / Robert Degen & Joe Brier narrative. Three days later (2014-01-10), Kathy Padden's Today I Found Out article explicitly linked en.wikipedia.org/wiki/Hokey_cokey in 'Expand for References'; on 2025-10-07 (revid 1315645235), an editor replaced an independent BBC America footnote on the lead sentence with Today I Found Out, which remains live at HEAD (revid 1391962740).",
-      "sha256_fingerprint": "59ea4687859e4a5423e1cfbc241061dccf57859f37de78a62f4bcbf4b345fb1a"
+      "sha256_fingerprint": "60b75bcdd246311f7a8f35a47ab66308224087b3ca1fcf6236a2b47c082502da"
     },
     {
       "cito_id": "CITO-10404",
       "monograph_slug": null,
       "wikipedia_article": "Apex (radio band)",
       "pageid": 4436145,
-      "cohort": "Wave 28 \u2014 Vector A: Sister-Article Explicit Wikipedia Attribution ('Expand for References: Ionosphere, AM_broadcasting, Skywave') Cited Onto Apex Band Nighttime Skywave Overview",
+      "cohort": "Wave 28 — Vector A: Sister-Article Explicit Wikipedia Attribution ('Expand for References: Ionosphere, AM_broadcasting, Skywave') Cited Onto Apex Band Nighttime Skywave Overview",
       "claim_text": "However, during the nighttime, changes in the ionosphere resulted in additional long distance skywave signals, that were commonly reflected for up to hundreds of kilometers.",
       "t0_date": "2009-02-03",
       "t0_revid": 268326964,
@@ -117,14 +117,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live sister-article circular echo: Dan Eder's January 27, 2015 Today I Found Out article ('Why Radio Signals Travel Farther at Night Than in the Day') explicitly links three English Wikipedia articles in 'Expand for References' (en.wikipedia.org/wiki/Ionosphere, AM_broadcasting, and Skywave) and was attached on March 1, 2017 (revid 768041766) to source AM nighttime ionospheric skywave reflection on Apex (radio band), where it remains live at HEAD (revid 1391948570).",
-      "sha256_fingerprint": "c94b6b44e45f893c7f0186d4aa9e77d9a3f3e690e56f3f9983e00f24a82e6393"
+      "sha256_fingerprint": "f18d33932715f855fca6d2e417eb65435de862c3a466eaf04596e70e128d1b35"
     },
     {
       "cito_id": "CITO-10405",
       "monograph_slug": null,
       "wikipedia_article": "Pistol sword",
       "pageid": 1572884,
-      "cohort": "Wave 28 \u2014 Trap F Hygiene Flag: Self-Admitted Unverified Blog Post ('I'm having trouble tracking down an authoritative source') Clearing 2009 {{Citation needed}} Tag Without Supporting Uniqueness Claim",
+      "cohort": "Wave 28 — Trap F Hygiene Flag: Self-Admitted Unverified Blog Post ('I'm having trouble tracking down an authoritative source') Clearing 2009 {{Citation needed}} Tag Without Supporting Uniqueness Claim",
       "claim_text": "A rare variant of the World War II Japanese Nambu automatic pistol was a pistol sword. It is possible that this non-regulation weapon was privately purchased by an officer as only one example is known to exist.",
       "t0_date": "2009-11-07",
       "t0_revid": 324496984,
@@ -140,14 +140,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Falsified as circular citogenesis by Blind Red-Team Auditor 1, logged as Trap F: John Farrier's May 23, 2011 Neatorama post transcribes a photo plaque via a May 20, 2011 blog post ('7mm Baby Nambu') with zero Wikipedia links, explicitly states 'I'm having trouble tracking down an authoritative source,' and fails to support HEAD's 'privately purchased by an officer as only one example is known to exist' claim (revid 1368985105).",
-      "sha256_fingerprint": "b47bdcb55e297d67b9463cadebeeafff5fbb1d689f44f6044ea223493508a67c"
+      "sha256_fingerprint": "8a1cd9ff57a1696f5821a07bf7a84d73b0ae2467d5f15f53ab97885919e1b235"
     },
     {
       "cito_id": "CITO-10406",
       "monograph_slug": null,
       "wikipedia_article": "Piracy in the Caribbean",
       "pageid": 149661,
-      "cohort": "Wave 28 \u2014 Trap F Hygiene Flag: Non-Circular Treasure-Fleet Blog Containing Zero Mention of Lesser Antilles, Spanish Main, Yucatan Channel, or Westerly Winds",
+      "cohort": "Wave 28 — Trap F Hygiene Flag: Non-Circular Treasure-Fleet Blog Containing Zero Mention of Lesser Antilles, Spanish Main, Yucatan Channel, or Westerly Winds",
       "claim_text": "The classic route for the treasure fleet in the Caribbean was through the Lesser Antilles to the ports along the Spanish Main on the coast of Central America and New Spain, then northwards into the Yucatan Channel to catch the westerly winds back to Europe.",
       "t0_date": "2006-07-12",
       "t0_revid": 63490199,
@@ -163,14 +163,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Confirmed Trap F by Blind Red-Team Auditor 1: Justin Brown's November 2, 2023 History Defined article cites Encyclopaedia Britannica and Timothy R. Walton (1994) without echoing Wikipedia, and contains zero occurrences of 'Lesser Antilles', 'Spanish Main', 'Yucatan Channel', or 'westerly winds' despite being attached on January 15, 2024 (revid 1195901447) as the sole footnote for that route sentence at HEAD (revid 1390222507).",
-      "sha256_fingerprint": "97dea666c7da95d61e8d4b4cf75cce423d6e1d69b4f9001b175b8860e6c1b3c7"
+      "sha256_fingerprint": "60f5dda180b69b7700b94d974b5b568a7e1427158a48a37b1b931fcf56dbddae"
     },
     {
       "cito_id": "CITO-10407",
       "monograph_slug": null,
       "wikipedia_article": "Deep-fried pizza",
       "pageid": 6886711,
-      "cohort": "Wave 28 \u2014 Trap F Hygiene Flag: Independent Tasting Table Article Clearing 2024 {{Citation needed}} Tag While Never Mentioning 'Pizza Crunch Supper'",
+      "cohort": "Wave 28 — Trap F Hygiene Flag: Independent Tasting Table Article Clearing 2024 {{Citation needed}} Tag While Never Mentioning 'Pizza Crunch Supper'",
       "claim_text": "another variation known as a 'pizza crunch' consists of a battered half-pizza or slice of pizza deep-fried, which can be served with chips as a 'pizza crunch supper'.",
       "t0_date": "2006-10-09",
       "t0_revid": 80450710,
@@ -186,14 +186,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Falsified as circular echo by Blind Red-Team Auditor 3, logged as Trap F: Kat Lieu's January 5, 2025 Tasting Table piece draws independently on Anthony Bourdain video, TikTok, and Reddit with zero scraping of Wikipedia's distinctive details, and contains zero occurrences of 'supper' or 'pizza crunch supper' despite serving as the sole footnote for that tail clause since revid 1278263413 (March 1, 2025; live at HEAD revid 1382059479).",
-      "sha256_fingerprint": "0848913674f8dbea90061c40c67fd3afe6ef0beb5c6d0e4c9b12519602f63088"
+      "sha256_fingerprint": "8ee402e94dfe5a10635f543227eefd641ef627d546db5718d789375f41ebe318"
     },
     {
       "cito_id": "CITO-10408",
       "monograph_slug": null,
       "wikipedia_article": "Poutine",
       "pageid": 74167,
-      "cohort": "Wave 28 \u2014 Trap F Hygiene Flag: Independent Mental Floss Culinary Overview Omitting 'ca va faire une maudite poutine!' Quote and Regular Customer Detail",
+      "cohort": "Wave 28 — Trap F Hygiene Flag: Independent Mental Floss Culinary Overview Omitting 'ca va faire une maudite poutine!' Quote and Regular Customer Detail",
       "claim_text": "Restaurateur Fernand Lachance of Le Cafe Ideal (later Le Lutin qui rit), is said to have exclaimed in 1957, 'ca va faire une maudite poutine!' ('It will make a damn mess!') when asked by a regular to put a handful of cheese curds in a take-out bag of french fries.",
       "t0_date": "2004-10-23",
       "t0_revid": 6785501,
@@ -209,14 +209,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Confirmed Trap F by Blind Red-Team Auditor 3: Sean Hutchinson's Mental Floss article (2017-07-01, originally 2013) independently cites BBC Travel, The Canadian Encyclopedia, and The New York Times without echoing Wikipedia, and omits both regular customer Eddy Lainesse and the French exclamation 'ca va faire une maudite poutine!' (rendering only 'This is a poutine').",
-      "sha256_fingerprint": "d41d895db37fd0e16b99a1524996d40afc23e4d70dfddb46f2c15e0bf48880dd"
+      "sha256_fingerprint": "c911850ceb670bc6a7295ac923c252fe7153f69793f827e13f223f24078aa3fa"
     },
     {
       "cito_id": "CITO-10409",
       "monograph_slug": null,
-      "wikipedia_article": "Peter K\u00fcrten",
+      "wikipedia_article": "Peter Kürten",
       "pageid": 264036,
-      "cohort": "Wave 28 \u2014 Trap F Hygiene Flag: Ripley's Promotional Story Superseding Academic Book Reference Without Supporting Post-WWII Transfer Claim",
+      "cohort": "Wave 28 — Trap F Hygiene Flag: Ripley's Promotional Story Superseding Academic Book Reference Without Supporting Post-WWII Transfer Claim",
       "claim_text": "Shortly after the Second World War, Kurten's head was taken to the United States. It is currently on display at the Ripley's Believe It or Not! museum in Wisconsin Dells, Wisconsin.",
       "t0_date": "2024-04-05",
       "t0_revid": 1217409302,
@@ -232,14 +232,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Confirmed Trap F by Blind Red-Team Auditor 2: revid 1330188045 (2025-12-30, edit comment 'Supersede ref.') replaced an existing German academic book citation (Raphael & Tenorth) with Allyson Iovino's June 14, 2024 Ripley's promotional story, which confirms the Wisconsin Dells display but contains zero mention of the Second World War or when Kurten's head was brought to the United States (live at HEAD revid 1389409405).",
-      "sha256_fingerprint": "6199be4084224b2d639bd8107c1e259dee9bda4d68502ebf68ba95fdceb46d53"
+      "sha256_fingerprint": "398baa4dc9d2dd233e5b87459e90be01d2c0d810df55d47e320a704adf14b42d"
     },
     {
       "cito_id": "CITO-10410",
       "monograph_slug": null,
       "wikipedia_article": "Chiclets",
       "pageid": 1503906,
-      "cohort": "Wave 28 \u2014 Negative Control (Trap A): Independent 2020 Mashed Roundup Citing 2019 Saturday Evening Post, Abasto, and Wall Street Journal",
+      "cohort": "Wave 28 — Negative Control (Trap A): Independent 2020 Mashed Roundup Citing 2019 Saturday Evening Post, Abasto, and Wall Street Journal",
       "claim_text": "In 2019, the Saturday Evening Post said that as of 2016, Mondelez had discontinued selling Chiclets in the United States.",
       "t0_date": "2019-07-09",
       "t0_revid": 905482216,
@@ -255,14 +255,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team Auditor 3: true T0 bisected to revid 905482216 (2019-07-09), and Felix Behr's October 27, 2020 Mashed article independently cites and quotes The Saturday Evening Post (2019-10-30), Abasto (2019-10-15), The Wall Street Journal (2019-12-03), and TTAB trademark filings with zero Wikipedia attribution.",
-      "sha256_fingerprint": "791b18680961185a4a5f1fe767234463d14f95c396dd2ed759c7528501f6921a"
+      "sha256_fingerprint": "73eedf9fb2676ef2bb15ccff83d7fc682f307c9a0d795231fd981b88ce057bf4"
     },
     {
       "cito_id": "CITO-10411",
       "monograph_slug": null,
       "wikipedia_article": "Milmyeon",
       "pageid": 31932076,
-      "cohort": "Wave 28 \u2014 Negative Control (Trap A): Independent Tasting Table Feature Drawing on 2019 KOCIS Webzine and Maangchi",
+      "cohort": "Wave 28 — Negative Control (Trap A): Independent Tasting Table Feature Drawing on 2019 KOCIS Webzine and Maangchi",
       "claim_text": "Buckwheat was scarce in Busan, so northern refugees made somyeon noodles with wheat flour provided by American food rations.",
       "t0_date": "2011-05-30",
       "t0_revid": 431647832,
@@ -278,14 +278,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team Auditor 3: Heather Lim's November 21, 2022 Tasting Table article explicitly attributes Busan wartime buckwheat scarcity and US wheat-flour rations to the November 2019 KOCIS webzine ('Pillar of Busan Cuisine: Milmyeon') and Maangchi ('somyeon'), after which Wikipedia revid 1135471055 (2023-01-24) rewrote its 2011 Korean-wiki translation to follow Lim.",
-      "sha256_fingerprint": "27713473ed2a9ca3b0e20d0e9eea2847841073dbdf13c628e90c9013699bb228"
+      "sha256_fingerprint": "37c3f76b17348f42d62925b14a794d7721cc8f6cf55a017845f9dee21b32074a"
     },
     {
       "cito_id": "CITO-10412",
       "monograph_slug": null,
       "wikipedia_article": "Sykes (dog)",
       "pageid": 30717471,
-      "cohort": "Wave 28 \u2014 Negative Control (Trap A): Claim Already Sourced to 2010 Daily Mail Profile at Article Creation (unsourced_at_birth=false)",
+      "cohort": "Wave 28 — Negative Control (Trap A): Claim Already Sourced to 2010 Daily Mail Profile at Article Creation (unsourced_at_birth=false)",
       "claim_text": "Sykes was found roaming as a stray.",
       "t0_date": "2011-02-01",
       "t0_revid": 411454280,
@@ -301,14 +301,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Rejected from monograph promotion by Blind Red-Team Auditor 2 (unsourced_at_birth=false): although Jill Harness's July 31, 2012 Neatorama post links en.wikipedia.org/wiki/Sykes_(dog) as its source and was attached on July 16, 2020 (revid 967913873) after WP:DAILYMAIL removal, the stray claim was already cited inline to Bill Mouland's January 17, 2010 Daily Mail profile at article creation (revid 411454280).",
-      "sha256_fingerprint": "98dbecf629ba3e977e3676ae676741f03e15cbef706dce3181164e5ebfdc6c1c"
+      "sha256_fingerprint": "44ba7b6bed5d373f01df05cd41f160ebba827ba7f4bdf28075838773a71bfcf3"
     },
     {
       "cito_id": "CITO-10413",
       "monograph_slug": null,
       "wikipedia_article": "Transnational marriage",
       "pageid": 13515710,
-      "cohort": "Wave 28 \u2014 Negative Control (Trap A): Standard Queen Victoria 'Grandmother of Europe' Epithet Backfilled With 2021 TheCollector Overview",
+      "cohort": "Wave 28 — Negative Control (Trap A): Standard Queen Victoria 'Grandmother of Europe' Epithet Backfilled With 2021 TheCollector Overview",
       "claim_text": "Queen Victoria had grandchildren in many European states, connecting royal dynasties, and she was referred to as the 'grandmother of Europe.'",
       "t0_date": "2007-11-05",
       "t0_revid": 169332571,
@@ -318,21 +318,21 @@
       "t1_url": "https://web.archive.org/web/20210306193411/https://www.thecollector.com/the-grandmother-of-europe-how-queen-victoria-rules-the-continent/",
       "t2_date": "2023-05-07",
       "t2_revid": 1153692202,
-      "lag_years": 13.34,
+      "lag_years": 13.33,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Confirmed Trap A negative control by Blind Red-Team Auditor 2: Alexander Standjofski's March 6, 2021 TheCollector overview of Queen Victoria's dynastic marriages was retroactively attached on May 7, 2023 (revid 1153692202) to source the century-old historical epithet 'grandmother of Europe' (present since revid 169332571 on 2007-11-05) with zero circular connection to Transnational marriage.",
-      "sha256_fingerprint": "3e6826ef88cbb455b550bc4112024aa5ccd7fba26ac2bc776bc9a463b507b62a"
+      "sha256_fingerprint": "c4ca5eefcbf35fc1c5847ea0a27804ee0113612c8e54bc2941ead5af9552dfff"
     },
     {
       "cito_id": "CITO-10414",
       "monograph_slug": "victor-lustig-andre-poisson-insecure-parisian-inner-circles-todayifoundout",
       "wikipedia_article": "Victor Lustig",
       "pageid": 48656,
-      "cohort": "Wave 29 \u2014 Vector A: 2002 Unsourced Creation Prose ('inner circles of the Parisian business community') Echoed via Collapsed 'Victor Lustig \u2013 Wikipedia' Footer and Cited Back 16 Years Later",
-      "claim_text": "During his time with the dealers, Lustig kept watch on who would be the most likely to fall for his scam and found his mark in Andre Poisson\u2014an insecure man who wished to rise up amongst the inner circles of the Parisian business community.",
+      "cohort": "Wave 29 — Vector A: 2002 Unsourced Creation Prose ('inner circles of the Parisian business community') Echoed via Collapsed 'Victor Lustig – Wikipedia' Footer and Cited Back 16 Years Later",
+      "claim_text": "During his time with the dealers, Lustig kept watch on who would be the most likely to fall for his scam and found his mark in Andre Poisson—an insecure man who wished to rise up amongst the inner circles of the Parisian business community.",
       "t0_date": "2002-04-11",
       "t0_revid": 110450,
       "t1_stated_date": "2015-01-14",
@@ -346,15 +346,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Verified live explicit-attribution circular loop: revid 110450 (2002-04-11, article creation) introduced the unsourced psychological characterization of Eiffel Tower scam victim Andre Poisson ('Poisson was insecure, feeling he was not in the inner circles of the Parisian business community'). After sitting unsourced for 12.76 years through revid 635665925 (2014-11-27), Matt Blitz's January 14, 2015 Today I Found Out article explicitly linked 'Victor Lustig \u2013 Wikipedia' (en.wikipedia.org/wiki/Victor_Lustig) under 'Expand for References' while paraphrasing Poisson's motive; on May 2, 2018 (revid 839273212), Wikipedia wired Today I Found Out directly onto the 'inner circles of the Parisian business community' sentence, where it remains live at HEAD (revid 1382456092).",
-      "sha256_fingerprint": "df7b8a3d50a15648c9c4bf2b82379f628b20ccede14bbaff86aa0fc89efec801"
+      "summary": "Verified live explicit-attribution circular loop: revid 110450 (2002-04-11, article creation) introduced the unsourced psychological characterization of Eiffel Tower scam victim Andre Poisson ('Poisson was insecure, feeling he was not in the inner circles of the Parisian business community'). After sitting unsourced for 12.76 years through revid 635665925 (2014-11-27), Matt Blitz's January 14, 2015 Today I Found Out article explicitly linked 'Victor Lustig – Wikipedia' (en.wikipedia.org/wiki/Victor_Lustig) under 'Expand for References' while paraphrasing Poisson's motive; on May 2, 2018 (revid 839273212), Wikipedia wired Today I Found Out directly onto the 'inner circles of the Parisian business community' sentence, where it remains live at HEAD (revid 1382456092).",
+      "sha256_fingerprint": "901ec880ae21ee9873c485c4cfb876b73e66829850fc17a9c83ec488fff1d4ac"
     },
     {
       "cito_id": "CITO-10415",
       "monograph_slug": "olympic-symbols-olympic-salute-post-wwii-nazi-salute-todayifoundout",
       "wikipedia_article": "Olympic symbols",
       "pageid": 731192,
-      "cohort": "Wave 29 \u2014 Vector A: {{Citation needed}}-Tagged Olympic Salute Post-WWII Abandonment Claim Echoed 26 Hours Later by Today I Found Out and Re-Inserted as Sole Source",
+      "cohort": "Wave 29 — Vector A: {{Citation needed}}-Tagged Olympic Salute Post-WWII Abandonment Claim Echoed 26 Hours Later by Today I Found Out and Re-Inserted as Sole Source",
       "claim_text": "The Olympic salute has fallen out of use since World War II because of its resemblance to the Nazi salute.",
       "t0_date": "2007-11-03",
       "t0_revid": 168944474,
@@ -370,14 +370,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live [citation needed] resurrection loop: revid 168944474 (2007-11-03) added an unsourced claim to Olympic symbols that the Olympic salute ceased after World War II due to its Nazi reference ('although no official statement on this is known'). Twenty-six hours after revid 506178823 (2012-08-07, carrying {{Citation needed|date=July 2011}}), Daven Hiskey's August 8, 2012 Today I Found Out post explicitly linked en.wikipedia.org/wiki/Olympic_symbols in 'Expand for References' and echoed both the post-WWII abandonment and the 'IOC hasn't yet replaced it' caveat; on September 14, 2017 (revid 800670556), Wikipedia re-inserted the post-WWII abandonment sentence citing Today I Found Out, where it remains live at HEAD (revid 1389002327).",
-      "sha256_fingerprint": "6c64d16e4419cdfe85fc83c30a76728e5b7d3689df7d54a0d7730563047e3cc7"
+      "sha256_fingerprint": "222078a9a5e20203df09ce03e32f4010f14339d8da116bfad6e75bc899d92afb"
     },
     {
       "cito_id": "CITO-10416",
       "monograph_slug": "world-in-motion-e-for-england-fa-vetoed-title-nme",
       "wikipedia_article": "World in Motion...",
       "pageid": 1094913,
-      "cohort": "Wave 29 \u2014 Vector B: 2006 Unsourced 'FA Vetoed the Title' Claim Echoed by NME '10 Geeky Facts' Listicle and Merged Back Onto Sentence",
+      "cohort": "Wave 29 — Vector B: 2006 Unsourced 'FA Vetoed the Title' Claim Echoed by NME '10 Geeky Facts' Listicle and Merged Back Onto Sentence",
       "claim_text": "The song was originally to be called 'E for England', with lyrics that ran 'E is for England, England starts with E / We'll all be smiling when we're in Italy', but the Football Association vetoed the title, realising that it sounded suspiciously like a reference to the drug ecstasy.",
       "t0_date": "2006-06-04",
       "t0_revid": 56900364,
@@ -393,14 +393,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live NME listicle circular echo via footnote merge: revid 56900364 (2006-06-04) added the unsourced sentence 'Originally it was going to be called E for England but the FA worried by the reference to the drug ecstacy vetoed that title' to World in Motion.... Nine years later (2015-06-09), NME's 'World In Motion: 10 Geeky Facts' echoed 'The FA vetoed the decision' (immediately before quoting Keith Allen's 1993 statement attributing discomfort instead to 'Top of the Pops or the record company'). First attached elsewhere on the page on 2015-10-02 (revid 683821172), NME was merged directly onto the 2006 'FA vetoed the title' sentence on 2022-12-02 (revid 1125171548), where it remains live at HEAD (revid 1393533245).",
-      "sha256_fingerprint": "4f4f828e629020f763476d0da8d7c8ffcd40cfb82ce1b2898e58087279642aeb"
+      "sha256_fingerprint": "13899984acf5ff36305322e408546749af92c2b78b66f8a97e49d88a88a69915"
     },
     {
       "cito_id": "CITO-10417",
       "monograph_slug": "lead-masks-case-morro-do-vintem-chronology-todayifoundout",
       "wikipedia_article": "Lead masks case",
       "pageid": 39814311,
-      "cohort": "Wave 29 \u2014 Vector A: Unsourced {{refimprove}}-Tagged Narrative Paraphrased by Today I Found Out ('Expand for References: en.wikipedia.org/wiki/Lead_Masks_Case') and Wired Onto Two Events Paragraphs",
+      "cohort": "Wave 29 — Vector A: Unsourced {{refimprove}}-Tagged Narrative Paraphrased by Today I Found Out ('Expand for References: en.wikipedia.org/wiki/Lead_Masks_Case') and Wired Onto Two Events Paragraphs",
       "claim_text": "On the afternoon of August 20, 1966, a young boy was flying a kite on the Morro do Vintem (Vintem Hill) in Niteroi, Rio de Janeiro, when he came upon the corpses of two men. He reported the bodies to the authorities, who attempted to respond but struggled to climb the difficult terrain of the hill. A small group of police and firefighters eventually reached the bodies the day after they were reported.",
       "t0_date": "2007-09-16",
       "t0_revid": 158160333,
@@ -416,14 +416,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live multi-paragraph explicit-attribution loop: revid 158160333 (2007-09-16, article creation) and revid 788835372 (2017-07-03, carrying {{refimprove|date=March 2015|talk=Questionable sources}}) laid out the unsourced Morro do Vintem discovery, difficult hilltop terrain delaying police until the next day, and August 17, 1966 Campos dos Goytacazes 2:30 pm bus timeline on Lead masks case. Eight weeks later (2017-08-29), Today I Found Out explicitly linked https://en.wikipedia.org/wiki/Lead_Masks_Case under 'Expand for References' while paraphrasing that exact chronology; on June 3, 2019 (revid 900170682), Wikipedia wired Today I Found Out onto both Events paragraphs, where it remains live at HEAD (revid 1382315969).",
-      "sha256_fingerprint": "b9582833c33441e4f35ac27193226912c0256ab758355ed1b0cb2437609c42de"
+      "sha256_fingerprint": "9c98202f0262dce29398b731181087afab0c0f13e79ceb2d47f7ee5ceec2ec4c"
     },
     {
       "cito_id": "CITO-10418",
       "monograph_slug": "165-university-avenue-startup-incubator-tenant-roster-todayifoundout",
       "wikipedia_article": "165 University Avenue",
       "pageid": 904615,
-      "cohort": "Wave 29 \u2014 Vector A: Unsourced Startup Tenant Roster Copied Into Today I Found Out (#1 Reference: en.wikipedia.org/wiki/165_University_Avenue) and Wired Back Onto Lead",
+      "cohort": "Wave 29 — Vector A: Unsourced Startup Tenant Roster Copied Into Today I Found Out (#1 Reference: en.wikipedia.org/wiki/165_University_Avenue) and Wired Back Onto Lead",
       "claim_text": "Located near Stanford University, the building has served as an incubator for several noted Silicon Valley companies, including Logitech, Google, PayPal, Danger, Inc (bought by Microsoft), BridgeBio Pharma, BetterWorks, Milo.com (bought by eBay), WePay (acquired by J.P. Morgan) and Yummly (bought by Whirlpool).",
       "t0_date": "2004-08-16",
       "t0_revid": 5242350,
@@ -439,14 +439,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Verified live explicit-attribution tenant-roster loop: revid 5242350 (2004-08-16, article creation) and revid 419194589 (2011-03-16) listed 165 University Avenue's Silicon Valley incubator tenants in exact order without inline citations ('Logitech, Google, PayPal, Danger, Inc, Milo.com'). Seven weeks later (2011-05-05), Today I Found Out listed http://en.wikipedia.org/wiki/165_University_Avenue as its very first reference under 'Expand for References' (plus Danger_(company) and List_of_acquisitions_by_eBay) while copying that exact five-company sequence; on December 2, 2014 (revid 636280848, beneath {{refimprove|date=June 2012}}), Wikipedia wired Today I Found Out back onto the tenant-roster sentence, where it remains the sole end-of-sentence citation at HEAD (revid 1383599524, now also covering post-2011 tenants BridgeBio Pharma, BetterWorks, and Yummly's Whirlpool buyout).",
-      "sha256_fingerprint": "4bf8a1a9aa8e255a01af551d8f12aef4f9dceeb191bc9cd85d459f1afb620900"
+      "sha256_fingerprint": "03a2e734eed464d6315d97a3ae05b01826fcb2fd9dda5619ab024f1cff8a81f0"
     },
     {
       "cito_id": "CITO-10419",
       "monograph_slug": null,
       "wikipedia_article": "The Transformers (TV series)",
       "pageid": 4914598,
-      "cohort": "Wave 29 \u2014 Trap F Hygiene Flag: Dual Beast Wars Explainers (CBR & /Film) Clearing 7.5-Year {{citation needed}} Tag With Zero Mention of Fans Coining 'Generation One'",
+      "cohort": "Wave 29 — Trap F Hygiene Flag: Dual Beast Wars Explainers (CBR & /Film) Clearing 7.5-Year {{citation needed}} Tag With Zero Mention of Fans Coining 'Generation One'",
       "claim_text": "This series is also popularly known as 'Generation One', a term originally coined by fans in response to the re-branding of the franchise as Transformers: Generation 2 in 1992, which eventually made its way into official use.",
       "t0_date": "2016-12-14",
       "t0_revid": 754692986,
@@ -462,14 +462,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Confirmed Trap F by Blind Red-Team Auditor 3: revid 1161512162 (2023-06-23, edit comment '+ref') cleared a {{citation needed|date=July 2015}} tag present since revid 754692986 (2016-12-14) by attaching CBR (2022-04-01) and /Film (2022-12-02), neither of which contains the word 'coined' or attributes 'Generation One' to fans (live at HEAD revid 1388126615).",
-      "sha256_fingerprint": "9cc876d2cce9e5202c835d5cd924720b49b5a1f14abdb0204b60c533f024f845"
+      "sha256_fingerprint": "fea41d9db23c8cce9ad1d84c7dfc18d5df223f94dccda4aa209be4fcdde747e8"
     },
     {
       "cito_id": "CITO-10420",
       "monograph_slug": null,
       "wikipedia_article": "Cousin marriage",
       "pageid": 5806291,
-      "cohort": "Wave 29 \u2014 Trap F Hygiene Flag: Live Lead Claim ('prohibited in 30 out of the 50 U.S. states') Contradicts Attached 2014 Today I Found Out Footnote",
+      "cohort": "Wave 29 — Trap F Hygiene Flag: Live Lead Claim ('prohibited in 30 out of the 50 U.S. states') Contradicts Attached 2014 Today I Found Out Footnote",
       "claim_text": "In some jurisdictions, cousin marriage is legally prohibited: for example, first-cousin marriage in China, North Korea, South Korea, the Philippines, for Hindus in some jurisdictions of India, some countries in the Balkans, Belgium, Lithuania and 30 out of the 50 U.S. states.",
       "t0_date": "2016-10-19",
       "t0_revid": 745222633,
@@ -479,20 +479,20 @@
       "t1_url": "https://www.todayifoundout.com/index.php/2014/02/people-stop-thinking-appropriate-cousins-marry/",
       "t2_date": "2024-08-17",
       "t2_revid": 1240811795,
-      "lag_years": 0.0,
+      "lag_years": -2.68,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Confirmed Trap F semantic drift by Blind Red-Team Auditor 2: revid 745222633 (2016-10-19) attached Today I Found Out (2014-02-14, which explicitly links Cousin_marriage in 'Expand for References' and cites NCSL showing 26 states allowing first-cousin marriage without or with restrictions, i.e. prohibited in 24 states) to change 'majority of U.S. states' to 'less than half of U.S. states', after which revid 1240811795 (2024-08-17) mutated the text to '30 out of the 50 U.S. states' while leaving the contradicting 2014 footnote attached at HEAD (revid 1392537159).",
-      "sha256_fingerprint": "24efe547b8e4d67763e88f35f4835ef91b40f361aeedcfdb64c533f50be207c3"
+      "sha256_fingerprint": "4a11f28a3b35eda4da500cdd9baa279f772a5fbcc04d0a9e094abfad71657a82"
     },
     {
       "cito_id": "CITO-10421",
       "monograph_slug": null,
       "wikipedia_article": "Caesarean section",
       "pageid": 46924,
-      "cohort": "Wave 29 \u2014 Trap F Hygiene Flag: Wikipedia-Derived Today I Found Out Blog Layered Redundantly Onto Already-Sourced Roman Lex Caesarea and Modern Surgical-Rate Sentences",
+      "cohort": "Wave 29 — Trap F Hygiene Flag: Wikipedia-Derived Today I Found Out Blog Layered Redundantly Onto Already-Sourced Roman Lex Caesarea and Modern Surgical-Rate Sentences",
       "claim_text": "The Ancient Roman caesarean section was first performed to remove a baby from the womb of a mother who died during childbirth, a practice sometimes called the Caesarean law.",
       "t0_date": "2005-03-20",
       "t0_revid": 11308763,
@@ -508,14 +508,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Audited by Blind Red-Team Auditor 1: although Emily Upton's October 25, 2013 Today I Found Out post explicitly links en.wikipedia.org/wiki/Caesarean_section under 'Expand for References', Wikipedia's Lex Caesarea clause was already cited inline to Segen's Dictionary of Modern Medicine at T1-1d (revid 578487412, 2013-10-24), and revids 982407741/982408465 (2020-10-07) pasted the blog onto both a 20th-century surgical-rate lead sentence (unsupported by Upton) and the Roman history section.",
-      "sha256_fingerprint": "b97067a6f71f9069132aeb7278d5c9792e3e0f252af39f2fd0b3d54998988846"
+      "sha256_fingerprint": "362ff9bf9bf3367dceefbc5158083c72872d3061a7e8f7775df42785695b34be"
     },
     {
       "cito_id": "CITO-10422",
       "monograph_slug": null,
       "wikipedia_article": "Camila (album)",
       "pageid": 54083252,
-      "cohort": "Wave 29 \u2014 Trap F Hygiene Flag: NME Listicle Replacing Bare Twitter Homepage URL While Covering 'Cover Art' Only and Omitting 'And Booklet'",
+      "cohort": "Wave 29 — Trap F Hygiene Flag: NME Listicle Replacing Bare Twitter Homepage URL While Covering 'Cover Art' Only and Omitting 'And Booklet'",
       "claim_text": "The album's cover art and booklet were shot at Little Havana in Miami, Florida.",
       "t0_date": "2018-01-14",
       "t0_revid": 820467595,
@@ -531,14 +531,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Held out of Tier-1 monograph promotion by Blind Red-Team Auditor 3: revid 820467595 (2018-01-14) carried a malformed generic Twitter homepage <ref> (unsourced_at_birth=false by strict <ref> presence), and Ella Braidwood's March 6, 2018 NME listicle (replaced onto the sentence in revid 880374945 on 2019-01-27; live at HEAD revid 1392155933) states only that the 'album cover art' was shot in Little Havana while omitting 'and booklet'.",
-      "sha256_fingerprint": "38461a7bfd5ab2b08ccd0ab524bcf536722297c394d9d3ea93dfb3fddb8b34f0"
+      "sha256_fingerprint": "ad568a421865127038cc805223ff1953bf28a473e68e0b637bc2b951ee785ca4"
     },
     {
       "cito_id": "CITO-10423",
       "monograph_slug": null,
       "wikipedia_article": "Christian views on suicide",
       "pageid": 24157985,
-      "cohort": "Wave 29 \u2014 Negative Control (Trap A): Circumcellions Sentence Added Simultaneously With KnowledgeNuts Citation (T0 = T2)",
+      "cohort": "Wave 29 — Negative Control (Trap A): Circumcellions Sentence Added Simultaneously With KnowledgeNuts Citation (T0 = T2)",
       "claim_text": "The Donatists, an early Christian sect, contained a fanatical group named the Circumcellions who would attack strangers on the street and attain supposed martyrdom.",
       "t0_date": "2020-12-22",
       "t0_revid": 995793476,
@@ -548,20 +548,20 @@
       "t1_url": "https://knowledgenuts.com/2014/03/26/the-ancient-christian-cult-of-suicidal-daredevil-martyrs/",
       "t2_date": "2020-12-22",
       "t2_revid": 995793476,
-      "lag_years": 0.0,
+      "lag_years": -6.74,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team Auditor 1: proposer's T0 (revid 310773839, 2009-08-29) did not mention Circumcellions or attacking strangers; the sentence was introduced together with the KnowledgeNuts reference in revid 995793476 (2020-12-22), and KnowledgeNuts (2014-03-26) linked sister article Circumcellions, which already cited Edward Gibbon (1831) and the Catholic Encyclopedia (1909).",
-      "sha256_fingerprint": "fe54c218f9108eb3a12e2b3a2aae6ba5712a6ee06d3f09cf8ea99546863e314e"
+      "sha256_fingerprint": "2666b6051825887a35c5d3ca8972f363279a16029a59789265bd1ed7fc391c00"
     },
     {
       "cito_id": "CITO-10424",
       "monograph_slug": null,
       "wikipedia_article": "Buffalo wing",
       "pageid": 105402,
-      "cohort": "Wave 29 \u2014 Negative Control (Trap A): 1994 Domino's / 1995 Pizza Hut Sentence Added in 2017 Alongside Smithsonian.com (T0 = T2)",
+      "cohort": "Wave 29 — Negative Control (Trap A): 1994 Domino's / 1995 Pizza Hut Sentence Added in 2017 Alongside Smithsonian.com (T0 = T2)",
       "claim_text": "In 1994, following four Super Bowl appearances by the Buffalo Bills football team, the Domino's pizza chain added Buffalo wings to their national menu, followed by Pizza Hut the next year.",
       "t0_date": "2017-04-30",
       "t0_revid": 778018032,
@@ -571,20 +571,20 @@
       "t1_url": "https://www.todayifoundout.com/index.php/2013/10/buffalo-wings-called/",
       "t2_date": "2017-04-30",
       "t2_revid": 778018032,
-      "lag_years": 0.0,
+      "lag_years": -3.52,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team Auditor 2: although Emily Upton's October 21, 2013 Today I Found Out post links en.wikipedia.org/wiki/Buffalo_wing for background, the cited 1994 Domino's / 1995 Pizza Hut sentence was absent at T1-1d (revid 577844877) and entered Wikipedia on April 30, 2017 (revid 778018032) co-citing Joseph Stromberg's February 2013 Smithsonian article.",
-      "sha256_fingerprint": "861ec7730fe473ea607ef0ce752b93dfc0c450f3fa45a5f7aa70b92a76e6e34f"
+      "sha256_fingerprint": "5565528c003e2d5d09d714292e397480dc7f349b94413f226ba582e7892ebba3"
     },
     {
       "cito_id": "CITO-10425",
       "monograph_slug": null,
       "wikipedia_article": "Brian Johnston",
       "pageid": 640465,
-      "cohort": "Wave 29 \u2014 Negative Control (Trap A): 'Slab of Cake' On-Air Practical Joke Added in 2022 From Biography-Backed Today I Found Out Post",
+      "cohort": "Wave 29 — Negative Control (Trap A): 'Slab of Cake' On-Air Practical Joke Added in 2022 From Biography-Backed Today I Found Out Post",
       "claim_text": "Due to the near-endless supply of cakes, his favourite one was to ask people questions on-air after they had taken a slab of cake into their mouth and before they could reply.",
       "t0_date": "2022-09-02",
       "t0_revid": 1108137377,
@@ -594,20 +594,20 @@
       "t1_url": "https://www.todayifoundout.com/index.php/2019/08/time-joke-caused-2-mile-traffic-jam-england/",
       "t2_date": "2022-09-02",
       "t2_revid": 1108137377,
-      "lag_years": 0.0,
+      "lag_years": -3.06,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team Auditor 2: while the general 1970s Test Match Special cake-sending tradition dated to revid 3485052 (2004-05-07), the 'slab of cake' on-air practical-joke sentence did not exist at T1-1d (revid 896896179, 2019-05-13) and was introduced on September 2, 2022 (revid 1108137377) citing Karl Smallwood's August 10, 2019 Today I Found Out post, which links Tim Heald's 1995 authorized biography.",
-      "sha256_fingerprint": "0b6ff8b3d2fc443fb9e90aac7a30462ff335b31fdcafbfdc75aa470ad9a30916"
+      "sha256_fingerprint": "9d8d2f3de5d0a4835abebee4a6fd9c9924800d67ade3a2ebcef315f45bf04b83"
     },
     {
       "cito_id": "CITO-10426",
       "monograph_slug": null,
       "wikipedia_article": "Jimmy Buffett",
       "pageid": 166768,
-      "cohort": "Wave 29 \u2014 Negative Control (Trap A): 1985 Timothy B. Schmit 'Parrot Head' Coining Co-Cited With 2013 WXIX-TV Report",
+      "cohort": "Wave 29 — Negative Control (Trap A): 1985 Timothy B. Schmit 'Parrot Head' Coining Co-Cited With 2013 WXIX-TV Report",
       "claim_text": "Timothy B. Schmit, then a member of the Coral Reefer Band, coined the term 'Parrot Head' to describe them.",
       "t0_date": "2020-12-29",
       "t0_revid": 996917910,
@@ -617,20 +617,20 @@
       "t1_url": "https://www.grunge.com/1383900/why-jimmy-buffett-fans-called-parrot-heads/",
       "t2_date": "2023-09-03",
       "t2_revid": 1173555754,
-      "lag_years": 2.68,
+      "lag_years": 2.67,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team Auditor 3: revid 996917910 (2020-12-29) merged existing text from Parrothead, Grunge (2023-09-02) cites Brand Like A Rock Star independently, and revid 1173555754 (2023-09-03) co-cited a July 16, 2013 WXIX-TV / FOX19 report documenting Schmit's 1985 Kings Island concert coinage.",
-      "sha256_fingerprint": "397dee4bdb313ce3a5e25f6a1c0bee09f43b8b6d652e91282660ac837d24c654"
+      "sha256_fingerprint": "332bdb9ad6b22a32046d73bcfdde8dac149f12eacc3a800ead2dfa1cf3d211cf"
     },
     {
       "cito_id": "CITO-10427",
       "monograph_slug": null,
       "wikipedia_article": "Beltrami, Minneapolis",
       "pageid": 7065541,
-      "cohort": "Wave 29 \u2014 Negative Control (Trap A): Independent 2017 Mental Floss Feature Citing 2013 MNopedia / MinnPost Profile",
+      "cohort": "Wave 29 — Negative Control (Trap A): Independent 2017 Mental Floss Feature Citing 2013 MNopedia / MinnPost Profile",
       "claim_text": "The Beltrami neighborhood and park is named after Giacomo Constantino Beltrami, an early 19th-century Italian jurist, scholar and explorer.",
       "t0_date": "2017-03-23",
       "t0_revid": 771835466,
@@ -645,15 +645,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Falsified by Blind Red-Team Auditor 3: Erin Blakemore's October 31, 2017 Mental Floss article links three non-Wikipedia historical sources inline\u2014including a November 2013 MNopedia/MinnPost profile of Giacomo Beltrami, American Heritage, and Minnesota DNR\u2014with zero lexical echo of Wikipedia's March 23, 2017 expansion (revid 771835466).",
-      "sha256_fingerprint": "186c042b4fb0f5699fd260644785db3beca4dd4e4416ef6f2b68036bf4753f76"
+      "summary": "Falsified by Blind Red-Team Auditor 3: Erin Blakemore's October 31, 2017 Mental Floss article links three non-Wikipedia historical sources inline—including a November 2013 MNopedia/MinnPost profile of Giacomo Beltrami, American Heritage, and Minnesota DNR—with zero lexical echo of Wikipedia's March 23, 2017 expansion (revid 771835466).",
+      "sha256_fingerprint": "32738e3715c8784c41c68967df4f45ddebc8fff901e4887eb15d547118fd3918"
     },
     {
       "cito_id": "CITO-10428",
       "monograph_slug": "a-womans-face-robert-frank-exile-on-main-st-vintages",
       "wikipedia_article": "A Woman's Face",
       "pageid": 11635934,
-      "cohort": "Wave 30 \u2014 Vector B: Multi-Paragraph Verbatim Lead Scrape ('later was included') Echoed by Vintage Everyday and Cited Back Under Marketing",
+      "cohort": "Wave 30 — Vector B: Multi-Paragraph Verbatim Lead Scrape ('later was included') Echoed by Vintage Everyday and Cited Back Under Marketing",
       "claim_text": "Advertising for the film appears in a photograph by Robert Frank. One of the images of Crawford used in the advertising later was included in the album artwork for the Rolling Stones album Exile on Main St. (1972).",
       "t0_date": "2018-11-14",
       "t0_revid": 868807219,
@@ -665,18 +665,19 @@
       "t2_revid": 1371914267,
       "lag_years": 6.5,
       "had_cn_tag": false,
-      "lexical_echo_level": "VERBATIM",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced 2018 claim on A Woman's Face linking Joan Crawford film advertising to Robert Frank's Exile on Main St. (1972) collage was rewritten with the transposed adverb phrase 'later was included'; copied word-for-word across three paragraphs by Vintage Everyday (2025-05-14) and cited back on Wikipedia (2026-08-29), still live at HEAD.",
-      "sha256_fingerprint": "5704a8cca145e544466719464fed4c017258b562a53f579ec88e9cafe76f3291"
+      "sha256_fingerprint": "9c96160d8b131128d99ca94b2b3f87ef995bcc9d8f44eff2253b765ac8352b0c",
+      "lexical_echo_detail": "VERBATIM"
     },
     {
       "cito_id": "CITO-10429",
       "monograph_slug": "rheum-eyes-nose-mouth-gound-todayifoundout",
       "wikipedia_article": "Rheum",
       "pageid": 340429,
-      "cohort": "Wave 30 \u2014 Vector A: Unreferenced Lead Definition Paraphrased With Explicit Wikipedia Backlink on Today I Found Out and Cited Back on Two Lead Sentences",
+      "cohort": "Wave 30 — Vector A: Unreferenced Lead Definition Paraphrased With Explicit Wikipedia Backlink on Today I Found Out and Cited Back on Two Lead Sentences",
       "claim_text": "Rheum is thin mucus naturally discharged from the eyes, nose, or mouth during sleep; rheum dries and gathers as a crust in the corners of the eyes or the mouth, on the eyelids, or under the nose.",
       "t0_date": "2009-08-21",
       "t0_revid": 309301253,
@@ -692,14 +693,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced 2009 lead definition of rheum ('thin mucus naturally discharged... from the eyes, nose, or mouth during sleep', 'gound', 'blood cells, skin cells, or dust') was paraphrased by Today I Found Out (2011-02-24) with an explicit Expand-for-References backlink to en.wikipedia.org/wiki/Rheum, then cited back on two lead sentences in June 2012 and still live at HEAD.",
-      "sha256_fingerprint": "2a803797ec9e4ab9430887fe58361c3a06e627adbc905dce3586197b56f7815d"
+      "sha256_fingerprint": "55ae2cbbc50795d471b460324d699df24ec7f02a21f085cd64766100a978e13d"
     },
     {
       "cito_id": "CITO-10430",
       "monograph_slug": "ahoy-bell-telephone-greeting-etymonline-todayifoundout",
       "wikipedia_article": "Ahoy",
       "pageid": 24521806,
-      "cohort": "Wave 30 \u2014 Vector A: Hijacked Citation Template (<ref name='Online Etymology Dictionary'> / publisher=Etymonline.com) Pointing to Circular Today I Found Out Post",
+      "cohort": "Wave 30 — Vector A: Hijacked Citation Template (<ref name='Online Etymology Dictionary'> / publisher=Etymonline.com) Pointing to Circular Today I Found Out Post",
       "claim_text": "Alexander Graham Bell initially suggested that the standard greeting when answering a telephone should be 'ahoy', but instead 'hello' (suggested by Thomas Edison) was adopted.",
       "t0_date": "2009-09-30",
       "t0_revid": 317010321,
@@ -715,14 +716,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced 2009 Ahoy claim on Alexander Graham Bell's telephone greeting ('ahoy' vs Edison's 'hello', tagged citation-needed beside Mr. Burns's 'ahoy-hoy' in Sept 2011) was echoed by Today I Found Out (2011-10-23, linking en.wikipedia.org/wiki/Ahoy_(greeting)) and pasted into <ref name='Online Etymology Dictionary'> (leaving publisher=Etymonline.com) in July 2017, still live at HEAD.",
-      "sha256_fingerprint": "d8decbf411130c17ea1862a3f5b3c7626116e0fc0905bfc5c1d34d8be50e791c"
+      "sha256_fingerprint": "d16bc8013c3de157f98ec950b79b0d45e209536ae175185e1b168cc9f55d7fab"
     },
     {
       "cito_id": "CITO-10431",
       "monograph_slug": "driving-rain-freedom-halted-pressing-artwork-ucr",
       "wikipedia_article": "Driving Rain",
       "pageid": 804878,
-      "cohort": "Wave 30 \u2014 Vector B: Two-Hop Cross-Article Loop (2005 Driving Rain Parenthetical Paraphrased by Ultimate Classic Rock, Cited on Hidden track in 2018, and Copied Back in 2026)",
+      "cohort": "Wave 30 — Vector B: Two-Hop Cross-Article Loop (2005 Driving Rain Parenthetical Paraphrased by Ultimate Classic Rock, Cited on Hidden track in 2018, and Copied Back in 2026)",
       "claim_text": "McCartney halted the pressing of Driving Rain so that 'Freedom' could appear as a hidden track (since the artwork had already been printed).",
       "t0_date": "2005-08-20",
       "t0_revid": 21407962,
@@ -738,14 +739,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced 2005 sentence on Driving Rain ('McCartney halted the pressing of Driving Rain so that Freedom could appear as a hidden track (since the artwork had already been printed)') was paraphrased clause-for-clause by Ultimate Classic Rock (2016-11-12), cited on Hidden track in Dec 2018, and copied back onto Driving Rain (with stale access-date=19 December 2018) on 2026-01-27, still live at HEAD.",
-      "sha256_fingerprint": "2204155d3e616d60cc52a38f83d9fdc1cfbc61b13aac076ec7c636036b05299c"
+      "sha256_fingerprint": "2f67e78772da4136c75eb1d18167f331345e618c1343e9f88ab4980244d0785a"
     },
     {
       "cito_id": "CITO-10432",
       "monograph_slug": "hidden-track-paul-mccartney-freedom-artwork-ucr",
       "wikipedia_article": "Hidden track",
       "pageid": 1503921,
-      "cohort": "Wave 30 \u2014 Vector B: Sister-Article Spin-Off Bullet Laundering Ultimate Classic Rock's Paraphrase of Driving Rain",
+      "cohort": "Wave 30 — Vector B: Sister-Article Spin-Off Bullet Laundering Ultimate Classic Rock's Paraphrase of Driving Rain",
       "claim_text": "'Freedom' by Paul McCartney was a hidden track on the original release of Driving Rain. The track was not meant to be hidden; it was a tribute to 9/11 victims, and McCartney wanted it on the album. The artwork was already finalised, so there was no choice but to make it a hidden track.",
       "t0_date": "2015-03-12",
       "t0_revid": 651063458,
@@ -761,14 +762,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced March 2015 Hidden track bullet on Paul McCartney's 'Freedom' ('wasn't meant to be hidden... The artwork was already done, so it was a hidden track', derived from sister article Driving Rain) was sourced in December 2018 to Ultimate Classic Rock's Nov 2016 paraphrase of Driving Rain, still live at HEAD.",
-      "sha256_fingerprint": "c830602f48ef1f98cdd6f32ecacffb2dd0ca0f503ea36db4fac608b480f4d29c"
+      "sha256_fingerprint": "3114ea8af4b38ea886ddf7265202c1d890ff1c2b2b86cc5dcc5479b7ed4d4b80"
     },
     {
       "cito_id": "CITO-10433",
       "monograph_slug": null,
       "wikipedia_article": "Catgut",
       "pageid": 919617,
-      "cohort": "Wave 30 \u2014 Vector A: Trap F Hygiene Flag (Today I Found Out Backlinks en.wikipedia.org/wiki/Catgut and Omits Horses, Mules, and Donkeys)",
+      "cohort": "Wave 30 — Vector A: Trap F Hygiene Flag (Today I Found Out Backlinks en.wikipedia.org/wiki/Catgut and Omits Horses, Mules, and Donkeys)",
       "claim_text": "Catgut makers usually use sheep or goat intestines, but occasionally use the intestines of cattle, hogs, horses, mules, or donkeys.",
       "t0_date": "2004-08-22",
       "t0_revid": 12112464,
@@ -783,15 +784,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "At T2 (revid 695387707, 2015-12-15), an editor cleared {{Citation needed|date=June 2011}} on 'hogs, horses, mules, or donkeys' (present since founding revid 12112464, 2004-08-22, from 1911 Encyclopaedia Britannica) by citing Daven Hiskey's Nov 12, 2010 Today I Found Out post\u2014which explicitly backlinks en.wikipedia.org/wiki/Catgut in 'Expand for References' AND mentions zero occurrences of 'horse', 'mule', or 'donkey' anywhere in its HTML ('pigs and cows' only). Live at HEAD (oldid=1392514404).",
-      "sha256_fingerprint": "362cb2df8f1335120251b18607bb5de9b8646788db42c246c157a30cb1c21d2f"
+      "summary": "At T2 (revid 695387707, 2015-12-15), an editor cleared {{Citation needed|date=June 2011}} on 'hogs, horses, mules, or donkeys' (present since founding revid 12112464, 2004-08-22, from 1911 Encyclopaedia Britannica) by citing Daven Hiskey's Nov 12, 2010 Today I Found Out post—which explicitly backlinks en.wikipedia.org/wiki/Catgut in 'Expand for References' AND mentions zero occurrences of 'horse', 'mule', or 'donkey' anywhere in its HTML ('pigs and cows' only). Live at HEAD (oldid=1392514404).",
+      "sha256_fingerprint": "76dc7b7479e9e2e6a1ac2698a3b41e3a2a04dce5e000a374c16041998ed1334c"
     },
     {
       "cito_id": "CITO-10434",
       "monograph_slug": null,
       "wikipedia_article": "Lawrence of Arabia (film)",
       "pageid": 43452,
-      "cohort": "Wave 30 \u2014 Vector B: Trap F Hygiene Flag (Far Out Magazine Cleared Citation-Needed Tag Despite Contradicting '1 Minute Longer' Claim)",
+      "cohort": "Wave 30 — Vector B: Trap F Hygiene Flag (Far Out Magazine Cleared Citation-Needed Tag Despite Contradicting '1 Minute Longer' Claim)",
       "claim_text": "Lawrence of Arabia is slightly more than one minute longer than Gone With the Wind and is, therefore, the longest movie ever to win a Best Picture Oscar.",
       "t0_date": "2010-08-15",
       "t0_revid": 379124933,
@@ -806,15 +807,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Unsourced claim added at revid 379124933 (2010-08-15) that Lawrence of Arabia is 'slightly more than 1 minute longer than GWTW' (tagged {{citation needed|date=January 2023}}) was cleared at T2 (revid 1305084521, 2025-08-09) using Hannah Collins's Oct 3, 2024 Far Out Magazine article\u2014which actually states 228 vs. 221 minutes (a 7-minute gap) and immediately adds that including overture/intermission/exit music, Gone with the Wind exceeds Lawrence of Arabia at 234\u2013238 minutes. Live at HEAD (oldid=1393733136).",
-      "sha256_fingerprint": "f4e52d663fa7ef982b18511fb796695609a9381aee8da8093a4b29e67f890427"
+      "summary": "Unsourced claim added at revid 379124933 (2010-08-15) that Lawrence of Arabia is 'slightly more than 1 minute longer than GWTW' (tagged {{citation needed|date=January 2023}}) was cleared at T2 (revid 1305084521, 2025-08-09) using Hannah Collins's Oct 3, 2024 Far Out Magazine article—which actually states 228 vs. 221 minutes (a 7-minute gap) and immediately adds that including overture/intermission/exit music, Gone with the Wind exceeds Lawrence of Arabia at 234–238 minutes. Live at HEAD (oldid=1393733136).",
+      "sha256_fingerprint": "8937b7ec272a0c59ba8eac2393ab2aeb89044e914cba89a902a16d25f12f63f6"
     },
     {
       "cito_id": "CITO-10435",
       "monograph_slug": null,
       "wikipedia_article": "H. B. Reese",
       "pageid": 3215300,
-      "cohort": "Wave 30 \u2014 Vector A: Trap F Hygiene Flag (Circular Today I Found Out Post Drifted Onto 1935 / 62 Employees / Mortgages Sentence Absent From Source)",
+      "cohort": "Wave 30 — Vector A: Trap F Hygiene Flag (Circular Today I Found Out Post Drifted Onto 1935 / 62 Employees / Mortgages Sentence Absent From Source)",
       "claim_text": "By 1935, he had 62 employees as well as his 6 sons working for him and was so successful that he was able to pay off all his mortgages.",
       "t0_date": "2013-05-16",
       "t0_revid": 555392224,
@@ -829,15 +830,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Emily Upton's June 5, 2013 Today I Found Out post explicitly backlinks en.wikipedia.org/wiki/H._B._Reese in 'Expand for References'; attached at T2 (revid 831170440, 2018-03-19) to a 1923/1926 Caracas Ave factory sentence and subsequently drifted at HEAD (oldid=1390307795) onto 'By 1935, he had 62 employees... pay off all his mortgages'\u2014even though '1935', '62', 'mortgage', '1923', '1926', and 'Caracas' all have zero occurrences in Upton's article.",
-      "sha256_fingerprint": "a4e1de85085b0774a11f714b3b2cfcbf4348e0e1871dba0facdb0698f6f97da2"
+      "summary": "Emily Upton's June 5, 2013 Today I Found Out post explicitly backlinks en.wikipedia.org/wiki/H._B._Reese in 'Expand for References'; attached at T2 (revid 831170440, 2018-03-19) to a 1923/1926 Caracas Ave factory sentence and subsequently drifted at HEAD (oldid=1390307795) onto 'By 1935, he had 62 employees... pay off all his mortgages'—even though '1935', '62', 'mortgage', '1923', '1926', and 'Caracas' all have zero occurrences in Upton's article.",
+      "sha256_fingerprint": "a3cc6a62b2af3b8aa7cac30eeb5704ab14eb83cbb38b0a292d584cb1684ca9b8"
     },
     {
       "cito_id": "CITO-10436",
       "monograph_slug": null,
       "wikipedia_article": "William Stuart-Houston",
       "pageid": 839643,
-      "cohort": "Wave 30 \u2014 Vector A: Trap F Hygiene Flag (Circularity-Tainted Today I Found Out Ref Contradicting Alexander's Pact Denial)",
+      "cohort": "Wave 30 — Vector A: Trap F Hygiene Flag (Circularity-Tainted Today I Found Out Ref Contradicting Alexander's Pact Denial)",
       "claim_text": "None of his sons have had children of their own.",
       "t0_date": "2011-04-21",
       "t0_revid": 425107497,
@@ -847,20 +848,20 @@
       "t1_url": "https://www.todayifoundout.com/index.php/2013/10/end-hitlers-family-line-pact-sons-hitlers-nephew-never-children/",
       "t2_date": "2020-12-30",
       "t2_revid": 997313754,
-      "lag_years": 2.48,
+      "lag_years": 2.49,
       "had_cn_tag": false,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Terynn Boulton's Oct 15, 2013 Today I Found Out post explicitly backlinks en.wikipedia.org/wiki/William_Patrick_Hitler and Hitler_family in 'Expand for References' while asserting an intentional bloodline pact (from David Gardner's 2001 book via CNN 2002) and omitting Alexander's denial; wired at T2 (revid 997313754, 2020-12-30) onto sentences already sourced in 2011 (revid 425107497) to The Daily Telegraph (2002-01-20), and currently flagged {{unreliable source?}} at HEAD (oldid=1390967417).",
-      "sha256_fingerprint": "879303a9706dbcc4a8497fbafd891841f4929a6757706f673209e2fb23d8a90c"
+      "sha256_fingerprint": "3e371af7a25d93e758981dce64abf39700392e98cf142401841e75d815e0c417"
     },
     {
       "cito_id": "CITO-10437",
       "monograph_slug": null,
       "wikipedia_article": "Cynthia Plaster Caster",
       "pageid": 1026753,
-      "cohort": "Wave 30 \u2014 Vector C: Pack-Only Circular Textual Echo ('something solid that could retain its shape' Expansion Echoed by All That's Interesting)",
+      "cohort": "Wave 30 — Vector C: Pack-Only Circular Textual Echo ('something solid that could retain its shape' Expansion Echoed by All That's Interesting)",
       "claim_text": "In college, when her art teacher gave the class an assignment to 'plaster cast something solid', she had the idea to create a lifecast of an erect penis, which would then become flaccid and exit the mold.",
       "t0_date": "2008-09-20",
       "t0_revid": 239869076,
@@ -876,14 +877,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Revid 239869076 (2008-09-20, citing Cynthia Albritton's Flash bio alongside Salon's 2000-07-12 'something solid' interview; unsourced_at_birth=false) introduced the extended quote 'something solid that could retain it's shape'. Katie Serena's Nov 1, 2017 All That's Interesting article (CMS-redated 2025-08-31; original pub date verified via Feb 12, 2018 Wayback snapshot) echoed 'something solid that could retain its shape' and was wired onto the 'something solid' sentence at revid 1307608837 (2025-08-24), live at HEAD (oldid=1390424565). Kept pack-only because T0 carried a contemporaneous Flash-site citation.",
-      "sha256_fingerprint": "4ebfa01f47c774c7795bb3354f8ade0ae9ab45c4c615a9c3ae8cb8407383a8f5"
+      "sha256_fingerprint": "64c29adfc33ffdbafee6721b48df8a569dd3b7e6955aa0308be4dd62a617c9f5"
     },
     {
       "cito_id": "CITO-10438",
       "monograph_slug": null,
       "wikipedia_article": "USS Recruit (TDE-1)",
       "pageid": 12364560,
-      "cohort": "Wave 30 \u2014 Vector A: Pack-Only Circular Textual Echo (Today I Found Out Bonus Facts Backlinks USS_Recruit_(TDE-1) and Is Co-Cited on Predecessor Clause)",
+      "cohort": "Wave 30 — Vector A: Pack-Only Circular Textual Echo (Today I Found Out Bonus Facts Backlinks USS_Recruit_(TDE-1) and Is Co-Cited on Predecessor Clause)",
       "claim_text": "USS Recruit (AM-285), an Admirable-class minesweeper commissioned in 1944, decommissioned in 1946, and transferred to the Mexican Navy in 1962.",
       "t0_date": "2010-05-04",
       "t0_revid": 360098812,
@@ -899,14 +900,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Sarah Stone's March 28, 2016 Today I Found Out article explicitly links en.wikipedia.org/wiki/USS_Recruit_(TDE-1) ('USS Recruit Redux') and USS_Recruit_(1917) in 'Expand for References' while paraphrasing TDE-1's 1967 computerized-registry decommissioning in Bonus Facts; at T2 (revid 1059547751, 2021-12-10), it was co-cited alongside Kansas WW1 on the AM-285 predecessor sentence (which was absent at T1-1d revid 690160194). Kept pack-only and live at HEAD (oldid=1382719254).",
-      "sha256_fingerprint": "0a674d08a90e7be9e7421ca00d88761f4cd6754d23495fa559326981aabe514f"
+      "sha256_fingerprint": "ee8a597289a4727c5da1885cbfed86d81a5c918bf6a7a52417c533b8566a5cb0"
     },
     {
       "cito_id": "CITO-10439",
       "monograph_slug": null,
       "wikipedia_article": "Equestrian statue",
       "pageid": 344845,
-      "cohort": "Wave 30 \u2014 Vector A: Trap A Negative Control (1998 Snopes & U.S. Army Center of Military History Prior Art)",
+      "cohort": "Wave 30 — Vector A: Trap A Negative Control (1998 Snopes & U.S. Army Center of Military History Prior Art)",
       "claim_text": "There is no proper evidence that these hoof positions correlate consistently with the rider's history but some hold to the belief regardless.",
       "t0_date": "2007-07-14",
       "t0_revid": 144615398,
@@ -921,15 +922,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Falsified by Blind Red-Team audit: although Daven Hiskey's Feb 12, 2013 Today I Found Out post (wired at revid 656587859, 2015-04-15; live at HEAD oldid=1379934365) includes en.wikipedia.org/wiki/Equestrian_sculpture among nine reference links, its body text (U.S. Army Center of Military History denial, Gettysburg six-statue breakdown, and Crusader crossed-legs companion myth) derives from Snopes's December 31, 1998 fact-check rather than Wikipedia's unsourced 2007\u20132013 prose.",
-      "sha256_fingerprint": "545bbca079b98a208afd5d73bd86c9371ae62ed6fee8fd4ca6ae814b97bccbfd"
+      "summary": "Falsified by Blind Red-Team audit: although Daven Hiskey's Feb 12, 2013 Today I Found Out post (wired at revid 656587859, 2015-04-15; live at HEAD oldid=1379934365) includes en.wikipedia.org/wiki/Equestrian_sculpture among nine reference links, its body text (U.S. Army Center of Military History denial, Gettysburg six-statue breakdown, and Crusader crossed-legs companion myth) derives from Snopes's December 31, 1998 fact-check rather than Wikipedia's unsourced 2007–2013 prose.",
+      "sha256_fingerprint": "2726b5b378da61b090520f6d036cc81e2c6bfd1b2bf27dc894330ccf3f0bd86d"
     },
     {
       "cito_id": "CITO-10440",
       "monograph_slug": null,
       "wikipedia_article": "Rah-rah skirt",
       "pageid": 6772026,
-      "cohort": "Wave 30 \u2014 Vector B: Trap A Negative Control (1982 Retail Debut Absent From T1-1d Wikipedia and Attested in April 1982 Guardian)",
+      "cohort": "Wave 30 — Vector B: Trap A Negative Control (1982 Retail Debut Absent From T1-1d Wikipedia and Attested in April 1982 Guardian)",
       "claim_text": "While the rah-rah skirt originated in cheerleading, it was introduced to mainstream fashion in 1982.",
       "t0_date": "2009-03-01",
       "t0_revid": 274146166,
@@ -945,14 +946,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team audit: T1-1d Wikipedia (revid 802680235, 2017-09-27) did not contain the year '1982' (saying only 'early 1980s'), whereas Vintage Everyday's Aug 25, 2018 post (cited at revid 1081213362, 2022-04-06; live at HEAD oldid=1359822866) exhibits zero textual overlap with Wikipedia and supplies the 1982 retail debut independently documented in Brenda Polan's April 8, 1982 Guardian fashion column.",
-      "sha256_fingerprint": "327aaeea1ea4227f23251a7be64015dc6048f597bbb72694486e2f7750b50341"
+      "sha256_fingerprint": "d9c1819728eff74ecafcc5d5f8a79c1d329090a1b56ce9458cf70f29bd30718d"
     },
     {
       "cito_id": "CITO-10441",
       "monograph_slug": "monokini-montego-bay-in-the-bahamas-messy-nessy-chic",
       "wikipedia_article": "Monokini",
       "pageid": 501699,
-      "cohort": "Wave 31 \u2014 Vector C: Source-Fusion Geographic Chimera ('on Montego Bay in the Bahamas') Echoed by Messy Nessy Chic and Cited Back Onto Impossible Geography",
+      "cohort": "Wave 31 — Vector C: Source-Fusion Geographic Chimera ('on Montego Bay in the Bahamas') Echoed by Messy Nessy Chic and Cited Back Onto Impossible Geography",
       "claim_text": "When a photo shoot was arranged on Montego Bay in the Bahamas, all five models hired for the session refused to wear the design.",
       "t0_date": "2013-01-14",
       "t0_revid": 533098005,
@@ -964,18 +965,19 @@
       "t2_revid": 1042501137,
       "lag_years": 1.14,
       "had_cn_tag": false,
-      "lexical_echo_level": "VERBATIM",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
       "summary": "On Jan 14, 2013, an editor on Monokini chimera-fused Suzy Kalter's 'Montego Bay' (Jamaica) with Rachel Shteir's 'the Bahamas' to fabricate 'on Montego Bay in the Bahamas'; Messy Nessy Chic copied the geographic blunder verbatim on March 5, 2014 and was cited back directly after 'on [[Montego Bay]] in the Bahamas' on Sept 5, 2021, where it remains live at HEAD.",
-      "sha256_fingerprint": "b1e1cb54b847593292c6132c2999044df26ba1b70a28aafadf25acef2872fe51"
+      "sha256_fingerprint": "c4a46edfdb6804b95ae7fe43dd237f482a2be960d84c0ab69ab65379e01efff7",
+      "lexical_echo_detail": "VERBATIM"
     },
     {
       "cito_id": "CITO-10442",
       "monograph_slug": "georgia-aquarium-56-aquariums-13-countries-amusing-planet",
       "wikipedia_article": "Georgia Aquarium",
       "pageid": 695644,
-      "cohort": "Wave 31 \u2014 Vector C: Explicit 'Sources: Wikipedia' Footer Attribution Used to Clear [citation needed] Tag on '56 Aquariums in 13 Countries'",
+      "cohort": "Wave 31 — Vector C: Explicit 'Sources: Wikipedia' Footer Attribution Used to Clear [citation needed] Tag on '56 Aquariums in 13 Countries'",
       "claim_text": "After visiting 56 aquariums in 13 countries with his wife, Billi Marcus, he donated $250 million toward what was to become Georgia Aquarium.",
       "t0_date": "2007-02-25",
       "t0_revid": 110946529,
@@ -987,18 +989,19 @@
       "t2_revid": 930453212,
       "lag_years": 6.04,
       "had_cn_tag": false,
-      "lexical_echo_level": "VERBATIM",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced Feb 2007 claim on Georgia Aquarium ('visited 56 aquariums in 13 countries... donated $250 million toward what was to become Georgia Aquarium') was echoed verbatim by Amusing Planet (2013-03-11) with an explicit footer link 'Sources: Wikipedia', then used on Dec 12, 2019 to clear a September 2018 [citation needed] tag, still live at HEAD.",
-      "sha256_fingerprint": "a2ee901722f9cd4b44a92a148f69380fd7918721f7934173134ea4a6056e56d8"
+      "sha256_fingerprint": "89c969aedc6f6d41156e07c9e05eab7c591b4ba8f80e46fda436b67ef9b5a117",
+      "lexical_echo_detail": "VERBATIM"
     },
     {
       "cito_id": "CITO-10443",
       "monograph_slug": "tilt-test-vehicle-safety-test-four-paragraph-scrape-vintages",
       "wikipedia_article": "Tilt test (vehicle safety test)",
       "pageid": 14642717,
-      "cohort": "Wave 31 \u2014 Vector B: Full-Article Four-Paragraph Verbatim Scrape (153 Matching 6-Grams) Cited Back on Lead Definition",
+      "cohort": "Wave 31 — Vector B: Full-Article Four-Paragraph Verbatim Scrape (153 Matching 6-Grams) Cited Back on Lead Definition",
       "claim_text": "The tilt test is a safety test that certain government vehicle certification bodies require new vehicle designs to pass before being allowed on the road, race, or rail track.",
       "t0_date": "2007-12-10",
       "t0_revid": 176980272,
@@ -1010,18 +1013,19 @@
       "t2_revid": 1323954005,
       "lag_years": 15.54,
       "had_cn_tag": true,
-      "lexical_echo_level": "VERBATIM",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Three unsourced 2007 founding paragraphs on Tilt test (vehicle safety test) (196-word stub tagged {{refimprove}} in 2022) were copied verbatim across all four paragraphs (153 matching 6-grams / 149 matching 10-grams) by Vintage Everyday (2023-06-24) and cited back on Nov 24, 2025, now backing both the lead and UK sections at HEAD.",
-      "sha256_fingerprint": "4bd4f9f28a02accfba0271fd76c2d483e32e39ed7470642149e282c78fd36259"
+      "sha256_fingerprint": "24eaafc4a2c3bdb403cafef1450d650715180207347e987b751b6f8e3834aca3",
+      "lexical_echo_detail": "VERBATIM"
     },
     {
       "cito_id": "CITO-10444",
       "monograph_slug": "common-ostrich-mound-of-earth-heat-haze-todayifoundout",
       "wikipedia_article": "Common ostrich",
       "pageid": 22544,
-      "cohort": "Wave 31 \u2014 Vector A: Same-Article Backlink ('en.wikipedia.org/wiki/Ostrich') Echoing Unsourced 'Mound of Earth' + 'Heat Haze' Camouflage Description",
+      "cohort": "Wave 31 — Vector A: Same-Article Backlink ('en.wikipedia.org/wiki/Ostrich') Echoing Unsourced 'Mound of Earth' + 'Heat Haze' Camouflage Description",
       "claim_text": "When lying down and hiding from predators, the birds lay their heads and necks flat on the ground, making them appear like a mound of earth from a distance, aided by the heat haze in their hot, dry habitat.",
       "t0_date": "2006-02-24",
       "t0_revid": 41043748,
@@ -1037,14 +1041,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced Feb 2006 Common ostrich passage ('appear as a mound of earth from a distance... heat haze of the hot, dry air') was paraphrased one day after T1-1d by Today I Found Out (2010-08-12) with an explicit Expand-for-References backlink to en.wikipedia.org/wiki/Ostrich, then cited back in Nov 2012 and still live on the mound-of-earth/heat-haze sentence at HEAD.",
-      "sha256_fingerprint": "2785ef1aba33d2e0b54cf9d3f56c3620cb60e37b08671affcbc134f9b82339b7"
+      "sha256_fingerprint": "dfb093651b193940e60c67c160db00b2203111abfc0b5da5602adfa7cc4dedb6"
     },
     {
       "cito_id": "CITO-10445",
       "monograph_slug": null,
       "wikipedia_article": "Playoff Bowl",
       "pageid": 1031601,
-      "cohort": "Wave 31 \u2014 Vector C: Pack-Only Circular Textual Echo (Mental Floss Embeds 'Results courtesy of Wikipedia' and Echoes Unsourced 2006 Lombardi Quote; Cited on Lead)",
+      "cohort": "Wave 31 — Vector C: Pack-Only Circular Textual Echo (Mental Floss Embeds 'Results courtesy of Wikipedia' and Echoes Unsourced 2006 Lombardi Quote; Cited on Lead)",
       "claim_text": "The Playoff Bowl (officially known as the Bert Bell Benefit Bowl) was a post-season game for third place in the National Football League (NFL), played ten times following the 1960 through 1969 seasons, all at the Orange Bowl in Miami, Florida.",
       "t0_date": "2006-01-02",
       "t0_revid": 33640160,
@@ -1060,14 +1064,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Alex Watt's Jan 30, 2014 Mental Floss article explicitly embeds 'Results courtesy of Wikipedia' (linking en.wikipedia.org/wiki/Playoff_Bowl#Playoff_Bowl_results) and lifts the structural arc and unsourced Jan 2, 2006 Vince Lombardi composite quote ('the Shit Bowl' / 'a losers' bowl for losers', revid 33640160) from T1-1d revid 588116974. Kept pack-only because T2 (revid 593332699, 2014-01-31) attached Mental Floss to the general lead sentence alongside The New York Times rather than directly to the still-unsourced Lombardi quote at HEAD (oldid=1357473718).",
-      "sha256_fingerprint": "265a26ee141672d751e86ba63ab1b77db2477b57c3ecbe7f29ac74254196a90e"
+      "sha256_fingerprint": "6647278fb9836a772998170ab27ab896f1497d5f767ec110e49227b600297e7c"
     },
     {
       "cito_id": "CITO-10446",
       "monograph_slug": null,
       "wikipedia_article": "Images of a Woman",
       "pageid": 55227219,
-      "cohort": "Wave 31 \u2014 Vector B: Trap F Hygiene Flag (Vintage Everyday Cited for Four-Beatle Quadrant Table Absent From Source HTML)",
+      "cohort": "Wave 31 — Vector B: Trap F Hygiene Flag (Vintage Everyday Cited for Four-Beatle Quadrant Table Absent From Source HTML)",
       "claim_text": "Based on photographs taken during the painting's development, the Beatles painted the following sections (Top left: John Lennon; Top right: Paul McCartney; Bottom left: Ringo Starr; Bottom right: George Harrison).",
       "t0_date": "2017-09-13",
       "t0_revid": 800462882,
@@ -1082,15 +1086,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "At T2 (revid 1204644610, 2024-02-07), an editor converted an unsourced corner-by-corner quadrant assignment into a four-row wikitable and cited Vintage Everyday's Dec 22, 2019 post\u2014even though raw HTML inspection confirms zero occurrences of 'top left', 'top right', 'bottom left', or 'bottom right' anywhere on the cited page (which merely echoes the general lead fact that each Beatle painted a corner). Live at HEAD (oldid=1299874293).",
-      "sha256_fingerprint": "bc777e1dd2f58df44129a0ba6cbb8495d2dc1c70ad73388e83b3d255c947f2bd"
+      "summary": "At T2 (revid 1204644610, 2024-02-07), an editor converted an unsourced corner-by-corner quadrant assignment into a four-row wikitable and cited Vintage Everyday's Dec 22, 2019 post—even though raw HTML inspection confirms zero occurrences of 'top left', 'top right', 'bottom left', or 'bottom right' anywhere on the cited page (which merely echoes the general lead fact that each Beatle painted a corner). Live at HEAD (oldid=1299874293).",
+      "sha256_fingerprint": "07706c01871a40e16f99720d675a09ef7a8afd4d93e8d2b4a8e36bb7f40bfa67"
     },
     {
       "cito_id": "CITO-10447",
       "monograph_slug": null,
       "wikipedia_article": "Tabitha Babbitt",
       "pageid": 1840718,
-      "cohort": "Wave 31 \u2014 Vector A: Trap F Hygiene Flag (Today I Found Out Cited to Clear Peacock Banner on Unverified 'Modern Scholarship' Claim)",
+      "cohort": "Wave 31 — Vector A: Trap F Hygiene Flag (Today I Found Out Cited to Clear Peacock Banner on Unverified 'Modern Scholarship' Claim)",
       "claim_text": "While 19th-century accounts frequently omitted female inventors, modern scholarship has identified Babbitt among the earliest verifiable women innovators in mechanical engineering.",
       "t0_date": "2005-05-04",
       "t0_revid": 17481843,
@@ -1106,14 +1110,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "At T2 (revid 1305303428, 2025-08-11), an editor removing a {{peacock|date=August 2025}} banner attached Emily Upton's Aug 8, 2014 Today I Found Out post (which links Wikipedia's Circular_saw, Shaker, and Eli_Whitney articles, not Tabitha_Babbitt) onto a sweeping 'modern scholarship has identified Babbitt among the earliest verifiable women innovators in mechanical engineering' claim absent from Upton's post. Live at HEAD (oldid=1326611137).",
-      "sha256_fingerprint": "e167de4b69ef293e219686ef3af7a70be29a22f49060eb4ad8fc80e96142b2de"
+      "sha256_fingerprint": "fdec6d12ba797cd223443cb9e9183f5f80ee972fbb9a2b6ffcb3749d5c171f96"
     },
     {
       "cito_id": "CITO-10448",
       "monograph_slug": null,
       "wikipedia_article": "Gratuity",
       "pageid": 157901,
-      "cohort": "Wave 31 \u2014 Vector A: Trap F Hygiene Flag (Circular Today I Found Out Post Bolted Onto Pre-Existing Etymonline '1600' Sentence While Stating '1610')",
+      "cohort": "Wave 31 — Vector A: Trap F Hygiene Flag (Circular Today I Found Out Post Bolted Onto Pre-Existing Etymonline '1600' Sentence While Stating '1610')",
       "claim_text": "According to the Online Etymology Dictionary, the meaning 'give a small present of money' began around 1600, and the meaning 'give a gratuity to' is first attested in 1706.",
       "t0_date": "2009-08-01",
       "t0_revid": 305478858,
@@ -1129,14 +1133,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Although Daven Hiskey's Sept 14, 2012 Today I Found Out post explicitly backlinks en.wikipedia.org/wiki/Tip_(gratuity) (redirect to Gratuity) in 'Expand for References', the '1600' / '1706' clause was absent from T1-1d Wikipedia (oldid=512189616, 2012-09-13), entered later from Etymonline (2013), and contradicts Hiskey's stated '1610' date after being bolted on at T2 (revid 1130767483, 2022-12-31). Live at HEAD (oldid=1391556209).",
-      "sha256_fingerprint": "6b2db1cea41eaa95ae6008f2c7634c88ed3186703f063c91542562015ed5ff06"
+      "sha256_fingerprint": "6081600abeeadc728608aff853b68630a9eb6b0994d2bfab4694b0ecc33a5bfa"
     },
     {
       "cito_id": "CITO-10449",
       "monograph_slug": null,
       "wikipedia_article": "Russell Ball",
       "pageid": 62451617,
-      "cohort": "Wave 31 \u2014 Vector B: Trap A Negative Control (Cited Clientele Names Came From Vintage Photo Captions Absent From T1-1d Wikipedia)",
+      "cohort": "Wave 31 — Vector B: Trap A Negative Control (Cited Clientele Names Came From Vintage Photo Captions Absent From T1-1d Wikipedia)",
       "claim_text": "His famous clientele included Ruth Chatterton, Ann Harding, Jean Harlow, Jeanette MacDonald, and Esther Ralston.",
       "t0_date": "2019-11-28",
       "t0_revid": 928322598,
@@ -1151,15 +1155,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Split-source negative control: while Vintage Everyday's May 22, 2021 post copied 77 6-grams of Wikipedia's biography prose verbatim from oldid=1003361315, the new clientele names cited to Vintage Everyday at T2 (revids 1296201029 and 1296201732, 2025-06-18: Ann Harding and Ruth Chatterton) were absent from T1-1d Wikipedia and came from genuine 1920s\u20131934 portrait captions corroborated by LACMA object 68950. Live at HEAD (oldid=1364534051).",
-      "sha256_fingerprint": "059661fb349b35ea32ee98bce25b7c1f7bf972aa91cdc574a3d9823d470a2402"
+      "summary": "Split-source negative control: while Vintage Everyday's May 22, 2021 post copied 77 6-grams of Wikipedia's biography prose verbatim from oldid=1003361315, the new clientele names cited to Vintage Everyday at T2 (revids 1296201029 and 1296201732, 2025-06-18: Ann Harding and Ruth Chatterton) were absent from T1-1d Wikipedia and came from genuine 1920s–1934 portrait captions corroborated by LACMA object 68950. Live at HEAD (oldid=1364534051).",
+      "sha256_fingerprint": "ce746fb19c018d2ca262db184b7476a712604662ee7f02cd1f5932eef704a34b"
     },
     {
       "cito_id": "CITO-10450",
       "monograph_slug": null,
       "wikipedia_article": "Mijanou Bardot",
       "pageid": 46518405,
-      "cohort": "Wave 31 \u2014 Vector B: Trap A Negative Control (Zero 6-Gram Overlap With T1-1d English Wikipedia and Independent French Bio Details)",
+      "cohort": "Wave 31 — Vector B: Trap A Negative Control (Zero 6-Gram Overlap With T1-1d English Wikipedia and Independent French Bio Details)",
       "claim_text": "Marie-Jeanne Bardot was born on 5 May 1938.",
       "t0_date": "2015-04-25",
       "t0_revid": 659161711,
@@ -1175,14 +1179,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team audit: Vintage Everyday's Jan 4, 2022 post (co-cited at revid 1303703717, 2025-08-01; live at HEAD oldid=1384729676) shares zero 6-grams with T1-1d English Wikipedia (oldid=1054892962) and includes French biographical details (parents Louis Bardot and Anne-Marie Mucel, 16th arrondissement upbringing, Espace Loggia founding in 1979) absent from English Wikipedia in 2021.",
-      "sha256_fingerprint": "4116cf5e81c91f6bbb172109b69ca0389683e29e94887539fe42118e3a73b703"
+      "sha256_fingerprint": "4073f6eb2c61012703fe871ebe3b60a9eba9b845686f399598b861bb25f79135"
     },
     {
       "cito_id": "CITO-10451",
       "monograph_slug": null,
       "wikipedia_article": "Pardon my French",
       "pageid": 2642797,
-      "cohort": "Wave 31 \u2014 Vector A: Trap A Negative Control (Primary 1986 Ferris Bueller Film Quote Without Target-Article Wikipedia Backlink)",
+      "cohort": "Wave 31 — Vector A: Trap A Negative Control (Primary 1986 Ferris Bueller Film Quote Without Target-Article Wikipedia Backlink)",
       "claim_text": "An example is in the 1986 movie Ferris Bueller's Day Off; Cameron Frye (Alan Ruck) says, 'Pardon my French, but you're an asshole' on a phone call with Edward Rooney (Jeffrey Jones).",
       "t0_date": "2006-03-05",
       "t0_revid": 42374685,
@@ -1198,14 +1202,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team audit: Melissa's Oct 8, 2013 Today I Found Out article (wired at revid 774586697, 2017-04-09; live at HEAD oldid=1358498085) does not backlink en.wikipedia.org/wiki/Pardon_my_French, draws its historical 1831 quote from HathiTrust/World Wide Words, and merely quotes dialogue from the 1986 film Ferris Bueller's Day Off.",
-      "sha256_fingerprint": "bd99df09f8e8ddd04a585f048dbe5a01334ff78fdc3e8b1f42a8a7dc70176de9"
+      "sha256_fingerprint": "5cf8ca0a9f4c5c9bf5118fdd9abf2113277d2efa6edbd065ac7ed10bac06b87e"
     },
     {
       "cito_id": "CITO-10452",
       "monograph_slug": null,
       "wikipedia_article": "Taxi (TV series)",
       "pageid": 104937,
-      "cohort": "Wave 31 \u2014 Vector C: Trap A Negative Control (Tony Danza Cab-Driving Claim Was Absent From T1-1d Wikipedia and Sourced to Print TV Histories)",
+      "cohort": "Wave 31 — Vector C: Trap A Negative Control (Tony Danza Cab-Driving Claim Was Absent From T1-1d Wikipedia and Sourced to Print TV Histories)",
       "claim_text": "Driving the vehicle is cast member Tony Danza.",
       "t0_date": "2006-09-30",
       "t0_revid": 78710979,
@@ -1220,15 +1224,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Falsified by Blind Red-Team audit: although Tony Danza driving the opening-credits cab had appeared on Taxi (TV series) in 2006\u20132008 (revid 78710979), it had already been removed prior to T1-1d (oldid=858753291, 2018-09-09). Kara Kovalchik's Sept 12, 2018 Mental Floss listicle cites four print books (including Jeff Sorensen's The Taxi Book and Marley Brant's Happier Days) without mentioning Wikipedia's '15 seconds' / 'bridge between scenes' phrasing, and was used at T2 (revid 939881857, 2020-02-09; live at HEAD oldid=1393565647) to re-introduce the Danza detail.",
-      "sha256_fingerprint": "8b8cf3bddb945039f7af88ace59d4b8fe779c5a8dfdca8f4c05bd563b7629c20"
+      "summary": "Falsified by Blind Red-Team audit: although Tony Danza driving the opening-credits cab had appeared on Taxi (TV series) in 2006–2008 (revid 78710979), it had already been removed prior to T1-1d (oldid=858753291, 2018-09-09). Kara Kovalchik's Sept 12, 2018 Mental Floss listicle cites four print books (including Jeff Sorensen's The Taxi Book and Marley Brant's Happier Days) without mentioning Wikipedia's '15 seconds' / 'bridge between scenes' phrasing, and was used at T2 (revid 939881857, 2020-02-09; live at HEAD oldid=1393565647) to re-introduce the Danza detail.",
+      "sha256_fingerprint": "9b25a6ced51659027e9b197e0bdea5dbe7ad5ccffbe781e514c823f52488ff1f"
     },
     {
       "cito_id": "CITO-10453",
       "monograph_slug": null,
       "wikipedia_article": "Peggy Moffitt",
       "pageid": 6931312,
-      "cohort": "Wave 31 \u2014 Vector C: Trap F Downstream Contradictory Ref (Propagated CASE-0177 Messy Nessy Chic 'Bahamas' Footnote Left Attached After Country Fix to 'Jamaica')",
+      "cohort": "Wave 31 — Vector C: Trap F Downstream Contradictory Ref (Propagated CASE-0177 Messy Nessy Chic 'Bahamas' Footnote Left Attached After Country Fix to 'Jamaica')",
       "claim_text": "When a photo shoot was arranged on Montego Bay in Jamaica, all five models hired for the session refused to wear the design.",
       "t0_date": "2015-10-06",
       "t0_revid": 684371693,
@@ -1238,20 +1242,21 @@
       "t1_url": "https://www.messynessychic.com/2014/03/05/the-first-monokini-trying-to-make-the-topless-swimsuit-happen-in-1964/",
       "t2_date": "2021-09-04",
       "t2_revid": 1042427469,
-      "lag_years": 0.0,
+      "lag_years": -1.59,
       "had_cn_tag": false,
-      "lexical_echo_level": "VERBATIM",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Downstream propagation of CASE-0177 (Monokini): revid 684371693 (2015-10-06) copied Monokini's 'on Montego Bay in the Bahamas' chimera onto Peggy Moffitt, and revid 1042427469 (2021-09-04) attached the circular Messy Nessy Chic footnote. A later editor corrected 'Bahamas' to 'Jamaica' on Peggy Moffitt while leaving Messy Nessy Chic\u2014which falsely says 'Montego Bay in the Bahamas'\u2014wired directly onto 'Montego Bay in Jamaica' at HEAD (oldid=1382812169).",
-      "sha256_fingerprint": "eb9e993a60b1fd545b300937fb783c8019609032cac5db90fadeecd28b342257"
+      "summary": "Downstream propagation of CASE-0177 (Monokini): revid 684371693 (2015-10-06) copied Monokini's 'on Montego Bay in the Bahamas' chimera onto Peggy Moffitt, and revid 1042427469 (2021-09-04) attached the circular Messy Nessy Chic footnote. A later editor corrected 'Bahamas' to 'Jamaica' on Peggy Moffitt while leaving Messy Nessy Chic—which falsely says 'Montego Bay in the Bahamas'—wired directly onto 'Montego Bay in Jamaica' at HEAD (oldid=1382812169).",
+      "sha256_fingerprint": "6ee33c323cf5df4fe5cf3b63bbd2905d748cbf29fb6ef98a4e48d161985fcd42",
+      "lexical_echo_detail": "VERBATIM"
     },
     {
       "cito_id": "CITO-10454",
       "monograph_slug": null,
       "wikipedia_article": "Diana Vreeland",
       "pageid": 341072,
-      "cohort": "Wave 31 \u2014 Vector C: Trap F Downstream Drifted Ref (Propagated CASE-0177 Messy Nessy Chic Footnote Copied From Monokini in 2023)",
+      "cohort": "Wave 31 — Vector C: Trap F Downstream Drifted Ref (Propagated CASE-0177 Messy Nessy Chic Footnote Copied From Monokini in 2023)",
       "claim_text": "Gernreich did, and he decided to call his design a monokini.",
       "t0_date": "2023-11-11",
       "t0_revid": 1184562012,
@@ -1261,20 +1266,20 @@
       "t1_url": "https://www.messynessychic.com/2014/03/05/the-first-monokini-trying-to-make-the-topless-swimsuit-happen-in-1964/",
       "t2_date": "2023-11-11",
       "t2_revid": 1184562012,
-      "lag_years": 0.0,
+      "lag_years": -9.69,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Second downstream propagation of CASE-0177 (Monokini): revid 1184562012 (2023-11-11, edit summary 'copied from [[monokini]] today; see the history of that page for attribution') copied the circular March 5, 2014 Messy Nessy Chic citation (bearing stale access-date=4 September 2021) onto Diana Vreeland, where it remains live on the naming sentence at HEAD (oldid=1390595360).",
-      "sha256_fingerprint": "e3c12d269dcb059da507a4991f3f0f78e922d57c0d777ff679b23f1aaa86b2b4"
+      "sha256_fingerprint": "9def79e2c985abfd2ebec90b8a4676b186131f3bf87f2eb2e12cc5c38d5fd902"
     },
     {
       "cito_id": "CITO-10455",
       "monograph_slug": "copehill-down-historical-reenactment-private-battles-amusing-planet",
       "wikipedia_article": "Copehill Down",
       "pageid": 7932625,
-      "cohort": "Wave 32 \u2014 Vector A: Idiosyncratic Title-Case Clause ('Historical Reenactment ... Private Reenactment Battles') Echoed With Explicit 'Sources: Wikipedia' Backlink on Amusing Planet",
+      "cohort": "Wave 32 — Vector A: Idiosyncratic Title-Case Clause ('Historical Reenactment ... Private Reenactment Battles') Echoed With Explicit 'Sources: Wikipedia' Backlink on Amusing Planet",
       "claim_text": "Non-combat access to the FIBUA village is restricted, but has been used for airsoft wargaming and by historical reenactment societies, which take part in private reenactments of battles.",
       "t0_date": "2010-12-18",
       "t0_revid": 403047097,
@@ -1286,18 +1291,19 @@
       "t2_revid": 908519463,
       "lag_years": 3.15,
       "had_cn_tag": false,
-      "lexical_echo_level": "EXACT",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced Dec 18, 2010 addition on Copehill Down (revid 403047097) claiming the restricted FIBUA mock village is used by '[[Historical Reenactment]] societys, which take part in Private Reenactment Battles' was copied word-for-word by Kaushik Patowary's Feb 12, 2014 Amusing Planet post\u2014preserving the idiosyncratic capitalization 'Historical Reenactment societies, which take part in Private Reenactment Battles' alongside an explicit 'Sources: Wikipedia' footer hyperlink to Copehill_Down\u2014and wired back onto the exact claim at revid 908519463 (2019-07-30), remaining live as its sole citation at HEAD (oldid=1365012724).",
-      "sha256_fingerprint": "7b8af3d32fd3dbd0e6c8b9cea1cc5cbcf0d93f74568cc0dbe60cbd6d422c67ff"
+      "summary": "Unsourced Dec 18, 2010 addition on Copehill Down (revid 403047097) claiming the restricted FIBUA mock village is used by '[[Historical Reenactment]] societys, which take part in Private Reenactment Battles' was copied word-for-word by Kaushik Patowary's Feb 12, 2014 Amusing Planet post—preserving the idiosyncratic capitalization 'Historical Reenactment societies, which take part in Private Reenactment Battles' alongside an explicit 'Sources: Wikipedia' footer hyperlink to Copehill_Down—and wired back onto the exact claim at revid 908519463 (2019-07-30), remaining live as its sole citation at HEAD (oldid=1365012724).",
+      "sha256_fingerprint": "199216f73d4c663606bb351ae830e793d00f0d055f0224493d52bd7de014decb",
+      "lexical_echo_detail": "EXACT"
     },
     {
       "cito_id": "CITO-10456",
       "monograph_slug": "chateau-de-farcheville-2009-divorce-creditors-57m-messy-nessy-chic",
-      "wikipedia_article": "Ch\u00e2teau de Farcheville",
+      "wikipedia_article": "Château de Farcheville",
       "pageid": 23221248,
-      "cohort": "Wave 32 \u2014 Vector B: Unsourced Bankruptcy-Creditor Mutation & Rendered '{{convert|1000|acre|km2}}' String Echoed by Messy Nessy Chic",
+      "cohort": "Wave 32 — Vector B: Unsourced Bankruptcy-Creditor Mutation & Rendered '{{convert|1000|acre|km2}}' String Echoed by Messy Nessy Chic",
       "claim_text": "Following the Blixseth's 2009 divorce and bankruptcy, the castle was put up for sale by creditors for $57 million U.S. dollars.",
       "t0_date": "2011-04-28",
       "t0_revid": 426326618,
@@ -1309,18 +1315,19 @@
       "t2_revid": 846596658,
       "lag_years": 4.75,
       "had_cn_tag": false,
-      "lexical_echo_level": "EXACT",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced April 28, 2011 mutation on Ch\u00e2teau de Farcheville (revid 426326618) claiming that 'Following the Blixseth's 2009 divorce and bankruptcy, the castle is currently for sale by creditors for $57 million U.S. dollars' (contradicting 2008-2009 Forbes reporting that Edra Blixseth received the chateau in the 2008 divorce settlement and listed it herself in early 2009) was copied verbatim\u2014including MediaWiki's '{{convert|1000|acre|km2}}' output '1,000 acres (4.0 km 2 )'\u2014by Messy Nessy Chic on Jan 26, 2016 and wired back onto the claim on June 19, 2018 (revid 846596658), live at HEAD (oldid=1384960707).",
-      "sha256_fingerprint": "96258167e9f4653f9949f2e74d3320d84c6befb1a0165b76610118ccffb04f70"
+      "summary": "Unsourced April 28, 2011 mutation on Château de Farcheville (revid 426326618) claiming that 'Following the Blixseth's 2009 divorce and bankruptcy, the castle is currently for sale by creditors for $57 million U.S. dollars' (contradicting 2008-2009 Forbes reporting that Edra Blixseth received the chateau in the 2008 divorce settlement and listed it herself in early 2009) was copied verbatim—including MediaWiki's '{{convert|1000|acre|km2}}' output '1,000 acres (4.0 km 2 )'—by Messy Nessy Chic on Jan 26, 2016 and wired back onto the claim on June 19, 2018 (revid 846596658), live at HEAD (oldid=1384960707).",
+      "sha256_fingerprint": "00caebbcb575b4255b6e5033ca90b61d37dfeec85cceacbef1efdcb7b83fabd3",
+      "lexical_echo_detail": "EXACT"
     },
     {
       "cito_id": "CITO-10457",
       "monograph_slug": "radisson-blu-iveria-tbilisi-7000-per-room-amusing-planet",
       "wikipedia_article": "Radisson Blu Iveria Hotel, Tbilisi",
       "pageid": 26024983,
-      "cohort": "Wave 32 \u2014 Vector A: Un-Comma'd '$7000 per room' Refugee Buyout Phrasing Echoed With Explicit 'Sources: Wikipedia' Backlink on Amusing Planet",
+      "cohort": "Wave 32 — Vector A: Un-Comma'd '$7000 per room' Refugee Buyout Phrasing Echoed With Explicit 'Sources: Wikipedia' Backlink on Amusing Planet",
       "claim_text": "In 2004, the refugees were removed from the hotel and offered $7,000 per room. The dilapidated hotel was stripped down to its steel structural frame and completely rebuilt as a modern luxury business hotel, managed by the Radisson Hotels group. It reopened in 2009 as the Radisson Blu Iveria Hotel.",
       "t0_date": "2010-02-01",
       "t0_revid": 341247648,
@@ -1336,14 +1343,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced Feb 1, 2010 addition on Radisson Blu Iveria Hotel, Tbilisi (revid 341247648) stating that in 2004 refugees were 'offered $7000 per room' and the hotel reopened in 2009 as the Radisson Blu Iveria Hotel was echoed (preserving the un-comma'd '$7000 per room') with an explicit 'Sources: Wikipedia' hyperlink to Radisson_Blu_Iveria_Hotel,_Tbilisi by Amusing Planet on July 16, 2014, then cited back onto the paragraph on August 3, 2025 (revid 1304009213), remaining live at HEAD (oldid=1374998066).",
-      "sha256_fingerprint": "09623ac46ceb92924947cb31eaaca13ebd87a0769dd670b24405d1f861aefe7e"
+      "sha256_fingerprint": "5b387decdb7603749ba5d15b21a867b5f19375228c1a026b5f27585be2b013cc"
     },
     {
       "cito_id": "CITO-10458",
       "monograph_slug": null,
       "wikipedia_article": "Painted Hills",
       "pageid": 4817488,
-      "cohort": "Wave 32 \u2014 Vector A: Trap F Hygiene Flag (Circularity-Tainted Amusing Planet Ref With 'Sources: Wikipedia' Attached to Unrelated Cascade Pumice/100-Mile Clause)",
+      "cohort": "Wave 32 — Vector A: Trap F Hygiene Flag (Circularity-Tainted Amusing Planet Ref With 'Sources: Wikipedia' Attached to Unrelated Cascade Pumice/100-Mile Clause)",
       "claim_text": "The Painted Hills began to form 35 million years ago when pumice and ash from volcanic eruptions in the Cascade Mountains traveled 100 miles east and settled over the area.",
       "t0_date": "2006-12-02",
       "t0_revid": 91556317,
@@ -1355,18 +1362,19 @@
       "t2_revid": 929195821,
       "lag_years": 7.26,
       "had_cn_tag": false,
-      "lexical_echo_level": "EXACT",
+      "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Kaushik Patowary's March 6, 2014 Amusing Planet post explicitly backlinks en.wikipedia.org/wiki/Painted_Hills under 'Sources: Wikipedia' and copies Wikipedia's USGS-sourced Dec 2, 2006 geology sentences (revid 91556317: 'The black soil is lignite that was vegetative matter that grew along the floodplain. The grey coloring is mudstone, siltstone, and shale.') verbatim; wired onto Painted Hills at T2 (revid 929195821, 2019-12-04) and drifted at HEAD (oldid=1353189525) onto a 'pumice and ash ... Cascade Mountains traveled 100 miles east' sentence whose specifics T1 never mentions.",
-      "sha256_fingerprint": "a7818b3f6bf68f75e607eb7f01266bd05020872bf84d80f608bf597d1dfe9ec3"
+      "sha256_fingerprint": "142c3980617589cd4b46e0bc35be4d8827e0b2820bae6bcc2822db4f918feaa0",
+      "lexical_echo_detail": "EXACT"
     },
     {
       "cito_id": "CITO-10459",
       "monograph_slug": null,
       "wikipedia_article": "Bela Lugosi",
       "pageid": 5034,
-      "cohort": "Wave 32 \u2014 Vector B: Trap F Hygiene Flag (Circularity-Tainted Far Out Magazine Article Used to Clear {{Citation needed}} on Dracula Lobbying Claim Absent From Source)",
+      "cohort": "Wave 32 — Vector B: Trap F Hygiene Flag (Circularity-Tainted Far Out Magazine Article Used to Clear {{Citation needed}} on Dracula Lobbying Claim Absent From Source)",
       "claim_text": "He also continued to lobby for his prized role in the film version of Dracula.",
       "t0_date": "2015-12-07",
       "t0_revid": 694197991,
@@ -1382,14 +1390,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Joe Taysom's Oct 20, 2020 Far Out Magazine article lifts three separate multi-sentence blocks (35, 24, and 22 words) verbatim from Bela Lugosi's Typecasting section ('1937 Players Directory' and 'The Ghost of Frankenstein'), yet contains zero mention of Lugosi lobbying for the 1931 Dracula film role; nonetheless, at T2 (revid 1104535710, 2022-08-15) an editor used it to clear '{{Citation needed|date=May 2021}}' on the 2015 lobbying sentence (revid 694197991), where it remains live at HEAD (oldid=1393256955).",
-      "sha256_fingerprint": "4553b158579daf556545678d598b36b34dafb89d298af37ff4fa2cc20f94d507"
+      "sha256_fingerprint": "d01d36dbd7417064188dd0ad363e4b4e40f454e07397e3ee5d2ca55e20cba611"
     },
     {
       "cito_id": "CITO-10460",
       "monograph_slug": null,
       "wikipedia_article": "Pantera",
       "pageid": 142805,
-      "cohort": "Wave 32 \u2014 Vector B: Trap F Hygiene Flag (CMS-Redated Loudwire Article With Explicit Wikipedia Discography Citation Drifted Onto Unsupported 'eighteen-year old ... hired on the spot' Claim)",
+      "cohort": "Wave 32 — Vector B: Trap F Hygiene Flag (CMS-Redated Loudwire Article With Explicit Wikipedia Discography Citation Drifted Onto Unsupported 'eighteen-year old ... hired on the spot' Claim)",
       "claim_text": "At the end of the year, they invited him to audition, and the eighteen-year old Anselmo was hired as the new vocalist on the spot.",
       "t0_date": "2006-08-11",
       "t0_revid": 68944372,
@@ -1404,15 +1412,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Jon Wiederhorn's Loudwire anniversary article (archived in Wayback on 2015-06-27 as '27 Years Ago', cited at T2 revid 761652582 on 2017-01-24 as '28 Years Ago' dated June 24, 2016, and CMS-redated live to 2019-06-24 as '31 Years Ago') explicitly cites Wikipedia ('Wikipedia lists the release date as June 24, 1988, on Pantera's discography page'), and was subsequently drifted onto 'the eighteen-year old Anselmo was hired as the new vocalist on the spot' at HEAD (oldid=1392997946)\u2014a claim absent from Loudwire's text.",
-      "sha256_fingerprint": "902b5a7c84a502915c2b41c919043c73224b99f828a5cadca64e860eac520f74"
+      "summary": "Jon Wiederhorn's Loudwire anniversary article (archived in Wayback on 2015-06-27 as '27 Years Ago', cited at T2 revid 761652582 on 2017-01-24 as '28 Years Ago' dated June 24, 2016, and CMS-redated live to 2019-06-24 as '31 Years Ago') explicitly cites Wikipedia ('Wikipedia lists the release date as June 24, 1988, on Pantera's discography page'), and was subsequently drifted onto 'the eighteen-year old Anselmo was hired as the new vocalist on the spot' at HEAD (oldid=1392997946)—a claim absent from Loudwire's text.",
+      "sha256_fingerprint": "ba8afc475380076438bd06fcffd70e402df62ea937c639d07b097d2613bc08bc"
     },
     {
       "cito_id": "CITO-10461",
       "monograph_slug": null,
       "wikipedia_article": "Yva Richard",
       "pageid": 52028981,
-      "cohort": "Wave 32 \u2014 Vector B: Stage 1 Open Echo (Messy Nessy Chic Verbatim WWI / Mail-Order Prose Echo Linked in External Links While Inline Claim Retains Dupouy 2019)",
+      "cohort": "Wave 32 — Vector B: Stage 1 Open Echo (Messy Nessy Chic Verbatim WWI / Mail-Order Prose Echo Linked in External Links While Inline Claim Retains Dupouy 2019)",
       "claim_text": "They founded the company a few weeks before the outbreak of World War I. By the late 1920s, it had become a successful mail-order business.",
       "t0_date": "2020-05-03",
       "t0_revid": 954630495,
@@ -1428,14 +1436,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "STAGE_1_OPEN_ECHO",
       "summary": "Messy Nessy Chic's July 12, 2024 profile reproduces Yva Richard's May 3, 2020 Wikipedia wording (revid 954630495, subsequently sourced to Alexandre Dupouy's 2019 City of Pleasure, p. 66) nearly verbatim ('just a few weeks before the outbreak of World War I, but by the late 1920s, it had become a successful mail-order business') and was added to External links at revid 1362659733 (2026-07-05, plus an inline Charles Guyette influence sentence four hours later at revid 1362689416), while the echoed WWI/mail-order sentence continues to cite Dupouy (2019) at HEAD (oldid=1385745788).",
-      "sha256_fingerprint": "41149696a531fa71d5d91cc4fd478a8e77b3d584dc7fd65792bfc8ad51bc4c98"
+      "sha256_fingerprint": "a73795f3b05c277da169f195b32aeaa6585afaaaa663ee57ced97bd45140ef23"
     },
     {
       "cito_id": "CITO-10462",
       "monograph_slug": null,
       "wikipedia_article": "Plague doctor",
       "pageid": 560306,
-      "cohort": "Wave 32 \u2014 Vector C: Trap F Hygiene Flag (All That's Interesting Used to Clear {{Citation needed}} on Six-Aromatic Mask List Despite Omitting Four of Six Ingredients)",
+      "cohort": "Wave 32 — Vector C: Trap F Hygiene Flag (All That's Interesting Used to Clear {{Citation needed}} on Six-Aromatic Mask List Despite Omitting Four of Six Ingredients)",
       "claim_text": "juniper berry, ambergris, cloves, labdanum, myrrh, and storax.",
       "t0_date": "2012-08-02",
       "t0_revid": 505483953,
@@ -1450,15 +1458,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "At T2 (revid 1389694819, 2026-12-05), an editor replaced '{{Citation needed|date=August 2025}}' on the six-item plague-mask aromatic list (originally sourced to Joseph P. Byrne's 2006 Daily Life During the Black Death, p. 170 at revid 505483953, with 'laudanum' emended to 'labdanum' in 2020) by citing Daniel Rennie's Aug 17, 2022 All That's Interesting post\u2014which exhibits zero Wikipedia echo and names only 'camphor, mint, cloves, and myrrh', omitting juniper berry, ambergris, labdanum, and storax at HEAD (oldid=1392653665).",
-      "sha256_fingerprint": "5fea47f9ad6962ff0faba29a9458b1bd85046f53f0aab026ddcf16724fb984f3"
+      "summary": "At T2 (revid 1389694819, 2026-12-05), an editor replaced '{{Citation needed|date=August 2025}}' on the six-item plague-mask aromatic list (originally sourced to Joseph P. Byrne's 2006 Daily Life During the Black Death, p. 170 at revid 505483953, with 'laudanum' emended to 'labdanum' in 2020) by citing Daniel Rennie's Aug 17, 2022 All That's Interesting post—which exhibits zero Wikipedia echo and names only 'camphor, mint, cloves, and myrrh', omitting juniper berry, ambergris, labdanum, and storax at HEAD (oldid=1392653665).",
+      "sha256_fingerprint": "93b52634de5fc04cf231cc4b9df17154215a9f7c94f1fc910a97695bb9345ca2"
     },
     {
       "cito_id": "CITO-10463",
       "monograph_slug": null,
       "wikipedia_article": "Time travel claims and urban legends",
       "pageid": 30367887,
-      "cohort": "Wave 32 \u2014 Vector C: Trap C1 CMS Redate & Contradictory Source (2021 All That's Interesting Chronovisor Post Redated to 2026 and Contradicting 'without sound' Claim)",
+      "cohort": "Wave 32 — Vector C: Trap C1 CMS Redate & Contradictory Source (2021 All That's Interesting Chronovisor Post Redated to 2026 and Contradicting 'without sound' Claim)",
       "claim_text": "Italian Benedictine monk Pellegrino Ernetti claimed to have used a time viewer that could film the past without sound.",
       "t0_date": "2022-07-31",
       "t0_revid": 1101573117,
@@ -1473,15 +1481,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C1_CMS_REDATE",
-      "summary": "Marco Margaritoff's All That's Interesting article displays a CMS-redated live datePublished of 2026-01-18 despite Wayback CDX proof of publication by 2021-03-05 (snapshot 20210305212826)\u2014predating the July 31, 2022 deletion-review merge (revid 1101573117) that introduced the 'film the past without sound' sentence onto Time travel claims and urban legends; attached one day later at revid 1101735552 (2022-08-01) and live at HEAD (oldid=1387651140), T1 actually contradicts the Wikipedia claim by stating the Chronovisor received 'sound and light signals on all wavelengths'.",
-      "sha256_fingerprint": "41244fe099d0c5054b1c45824d1ba8f310d401be914bdfa26db819c0c9d4ad8c"
+      "summary": "Marco Margaritoff's All That's Interesting article displays a CMS-redated live datePublished of 2026-01-18 despite Wayback CDX proof of publication by 2021-03-05 (snapshot 20210305212826)—predating the July 31, 2022 deletion-review merge (revid 1101573117) that introduced the 'film the past without sound' sentence onto Time travel claims and urban legends; attached one day later at revid 1101735552 (2022-08-01) and live at HEAD (oldid=1387651140), T1 actually contradicts the Wikipedia claim by stating the Chronovisor received 'sound and light signals on all wavelengths'.",
+      "sha256_fingerprint": "1c3b67017596665cf4480f54a38bc45c47eade6be26c0ada4e084dee172a45c7"
     },
     {
       "cito_id": "CITO-10464",
       "monograph_slug": null,
       "wikipedia_article": "Phoenix Suns",
       "pageid": 72895,
-      "cohort": "Wave 32 \u2014 Vector C: Trap C1 CMS Redate (2009 Mental Floss Post Redated to Oct 17, 2018 Predates 2010 Wikipedia List and Names Only 3 of 8 Runner-Up Nicknames)",
+      "cohort": "Wave 32 — Vector C: Trap C1 CMS Redate (2009 Mental Floss Post Redated to Oct 17, 2018 Predates 2010 Wikipedia List and Names Only 3 of 8 Runner-Up Nicknames)",
       "claim_text": "Suns was preferred over Scorpions, Rattlers, Thunderbirds, Wranglers, Mavericks, Tumbleweeds, Mustangs and Cougars.",
       "t0_date": "2010-07-29",
       "t0_revid": 376114751,
@@ -1496,15 +1504,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C1_CMS_REDATE",
-      "summary": "Falsified as Trap C1 CMS redating: although live Mental Floss (node 23115, attached at revid 1032369458 on 2021-07-07 and live at HEAD oldid=1393132713) displays 'Oct 17, 2018' in its header, its footer explicitly discloses 'This post was originally published in 2009'\u2014predating Wikipedia's July 29, 2010 NBA.com-sourced runner-up list (revid 376114751) and naming only three of Wikipedia's eight alternatives ('Scorpions, Rattlers, and Thunderbirds').",
-      "sha256_fingerprint": "ee3c066258c358e01c88b09cee9e9b0bb8a93fc3e51d816db4655610a86cdc88"
+      "summary": "Falsified as Trap C1 CMS redating: although live Mental Floss (node 23115, attached at revid 1032369458 on 2021-07-07 and live at HEAD oldid=1393132713) displays 'Oct 17, 2018' in its header, its footer explicitly discloses 'This post was originally published in 2009'—predating Wikipedia's July 29, 2010 NBA.com-sourced runner-up list (revid 376114751) and naming only three of Wikipedia's eight alternatives ('Scorpions, Rattlers, and Thunderbirds').",
+      "sha256_fingerprint": "e234c4b3bf9fae42d8c000f8ebfe1be542c985b87e4bf93c350099bc094e645e"
     },
     {
       "cito_id": "CITO-10465",
       "monograph_slug": null,
       "wikipedia_article": "Hanbury, Staffordshire",
       "pageid": 21864140,
-      "cohort": "Wave 32 \u2014 Vector A: Trap A Negative Control (1944 RAF Fauld Explosion Attested in 2008 BBC Stoke & EMGS Sources; T1 Links RAF_Fauld_explosion With Zero Echo of Hanbury Article)",
+      "cohort": "Wave 32 — Vector A: Trap A Negative Control (1944 RAF Fauld Explosion Attested in 2008 BBC Stoke & EMGS Sources; T1 Links RAF_Fauld_explosion With Zero Echo of Hanbury Article)",
       "claim_text": "The RAF Fauld explosion, one of the largest artificial non-nuclear explosions in the world at the time, occurred within the civil parish in 1944.",
       "t0_date": "2009-03-07",
       "t0_revid": 275689173,
@@ -1519,15 +1527,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Falsified by Blind Red-Team audit: although revid 275689173 (2009-03-07) added the unsourced sentence noting the 1944 RAF Fauld explosion at Hanbury and revid 841710239 (2018-05-17, live at HEAD oldid=1303707731) attached Kaushik Patowary's Sept 12, 2016 Amusing Planet post, T1's footer links BBC Stoke (2008-08-15), the East Midlands Geological Society, and sister article RAF_Fauld_explosion\u2014exhibiting zero textual echo of Hanbury, Staffordshire.",
-      "sha256_fingerprint": "0e60e17734a22e1446e215f21cba190d92ce8d0ef233e3e8ba7fe9ee4cba22b8"
+      "summary": "Falsified by Blind Red-Team audit: although revid 275689173 (2009-03-07) added the unsourced sentence noting the 1944 RAF Fauld explosion at Hanbury and revid 841710239 (2018-05-17, live at HEAD oldid=1303707731) attached Kaushik Patowary's Sept 12, 2016 Amusing Planet post, T1's footer links BBC Stoke (2008-08-15), the East Midlands Geological Society, and sister article RAF_Fauld_explosion—exhibiting zero textual echo of Hanbury, Staffordshire.",
+      "sha256_fingerprint": "deaf9ace8a276e0f5c3f7c7017d8954b4b68cf850876c477eb9ea1bfae9df4e6"
     },
     {
       "cito_id": "CITO-10466",
       "monograph_slug": null,
       "wikipedia_article": "Dr Pepper",
       "pageid": 7438610,
-      "cohort": "Wave 32 \u2014 Vector C: Trap A Negative Control (Genuine 1960s Hot Dr Pepper Winter Advertising Campaign Independently Covered by Mental Floss With Zero Wikipedia Echo)",
+      "cohort": "Wave 32 — Vector C: Trap A Negative Control (Genuine 1960s Hot Dr Pepper Winter Advertising Campaign Independently Covered by Mental Floss With Zero Wikipedia Echo)",
       "claim_text": "In the early 1960s, Dr Pepper promoted the idea of serving the drink hot with lemon slices in winter.",
       "t0_date": "2009-12-30",
       "t0_revid": 334992100,
@@ -1543,7 +1551,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team audit: although revid 334992100 (2009-12-30) added the unsourced 1960s hot Dr Pepper with lemon slices sentence and revid 1012496694 (2021-03-16, live at HEAD oldid=1390747084) attached Rebecca OConnell's Aug 18, 2015 Mental Floss taste-test article, Hot Dr Pepper was a well-documented 1960s winter advertising campaign (including Dick Clark commercials and Blast from the Past, 1999) and T1 shares zero links or distinctive phrasing with Wikipedia.",
-      "sha256_fingerprint": "1fd1ed3520e8d2818a1df1bbcc38483bf03576a2973ac6f7deb5df22d1e3370a"
+      "sha256_fingerprint": "061ef07d04a1bbf39fbe15b21479131dda04b104e724a1cf076676d29443883e"
     }
   ]
 }

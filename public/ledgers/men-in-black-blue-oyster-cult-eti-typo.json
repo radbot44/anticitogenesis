@@ -5,7 +5,7 @@
   "wikipedia_article": "Men in black",
   "pageid": 19581,
   "cohort": "S3_FOLKLORE_MYTH",
-  "claim_text": "Songs referencing the Men in Black urban legend include 'E.T.I (Extra Terrestrial Intelligence)' [sic] by Blue \u00d6yster Cult (1976), containing the line 'Three men in black said, \"Don't report this.\"'",
+  "claim_text": "Songs referencing the Men in Black urban legend include 'E.T.I (Extra Terrestrial Intelligence)' [sic] by Blue Öyster Cult (1976), containing the line 'Three men in black said, \"Don't report this.\"'",
   "core_anchor": "E.T.I (Extra Terrestrial Intelligence)",
   "timeline": {
     "t0_origin": {
@@ -16,22 +16,22 @@
       "edit_comment": "/* Music */ adding BOC song to this section",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "The [[Blue \u00d6yster Cult]] song \"E.T.I. (Extra Terrestrial Intelligence)\" concerns \"three men in black\" looking to suppress the discovery of flying saucers."
+      "verbatim_clause": "The [[Blue Öyster Cult]] song \"E.T.I. (Extra Terrestrial Intelligence)\" concerns \"three men in black\" looking to suppress the discovery of flying saucers."
     },
     "t1_minus_1d_snapshot": {
       "revid": 1167995783,
       "timestamp": "2023-07-31T03:53:15Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "The 1976 [[Blue \u00d6yster Cult]] song \"E.T.I (Extra Terrestrial Intelligence)\" contains the line: \"Three men in black said, 'Don't report this.'\" Their 1983 song \"Take Me Away,\" about the singer's desire to leave Earth with \"good guy\" aliens, has the line: \"The men in black, their lips are sealed.\""
+      "verbatim_clause": "The 1976 [[Blue Öyster Cult]] song \"E.T.I (Extra Terrestrial Intelligence)\" contains the line: \"Three men in black said, 'Don't report this.'\" Their 1983 song \"Take Me Away,\" about the singer's desire to leave Earth with \"good guy\" aliens, has the line: \"The men in black, their lips are sealed.\""
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2023-08-08",
       "verified_true_pub_date_iso": "2023-08-08",
       "url": "https://faroutmagazine.co.uk/blue-oyster-cult-men-in-black-concept/",
-      "title": "Did Blue \u00d6yster Cult popularise the 'Men in Black' concept?",
+      "title": "Did Blue Öyster Cult popularise the 'Men in Black' concept?",
       "publisher_or_work": "Far Out Magazine",
-      "verbatim_echo_quote": "Three years after the release of Blue \u00d6yster Cult's 'E.T.I (Extra Terrestrial Intelligence)', British rock band The Stranglers recorded a song called 'Meninblack' for their album The Raven...",
+      "verbatim_echo_quote": "Three years after the release of Blue Öyster Cult's 'E.T.I (Extra Terrestrial Intelligence)', British rock band The Stranglers recorded a song called 'Meninblack' for their album The Raven...",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -54,10 +54,10 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1976-05-21",
     "prior_art_citations": [
-      "Blue \u00d6yster Cult, Agents of Fortune LP track 5 (Columbia Records PC 34164, 1976-05-21) \u2014 official track title printed as 'E.T.I. (Extra Terrestrial Intelligence)' (with third period after 'I.') and lyric 'Three men in black said, \"Don't report this\"'.",
-      "Martin Popoff, Blue \u00d6yster Cult: Secrets Revealed! (Metal Blade, 2004) \u2014 discusses Sandy Pearlman and John Keel UFO lore behind 'E.T.I.' using standard three-period punctuation."
+      "Blue Öyster Cult, Agents of Fortune LP track 5 (Columbia Records PC 34164, 1976-05-21) — official track title printed as 'E.T.I. (Extra Terrestrial Intelligence)' (with third period after 'I.') and lyric 'Three men in black said, \"Don't report this\"'.",
+      "Martin Popoff, Blue Öyster Cult: Secrets Revealed! (Metal Blade, 2004) — discusses Sandy Pearlman and John Keel UFO lore behind 'E.T.I.' using standard three-period punctuation."
     ],
-    "summary": "Typographical-scar and popular-culture-sequence circular echo. While Blue \u00d6yster Cult's 1976 track 'E.T.I. (Extra Terrestrial Intelligence)' genuinely references 'Three men in black', a Wikipedia edit on 2015-01-08 (revid 641565144, building on T0 revid 183007754 of 2008-01-08) dropped the third period and unhyphenated the subtitle as 'E.T.I (Extra Terrestrial Intelligence)', sitting unsourced at T1-1d (revid 1167995783) immediately adjacent to The Stranglers' 1979 song 'Meninblack' from The Raven and film adaptations in Men in black#In popular media. Far Out Magazine (2023-08-08) reproduced both Wikipedia's exact popular-culture item sequence and the exact missing-period string 'E.T.I (Extra Terrestrial Intelligence)', and revid 1330180953 (2025-12-29) cited Far Out Magazine back onto the still-misspelled Wikipedia entry."
+    "summary": "Typographical-scar and popular-culture-sequence circular echo. While Blue Öyster Cult's 1976 track 'E.T.I. (Extra Terrestrial Intelligence)' genuinely references 'Three men in black', a Wikipedia edit on 2015-01-08 (revid 641565144, building on T0 revid 183007754 of 2008-01-08) dropped the third period and unhyphenated the subtitle as 'E.T.I (Extra Terrestrial Intelligence)', sitting unsourced at T1-1d (revid 1167995783) immediately adjacent to The Stranglers' 1979 song 'Meninblack' from The Raven and film adaptations in Men in black#In popular media. Far Out Magazine (2023-08-08) reproduced both Wikipedia's exact popular-culture item sequence and the exact missing-period string 'E.T.I (Extra Terrestrial Intelligence)', and revid 1330180953 (2025-12-29) cited Far Out Magazine back onto the still-misspelled Wikipedia entry."
   },
-  "sha256_fingerprint": "47f7574649fd54e311e9d0b9b0473a37981a9944b1b3a1b940ccf392b25e6cde"
+  "sha256_fingerprint": "865db5d5ea0f55ef52d2962fbe0afba8bb6a5e7736c42ca3f57bdeb095740622"
 }

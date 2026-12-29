@@ -9,7 +9,7 @@
       "monograph_slug": "sameera-moussa-cultural-solace-poc2-echo",
       "wikipedia_article": "Sameera Moussa",
       "pageid": 1514861,
-      "cohort": "Wave 14 \u2014 Vector B: Explicit Self-Citing Wikipedia Mirror & Typo Echo (Wikipedia -> POC Squared -> Wikipedia)",
+      "cohort": "Wave 14 — Vector B: Explicit Self-Citing Wikipedia Mirror & Typo Echo (Wikipedia -> POC Squared -> Wikipedia)",
       "claim_text": "In recognition to her efforts, she was granted many awards.",
       "t0_date": "2006-02-28",
       "t0_revid": 41658246,
@@ -25,14 +25,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced February 2006 awards section on Sameera Moussa ('In recognition to her efforts, she was granted many awards', followed by a 6-item list containing the typo 'cultural solace' for 'cultural palace') was copied verbatim by POC Squared in October 2018 (explicitly citing Wikipedia as Ref [1]) and cited back onto Sameera Moussa in June 2019, where it remains live at HEAD alongside a {{Citogenesis}} tag.",
-      "sha256_fingerprint": "1c6603cd333eb96a9a820d34c097ac3b0dfd793bff1809d4543f639d3a09c9f2"
+      "sha256_fingerprint": "20c17a68115135eeeb1cd2d8eaffb850570a85116694d689b59faabec29794eb"
     },
     {
       "cito_id": "CITO-10201",
       "monograph_slug": "payola-program-director-far-out-1lib1ref",
       "wikipedia_article": "Payola",
       "pageid": 53692,
-      "cohort": "Wave 14 \u2014 Vector B: #1Lib1Ref [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
+      "cohort": "Wave 14 — Vector B: #1Lib1Ref [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
       "claim_text": "Programming decisions became the responsibility of station program directors. However, this had the result of simplifying the process of payola: instead of reaching numerous DJs, record labels only had to persuade the station's program director.",
       "t0_date": "2013-03-04",
       "t0_revid": 542111004,
@@ -48,14 +48,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced March 2013 passage on Payola arguing that shifting playlist power from DJs to station program directors 'had the result of simplifying the process of payola' carried a February 2021 [citation needed] tag for two years, was paraphrased sentence-for-sentence by Far Out Magazine in February 2023, and was cited back four months later during a #1Lib1Ref campaign to remove the tag.",
-      "sha256_fingerprint": "34e8c9fe3e3b47c1fb2680694f731030ee4b2a8bbd64d6d5980a204cf963b56d"
+      "sha256_fingerprint": "cc53ce45220bd9bcfcf4b16879d023e3fa3cc40ac465c41f268c84afb6b96b13"
     },
     {
       "cito_id": "CITO-10202",
       "monograph_slug": "anti-tank-dog-1924-task-list-history-of-yesterday",
       "wikipedia_article": "Anti-tank dog",
       "pageid": 12383290,
-      "cohort": "Wave 14 \u2014 Vector A: Military History Task-List Echo & URL Migration Date Corruption (Wikipedia -> History of Yesterday -> Wikipedia)",
+      "cohort": "Wave 14 — Vector A: Military History Task-List Echo & URL Migration Date Corruption (Wikipedia -> History of Yesterday -> Wikipedia)",
       "claim_text": "In 1924, the Revolutionary Military Council of the Union of Soviet Socialist Republics approved the use of dogs for military purposes, which included a wide range of tasks such as rescue, delivery of first aid, communication, tracking mines and people, assisting in combat, transporting food, medicine and injured soldiers on sleds, and destruction of enemy targets.",
       "t0_date": "2009-08-28",
       "t0_revid": 310498137,
@@ -71,14 +71,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An August 2009 sentence on Anti-tank dog listing seven specific military dog duties approved in 1924 by the 'Revolutionary Military Council of the Union of Soviet Socialist Republics' was copied nearly verbatim by History of Yesterday on April 10, 2020 and cited back onto Anti-tank dog on March 2, 2022, where it remains live at HEAD with a migration-corrupted 2020-09-12 citation date.",
-      "sha256_fingerprint": "d75a81be2ff439cff317e7e19627f115705d617763b143c316363831eb8e6977"
+      "sha256_fingerprint": "d18a3fd1d04979242ad3874ef5425d71304d46ec3695d92c26aa75b03f300b9d"
     },
     {
       "cito_id": "CITO-10203",
       "monograph_slug": "thunderbirds-1981-hill-afb-wings-over-kansas-mirror",
       "wikipedia_article": "List of air show accidents and incidents in the 20th century",
       "pageid": 18135691,
-      "cohort": "Wave 14 \u2014 Vector A: Cross-Article Verbatim Wikipedia Mirror Laundering (Thunderbirds Wikipedia -> Wings Over Kansas -> Air Show Accidents Wikipedia)",
+      "cohort": "Wave 14 — Vector A: Cross-Article Verbatim Wikipedia Mirror Laundering (Thunderbirds Wikipedia -> Wings Over Kansas -> Air Show Accidents Wikipedia)",
       "claim_text": "the aircraft continued to fight to stay airborne for about half a mile before hitting a large oak tree and a barn, then sliding across a field and flipping as it traversed an irrigation canal ultimately erupting into a fireball just a few hundred feet from the runway's end. No one on the ground was injured even though the accident occurred adjacent to a roadway packed with onlookers.",
       "t0_date": "2006-06-10",
       "t0_revid": 57801756,
@@ -94,14 +94,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced June 2006 crash narrative added to United States Air Force Thunderbirds ('hitting a large oak tree a barn then sliding across a field and flipping as it traversed an irrigation canal...') was mirrored verbatim with explicit 'From Wikipedia, the free encyclopedia' attribution by Wings Over Kansas by November 2006, then copied back onto List of air show accidents and incidents in the 20th century in October 2009.",
-      "sha256_fingerprint": "91279d73d55472c860c3fee1203ab42eb358e1e4399e484493a17dabc2d77ec1"
+      "sha256_fingerprint": "01f5d908e244b75423e54fcb76c1604cc4fe44642eb9a35518a7b9ab98e1bcc3"
     },
     {
       "cito_id": "CITO-10204",
       "monograph_slug": "danish-americans-christian-febiger-fibiger-net-mirror",
       "wikipedia_article": "Danish Americans",
       "pageid": 5521547,
-      "cohort": "Wave 14 \u2014 Vector A: Genealogy Portal Mirror & 'Commonwealth of Philadelphia' Scar (Christian Febiger Wikipedia -> fibiger.net -> Danish Americans Wikipedia)",
+      "cohort": "Wave 14 — Vector A: Genealogy Portal Mirror & 'Commonwealth of Philadelphia' Scar (Christian Febiger Wikipedia -> fibiger.net -> Danish Americans Wikipedia)",
       "claim_text": "Known by the moniker 'Old Denmark', Febiger also served as Treasurer of Pennsylvania from November 13, 1789, until his death nearly seven years later.",
       "t0_date": "2007-07-26",
       "t0_revid": 147273865,
@@ -117,14 +117,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced July 26, 2007 rewrite of Christian Febiger ('Known by the moniker \"Old Denmark,\" Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later', alongside the typo 'Commonwealth of Philadelphia') was mirrored by fibiger.net on November 19, 2007 (explicitly citing Wikipedia) and pasted with fibiger.net as its source onto Danish Americans in January 2011.",
-      "sha256_fingerprint": "5954a2f2fc9ee59446288ac4e16ec9d7d266ccf7981301a85aa0224a8d7c3399"
+      "sha256_fingerprint": "beb211447164f68ad3575322160d19a566f7f85d08c709e1a9614efbad3eb44f"
     },
     {
       "cito_id": "CITO-10205",
       "monograph_slug": null,
       "wikipedia_article": "Chewbacca",
       "pageid": 19724058,
-      "cohort": "Wave 14 \u2014 Vector C: CMS Redate & Costume Prior-Art Control",
+      "cohort": "Wave 14 — Vector C: CMS Redate & Costume Prior-Art Control",
       "claim_text": "The Chewbacca costume used in the original trilogy and the Star Wars Holiday Special was made from yak hair, rabbit hair and mohair.",
       "t0_date": "2008-05-19",
       "t0_revid": 213394826,
@@ -134,20 +134,20 @@
       "t1_url": "https://web.archive.org/web/20140523041123/http://mentalfloss.com:80/article/56801/15-chewbacca-facts-honor-peter-mayhews-birthday",
       "t2_date": "2024-04-10",
       "t2_revid": 1218190952,
-      "lag_years": 6.0,
+      "lag_years": 6,
       "had_cn_tag": false,
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C1_CMS_REDATE",
       "summary": "Live Wikipedia HEAD cites Mental Floss with date=2019-05-02, but Wayback CDX (capture 20140523041123) proves Mental Floss originally published the article five years earlier on 2014-05-19 (a CMS republish redate), and Stuart Freeborn's yak-hair-and-mohair costume construction was documented off-wiki prior to T0.",
-      "sha256_fingerprint": "1b28e09b3a3e6689d8fd3b20a8b45c64fb5892115d9e4dc5181f246944b87513"
+      "sha256_fingerprint": "23fe3687d64a051a44345e38b872967eebdf465abeac55b89a5dd72c46cf7de0"
     },
     {
       "cito_id": "CITO-10206",
       "monograph_slug": null,
       "wikipedia_article": "Indian campaign of Alexander the Great",
       "pageid": 23752873,
-      "cohort": "Wave 14 \u2014 Vector A: Partial / Non-Supporting Citation Hygiene Flag",
+      "cohort": "Wave 14 — Vector A: Partial / Non-Supporting Citation Hygiene Flag",
       "claim_text": "After reducing Aornos, Alexander crossed the Indus to begin campaigning in the Punjab.",
       "t0_date": "2009-07-26",
       "t0_revid": 304330261,
@@ -163,14 +163,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Full-text inspection of the archived 2021-12-04 TheCollector article attached in January 2023 (revid=1134583075) confirms zero mentions of 'Aornos' and zero mentions of 'crossed the Indus', making it a mismatched backfill citation on a standard ancient-history transition rather than a circular echo.",
-      "sha256_fingerprint": "58f3fa6cc67fb33c90081e5a5eee0d5172c5cb2bb49d9b68a85cd196a4249073"
+      "sha256_fingerprint": "a69f53d9b1098326aafc3e91456602874117cde0e8ae3202e04f1c79bfd94584"
     },
     {
       "cito_id": "CITO-10207",
       "monograph_slug": null,
       "wikipedia_article": "Dave Grohl",
       "pageid": 8099,
-      "cohort": "Wave 14 \u2014 Vector B: Partial / Non-Echoing Backfill Hygiene Flag",
+      "cohort": "Wave 14 — Vector B: Partial / Non-Echoing Backfill Hygiene Flag",
       "claim_text": "The effort was released in May 1997 as the band's second album, The Colour and the Shape, which eventually cemented Foo Fighters as a staple of rock radio.",
       "t0_date": "2005-10-25",
       "t0_revid": 26433292,
@@ -186,14 +186,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "True T0 traced to 2005-10-25 (revid=26433292); Ultimate Classic Rock's May 2022 retrospective attached in March 2025 (revid=1278967083) discusses the album's Top 10 alternative singles but never uses or echoes Wikipedia's 'staple of rock radio' characterization.",
-      "sha256_fingerprint": "ff4024543a7235f98564db7ee446c5df7c757c6fa294ed42ba338c40299b5abe"
+      "sha256_fingerprint": "7dd8e83aa8457b61401cb43809a3d1f4372ebc56ec57b2f6f4aa630a969af821"
     },
     {
       "cito_id": "CITO-10208",
       "monograph_slug": null,
       "wikipedia_article": "Fandub",
       "pageid": 14141081,
-      "cohort": "Wave 14 \u2014 Vector B: Reused Named-Ref Drift Hygiene Flag",
+      "cohort": "Wave 14 — Vector B: Reused Named-Ref Drift Hygiene Flag",
       "claim_text": "While fansubbing is a highly-popular means by which various Internet-downloaded visual media can be understood by other language markets, fandubbing as a practice has not gained similar momentum as a means of translation by lay Internet users.",
       "t0_date": "2011-10-29",
       "t0_revid": 457941902,
@@ -209,14 +209,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "At T2 (revid=1268415316), <ref name='decline'> (CBR, 2022-12-28) was defined on a copyright-strike legality sentence and reused on an unsourced 2011 fansub-vs.-fandub momentum comparison that CBR never makes.",
-      "sha256_fingerprint": "847c923a8ed42b235aa4e8e2a71521cb016835b8f53f8816df31dab8e4110e32"
+      "sha256_fingerprint": "6871933b7387a09001c4b930d82be56420eb47a764c6c5131da8bcf2b9243ee5"
     },
     {
       "cito_id": "CITO-10209",
       "monograph_slug": null,
       "wikipedia_article": "Jackie Wilson",
       "pageid": 149144,
-      "cohort": "Wave 14 \u2014 Vector C: Pre-Wikipedia Archival Falsification Control",
+      "cohort": "Wave 14 — Vector C: Pre-Wikipedia Archival Falsification Control",
       "claim_text": "Growing up in the suburban Detroit enclave of Highland Park, Wilson joined a gang called the Shakers and often got himself into trouble.",
       "t0_date": "2007-12-23",
       "t0_revid": 179799644,
@@ -232,14 +232,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified as Wikipedia-origin citogenesis by a pre-Wikipedia February 29, 2000 Wayback capture of history-of-rock.com/jackie_wilson.htm ('belong to gang called the Shakers, and was continuously in and out of trouble'), predating Wikipedia's launch and true T0 (2007-12-23) by nearly eight years.",
-      "sha256_fingerprint": "3619c375e3a55cab9a0f0fba83c2eccff05a1b0d6040a3c950092eb90b381aa3"
+      "sha256_fingerprint": "35b7225392af3f0b5d2dc717a07e48646074c5183169251483f2f1bdf3ecb194"
     },
     {
       "cito_id": "CITO-10210",
       "monograph_slug": null,
       "wikipedia_article": "900 Stewart Avenue",
       "pageid": 51352526,
-      "cohort": "Wave 14 \u2014 Falsified Mainspace {{circular reporting}} Tag Control",
+      "cohort": "Wave 14 — Falsified Mainspace {{circular reporting}} Tag Control",
       "claim_text": "A popular (and inaccurate) local rumor was that there was a secret tunnel between the house and Cornell, so that Sagan could drive his Porsche to campus unmolested.",
       "t0_date": "2016-08-24",
       "t0_revid": 736023987,
@@ -254,15 +254,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Despite carrying an active {{circular reporting|date=February 2025}} tag in live mainspace, revision bisection proves Ithacating published the Carl Sagan Porsche-tunnel rumor on 2013-01-26\u20143.6 years before 900 Stewart Avenue was created (2016-08-24, T0 == T2)\u2014while pre-2013 Carl Sagan revisions had zero mentions of the tunnel.",
-      "sha256_fingerprint": "d02bc980003db5670108cc816f706b652db5f677ac2d88eea92101eabbea789c"
+      "summary": "Despite carrying an active {{circular reporting|date=February 2025}} tag in live mainspace, revision bisection proves Ithacating published the Carl Sagan Porsche-tunnel rumor on 2013-01-26—3.6 years before 900 Stewart Avenue was created (2016-08-24, T0 == T2)—while pre-2013 Carl Sagan revisions had zero mentions of the tunnel.",
+      "sha256_fingerprint": "f688322318882e63151bfb111fb0b2147874719a97df70128efba3e7b5efd925"
     },
     {
       "cito_id": "CITO-10211",
       "monograph_slug": null,
       "wikipedia_article": "Gun politics in the United States",
       "pageid": 450957,
-      "cohort": "Wave 14 \u2014 Falsified Mainspace {{Circular reporting}} Tag Control",
+      "cohort": "Wave 14 — Falsified Mainspace {{Circular reporting}} Tag Control",
       "claim_text": "More people are typically killed with guns in the U.S. in a day (about 85) than in the U.K. in a year.",
       "t0_date": "2017-01-21",
       "t0_revid": 761138215,
@@ -277,15 +277,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Despite carrying {{Circular reporting|date=January 2020}} in live mainspace, revision bisection proves Forbes published the comparison on 2016-07-08\u2014six months before revid=761138215 (2017-01-21, T0 == T2) introduced both the sentence and the Forbes link together with a mis-entered date=January 20, 2017 parameter.",
-      "sha256_fingerprint": "f4d5fafa5c906a5469e3f0da9942b46bf0387cd8ea7299d267267a0d58599d6e"
+      "summary": "Despite carrying {{Circular reporting|date=January 2020}} in live mainspace, revision bisection proves Forbes published the comparison on 2016-07-08—six months before revid=761138215 (2017-01-21, T0 == T2) introduced both the sentence and the Forbes link together with a mis-entered date=January 20, 2017 parameter.",
+      "sha256_fingerprint": "cee03ff1b77ea9ae1106dd7eb26307e7dd004f0a7fe48ccef63a77e78627c087"
     },
     {
       "cito_id": "CITO-10212",
       "monograph_slug": null,
       "wikipedia_article": "List of atheists (surnames T to Z)",
       "pageid": 19011556,
-      "cohort": "Wave 14 \u2014 Falsified Mainspace {{Circular reporting}} Tag Control",
+      "cohort": "Wave 14 — Falsified Mainspace {{Circular reporting}} Tag Control",
       "claim_text": "Whilst filming for his BBC show America's Most Hated Family in Crisis, he was asked, 'Why are you trying to pose a difference between religion and ethics?' He responded, 'Because I don't believe in God'.",
       "t0_date": "2016-05-06",
       "t0_revid": 718999947,
@@ -301,14 +301,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Despite carrying {{Circular reporting|date=July 2025}} in live mainspace, Wayback capture 20120525081328 (last modified 2011-04-02) confirms CelebAtheists recorded the Louis Theroux dialogue years before Wikipedia imported both quote and citation together (Louis Theroux 2014-09-24; List of atheists 2016-05-06, T0 == T2).",
-      "sha256_fingerprint": "7978ed656514a17d7a6538d2301c0264176bda5e3992b9b6bcd1a427e233ad1c"
+      "sha256_fingerprint": "16a8130231dc93e16dc186093506a0c6bed6a93afd5d7bcbe4c273f24465211b"
     },
     {
       "cito_id": "CITO-10213",
       "monograph_slug": null,
       "wikipedia_article": "Salish Sea",
       "pageid": 5276276,
-      "cohort": "Wave 14 \u2014 Vector A: Pre-T0 Mainstream News Control",
+      "cohort": "Wave 14 — Vector A: Pre-T0 Mainstream News Control",
       "claim_text": "Since August 20, 2007, at least 20 detached human feet have been found on the coasts of the Salish Sea.",
       "t0_date": "2021-12-29",
       "t0_revid": 1062603726,
@@ -324,14 +324,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Pre-T0 mainstream coverage (CBS News 2019, IFLScience April 2021) extensively documented the 20+ Salish Sea human foot discoveries since August 20, 2007 prior to T0 (2021-12-29), and T1 reports 21 feet without echoing Wikipedia's 'at least 20 detached human feet' phrasing.",
-      "sha256_fingerprint": "2e2d03003e040de6bae7fdc22ae575c730cc1fc10e8b414edb556395a635c628"
+      "sha256_fingerprint": "5cd3c0a4c2e6f82ac404b447417c3594f737ca942c9491e34f4c75435fd4240e"
     },
     {
       "cito_id": "CITO-10214",
       "monograph_slug": null,
       "wikipedia_article": "Imperial Russian Navy",
       "pageid": 1916665,
-      "cohort": "Wave 14 \u2014 Vector A: Pre-T0 Naval History Backfill Control",
+      "cohort": "Wave 14 — Vector A: Pre-T0 Naval History Backfill Control",
       "claim_text": "On 21 October 1904, while passing by the United Kingdom (an ally of Japan but neutral in this war), they nearly provoked a war in the Dogger Bank incident by firing on British fishing boats that they mistook for Japanese torpedo boats.",
       "t0_date": "2006-05-19",
       "t0_revid": 54076867,
@@ -347,14 +347,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Standard 1904 Russo-Japanese War naval history (attested pre-2006 in History Today and diplomatic histories) later backfilled after 20 years with an August 2024 Historic Mysteries overview containing no verbatim echo.",
-      "sha256_fingerprint": "96a5335647254e6b6e0cc3b871484d03acdd7db501d48d25090e63304463c5ca"
+      "sha256_fingerprint": "aa7e4c55b4390c0d99da853426b11391bf8430ad173191cae8eb693385e36bb5"
     },
     {
       "cito_id": "CITO-10215",
       "monograph_slug": null,
       "wikipedia_article": "Limoncello",
       "pageid": 1327014,
-      "cohort": "Wave 14 \u2014 Vector A: Culinary Common-Knowledge Backfill Control",
+      "cohort": "Wave 14 — Vector A: Culinary Common-Knowledge Backfill Control",
       "claim_text": "Limoncello is traditionally served chilled as an after-dinner digestivo.",
       "t0_date": "2006-03-29",
       "t0_revid": 46033852,
@@ -370,14 +370,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Generic Italian dining tradition backfilled 19 years after T0 (revid=46033852) with an independent May 2025 Tasting Table sommelier interview clearing a December 2024 [citation needed] tag.",
-      "sha256_fingerprint": "98e7a6beaa1f11711e06e5ee971a27a31e5825c4c5d4c4a74b60790258ac1c3b"
+      "sha256_fingerprint": "03fed4f1b199cab40b8ed8acbc980c8a7aeb754d569250d37d8253da638a3960"
     },
     {
       "cito_id": "CITO-10216",
       "monograph_slug": null,
       "wikipedia_article": "The Lawnmower Man (film)",
       "pageid": 672934,
-      "cohort": "Wave 14 \u2014 Vector C: Pre-T0 Film Cast Credit Control",
+      "cohort": "Wave 14 — Vector C: Pre-T0 Film Cast Credit Control",
       "claim_text": "A sequel, Lawnmower Man 2: Beyond Cyberspace, was released in 1996, with Austin O'Brien as the only returning actor from the original film.",
       "t0_date": "2017-06-03",
       "t0_revid": 783680204,
@@ -393,14 +393,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Documented in pre-T0 film reviews (e.g., Movie Mavericks, 2016-03-16, 15 months prior to T0) and directly verifiable from the 1996 sequel's cast credits.",
-      "sha256_fingerprint": "7d54840b241881850c7ff20023a967d8ceaf95d908917e17f80bc684d480ff4b"
+      "sha256_fingerprint": "85e3e75d5e256584919d535dd9fc062917d0cf7df5f90c0feda6f851d9d1d879"
     },
     {
       "cito_id": "CITO-10217",
       "monograph_slug": "ronettes-best-part-breakin-up-folgers-jingle-loop",
       "wikipedia_article": "(The Best Part of) Breakin' Up",
       "pageid": 23350542,
-      "cohort": "Wave 15 \u2014 Vector B: Music Trivia Escalation Citogenesis (Wikipedia -> Classic Rock History -> Wikipedia)",
+      "cohort": "Wave 15 — Vector B: Music Trivia Escalation Citogenesis (Wikipedia -> Classic Rock History -> Wikipedia)",
       "claim_text": "The song is remembered in the US for being the influence for Folgers advertising campaign 'The best part of waking up, is Folgers in your cup,' a slogan the company has used since 1984.",
       "t0_date": "2011-04-14",
       "t0_revid": 424035740,
@@ -410,20 +410,20 @@
       "t1_url": "https://web.archive.org/web/20210117021927/https://www.classicrockhistory.com/top-10-ronettes-songs/",
       "t2_date": "2021-04-20",
       "t2_revid": 1018918125,
-      "lag_years": 9.64,
+      "lag_years": 9.63,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
       "summary": "An unsourced April 2011 addition to (The Best Part of) Breakin' Up claiming the 1964 Ronettes single inspired the 1984 Folgers Coffee slogan 'The best part of waking up, is Folgers in your cup' sat unverified for nearly a decade, was escalated by Classic Rock History in December 2020 into the false claim that the Ronettes song itself 'was used in a very successful Folgers Coffee advertising campaign', and was cited back in April 2021.",
-      "sha256_fingerprint": "0361a0012459d2941fb62059d4df1ec1d60fa5debadaac5194205256eee010af"
+      "sha256_fingerprint": "d20ba91a838bf0bdbdb4abaec22c21ee0483b972c2d88c511f1a36d257fd953b"
     },
     {
       "cito_id": "CITO-10218",
       "monograph_slug": "world-of-coca-cola-1991-amusing-planet-mutation",
       "wikipedia_article": "World of Coca-Cola",
       "pageid": 1414625,
-      "cohort": "Wave 15 \u2014 Vector A: Date-Mutation Echo & Multi-Ref Metastasis (Wikipedia -> Amusing Planet -> Wikipedia)",
+      "cohort": "Wave 15 — Vector A: Date-Mutation Echo & Multi-Ref Metastasis (Wikipedia -> Amusing Planet -> Wikipedia)",
       "claim_text": "The original World of Coca-Cola was located in downtown Atlanta, Georgia, at 55 Martin Luther King Jr Drive, between the Georgia State Capitol and the Underground Atlanta shopping and entertainment district.",
       "t0_date": "2009-01-25",
       "t0_revid": 266402913,
@@ -438,15 +438,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "An unsourced January 2009 paragraph on World of Coca-Cola (correctly giving 1990 and 17 years, plus 'around nine million visitors') was mutated unsourced on Wikipedia in January\u2013February 2010 into the false 'opened in 1991, and remained open for 16 years', copied verbatim\u2014false 1991 date and all\u2014by Amusing Planet in August 2012, and cited back in February 2017 across six live footnotes at HEAD.",
-      "sha256_fingerprint": "7d1a26bea4824ee427898f01b9c64436114286cd3f0be84f0075a21f53ad9c18"
+      "summary": "An unsourced January 2009 paragraph on World of Coca-Cola (correctly giving 1990 and 17 years, plus 'around nine million visitors') was mutated unsourced on Wikipedia in January–February 2010 into the false 'opened in 1991, and remained open for 16 years', copied verbatim—false 1991 date and all—by Amusing Planet in August 2012, and cited back in February 2017 across six live footnotes at HEAD.",
+      "sha256_fingerprint": "7e27d3fa321e2e92ea7e5f7c301152e9eed904662a8a38f472a0cce4cc0f5e7b"
     },
     {
       "cito_id": "CITO-10219",
       "monograph_slug": "baarle-hertog-border-restaurants-amusing-planet-mirror",
       "wikipedia_article": "Baarle-Hertog",
       "pageid": 156823,
-      "cohort": "Wave 15 \u2014 Vector A: Explicit Self-Citing Two-Paragraph Verbatim Copy (Wikipedia -> Amusing Planet -> Wikipedia)",
+      "cohort": "Wave 15 — Vector A: Explicit Self-Citing Two-Paragraph Verbatim Copy (Wikipedia -> Amusing Planet -> Wikipedia)",
       "claim_text": "For some restaurants directly on the border, this simply meant that customers had to move to a table on the Belgian side.",
       "t0_date": "2004-08-15",
       "t0_revid": 5346306,
@@ -462,15 +462,15 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced August 2004 anecdote on Baarle-Hertog ('For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side') was copied verbatim alongside a second non-adjacent Wikipedia sentence by Amusing Planet on November 6, 2012 (explicitly listing 'Sources: Wikipedia'), and cited back 69 days later on January 14, 2013.",
-      "sha256_fingerprint": "98f4e4988dd30d88ac0da5dfa77852ad49b398ad44dfce71a6144a33ef672748"
+      "sha256_fingerprint": "cbdc5a1c13d60fed30e80d1171a6e3285b0dd6cc4848cecb00a093bd587cb89f"
     },
     {
       "cito_id": "CITO-10220",
       "monograph_slug": "kirkjubour-wooden-house-of-the-world-vintage-news",
-      "wikipedia_article": "Kirkjub\u00f8ur",
+      "wikipedia_article": "Kirkjubøur",
       "pageid": 1148531,
-      "cohort": "Wave 15 \u2014 Vector A: Non-Idiomatic Preposition Scar Echoed in Headline (Wikipedia -> The Vintage News -> Wikipedia)",
-      "claim_text": "Kirkjub\u00f8argar\u00f0ur, the oldest still inhabited wooden house of the world from 11th century.",
+      "cohort": "Wave 15 — Vector A: Non-Idiomatic Preposition Scar Echoed in Headline (Wikipedia -> The Vintage News -> Wikipedia)",
+      "claim_text": "Kirkjubøargarður, the oldest still inhabited wooden house of the world from 11th century.",
       "t0_date": "2005-08-20",
       "t0_revid": 21424118,
       "t1_stated_date": "2016-01-19",
@@ -479,20 +479,20 @@
       "t1_url": "https://web.archive.org/web/20260520155038/https://www.thevintagenews.com/2016/01/19/46557/",
       "t2_date": "2017-11-19",
       "t2_revid": 811116915,
-      "lag_years": 10.42,
+      "lag_years": 10.41,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced August 2005 bullet on Kirkjub\u00f8ur carrying the non-native English preposition scar 'the oldest still inhabited wooden house of the world' sat unsourced for over a decade, was copied verbatim into the January 19, 2016 headline of The Vintage News, and was cited back onto that exact bullet in November 2017.",
-      "sha256_fingerprint": "4555c82b291ad052f377f21f041658fbbd0e1477ccd90d83a785854ffa5eab07"
+      "summary": "An unsourced August 2005 bullet on Kirkjubøur carrying the non-native English preposition scar 'the oldest still inhabited wooden house of the world' sat unsourced for over a decade, was copied verbatim into the January 19, 2016 headline of The Vintage News, and was cited back onto that exact bullet in November 2017.",
+      "sha256_fingerprint": "1b1c31b469d0a235a0b3f79c75b596518ac3569ca708eb41895ee61b631c6bad"
     },
     {
       "cito_id": "CITO-10221",
       "monograph_slug": "gloucester-cathedral-medieval-football-wikimedia-caption-loop",
       "wikipedia_article": "Gloucester Cathedral",
       "pageid": 145237,
-      "cohort": "Wave 15 \u2014 Vector A: Wikimedia Commons Caption Laundering (Wikipedia/Wikimedia -> History Collection -> Wikipedia)",
+      "cohort": "Wave 15 — Vector A: Wikimedia Commons Caption Laundering (Wikipedia/Wikimedia -> History Collection -> Wikipedia)",
       "claim_text": "Among these is a depiction of people playing a ball game, which has been suggested as one of the earliest images of medieval football.",
       "t0_date": "2007-02-14",
       "t0_revid": 108044725,
@@ -508,14 +508,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced February 2007 claim on Gloucester Cathedral describing a 14th-century misericord as 'one of the earliest images of [medieval] football' is verified at live HEAD by a November 2019 History Collection listicle whose sole mention of Gloucester Cathedral is an image caption explicitly credited to 'Wikimedia Commons'.",
-      "sha256_fingerprint": "e1152a9741146e716063f7d472631d1f9e3d45f68a03eec2f03dd86a46cfda34"
+      "sha256_fingerprint": "7870adbca0633e534d0da705e7c8222a4d5b8b3b058829502ef723eaa5671375"
     },
     {
       "cito_id": "CITO-10222",
       "monograph_slug": "boy-george-lieutenant-lush-smooth-radio-8day-loop",
       "wikipedia_article": "Boy George",
       "pageid": 24935995,
-      "cohort": "Wave 15 \u2014 Vector B: 8-Day Synonym-Swap [citation needed] Laundering (Wikipedia -> Smooth Radio -> Wikipedia)",
+      "cohort": "Wave 15 — Vector B: 8-Day Synonym-Swap [citation needed] Laundering (Wikipedia -> Smooth Radio -> Wikipedia)",
       "claim_text": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer Annabella Lwin.",
       "t0_date": "2014-05-13",
       "t0_revid": 608436615,
@@ -531,14 +531,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "A three-sentence unsourced May 2014 passage on Boy George ('Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer Annabella Lwin...') received an April 2018 [citation needed] tag, was copied via three synonym swaps by Smooth Radio on June 19, 2018, and was cited back eight days later on June 27, 2018 to delete the tag.",
-      "sha256_fingerprint": "67d42f45990129765cd28ce5aa50c4a7f4a913f66166d467d7db3c3f1c34338d"
+      "sha256_fingerprint": "510f3ef06338d61b5f001e45a4c4a0549e00c1e0b3f4bb0535d7a8a067e4c0c8"
     },
     {
       "cito_id": "CITO-10223",
       "monograph_slug": "marcos-baghdatis-2010-world-no-1-essentiallysports-loop",
       "wikipedia_article": "Marcos Baghdatis",
       "pageid": 1421422,
-      "cohort": "Wave 15 \u2014 Vector B: Sports Statistic [citation needed] Laundering (Wikipedia -> EssentiallySports -> Wikipedia)",
+      "cohort": "Wave 15 — Vector B: Sports Statistic [citation needed] Laundering (Wikipedia -> EssentiallySports -> Wikipedia)",
       "claim_text": "During the 2010 season, Baghdatis was the only player to beat both Roger Federer and Rafael Nadal while they were world No. 1.",
       "t0_date": "2011-09-10",
       "t0_revid": 449513517,
@@ -554,14 +554,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced September 2011 statistic added to Marcos Baghdatis ('was the only player to beat both Roger Federer and Rafael Nadal while they were world No. 1') carried a February 2016 [citation needed] tag for three years, was paraphrased clause-for-clause by EssentiallySports in February 2019, and was cited back in May 2020.",
-      "sha256_fingerprint": "2346e4034359a0422bd8ab061511fc1c2f34db259d5173941738cd4c6e2edcac"
+      "sha256_fingerprint": "2cc744aad937c333d65202992a8b0d939eaedbe23b9547990a9abaa27317b09c"
     },
     {
       "cito_id": "CITO-10224",
       "monograph_slug": null,
       "wikipedia_article": "Concerto for Group and Orchestra",
       "pageid": 1029316,
-      "cohort": "Wave 15 \u2014 Vector B: Annual Anniversary CMS Redate & Misquoted Ref Control",
+      "cohort": "Wave 15 — Vector B: Annual Anniversary CMS Redate & Misquoted Ref Control",
       "claim_text": "because it was the first time that a major rock band recorded a live album with a full orchestra, cementing the 'then odd but today very common' relationship between heavy rock and classical music.",
       "t0_date": "2011-08-14",
       "t0_revid": 444803764,
@@ -577,14 +577,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C1_CMS_REDATE",
       "summary": "Textbook annual anniversary CMS redate: Wikipedia cites uDiscoverMusic as 'September 24, 2024' (and live HTML now displays 2025-09-24), whereas Wayback capture 20191118133747 proves original publication on 2019-09-24 by Paul Sexton, and neither version contains the attributed quote 'then odd'.",
-      "sha256_fingerprint": "c174725dae2d20542ac358c1358de781d0998daaaa5b7b2fcf6fc98e5a3e2c39"
+      "sha256_fingerprint": "9f177f91a776234e5a9703f3a7dda68da4d3bab362f136a72048a3d7f81f355c"
     },
     {
       "cito_id": "CITO-10225",
       "monograph_slug": null,
       "wikipedia_article": "Magus (Marvel Comics)",
       "pageid": 13523194,
-      "cohort": "Wave 15 \u2014 Vector C: Overstated Authorial Intent Hygiene Flag",
+      "cohort": "Wave 15 — Vector C: Overstated Authorial Intent Hygiene Flag",
       "claim_text": "The character and his son, the deceased New Mutant Warlock, were intended as an homage to Jim Starlin's characters: Adam Warlock and his evil alter ego Magus.",
       "t0_date": "2007-10-03",
       "t0_revid": 162011064,
@@ -600,14 +600,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Transferred from Magus (comics) carrying {{Fact|date=February 2007}} and cleared in September 2019 with a May 2017 Looper article that remarks Chris Claremont 'built upon Starlin's Warlock/Magus dichotomy' without citing any Claremont interview or verifying intentional homage.",
-      "sha256_fingerprint": "debcb46bd8f422c897f5953f4727d01fbdb3598452302c2823e010eb00fc95da"
+      "sha256_fingerprint": "721aa7268d79fc63f3b35db5ea638ed4ae233a08c9ddac7f5512bb6ea1c81b66"
     },
     {
       "cito_id": "CITO-10226",
       "monograph_slug": null,
-      "wikipedia_article": "Cretzer\u2013Kyle Gang",
+      "wikipedia_article": "Cretzer–Kyle Gang",
       "pageid": 24052551,
-      "cohort": "Wave 15 \u2014 Vector A: Partial Secondary Ref Hygiene Flag",
+      "cohort": "Wave 15 — Vector A: Partial Secondary Ref Hygiene Flag",
       "claim_text": "the gang's first recorded robbery was on January 31, 1935, when Cretzer, Kyle and Hartmann stole $3,396 from a bank in Portland, Oregon.",
       "t0_date": "2009-08-20",
       "t0_revid": 309034037,
@@ -622,16 +622,16 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Page creation at T0 (revid=309034037) already cited Michael Newton's 2002 Encyclopedia of Robberies, Heists, and Capers (pp. 67\u201368); History Collection (2018-01-14), added directly after '$3,396' in July 2021, omits both the January 31 date and the $3,396 haul.",
-      "sha256_fingerprint": "af9837049b5e867b69c11450feaac23712910f6b61c518dd0ed4336bbadf57c5"
+      "summary": "Page creation at T0 (revid=309034037) already cited Michael Newton's 2002 Encyclopedia of Robberies, Heists, and Capers (pp. 67–68); History Collection (2018-01-14), added directly after '$3,396' in July 2021, omits both the January 31 date and the $3,396 haul.",
+      "sha256_fingerprint": "b9af07a3b392b551b388397bbaf25edcefd74aa02b139f8c958c6c2cc0fa33bb"
     },
     {
       "cito_id": "CITO-10227",
       "monograph_slug": null,
       "wikipedia_article": "Apu Nahasapeemapetilon",
       "pageid": 64893,
-      "cohort": "Wave 15 \u2014 Vector C: Tail-Clause Acronym Ref Hygiene Flag",
-      "claim_text": "He graduated first in his class of seven million at 'Caltech' \u2013 Calcutta Technical Institute \u2013 going on to earn his doctorate at the Springfield Heights Institute of Technology.",
+      "cohort": "Wave 15 — Vector C: Tail-Clause Acronym Ref Hygiene Flag",
+      "claim_text": "He graduated first in his class of seven million at 'Caltech' – Calcutta Technical Institute – going on to earn his doctorate at the Springfield Heights Institute of Technology.",
       "t0_date": "2005-05-25",
       "t0_revid": 14368011,
       "t1_stated_date": "2017-10-09",
@@ -646,14 +646,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Looper's October 2017 listicle attached in January 2020 (revid=935187040) discusses only the tail-clause 'Springfield Heights Institute of Technology' acronym gag from the 1996 episode Much Apu About Nothing and contains zero mentions of 'Caltech', 'Calcutta', or 'seven million'.",
-      "sha256_fingerprint": "6d56589935e08087700c6497d0867a5d7fde81c2a74791e2e9a2890f67738f3a"
+      "sha256_fingerprint": "aae81f69ab53e0eddf8fc4fccdec83af66975872c2cebed002fbe93025312ff7"
     },
     {
       "cito_id": "CITO-10228",
       "monograph_slug": null,
       "wikipedia_article": "Metropolitan Area Outer Underground Discharge Channel",
       "pageid": 1198178,
-      "cohort": "Wave 15 \u2014 Vector A: Pre-T0 Engineering Specs & Year-Correction Control",
+      "cohort": "Wave 15 — Vector A: Pre-T0 Engineering Specs & Year-Correction Control",
       "claim_text": "Work on the project started in 1992 and was completed by early 2006.",
       "t0_date": "2009-11-02",
       "t0_revid": 323433423,
@@ -669,14 +669,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "At T2 (revid=741728047), Amusing Planet was co-cited alongside CNN (2012) to correct Wikipedia's erroneous 'completed by early 2009' text to the true 2006 completion year established by official Edogawa River Office records.",
-      "sha256_fingerprint": "c8d839e32bda06869aee8350f0969cdd3e7e9cc53b13b4b4da437bcb97c6a971"
+      "sha256_fingerprint": "a7463d26b68eb8e3c3d3ae2cde1fa500ad43a8e66a70045705c86797da2df5bf"
     },
     {
       "cito_id": "CITO-10229",
       "monograph_slug": null,
       "wikipedia_article": "Afternoon Delight",
       "pageid": 1300659,
-      "cohort": "Wave 15 \u2014 Vector B: Pre-T0 Billboard Chart Control",
+      "cohort": "Wave 15 — Vector B: Pre-T0 Billboard Chart Control",
       "claim_text": "Concurrent with the Starland Vocal Band version, country singer Johnny Carver's cover went Top 10 on Billboard Hot Country Singles.",
       "t0_date": "2006-12-18",
       "t0_revid": 95116748,
@@ -692,14 +692,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Johnny Carver's 1976 Dot Records single peaking at No. 9 on Billboard Hot Country Singles is an independent 1976 chart record later backfilled in October 2024 with an American Songwriter retrospective.",
-      "sha256_fingerprint": "42e61d16339f5c4f381ce61e4e7d43936ba06f71c5521d50285045b6124f8608"
+      "sha256_fingerprint": "c70a65f34506b64c839e92af86868f4ecfc5127f17154e82ead610021861f2f7"
     },
     {
       "cito_id": "CITO-10230",
       "monograph_slug": null,
       "wikipedia_article": "Ruggero Deodato",
       "pageid": 2481579,
-      "cohort": "Wave 15 \u2014 Vector A: Pre-T0 Film Trial History Control",
+      "cohort": "Wave 15 — Vector A: Pre-T0 Film Trial History Control",
       "claim_text": "Deodato was forced to reveal the secrets behind the film's special effects and to parade the lead actors before an Italian court in order to prove that they were still alive.",
       "t0_date": "2007-05-21",
       "t0_revid": 132456782,
@@ -715,14 +715,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Deodato's 1980 Milan court appearance producing the Cannibal Holocaust cast alive is widely documented in pre-2007 cinema histories, and The Vintage News (2017-03-28) does not echo Wikipedia's 'parade the lead actors' wording.",
-      "sha256_fingerprint": "fc59078ff6897e68b5da31b86f750425bcf5bfab5d5f44a8a2e5cbaf3063a6d7"
+      "sha256_fingerprint": "365d06906cb97772f3767ebde6660bceaca1681025eba742018384063e9cb017"
     },
     {
       "cito_id": "CITO-10231",
       "monograph_slug": null,
       "wikipedia_article": "Super FX",
       "pageid": 1105123,
-      "cohort": "Wave 15 \u2014 Vector C: Post-Debunking Rewrite Control",
+      "cohort": "Wave 15 — Vector C: Post-Debunking Rewrite Control",
       "claim_text": "The chip's name would lead to an urban legend that 'Super Mario FX' was a video game in development for the SNES.",
       "t0_date": "2024-02-07",
       "t0_revid": 1204682440,
@@ -738,15 +738,15 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Revision bisection shows the 'urban legend' sentence was introduced together with the April 2023 Den of Geek citation on 2024-02-07 (revid=1204682440, T0 == T2), twelve years after developer Dylan Cuthbert publicly debunked the rumour in February 2012.",
-      "sha256_fingerprint": "a2a0f56d27610a7be0f5afdccae783fa5a7531041269d85d0849de2d79820f92"
+      "sha256_fingerprint": "f5ffebb86db48e41976c48eee0aeb250104ca5162a716b8fdf19834c81bf301c"
     },
     {
       "cito_id": "CITO-10232",
       "monograph_slug": null,
       "wikipedia_article": "Trilby (novel)",
       "pageid": 491219,
-      "cohort": "Wave 15 \u2014 Vector C: Pre-T0 Lexicographical History Control",
-      "claim_text": "It was also known for introducing the phrase 'Svengali', a term referring to a man with dominating powers over a (generally female) prot\u00e9g\u00e9e.",
+      "cohort": "Wave 15 — Vector C: Pre-T0 Lexicographical History Control",
+      "claim_text": "It was also known for introducing the phrase 'Svengali', a term referring to a man with dominating powers over a (generally female) protégée.",
       "t0_date": "2005-01-20",
       "t0_revid": 10580808,
       "t1_stated_date": "2016-05-02",
@@ -761,14 +761,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Standard 19th-century literary and OED etymology for 'Svengali' (from George du Maurier's 1894 novel Trilby) backfilled in October 2024 with a 2016 literary blog post.",
-      "sha256_fingerprint": "159ab8cfa29db24b7dadb85034b2238fb774dec5b56d6921c8b6dd41c7b4cbba"
+      "sha256_fingerprint": "522be19b85c940e7a16de5818b769ca87218be13eef9bdfcc133e212a5c73551"
     },
     {
       "cito_id": "CITO-10233",
       "monograph_slug": "flounder-30-million-world-population",
       "wikipedia_article": "Flounder",
       "pageid": 46311,
-      "cohort": "Wave 16 \u2014 Vector A: [citation needed] Numeric Fabrication Laundering (Wikipedia -> A-Z Animals -> Wikipedia)",
+      "cohort": "Wave 16 — Vector A: [citation needed] Numeric Fabrication Laundering (Wikipedia -> A-Z Animals -> Wikipedia)",
       "claim_text": "Current estimates suggest that approximately 30 million flounder (excluding sole) are alive in the world today.",
       "t0_date": "2008-01-02",
       "t0_revid": 181623657,
@@ -784,14 +784,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
       "summary": "Unsourced January 2008 claim on English Wikipedia's Flounder article asserting that 'approximately 30 million flounder (excluding sole) are alive in the world today' sat flagged with [citation needed] until A-Z Animals echoed the biologically implausible figure in November 2019 and was cited back in June 2021 to remove the tag.",
-      "sha256_fingerprint": "ece7a5d8dfe5e6fa7c35d32e42f87fd5cf66042d0d0ebb10bbf2276747b19af2"
+      "sha256_fingerprint": "e76a3df3805ac413bfb6737fab280c5d68807202c60228e344036f315e1d77d8"
     },
     {
       "cito_id": "CITO-10234",
       "monograph_slug": "mtv-first-broadcast-phil-chen-first-non-white-musician",
       "wikipedia_article": "List of first music videos aired on MTV",
       "pageid": 3162782,
-      "cohort": "Wave 16 \u2014 Vector C: Pop-Culture Broadcast Trivia Listicle Loop (Wikipedia -> Flavorwire -> Wikipedia)",
+      "cohort": "Wave 16 — Vector C: Pop-Culture Broadcast Trivia Listicle Loop (Wikipedia -> Flavorwire -> Wikipedia)",
       "claim_text": "Bassist Phil Chen was the first non-white musician to appear on MTV.",
       "t0_date": "2012-07-16",
       "t0_revid": 502677608,
@@ -807,14 +807,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
       "summary": "Unsourced July 2012 parenthetical added to List of first music videos aired on MTV claiming Rod Stewart bassist Phil Chen was 'the first non-caucasion [sic] to appear on MTV' was echoed nearly verbatim by a 2015 Flavorwire 25-facts listicle and cited back onto the article in March 2022.",
-      "sha256_fingerprint": "eb478f1c94f39b5c6814b8d3c0f72ca768b4a22f8552557b21d7b384ed6b95e8"
+      "sha256_fingerprint": "07873d6065ba0b39ad1c5762cff25b845d0160b4a402d9634a428e13566495d3"
     },
     {
       "cito_id": "CITO-10235",
       "monograph_slug": "wallaby-dharug-walabi-waliba-etymology-echo",
       "wikipedia_article": "Wallaby",
       "pageid": 89529,
-      "cohort": "Wave 16 \u2014 Vector A: Multi-Sentence Etymology Block Echo (Wikipedia -> A-Z Animals -> Wikipedia)",
+      "cohort": "Wave 16 — Vector A: Multi-Sentence Etymology Block Echo (Wikipedia -> A-Z Animals -> Wikipedia)",
       "claim_text": "The name wallaby comes from Dharug walabi or waliba.",
       "t0_date": "2014-05-15",
       "t0_revid": 608692029,
@@ -829,15 +829,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A-Z Animals' July 2020 Wallaby profile copied Wikipedia's multi-sentence Etymology and terminology paragraph\u2014led by the [citation needed]-tagged 2014 sentence 'The name wallaby comes from Dharug walabi or waliba'\u2014and was attached back onto Wallaby in July 2023 directly alongside the still-standing [citation needed] tag.",
-      "sha256_fingerprint": "f82e9fbe71dacf4e3709b99f26945e1ca2cc370a86634b19f9b6b6e3ce4f4afc"
+      "summary": "A-Z Animals' July 2020 Wallaby profile copied Wikipedia's multi-sentence Etymology and terminology paragraph—led by the [citation needed]-tagged 2014 sentence 'The name wallaby comes from Dharug walabi or waliba'—and was attached back onto Wallaby in July 2023 directly alongside the still-standing [citation needed] tag.",
+      "sha256_fingerprint": "cee34bc997e6f018b0cc277db4513b13427d6fdf6bf29e40f9c311a7c497c598"
     },
     {
       "cito_id": "CITO-10236",
       "monograph_slug": "skrillex-tour-demos-baby-blue-envelopes",
       "wikipedia_article": "Skrillex",
       "pageid": 34016927,
-      "cohort": "Wave 16 \u2014 Vector B: Music Listicle Biography Mining (Wikipedia -> NME -> Wikipedia)",
+      "cohort": "Wave 16 — Vector B: Music Listicle Biography Mining (Wikipedia -> NME -> Wikipedia)",
       "claim_text": "Moore made several demo CDs available on this tour, limited to about 30 per show. These CDs were tour-exclusive, and were packaged in 'baby blue envelopes', each with a unique drawing by Moore or a bandmate.",
       "t0_date": "2008-07-29",
       "t0_revid": 228688288,
@@ -853,14 +853,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced July 2008 fan detail on Sonny Moore's (Skrillex) Wikipedia biography describing tour-exclusive demo CDs 'packaged in baby blue envelopes, each with a unique drawing by Moore or bandmate' was mined into an NME '30 Things You Should Know' listicle in February 2012 and cited back onto Skrillex in January 2018.",
-      "sha256_fingerprint": "f7f56d6201162c2abdef03b85113b04ea05f1566214f01f3d31066a0bb37ac1e"
+      "sha256_fingerprint": "676b4378d642ad7755edec920bc11b642c9960f41c7908025f40f211065a3dbd"
     },
     {
       "cito_id": "CITO-10237",
       "monograph_slug": "reni-pete-townshend-pictures-of-lily-nme",
       "wikipedia_article": "Reni (musician)",
       "pageid": 361572,
-      "cohort": "Wave 16 \u2014 Vector B: Verbatim Rock Biography Gallery Echo (Wikipedia -> NME -> Wikipedia)",
+      "cohort": "Wave 16 — Vector B: Verbatim Rock Biography Gallery Echo (Wikipedia -> NME -> Wikipedia)",
       "claim_text": "This unexpected encounter concluded with The Who star asking the band whether he could use their drummer for his set - the band agreed, which led to Wren performing 'Pictures of Lily' and other Who songs.",
       "t0_date": "2007-02-23",
       "t0_revid": 110427945,
@@ -875,15 +875,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2006\u20132007 narrative on Reni (musician) claiming Pete Townshend hailed Alan 'Reni' Wren as 'the most naturally gifted drummer he had seen since Keith Moon' and borrowed him to perform 'Pictures of Lily' was copied verbatim into an April 2009 NME photo gallery\u2014which mutated the charity jam into 'once rehearsed with The Who'\u2014and was cited back onto Wikipedia in December 2009.",
-      "sha256_fingerprint": "86b83945596232b5fdb67008e271c9c02afb2183254777a60114a5b5cffb4e88"
+      "summary": "Unsourced 2006–2007 narrative on Reni (musician) claiming Pete Townshend hailed Alan 'Reni' Wren as 'the most naturally gifted drummer he had seen since Keith Moon' and borrowed him to perform 'Pictures of Lily' was copied verbatim into an April 2009 NME photo gallery—which mutated the charity jam into 'once rehearsed with The Who'—and was cited back onto Wikipedia in December 2009.",
+      "sha256_fingerprint": "95d61e97237fafa65a43c55e9e8f9e90303c9f5ab2657bbfc1775e1ea9ff05ca"
     },
     {
       "cito_id": "CITO-10238",
       "monograph_slug": null,
       "wikipedia_article": "The Exorcist",
       "pageid": 725459,
-      "cohort": "Wave 16 \u2014 Vector C: Casting Rumor Partial-Ref Drift Flag",
+      "cohort": "Wave 16 — Vector C: Casting Rumor Partial-Ref Drift Flag",
       "claim_text": "Pamelyn Ferdin was turned down as too familiar.",
       "t0_date": "2006-05-16",
       "t0_revid": 53548727,
@@ -898,15 +898,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "While Flavorwire (2015-02-21) echoes 2006 Wikipedia's 'veteran of science fiction' framing as 'sci-fi actress Pamelyn Ferdin' and calls her one of the 'bigger names' vying for Regan, it never states she was 'turned down as too familiar'\u2014leaving the live claim at HEAD (oldid=1392491968) unsupported by its attached citation.",
-      "sha256_fingerprint": "b325199cdddf48f5eeed319c75090fa71a7eea3da01dfb6e9407fcc9ffecaf28"
+      "summary": "While Flavorwire (2015-02-21) echoes 2006 Wikipedia's 'veteran of science fiction' framing as 'sci-fi actress Pamelyn Ferdin' and calls her one of the 'bigger names' vying for Regan, it never states she was 'turned down as too familiar'—leaving the live claim at HEAD (oldid=1392491968) unsupported by its attached citation.",
+      "sha256_fingerprint": "c2a8571b68f36c3a0fb7f527a83fb6c0a837f8d6e80193eb4cef5832321e12e0"
     },
     {
       "cito_id": "CITO-10239",
       "monograph_slug": null,
       "wikipedia_article": "Denise Nickerson",
       "pageid": 2272570,
-      "cohort": "Wave 16 \u2014 Vector C: Post-Attachment Claim Drift Flag",
+      "cohort": "Wave 16 — Vector C: Post-Attachment Claim Drift Flag",
       "claim_text": "She auditioned for the role of Regan MacNeil in The Exorcist, losing to Linda Blair.",
       "t0_date": "2009-10-26",
       "t0_revid": 322177567,
@@ -922,14 +922,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Flavorwire (2015-02-21) echoed pre-2015 Wikipedia's unsourced claim that Nickerson's 'parents got spooked by the material and pulled her out of the running,' but by T2 (2019-07-11) and HEAD (oldid=1389406588) Wikipedia rewrote the sentence to claim she 'auditioned... losing to Linda Blair,' contradicting the cited Flavorwire paragraph.",
-      "sha256_fingerprint": "ac892bccda9cfe9b57cdd16e2b42616c2c0387711578f5d605c12ce84349bf99"
+      "sha256_fingerprint": "9aab1553098a8454feb84a2f63fe9508f9a6dd9ec5e419fa70835a15f1a0f573"
     },
     {
       "cito_id": "CITO-10240",
       "monograph_slug": null,
       "wikipedia_article": "Selfridges",
       "pageid": 380886,
-      "cohort": "Wave 16 \u2014 Vector C: CMS Redate & Early-20th-Century Slogan Control",
+      "cohort": "Wave 16 — Vector C: CMS Redate & Early-20th-Century Slogan Control",
       "claim_text": "Either Selfridge or Marshall Field is popularly held to have coined the phrase 'the customer is always right'.",
       "t0_date": "2003-12-16",
       "t0_revid": 1973918,
@@ -944,15 +944,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C1_CMS_REDATE",
-      "summary": "Live JSON-LD on phrases.org.uk/meanings/106700.html displays a CMS migration datePublished of 2023-12-11 even though the URL was archived on Wayback on 2004-08-04 and cited on Wikipedia in July 2007 (revid=147171328); Marshall Field / Harry Gordon Selfridge attributions are attested in 1905\u20131911 US newspapers.",
-      "sha256_fingerprint": "2171b391c5c9c375ef6b5aef59374a58f3d2e2f5e3b2ffbf4ffcc78e9853461d"
+      "summary": "Live JSON-LD on phrases.org.uk/meanings/106700.html displays a CMS migration datePublished of 2023-12-11 even though the URL was archived on Wayback on 2004-08-04 and cited on Wikipedia in July 2007 (revid=147171328); Marshall Field / Harry Gordon Selfridge attributions are attested in 1905–1911 US newspapers.",
+      "sha256_fingerprint": "d7dd5eabff4ec343751c67d6dc4a7ffbba4b9d94a5c8635cc05abf9f83829972"
     },
     {
       "cito_id": "CITO-10241",
       "monograph_slug": null,
       "wikipedia_article": "North American F-86 Sabre",
       "pageid": 359331,
-      "cohort": "Wave 16 \u2014 Vector A: Pre-T0 Military Aviation History Control",
+      "cohort": "Wave 16 — Vector A: Pre-T0 Military Aviation History Control",
       "claim_text": "retired = 1994 (Bolivian Air Force)",
       "t0_date": "2008-06-01",
       "t0_revid": 216342412,
@@ -968,14 +968,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Bolivian Air Force retirement of the last operational F-86F Sabres in 1994 is genuine pre-2008 military aviation history already noted in the article prose at T0; a 2018 MilitaryHistoryNow listicle (now HTTP 404 live) was retroactively attached to the infobox in January 2022.",
-      "sha256_fingerprint": "c0dc39a536d26695da4a029d9bdd521fcf3ea2ee1df12581c12c41a8ecb14b39"
+      "sha256_fingerprint": "06f24b4f8bd861beb30e45924227fcbb9de84811a034c047021686ce207555f2"
     },
     {
       "cito_id": "CITO-10242",
       "monograph_slug": null,
       "wikipedia_article": "Giant tortoise",
       "pageid": 213329,
-      "cohort": "Wave 16 \u2014 Vector A: Pre-T0 International News Obituary Control",
+      "cohort": "Wave 16 — Vector A: Pre-T0 International News Obituary Control",
       "claim_text": "He was brought to the zoo in the 1870s from the estate of Lord Clive and is thought to have been around 255 years old when he died.",
       "t0_date": "2010-02-17",
       "t0_revid": 344695645,
@@ -990,15 +990,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Adwaita's death in Kolkata's Alipore Zoo at a claimed age of 255 and Lord Robert Clive provenance were widely reported by BBC News, Reuters, and The Telegraph in March 2006\u2014four years before Giant tortoise T0 (2010-02-17). A-Z Animals was anachronistically attached in 2014 and has since drifted to remove 255 from its live page.",
-      "sha256_fingerprint": "fda2f53efaa6c61f06c259cfba82a205c7efa87f94900f1e7b165e7c1da0cb62"
+      "summary": "Adwaita's death in Kolkata's Alipore Zoo at a claimed age of 255 and Lord Robert Clive provenance were widely reported by BBC News, Reuters, and The Telegraph in March 2006—four years before Giant tortoise T0 (2010-02-17). A-Z Animals was anachronistically attached in 2014 and has since drifted to remove 255 from its live page.",
+      "sha256_fingerprint": "a9a0b271030c4ddbbba62ccaa08921bbcdc51ddb77dedb90b42019c462bb112c"
     },
     {
       "cito_id": "CITO-10243",
       "monograph_slug": null,
       "wikipedia_article": "Blue-eyed soul",
       "pageid": 563428,
-      "cohort": "Wave 16 \u2014 Vector B: Pre-T0 Music Journalism Primary Quote Control",
+      "cohort": "Wave 16 — Vector B: Pre-T0 Music Journalism Primary Quote Control",
       "claim_text": "Also in 1975, David Bowie, another early white artist to appear on Soul Train, released Young Americans, a popular blue-eyed soul album which Bowie himself called 'plastic soul'.",
       "t0_date": "2010-03-30",
       "t0_revid": 353033389,
@@ -1014,14 +1014,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "David Bowie's 'plastic soul' description of Young Americans originates in his 1975/1976 Playboy interview and his November 1975 Soul Train performance is well-attested pre-2010; Consequence's March 2020 retrospective explicitly quotes the 1976 Playboy interview and was retroactively attached in September 2025.",
-      "sha256_fingerprint": "0b363e13ed7d274653e649c95dc55ed42db764806ebe21c700ef9d5799748ef0"
+      "sha256_fingerprint": "74ffd71623feb0dde6d986975f91454dab61d35dc9d4e3b00bf61286ca9d2794"
     },
     {
       "cito_id": "CITO-10244",
       "monograph_slug": null,
       "wikipedia_article": "Zellerbach Hall",
       "pageid": 18594535,
-      "cohort": "Wave 16 \u2014 Vector B: Pre-T0 Album Liner Notes Control",
+      "cohort": "Wave 16 — Vector B: Pre-T0 Album Liner Notes Control",
       "claim_text": "Christine McVie of Fleetwood Mac recorded the song 'Songbird' (from the album Rumours) at Zellerbach Hall in 1976.",
       "t0_date": "2008-11-08",
       "t0_revid": 250423465,
@@ -1037,14 +1037,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Printed directly on Fleetwood Mac's February 1977 Rumours album liner notes ('Songbird recorded at Zellerbach Auditorium, U.C. Berkeley, March 3rd, 1976') 31 years before Wikipedia T0; a 2013 NME listicle (CMS-redated 2016-02-04) was bolted on in May 2016.",
-      "sha256_fingerprint": "43ebb3f5f0fdb5cf6e596b5cf18a0cf47a032586b4ecd144e09ce680f684a5db"
+      "sha256_fingerprint": "11e4aa7dbe2ec0478712a338aeb6a7fb93e55b404f402bf395b32f6961474c73"
     },
     {
       "cito_id": "CITO-10245",
       "monograph_slug": null,
       "wikipedia_article": "Rio (song)",
       "pageid": 4965071,
-      "cohort": "Wave 16 \u2014 Vector B: Primary Lyric Allusion Control",
+      "cohort": "Wave 16 — Vector B: Primary Lyric Allusion Control",
       "claim_text": "It has been referenced in the lyrics of the 2005 UK number one hit by Arctic Monkeys, 'I Bet You Look Good on the Dancefloor': 'Your name isn't Rio, but I don't care for sand'.",
       "t0_date": "2007-04-18",
       "t0_revid": 123864220,
@@ -1060,14 +1060,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Direct primary-lyric allusion in Arctic Monkeys' October 2005 UK #1 single ('Your name isn't Rio, but I don't care for sand' echoing Duran Duran's 1982 'Her name is Rio and she dances on the sand'), retroactively cited to a 2016 NME trivia gallery in April 2022.",
-      "sha256_fingerprint": "0abb9771c1bb74cc287bb4d6326559ab0a5edd6f77a32ee1e1e8d4a76dd9c782"
+      "sha256_fingerprint": "95bd7dcea8b4d078f41bb88fd0359fdf9a5d596b0f81f05c19f0566d87d6ceda"
     },
     {
       "cito_id": "CITO-10246",
       "monograph_slug": null,
       "wikipedia_article": "Batman Forever",
       "pageid": 4730,
-      "cohort": "Wave 16 \u2014 Vector C: Pre-Sourced Director Interview Control",
+      "cohort": "Wave 16 — Vector C: Pre-Sourced Director Interview Control",
       "claim_text": "John McTiernan turned down an offer to direct since he was too busy making Die Hard with a Vengeance (1995).",
       "t0_date": "2020-06-02",
       "t0_revid": 960367892,
@@ -1083,15 +1083,15 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team: prior art from February 2014 (The Action Elite) predates T0 (2020-06-02), and by T1-1d (2025-05-12, oldid=1290030085) Batman Forever already cited John McTiernan's November 2022 Canal+ Story Classique interview confirming he turned down Batman Forever before ComingSoon.net (2025-05-19) was stacked alongside it in February 2026.",
-      "sha256_fingerprint": "b3cb1d036cc65dd5360895e1704f05d95d71af2696874efc500dfe995fed3ff2"
+      "sha256_fingerprint": "fcee5a36e5ab3bd83173462515fa12ec05eafc3fb6825ea2b072dc1232f9c209"
     },
     {
       "cito_id": "CITO-10247",
       "monograph_slug": null,
       "wikipedia_article": "Reverse tape effects",
       "pageid": 1283287,
-      "cohort": "Wave 16 \u2014 Vector B: Pre-T0 Beatles Recording History Control",
-      "claim_text": "Several The Beatles songs of the period \u2014 including Revolver (1966) tracks 'I'm Only Sleeping' and 'Tomorrow Never Knows' \u2014 also feature recordings of electric guitars, sitars and 'birds' which have been reversed.",
+      "cohort": "Wave 16 — Vector B: Pre-T0 Beatles Recording History Control",
+      "claim_text": "Several The Beatles songs of the period — including Revolver (1966) tracks 'I'm Only Sleeping' and 'Tomorrow Never Knows' — also feature recordings of electric guitars, sitars and 'birds' which have been reversed.",
       "t0_date": "2007-03-02",
       "t0_revid": 111974401,
       "t1_stated_date": "2016-08-03",
@@ -1106,14 +1106,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Reversed electric guitars on The Beatles' 1966 Revolver sessions ('I'm Only Sleeping' and 'Tomorrow Never Knows') are extensively documented in John Lennon's 1980 Playboy interviews, Mark Lewisohn's Complete Beatles Recording Sessions (1988), and Ian MacDonald's Revolution in the Head (1994); a 2016 NME listicle was attached six days after publication.",
-      "sha256_fingerprint": "1bdd550664d5c7a2e902b54229cb04411fc9d49821545f2d801a7287bdceddb6"
+      "sha256_fingerprint": "ffecba1bc8400ab705dbce6f7e15b663bd94e56519e573260f8db0aa3fea8701"
     },
     {
       "cito_id": "CITO-10248",
       "monograph_slug": "animal-muppet-john-bonham-bushy-eyebrows-far-out",
       "wikipedia_article": "Animal (Muppet)",
       "pageid": 742072,
-      "cohort": "Wave 17 \u2014 Vector B: Composite Rock-Trivia [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
+      "cohort": "Wave 17 — Vector B: Composite Rock-Trivia [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
       "claim_text": "Animal's bushy eyebrows and hair, outrageous behavior, and wild drumming has been compared to several classical hard-partying Id-worshipping rock drummers, such as the Who's Keith Moon, Led Zeppelin's John Bonham, and Cream's Ginger Baker.",
       "t0_date": "2015-08-26",
       "t0_revid": 677992175,
@@ -1128,15 +1128,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Composite 2009\u20132017 unsourced sentence on Animal (Muppet) pairing the descriptive triplet 'bushy eyebrows and hair, outrageous behavior, and wild drumming' with rock drummers Keith Moon, John Bonham, and Ginger Baker was lifted nearly verbatim by Far Out Magazine in September 2021 and attached back onto Wikipedia in December 2021 to clear a [citation needed] tag on John Bonham.",
-      "sha256_fingerprint": "9435d6af849c8ebc955384e51182632c2296441b6f1a58f85a56c4b106b57796"
+      "summary": "Composite 2009–2017 unsourced sentence on Animal (Muppet) pairing the descriptive triplet 'bushy eyebrows and hair, outrageous behavior, and wild drumming' with rock drummers Keith Moon, John Bonham, and Ginger Baker was lifted nearly verbatim by Far Out Magazine in September 2021 and attached back onto Wikipedia in December 2021 to clear a [citation needed] tag on John Bonham.",
+      "sha256_fingerprint": "25b6568861ec17c0ea20e685eb029f15f3597dc49038372bff5d883b58887a3f"
     },
     {
       "cito_id": "CITO-10249",
       "monograph_slug": "karl-wiedergott-simpsons-200-episodes-thethings",
       "wikipedia_article": "Karl Wiedergott",
       "pageid": 2006950,
-      "cohort": "Wave 17 \u2014 Vector C: Unsourced BLP Maintenance-Banner Laundering (Wikipedia -> TheThings -> Wikipedia)",
+      "cohort": "Wave 17 — Vector C: Unsourced BLP Maintenance-Banner Laundering (Wikipedia -> TheThings -> Wikipedia)",
       "claim_text": "He is noted for his voice work on the animated series The Simpsons, voicing background characters and some celebrities such as John Travolta and Bill Clinton.",
       "t0_date": "2008-03-31",
       "t0_revid": 202234680,
@@ -1151,15 +1151,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced March\u2013April 2008 family/fan edits to Simpsons voice actor Karl Wiedergott's Wikipedia biography ('on stage, in film, and on television,' 'more than 200 episodes,' and 'celebrities such as John Travolta and Bill Clinton') sat under a BLP refimprove banner for nearly 12 years until TheThings paraphrased all four clauses in March 2020 and was cited back 22 days later to remove the maintenance tag.",
-      "sha256_fingerprint": "8cfffd543851daf822a46cf7a380d7645906adb32a25440ba860dfc1a4fb2e0f"
+      "summary": "Unsourced March–April 2008 family/fan edits to Simpsons voice actor Karl Wiedergott's Wikipedia biography ('on stage, in film, and on television,' 'more than 200 episodes,' and 'celebrities such as John Travolta and Bill Clinton') sat under a BLP refimprove banner for nearly 12 years until TheThings paraphrased all four clauses in March 2020 and was cited back 22 days later to remove the maintenance tag.",
+      "sha256_fingerprint": "5197c86439de5949963e042c4646aaaaafc1e28cf0d43bb9b20baf202c4696d9"
     },
     {
       "cito_id": "CITO-10250",
       "monograph_slug": "cylons-il-series-robes-refined-voices-gamerant",
       "wikipedia_article": "Cylons",
       "pageid": 880723,
-      "cohort": "Wave 17 \u2014 Vector B: 15-Year [citation needed] & Anti-OR Cleanup Irony (Wikipedia -> Game Rant -> Wikipedia)",
+      "cohort": "Wave 17 — Vector B: 15-Year [citation needed] & Anti-OR Cleanup Irony (Wikipedia -> Game Rant -> Wikipedia)",
       "claim_text": "The IL-Series possess humanoid bodies covered in long, sparkling robes, and speak in refined, masculine voices.",
       "t0_date": "2005-09-26",
       "t0_revid": 24108824,
@@ -1174,15 +1174,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2004\u20132005 fan descriptions of 1978 IL-series Cylons ('full-length glittering robes' and 'an effete human-sounding voice, unlike the flat mechanical tones of Centurions') sat under a January 2009 [citation needed] tag for nearly 15 years until Game Rant paraphrased the entire paragraph in October 2023 and a May 2024 editor cited Game Rant while trying to 'Gut OR and trivia... add sources.'",
-      "sha256_fingerprint": "6e0287a8c91fc77dfe44e75aed45264e573d2bb99f8a3bf930d93d4807d8f69a"
+      "summary": "Unsourced 2004–2005 fan descriptions of 1978 IL-series Cylons ('full-length glittering robes' and 'an effete human-sounding voice, unlike the flat mechanical tones of Centurions') sat under a January 2009 [citation needed] tag for nearly 15 years until Game Rant paraphrased the entire paragraph in October 2023 and a May 2024 editor cited Game Rant while trying to 'Gut OR and trivia... add sources.'",
+      "sha256_fingerprint": "9f0d8171bcdfedc2d20370b6ef966f14f7d5cb273f33af01802a12dd978d3729"
     },
     {
       "cito_id": "CITO-10251",
       "monograph_slug": null,
       "wikipedia_article": "Hoodoo Brown",
       "pageid": 5981007,
-      "cohort": "Wave 17 \u2014 Vector A: Exhumation Clause Reference Drift Flag",
+      "cohort": "Wave 17 — Vector A: Exhumation Clause Reference Drift Flag",
       "claim_text": "Meanwhile, the widow of one of Hoodoo's deputies, who had been killed two months earlier, had exhumed her husband to move him to Houston. When she arrived, she found Hoodoo had been arrested.",
       "t0_date": "2006-07-15",
       "t0_revid": 64033235,
@@ -1197,15 +1197,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "WorldAtlas (2019-12-13) summarizes Hoodoo Brown's Dodge City Gang / Las Vegas coroner tenure and summer 1880 arrest, but contains zero mention of a deputy's widow, exhumation, or Houston\u2014failing to verify the two-sentence anecdote to which it was attached in June 2021 (revid=1030366515).",
-      "sha256_fingerprint": "896669f05a61a3a525e62c93571377c20514c046046e72ddc87bd207da40efd7"
+      "summary": "WorldAtlas (2019-12-13) summarizes Hoodoo Brown's Dodge City Gang / Las Vegas coroner tenure and summer 1880 arrest, but contains zero mention of a deputy's widow, exhumation, or Houston—failing to verify the two-sentence anecdote to which it was attached in June 2021 (revid=1030366515).",
+      "sha256_fingerprint": "0f65201041045f615738f41e0299aeb3b7c624eaaf2abff9ad550e318e865f08"
     },
     {
       "cito_id": "CITO-10252",
       "monograph_slug": null,
       "wikipedia_article": "Albacete",
       "pageid": 616265,
-      "cohort": "Wave 17 \u2014 Vector A: Unrelated SEO Listicle [citation needed] Clearance Flag",
+      "cohort": "Wave 17 — Vector A: Unrelated SEO Listicle [citation needed] Clearance Flag",
       "claim_text": "The aviation industry is one of the main economic engines of the city.",
       "t0_date": "2016-01-03",
       "t0_revid": 698050629,
@@ -1221,14 +1221,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "On December 8, 2023 (revid=1188874778), an editor cleared {{citation needed lead|date=August 2020}} using facts.net/world/cities/46-facts-about-albacete/, which contains zero mentions of 'aviation', 'aircraft', or 'economic engines'.",
-      "sha256_fingerprint": "be882f0525bfb6ebfcdb8ee000a58c7ff7b968570c27c3ae4aa23f49a0331f69"
+      "sha256_fingerprint": "99f8d0e0737323f8eb7b998340bb6b1f6df7e3d01078339edecacb09023b6a4b"
     },
     {
       "cito_id": "CITO-10253",
       "monograph_slug": null,
       "wikipedia_article": "Liquid metal cooled reactor",
       "pageid": 4608787,
-      "cohort": "Wave 17 \u2014 Vector A: Spurious Bare-URL Overwrite Flag",
+      "cohort": "Wave 17 — Vector A: Spurious Bare-URL Overwrite Flag",
       "claim_text": "Liquid metal cooled reactors were studied by Pratt & Whitney for use in nuclear aircraft as part of the Aircraft Nuclear Propulsion program.",
       "t0_date": "2007-09-06",
       "t0_revid": 156018977,
@@ -1244,15 +1244,15 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "In April 2022 (revid=1083472403), a citation edit replaced an older link on the 2007 Pratt & Whitney Aircraft Nuclear Propulsion sentence with facts.net/nuclear-energy-facts/, which has zero mentions of Pratt & Whitney, aircraft, propulsion, or liquid metal cooled reactors.",
-      "sha256_fingerprint": "1444f252e25a7947ebb8f0bb000c0d1ee5e611d3bef70da90db93d22d86b6fef"
+      "sha256_fingerprint": "0782249400b2e0e3594b74722ac4ccf816238156fc0202438e5f8d1acd2cab6e"
     },
     {
       "cito_id": "CITO-10254",
       "monograph_slug": null,
       "wikipedia_article": "Paul Heaton",
       "pageid": 387474,
-      "cohort": "Wave 17 \u2014 Vector B: Unsupported Sleeve-Mantra Footnote Flag",
-      "claim_text": "The Housemartins' lyrics were a mixture of Marxist politics and Christianity (the inner sleeve of London 0 Hull 4 contained the mantra 'Take Jesus \u2013 Take Marx \u2013 Take Hope').",
+      "cohort": "Wave 17 — Vector B: Unsupported Sleeve-Mantra Footnote Flag",
+      "claim_text": "The Housemartins' lyrics were a mixture of Marxist politics and Christianity (the inner sleeve of London 0 Hull 4 contained the mantra 'Take Jesus – Take Marx – Take Hope').",
       "t0_date": "2007-09-15",
       "t0_revid": 157988681,
       "t1_stated_date": "2024-08-08",
@@ -1266,16 +1266,16 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Far Out Magazine (2024-08-08), attached onto the Marxist/Christian lyrics and 'Take Jesus \u2013 Take Marx \u2013 Take Hope' sentence in October 2024 (revid=1253317078), contains zero occurrences of 'Marx', 'Christianity', 'Jesus', or 'Take Hope' (the sleeve mantra is genuine 1986 primary material).",
-      "sha256_fingerprint": "0718533b047776fb348c9080104a8979f5ba62b656e9313dba1c9607f40a62c4"
+      "summary": "Far Out Magazine (2024-08-08), attached onto the Marxist/Christian lyrics and 'Take Jesus – Take Marx – Take Hope' sentence in October 2024 (revid=1253317078), contains zero occurrences of 'Marx', 'Christianity', 'Jesus', or 'Take Hope' (the sleeve mantra is genuine 1986 primary material).",
+      "sha256_fingerprint": "79dbcf8030b46bddc5e0d1fb6ec6d68801b9b60fda59a1b9b6038f4906c61b72"
     },
     {
       "cito_id": "CITO-10255",
       "monograph_slug": null,
       "wikipedia_article": "Derrick Sherwin",
       "pageid": 2189174,
-      "cohort": "Wave 17 \u2014 Vector C: Merged-Clause Scope Drift Flag",
-      "claim_text": "He also made a small on-screen appearance as a car park attendant in Spearhead from Space \u2014 he had formerly been an actor and was still a member of the actors' union, and dismissed the actor originally cast in the part.",
+      "cohort": "Wave 17 — Vector C: Merged-Clause Scope Drift Flag",
+      "claim_text": "He also made a small on-screen appearance as a car park attendant in Spearhead from Space — he had formerly been an actor and was still a member of the actors' union, and dismissed the actor originally cast in the part.",
       "t0_date": "2009-10-12",
       "t0_revid": 319486182,
       "t1_stated_date": "2010-03-30",
@@ -1290,14 +1290,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Den of Geek (2010-03-30) was originally added in May 2015 (revid=663146892) solely to cite the Doctor Who serials Sherwin produced; subsequent prose merging drifted it onto his Spearhead from Space cameo and Equity union membership, while Den of Geek omits both Equity membership and the actor-dismissal anecdote.",
-      "sha256_fingerprint": "5666e244eca6a038bcb323cc7f3c68e8a1c1c5f492ffa538cb0cdd25eaccfe86"
+      "sha256_fingerprint": "f97180475f3458f086e67d3614edbf022b4974f20891715b697899b039decaca"
     },
     {
       "cito_id": "CITO-10256",
       "monograph_slug": null,
       "wikipedia_article": "Mill Ends Park",
       "pageid": 600846,
-      "cohort": "Wave 17 \u2014 Vector A: Pre-Wikipedia Municipal Archive Control",
+      "cohort": "Wave 17 — Vector A: Pre-Wikipedia Municipal Archive Control",
       "claim_text": "a miniature Ferris wheel, which was delivered by a full-size crane",
       "t0_date": "2004-08-09",
       "t0_revid": 5348885,
@@ -1313,14 +1313,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team via Wayback Machine: City of Portland Parks & Recreation's official Mill Ends Park webpage archived on August 18, 2000 (parks.ci.portland.or.us/Parks/MillEnds.htm) already stated 'a miniature Ferris wheel (which was brought in by a normal-sized crane)' four years before Wikipedia T0 (2004-08-09).",
-      "sha256_fingerprint": "1727e7905e2779f19f41614452cb3c7db9a9128d75ff701dd727c4700d539b7d"
+      "sha256_fingerprint": "7ca411881ad3bb33f933084ee1b70036a68a5dcd2b09dbec8c00dbaab4a82920"
     },
     {
       "cito_id": "CITO-10257",
       "monograph_slug": null,
       "wikipedia_article": "Jackbox Games",
       "pageid": 38238381,
-      "cohort": "Wave 17 \u2014 Vector B: Pre-T0 Public Industry Award Control",
+      "cohort": "Wave 17 — Vector B: Pre-T0 Public Industry Award Control",
       "claim_text": "The game, now defunct, was awarded the 'Social Game of the Year' at the 2012 Spike Video Game Awards.",
       "t0_date": "2013-01-15",
       "t0_revid": 533273774,
@@ -1335,15 +1335,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Jellyvision Games' Facebook edition of You Don't Know Jack legitimately won Best Social Game at the December 7, 2012 Spike Video Game Awards\u2014five weeks before T0 (2013-01-15); CBR's March 2021 retrospective was attached on January 1, 2023 (revid=1130917620) to clear {{cn|date=February 2021}}.",
-      "sha256_fingerprint": "c6b23d5384073eadd526c4c0df0e1afbf52b3cd6494467073e0dc789543f7f53"
+      "summary": "Jellyvision Games' Facebook edition of You Don't Know Jack legitimately won Best Social Game at the December 7, 2012 Spike Video Game Awards—five weeks before T0 (2013-01-15); CBR's March 2021 retrospective was attached on January 1, 2023 (revid=1130917620) to clear {{cn|date=February 2021}}.",
+      "sha256_fingerprint": "a5ba6ee5bfd37771390850a8601ad141734843e841f465f32f1f76608deae2c3"
     },
     {
       "cito_id": "CITO-10258",
       "monograph_slug": null,
       "wikipedia_article": "Charley Pierce",
       "pageid": 17574529,
-      "cohort": "Wave 17 \u2014 Vector C: Pre-T0 Western Outlaw Historiography Control",
+      "cohort": "Wave 17 — Vector C: Pre-T0 Western Outlaw Historiography Control",
       "claim_text": "He and George 'Bittercreek' Newcomb were killed by friends, the Dunn brothers, for bounty money.",
       "t0_date": "2011-03-06",
       "t0_revid": 417389370,
@@ -1359,14 +1359,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "The May 2, 1895 killing of Wild Bunch outlaws Charley Pierce and George 'Bitter Creek' Newcomb by the Dunn brothers in Oklahoma Territory for bounty money is standard Western historiography (Glenn Shirley 1978; Bill O'Neal 1979), backfilled with a 2023 Biographics post in September 2023.",
-      "sha256_fingerprint": "9b239bee910cbe44f527e888bf390adcd31848b71329380167916eb0c0a75e73"
+      "sha256_fingerprint": "c8be80db7dc81c7ae145e6ea580e8f75942269af1ede5a8da0bf48464bec5059"
     },
     {
       "cito_id": "CITO-10259",
       "monograph_slug": null,
       "wikipedia_article": "Claud A. Hatcher",
       "pageid": 39162063,
-      "cohort": "Wave 17 \u2014 Vector A: Pre-T0 Local Newspaper Feature Control",
+      "cohort": "Wave 17 — Vector A: Pre-T0 Local Newspaper Feature Control",
       "claim_text": "developing his own soft drink in a laboratory in the basement of the grocery store",
       "t0_date": "2014-05-28",
       "t0_revid": 610543259,
@@ -1382,14 +1382,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Claud A. Hatcher's formulation of Royal Crown Ginger Ale in the basement of Hatcher Grocery is attested in Bill Winn's May 7, 1978 Columbus Ledger-Enquirer feature ('R.C. Cola Gets Start in Basement'), already linked at T0 (revid=610543259) before Mental Floss (2016-04-14) was added in February 2020.",
-      "sha256_fingerprint": "28f0512a03c8cecae699887af234f990ee240dc469ca6752c3624444f9c1ace2"
+      "sha256_fingerprint": "247b7415256faac43c3c7c4874a56544653e505ab34f099e5b253d108b652be6"
     },
     {
       "cito_id": "CITO-10260",
       "monograph_slug": null,
       "wikipedia_article": "Shower gel",
       "pageid": 5248591,
-      "cohort": "Wave 17 \u2014 Vector A: Simultaneous Addition (T0 == T2) Control",
+      "cohort": "Wave 17 — Vector A: Simultaneous Addition (T0 == T2) Control",
       "claim_text": "the product gained eventual popularity with the rise of Palmolive soap in 1898, by B.J. Johnson",
       "t0_date": "2018-08-01",
       "t0_revid": 852952639,
@@ -1399,20 +1399,20 @@
       "t1_url": "https://web.archive.org/web/20171014090334/https://www.thoughtco.com/history-of-soaps-and-detergents-4072778",
       "t2_date": "2018-08-01",
       "t2_revid": 852952639,
-      "lag_years": 0.0,
+      "lag_years": -1.96,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified via exact-clause bisection: while 'Palmolive' appeared in a 2009 brand list, the 1898 B.J. Johnson historical claim and its August 2016 ThoughtCo citation entered simultaneously at revid=852952639 (2018-08-01, T0 == T2, conflating 1898 bar soap with shower gel).",
-      "sha256_fingerprint": "1627332dc3affbe1692a343ddac33e6367d86dcde406a7ba030437a5e95cbb45"
+      "sha256_fingerprint": "479710b020e25c458c2c53bf2290b386497c84e241f065d864d5d5ce32498471"
     },
     {
       "cito_id": "CITO-10261",
       "monograph_slug": null,
       "wikipedia_article": "That '70s Show",
       "pageid": 274551,
-      "cohort": "Wave 17 \u2014 Vector B: Simultaneous Post-Publication Addition (T0 == T2) Control",
+      "cohort": "Wave 17 — Vector B: Simultaneous Post-Publication Addition (T0 == T2) Control",
       "claim_text": "Additionally, characters can be seen listening to albums that would have not yet been released at the time of the episode's setting.",
       "t0_date": "2025-07-08",
       "t0_revid": 1299377286,
@@ -1422,20 +1422,20 @@
       "t1_url": "https://screenrant.com/that-70s-show-timeline-problem-theory-circle/",
       "t2_date": "2025-07-08",
       "t2_revid": 1299377286,
-      "lag_years": 0.0,
+      "lag_years": -2.19,
       "had_cn_tag": false,
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Falsified by Blind Red-Team snapshot check: the album-anachronism sentence was absent from Wikipedia prior to Screen Rant's April 29, 2023 article (verified absent in oldid=1151038513 on 2023-04-21) and was added simultaneously with its Screen Rant citation on July 8, 2025 (revid=1299377286, T0 == T2).",
-      "sha256_fingerprint": "7ef9f916359cbc4c778bd74732628f25248f44ff0a7512abbe9c97254bd74163"
+      "sha256_fingerprint": "46b4ffdabf8314cbf0c8245434659cc76c2fe83ff18294dd66cd2dd14b1ef49d"
     },
     {
       "cito_id": "CITO-10262",
       "monograph_slug": null,
       "wikipedia_article": "The Room",
       "pageid": 5443971,
-      "cohort": "Wave 17 \u2014 Vector B: Exclusive Interview Post-Publication Addition (T0 == T2) Control",
+      "cohort": "Wave 17 — Vector B: Exclusive Interview Post-Publication Addition (T0 == T2) Control",
       "claim_text": "Later, in 2018, he revealed his intentions to reshoot the film in 3D, citing cost-effectiveness reasons.",
       "t0_date": "2022-05-02",
       "t0_revid": 1085719329,
@@ -1445,20 +1445,20 @@
       "t1_url": "https://screenrant.com/the-room-3d-reshoot-tommy-wiseau/",
       "t2_date": "2022-05-02",
       "t2_revid": 1085719329,
-      "lag_years": 0.0,
+      "lag_years": -4.17,
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Standard post-publication citation: Screen Rant published an original March 2, 2018 interview with Tommy Wiseau regarding reshooting The Room in 3D, and Wikipedia added both the summary sentence and the Screen Rant citation together on May 2, 2022 (revid=1085719329, T0 == T2).",
-      "sha256_fingerprint": "d6bf060952e941a290bb43e966f09f413065cc8b508ed96f820dd468208f75bf"
+      "sha256_fingerprint": "3aad8f5364bc01eadbec1d5892ffea09875e8d236424fc3eb5631ac0a946b891"
     },
     {
       "cito_id": "CITO-10263",
       "monograph_slug": "tom-hamilton-bass-age-14-open-position-rockandrollgarage",
       "wikipedia_article": "Tom Hamilton (musician)",
       "pageid": 505336,
-      "cohort": "Wave 18 \u2014 Vector B: Verbatim Music-Bio Copy Laundering (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+      "cohort": "Wave 18 — Vector B: Verbatim Music-Bio Copy Laundering (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
       "claim_text": "He switched to bass when he was 14 due to an open position in a local band.",
       "t0_date": "2006-12-25",
       "t0_revid": 96357876,
@@ -1473,15 +1473,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2006\u20132015 edits to Aerosmith bassist Tom Hamilton's Wikipedia biography ('Hamilton first started playing guitar when his older brother Scott taught him his first chords at age 12. Tom switched to bass when he was 14 to join a local band because they had an open space at that position.') were copied word-for-word (37 consecutive words) by Rock and Roll Garage on April 21, 2021, and cited back onto Wikipedia on September 21, 2023, where the circular reference remains live at HEAD.",
-      "sha256_fingerprint": "888e14244395f903a6f40efa8115047930640a037faf67d696d86e8ed26c7833"
+      "summary": "Unsourced 2006–2015 edits to Aerosmith bassist Tom Hamilton's Wikipedia biography ('Hamilton first started playing guitar when his older brother Scott taught him his first chords at age 12. Tom switched to bass when he was 14 to join a local band because they had an open space at that position.') were copied word-for-word (37 consecutive words) by Rock and Roll Garage on April 21, 2021, and cited back onto Wikipedia on September 21, 2023, where the circular reference remains live at HEAD.",
+      "sha256_fingerprint": "892bd782a1203625ff5f1aa5dbe54b6386a6d0f7682b23682c0389e7362b4d73"
     },
     {
       "cito_id": "CITO-10264",
       "monograph_slug": "zak-starkey-sunny-heights-tittenhurst-highgate-rockandrollgarage",
       "wikipedia_article": "Zak Starkey",
       "pageid": 228830,
-      "cohort": "Wave 18 \u2014 Vector A/B: Five-Year [citation needed] Laundering via Verbatim Listicle Copy (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+      "cohort": "Wave 18 — Vector A/B: Five-Year [citation needed] Laundering via Verbatim Listicle Copy (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
       "claim_text": "He grew up at Sunny Heights at St George's Hill in Surrey and Tittenhurst Park at Sunninghill, Berkshire, and attended Highgate School in London until 1981.",
       "t0_date": "2013-05-18",
       "t0_revid": 555701515,
@@ -1497,14 +1497,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced May 2013 edit to drummer Zak Starkey's Wikipedia biography naming his childhood homes ('Sunny Heights at St George's Hill in Surrey and Tittenhurst Park at Sunninghill, Berkshire'), later combined with 'and attended Highgate School in London until 1981' and tagged {{cn|date=February 2018}}, was copied nearly verbatim by Rock and Roll Garage on September 14, 2020, and cited back on April 1, 2023 to clear the five-year [citation needed] tag.",
-      "sha256_fingerprint": "80fd805b3c08b1d0e3b47e8fd8e062fbd56520280f6b98b85fa8843b19f9618f"
+      "sha256_fingerprint": "d8edfe9942373198e01cc53f35941ba977a1db2acdf82234031cefd06bf7c683"
     },
     {
       "cito_id": "CITO-10265",
       "monograph_slug": "supersonic-oasis-lowest-peaking-single-rockandrollgarage",
       "wikipedia_article": "Supersonic (Oasis song)",
       "pageid": 1745206,
-      "cohort": "Wave 18 \u2014 Vector B: 92-Word Double-Paragraph Paste with Duplicated-Date Stitch (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+      "cohort": "Wave 18 — Vector B: 92-Word Double-Paragraph Paste with Duplicated-Date Stitch (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
       "claim_text": "However, \"Supersonic\" remained the band's lowest-peaking single until 2015, when \"Half the World Away\" debuted at number 56.",
       "t0_date": "2017-09-14",
       "t0_revid": 800514441,
@@ -1519,15 +1519,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced September 2017 edit to Oasis's 'Supersonic (Oasis song)' Wikipedia article ranking the track as 'the band's second lowest-peaking single, after Half The World Away which peaked at 56' (alongside an unsourced UK sales comparison) was pasted verbatim inside a 92-word two-paragraph block\u2014complete with a duplicated 'released on 11 April 1994' stitch\u2014at the bottom of a January 2019 Rock and Roll Garage article about Lars Ulrich, which was then cited back onto 'Supersonic (Oasis song)' in June 2022 and remains live on two claims at HEAD.",
-      "sha256_fingerprint": "dc1d82e383a53159d0d2c4dc8875e5f15f41c88809aa54b591a9919782c15495"
+      "summary": "An unsourced September 2017 edit to Oasis's 'Supersonic (Oasis song)' Wikipedia article ranking the track as 'the band's second lowest-peaking single, after Half The World Away which peaked at 56' (alongside an unsourced UK sales comparison) was pasted verbatim inside a 92-word two-paragraph block—complete with a duplicated 'released on 11 April 1994' stitch—at the bottom of a January 2019 Rock and Roll Garage article about Lars Ulrich, which was then cited back onto 'Supersonic (Oasis song)' in June 2022 and remains live on two claims at HEAD.",
+      "sha256_fingerprint": "5966ec69911198d286f1ced48c1a9f1933b0f3272eae999a973b0c03ab60ab55"
     },
     {
       "cito_id": "CITO-10266",
       "monograph_slug": null,
       "wikipedia_article": "Donny Osmond",
       "pageid": 726651,
-      "cohort": "Wave 18 \u2014 Vector B: Cross-Article/Cross-Wiki Music Blog Echo",
+      "cohort": "Wave 18 — Vector B: Cross-Article/Cross-Wiki Music Blog Echo",
       "claim_text": "Osmond was the guest vocalist on Dweezil Zappa's star-studded version of the Bee Gees' 'Stayin' Alive' which appeared on Zappa's 1991 album Confessions.",
       "t0_date": "2007-10-04",
       "t0_revid": 162306175,
@@ -1543,14 +1543,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Unsourced since October 2007 on Donny Osmond (revid 162306175); Rock and Roll Garage (2017-12-14) pasted Dweezil Zappa's English Wikipedia biography (revid 813120808) and Zappa Wiki Jawaka verbatim and was cited back onto Donny Osmond on September 28, 2025 (revid 1313759388, live at HEAD 1391472939). Logged as Tier-2 cross-wiki echo because Osmond's 1991 Confessions vocal credit is primary album metadata and T1 copied sister wiki text rather than Donny Osmond's phrasing.",
-      "sha256_fingerprint": "ec46de506b60b40a3b91883511109766b809b2e53ed71eafeddaa116055380af"
+      "sha256_fingerprint": "6fbbe3e16f253169c8dc21ba3eb38297b1be8d037f96213057ca249b88f34c3c"
     },
     {
       "cito_id": "CITO-10267",
       "monograph_slug": null,
       "wikipedia_article": "Dave Mustaine",
       "pageid": 61020,
-      "cohort": "Wave 18 \u2014 Vector B: Cross-Article Music Blog Echo",
+      "cohort": "Wave 18 — Vector B: Cross-Article Music Blog Echo",
       "claim_text": "The original version of the \"Symphony of Destruction\" video was edited due to its depiction of a political leader being assassinated;",
       "t0_date": "2006-04-07",
       "t0_revid": 47462922,
@@ -1566,14 +1566,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Rock and Roll Garage's January 2018 isolated-guitar post copied sister Wikipedia article Symphony of Destruction (revid 803019761) nearly word-for-word regarding the edited political-assassination scene and was attached to Dave Mustaine's unsourced April 2006 sentence (revid 47462922) at revid 1090402895 (2022-05-29, live at HEAD 1389303654); MTV's edit of the video was independently reported in The Washington Post (1992-09-30).",
-      "sha256_fingerprint": "3a99943a6977cf84c6f0250fd1062cc19099ce423ee5c9dc2dd4ab2dbc1afa13"
+      "sha256_fingerprint": "a3bc00f5500de393bd0112acd0508f09443f3bff9e0f007ccae1aae0aed37fea"
     },
     {
       "cito_id": "CITO-10268",
       "monograph_slug": null,
       "wikipedia_article": "Lady Madonna",
       "pageid": 2243623,
-      "cohort": "Wave 18 \u2014 Vector B: Book-to-Wikipedia-to-Press Source-Swap Echo",
+      "cohort": "Wave 18 — Vector B: Book-to-Wikipedia-to-Press Source-Swap Echo",
       "claim_text": "Domino's 1956 hit \"Blue Monday\" conveys the plight of a working man through each day of the week, while \"Lady Madonna\" does the same from a female perspective.",
       "t0_date": "2014-01-31",
       "t0_revid": 593209587,
@@ -1589,14 +1589,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Revision 593209587 (2014-01-31) introduced the 'Blue Monday' comparison sourced at birth to David Rowley's All Together Now (2013); uDiscoverMusic (originally published 2015-09-07 per December 2016 Wayback snapshot, later CMS-redated) echoed Wikipedia's exact wording ('the feelings of a hard-working man over each day of the week, whereas Lady Madonna imagines the situation from a woman's perspective') and replaced Rowley's book at revid 873539073 (2018-12-13, 'better source'). Excluded from Tier-1 monograph promotion because unsourced_at_birth is false.",
-      "sha256_fingerprint": "a3486093cc36a359af2496d335253d608312d081676a9238d126e776d825caed"
+      "sha256_fingerprint": "5e915d295645f3dd77501be4d442562b87f40313cc06b29091832ac4d7bfd88c"
     },
     {
       "cito_id": "CITO-10269",
       "monograph_slug": null,
       "wikipedia_article": "Hartmann's mountain zebra",
       "pageid": 7564747,
-      "cohort": "Wave 18 \u2014 Vector A: Domain-Migration CMS Redating Falsification",
+      "cohort": "Wave 18 — Vector A: Domain-Migration CMS Redating Falsification",
       "claim_text": "They are agile climbers and are able to live in arid conditions and steep mountainous country.",
       "t0_date": "2007-12-10",
       "t0_revid": 177073270,
@@ -1612,14 +1612,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_C1_CMS_REDATE",
       "summary": "Falsified by Blind Red-Team Wayback CDX audit: although animalcorner.org's WordPress JSON-LD reports datePublished 2015-02-26 (7.2 years after Wikipedia T0 revid 177073270 on 2007-12-10), legacy domain animalcorner.co.uk/wildlife/zebra/zebra_mountain.html already carried the exact verbatim sentence in an HTTP 200 Wayback snapshot on 2007-10-11 (60 days before Wikipedia T0). Reverse copy masked by a 2015 domain/CMS migration.",
-      "sha256_fingerprint": "6811d833eee39969bb10977a86d5232b789c507e02bbdc2364a8c7761172c25d"
+      "sha256_fingerprint": "83d223ead8024e4eb023b5955a8092d01b6149cf93bcf437567127f98ff77ec1"
     },
     {
       "cito_id": "CITO-10270",
       "monograph_slug": null,
       "wikipedia_article": "Christina, Queen of Sweden",
       "pageid": 49613,
-      "cohort": "Wave 18 \u2014 Vector C: Biographical Trivia & Unsupported Parenthetical Drift",
+      "cohort": "Wave 18 — Vector C: Biographical Trivia & Unsupported Parenthetical Drift",
       "claim_text": "In fact, her permanent bed-head became her trademark look in paintings.",
       "t0_date": "2008-10-08",
       "t0_revid": 243859749,
@@ -1635,14 +1635,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "While Factinate (2019-04-05) paraphrases the preceding 2008 uncombed-hair / hurried-dressing / men's-shoes triad (also attested in Sven Stolpe's 1966 biography), at T2 (revid 1124930161, 2022-12-01) an editor replaced 'Her unruly hair became her trademark.{{according to whom|date=July 2022}}' with '(In fact, her permanent bed-head became her trademark look in paintings.<ref>...factinate...</ref>)', even though Factinate never mentions 'bed-head', 'trademark', 'unruly', or portrait hair.",
-      "sha256_fingerprint": "9d7926e7b9774532731878816616f1ddf8a50dc7709a7672b2c5841d2fb4b2f7"
+      "sha256_fingerprint": "94f282393e2cb61b997605aabac150512f8a9c4ed3f5521974c14b096337397f"
     },
     {
       "cito_id": "CITO-10271",
       "monograph_slug": null,
       "wikipedia_article": "English Spot",
       "pageid": 15885930,
-      "cohort": "Wave 18 \u2014 Vector A: Partial/Mismatched Breed Reference",
+      "cohort": "Wave 18 — Vector A: Partial/Mismatched Breed Reference",
       "claim_text": "It is thought to be a relative of the Checkered Giant due to their shared physical features, such as cheek spots, butterflies, eye circles, colored ears, and a herringbone.",
       "t0_date": "2008-02-22",
       "t0_revid": 193157518,
@@ -1658,14 +1658,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Attached at revid 1169393961 (2023-08-08) to a sentence claiming English Spot rabbits are related to the Checkered Giant, Animal Corner (2020-10-07) never mentions Checkered Giants and merely lists standard ARBA show markings without echoing Wikipedia's prose.",
-      "sha256_fingerprint": "d617ae9ff24d74a76184f6f46e12c67a764f10e7c38bb44585d8683348bfb6d6"
+      "sha256_fingerprint": "da5d53a6cbf07dd30e931a3fed583617d421f82a3a0a24eebc337dd0d3e26714"
     },
     {
       "cito_id": "CITO-10272",
       "monograph_slug": null,
       "wikipedia_article": "Buddy Joe Hooker",
       "pageid": 6792619,
-      "cohort": "Wave 18 \u2014 Vector C: Subject-Absent Tail-Clause Reference",
+      "cohort": "Wave 18 — Vector C: Subject-Absent Tail-Clause Reference",
       "claim_text": "He was also on The Dating Game in 1969 with Farrah Fawcett, which broke out into a staged fight.",
       "t0_date": "2018-08-23",
       "t0_revid": 856253333,
@@ -1681,14 +1681,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Full-text audit of TheList.com (2020-06-22) confirms zero occurrences of 'Buddy' or 'Hooker'; attached at revid 973776590 (2020-08-19) solely to verify that Farrah Fawcett's 1969 Dating Game fistfight was staged while leaving Hooker's participation unverified by that source.",
-      "sha256_fingerprint": "51add6e79ec5f501187d767d0258df9f6cd5d2bf7b33a1dd108a771d385e48d1"
+      "sha256_fingerprint": "dacc2105d6882107befc4f308d920775ad04204aafd2525a5ae6be6bf1084c97"
     },
     {
       "cito_id": "CITO-10273",
       "monograph_slug": null,
       "wikipedia_article": "Belgian Hare",
       "pageid": 21551768,
-      "cohort": "Wave 18 \u2014 Vector A: Pre-T0 Breed Nickname Negative Control",
+      "cohort": "Wave 18 — Vector A: Pre-T0 Breed Nickname Negative Control",
       "claim_text": "As a result of their active personality, they have been called \"the poor man's racehorse\".",
       "t0_date": "2009-02-15",
       "t0_revid": 270963206,
@@ -1704,14 +1704,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: page-creation revid 270963206 (2009-02-15) cited Central Pets at birth, and a December 6, 2005 Wayback snapshot of Central Pets already documented the nickname 'the poor man's racehorse' more than three years before Wikipedia.",
-      "sha256_fingerprint": "207b187601316531d701c10a10392b4f4e22e00ecbd39ecdd9aba45831460f5d"
+      "sha256_fingerprint": "ffe3f3f5fbdbbaf8dcb6477bbd290c435a24be6dd0b190a25123bdae98af9827"
     },
     {
       "cito_id": "CITO-10274",
       "monograph_slug": null,
       "wikipedia_article": "Agelenopsis",
       "pageid": 289696,
-      "cohort": "Wave 18 \u2014 Vector A: Pre-T0 Taxonomic Etymology Negative Control",
+      "cohort": "Wave 18 — Vector A: Pre-T0 Taxonomic Etymology Negative Control",
       "claim_text": "The genus name is a combination of Agelena (Eurasian grass spiders), a genus of similar spiders, and Greek -opsis \"to look like\".",
       "t0_date": "2010-04-04",
       "t0_revid": 353900239,
@@ -1727,15 +1727,15 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: Animal Corner (2022-07-20) shares zero 6-grams with Wikipedia, omits Wikipedia's '(Eurasian grass spiders)' interpolation, and explicitly cites H. D. Cameron's 2005 spider etymology chapter.",
-      "sha256_fingerprint": "01bd26259035fd4ee6fc16d42e2632b53dda7038d80ec5a523c13e1e6c3a2dd2"
+      "sha256_fingerprint": "f7b29c50a65b70a8d266f0479fc8bc05c3e1bb3f364f67626d1bdf7636d93b76"
     },
     {
       "cito_id": "CITO-10275",
       "monograph_slug": null,
       "wikipedia_article": "Masamune",
       "pageid": 569890,
-      "cohort": "Wave 18 \u2014 Vector A: Pre-T0 Historical Fact Negative Control",
-      "claim_text": "It was made a Japanese National Treasure (Kokuh\u014d) in 1939.",
+      "cohort": "Wave 18 — Vector A: Pre-T0 Historical Fact Negative Control",
+      "claim_text": "It was made a Japanese National Treasure (Kokuhō) in 1939.",
       "t0_date": "2006-12-30",
       "t0_revid": 97267495,
       "t1_stated_date": "2017-03-14",
@@ -1749,15 +1749,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control: the 1939 National Treasure (Kokuh\u014d) designation of the Honjo Masamune is an authentic Japanese statutory record derived at T0 (revid 97267495, 2006-12-30) from Jim Kurrasch's archived 2003 Japanese Sword Society newsletter, with zero 6-gram prose echo in History Collection (2017-03-14).",
-      "sha256_fingerprint": "a441a324adecd233007b4a869d331276f3a65e03572fe8f7a85f044797ef63d7"
+      "summary": "Negative control: the 1939 National Treasure (Kokuhō) designation of the Honjo Masamune is an authentic Japanese statutory record derived at T0 (revid 97267495, 2006-12-30) from Jim Kurrasch's archived 2003 Japanese Sword Society newsletter, with zero 6-gram prose echo in History Collection (2017-03-14).",
+      "sha256_fingerprint": "1c91f433d883a67a2756943df8dde968e5822e944a2ea54a22dbeda446180c6a"
     },
     {
       "cito_id": "CITO-10276",
       "monograph_slug": null,
       "wikipedia_article": "Satellite (P.O.D. album)",
       "pageid": 973736,
-      "cohort": "Wave 18 \u2014 Vector B: Pre-T0 Label Sales Press-Release Negative Control",
+      "cohort": "Wave 18 — Vector B: Pre-T0 Label Sales Press-Release Negative Control",
       "claim_text": "It spent five consecutive weeks in the top 10 of that chart, and went on to sell over three million copies in the U.S., and over seven million worldwide.",
       "t0_date": "2012-07-12",
       "t0_revid": 501930036,
@@ -1773,14 +1773,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: RIAA triple-platinum US certification (2002) and 7-million worldwide Atlantic promotional figures circulated in 2006 press copy prior to Wikipedia revid 501930036 (2012-07-12), and uDiscoverMusic's June 2015 album announcement reflects standard label publicity copy without Wikipedia phrasing.",
-      "sha256_fingerprint": "615360a3bd0ba9903ebb7c9c5f1c02e63c3a079820e352d2eef99bc93f9beded"
+      "sha256_fingerprint": "87a0a8049b3964723c963a3a765221e766ec2e4b65e0d2073def98a7f90e117e"
     },
     {
       "cito_id": "CITO-10277",
       "monograph_slug": null,
       "wikipedia_article": "Dear John letter",
       "pageid": 1573379,
-      "cohort": "Wave 18 \u2014 Vector C: Pre-T0 Slang Dictionary Negative Control",
+      "cohort": "Wave 18 — Vector C: Pre-T0 Slang Dictionary Negative Control",
       "claim_text": "The letter may be the source for the phrase \"that's all she wrote\", which means \"there is nothing left to say\".",
       "t0_date": "2015-07-01",
       "t0_revid": 669447499,
@@ -1796,14 +1796,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: the WWII soldier / Dear John letter folk-etymology anecdote for 'that's all she wrote' predates Wikipedia's July 2015 addition (revid 669447499) by more than half a century, appearing in Wentworth & Flexner's Dictionary of American Slang (1960) and 2010 etymology blogs.",
-      "sha256_fingerprint": "a90272488a583b3c6c47b8685c09d4ce5b877d903b04b86afccc46da20976011"
+      "sha256_fingerprint": "d44590e49b5990fca1aa8e8eae6a4c7f685de071b95e559ca662ab94169bdedb"
     },
     {
       "cito_id": "CITO-10278",
       "monograph_slug": null,
       "wikipedia_article": "Fast and Loose (con game)",
       "pageid": 1581171,
-      "cohort": "Wave 18 \u2014 Vector C: Pre-T0 Lexicographical Negative Control",
+      "cohort": "Wave 18 — Vector C: Pre-T0 Lexicographical Negative Control",
       "claim_text": "The term \"playing fast and loose\" now means to be deceitful, unreliable, immoral, or reckless.",
       "t0_date": "2005-03-08",
       "t0_revid": 11657800,
@@ -1818,15 +1818,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control: page-creation revid 11657800 (2005-03-08) was adapted directly from the 1911 Encyclop\u00e6dia Britannica, while Grammarist (2018-05-08) independently cites Tottel's Miscellany (1557) and Shakespeare's King John (1595), neither of which was named in Wikipedia's 2005 text.",
-      "sha256_fingerprint": "1149e50d547c9aacdfd5aa4e05bac2a56e5f94fffa6860e5ae1f25a40d78a759"
+      "summary": "Negative control: page-creation revid 11657800 (2005-03-08) was adapted directly from the 1911 Encyclopædia Britannica, while Grammarist (2018-05-08) independently cites Tottel's Miscellany (1557) and Shakespeare's King John (1595), neither of which was named in Wikipedia's 2005 text.",
+      "sha256_fingerprint": "95d5f2a16b91eb01d17a9dad553f65014fa37615ffdd51a74f7a663995497be0"
     },
     {
       "cito_id": "CITO-10279",
       "monograph_slug": null,
       "wikipedia_article": "Chiang Wei-kuo",
       "pageid": 412959,
-      "cohort": "Wave 18 \u2014 Vector C: Pre-T0 Military Biography Negative Control",
+      "cohort": "Wave 18 — Vector C: Pre-T0 Military Biography Negative Control",
       "claim_text": "Chiang served in the Wehrmacht before fighting in the Second Sino-Japanese War and Chinese Civil War.",
       "t0_date": "2011-04-17",
       "t0_revid": 424480548,
@@ -1841,15 +1841,15 @@
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control: Chiang Wei-kuo's 1936\u20131939 Kriegsschule and Wehrmacht officer-candidate training in Munich is a standard historical fact documented in Gary J. Bjorge (2004) and Sino-German military historiography long before History Defined (2023-02-04).",
-      "sha256_fingerprint": "02eb33fdc2d4690d8131cd329d9bad719d375f57fad5cc2b877c9349652dde58"
+      "summary": "Negative control: Chiang Wei-kuo's 1936–1939 Kriegsschule and Wehrmacht officer-candidate training in Munich is a standard historical fact documented in Gary J. Bjorge (2004) and Sino-German military historiography long before History Defined (2023-02-04).",
+      "sha256_fingerprint": "c867aa88d6a36e6d964244a9d2537d844acb753aea1ad2046e831ba9d25b67ca"
     },
     {
       "cito_id": "CITO-10280",
       "monograph_slug": "andrew-carnegie-whitfield-plane-wreckage-historicmysteries",
       "wikipedia_article": "Andrew Carnegie Whitfield",
       "pageid": 8010084,
-      "cohort": "Wave 19 \u2014 Vector A: Explicit 'Wikipedia, Pulled 2/28/13' Footer Re-Cited on Wikipedia (Wikipedia -> Historic Mysteries -> Wikipedia)",
+      "cohort": "Wave 19 — Vector A: Explicit 'Wikipedia, Pulled 2/28/13' Footer Re-Cited on Wikipedia (Wikipedia -> Historic Mysteries -> Wikipedia)",
       "claim_text": "Although a thorough search of the coastal areas surrounding Long Island was conducted, no plane wreckage was ever discovered.",
       "t0_date": "2006-11-19",
       "t0_revid": 88743455,
@@ -1864,15 +1864,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Created completely unsourced on November 19, 2006 (revid 88743455, zero inline footnotes), English Wikipedia's Andrew Carnegie Whitfield article was scraped on February 28, 2013 by Historic Mysteries\u2014which explicitly printed 'Sources: ... Wikipedia, various articles, pulled 2/28/13' in its article footer\u2014and that Wikipedia-sourced page was cited back onto Andrew Carnegie Whitfield on August 24, 2019 (revid 912284415), remaining live at HEAD.",
-      "sha256_fingerprint": "32f0710ebf677798f09211669527552d33b35f885548d73355f7ebea068ef392"
+      "summary": "Created completely unsourced on November 19, 2006 (revid 88743455, zero inline footnotes), English Wikipedia's Andrew Carnegie Whitfield article was scraped on February 28, 2013 by Historic Mysteries—which explicitly printed 'Sources: ... Wikipedia, various articles, pulled 2/28/13' in its article footer—and that Wikipedia-sourced page was cited back onto Andrew Carnegie Whitfield on August 24, 2019 (revid 912284415), remaining live at HEAD.",
+      "sha256_fingerprint": "c703222b52e51838489f9bad04e7c21f359704aac82e5a17a48512994ec4966c"
     },
     {
       "cito_id": "CITO-10281",
       "monograph_slug": "colin-evans-welsh-spiritualist-levitate-allthatsinteresting",
       "wikipedia_article": "Colin Evans (medium)",
       "pageid": 38782142,
-      "cohort": "Wave 19 \u2014 Vector A: Unsourced Lead Nationality & Definition Echo (Wikipedia -> All That's Interesting -> Wikipedia)",
+      "cohort": "Wave 19 — Vector A: Unsourced Lead Nationality & Definition Echo (Wikipedia -> All That's Interesting -> Wikipedia)",
       "claim_text": "Colin Evans was an early 20th-century Welsh spiritualist medium who claimed to have the ability to levitate but was discovered to be a fraud.",
       "t0_date": "2013-03-11",
       "t0_revid": 543446296,
@@ -1887,15 +1887,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Created on March 11, 2013 (revid 543446296) with an unsourced lead sentence calling London s\u00e9ance photographer Colin Evans 'an early 20th-century Welsh Spiritualist medium who claimed to have the ability to levitate' (with zero pre-2013 archival evidence attesting 'Welsh'), the article's opening definition was copied nearly word-for-word by All That's Interesting on October 20, 2017 and cited straight back onto that lead sentence on August 18, 2018 (revid 855479561), remaining live at HEAD.",
-      "sha256_fingerprint": "cd482a18a612264412623f390db65cd0b70c163eafeeb89b203fb4c1931180d9"
+      "summary": "Created on March 11, 2013 (revid 543446296) with an unsourced lead sentence calling London séance photographer Colin Evans 'an early 20th-century Welsh Spiritualist medium who claimed to have the ability to levitate' (with zero pre-2013 archival evidence attesting 'Welsh'), the article's opening definition was copied nearly word-for-word by All That's Interesting on October 20, 2017 and cited straight back onto that lead sentence on August 18, 2018 (revid 855479561), remaining live at HEAD.",
+      "sha256_fingerprint": "b8cdada9854ad660014325a4992d7edc72000433a45a2287a7a4e8a5dd6e49f6"
     },
     {
       "cito_id": "CITO-10282",
       "monograph_slug": "neve-campbell-first-starring-role-catwalk-faroutmagazine",
       "wikipedia_article": "Neve Campbell",
       "pageid": 83049,
-      "cohort": "Wave 19 \u2014 Vector B: 16-Year Unsourced Lead Sentence Verbatim Listicle Copy (Wikipedia -> Far Out Magazine -> Wikipedia)",
+      "cohort": "Wave 19 — Vector B: 16-Year Unsourced Lead Sentence Verbatim Listicle Copy (Wikipedia -> Far Out Magazine -> Wikipedia)",
       "claim_text": "Her first starring role was as Daisy in the Canadian drama series Catwalk.",
       "t0_date": "2004-09-19",
       "t0_revid": 6071249,
@@ -1911,14 +1911,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Originated unsourced on September 19, 2004 (revid 6071249) and refined by January 9, 2014 (revid 589920763) into the 12-word sentence 'Her first starring role was as Daisy in the Canadian drama series Catwalk', Neve Campbell's Wikipedia early-career line was copied word-for-word by Far Out Magazine on November 11, 2020 (just three days after T1-1d revid 987646627) and cited back onto that exact sentence on August 24, 2021 (revid 1040440331), remaining live at HEAD.",
-      "sha256_fingerprint": "c62ff8c843f7ac23772d8a4e31be461920350a75215de0222139e9c5e96a0399"
+      "sha256_fingerprint": "a09219270ea6f2d3bccabcfb84119303a56bb9098def14b6b4b0364d0613f6c5"
     },
     {
       "cito_id": "CITO-10283",
       "monograph_slug": "live-aid-bowie-jagger-transatlantic-duet-faroutmagazine",
       "wikipedia_article": "Live Aid",
       "pageid": 143446,
-      "cohort": "Wave 19 \u2014 Vector B: 16-Year Unsourced Concert Lore & 7-Nation Lead Scrape (Wikipedia -> Far Out Magazine -> Wikipedia)",
+      "cohort": "Wave 19 — Vector B: 16-Year Unsourced Concert Lore & 7-Nation Lead Scrape (Wikipedia -> Far Out Magazine -> Wikipedia)",
       "claim_text": "Mick Jagger and David Bowie intended to perform a transatlantic duet, with Bowie in London and Jagger in Philadelphia.",
       "t0_date": "2004-03-20",
       "t0_revid": 2840224,
@@ -1933,15 +1933,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Introduced unsourced on March 20, 2004 (revid 2840224) and refined on September 14, 2008 (revid 238431290) to state that Mick Jagger and David Bowie intended to perform an intercontinental duet 'with Bowie in London and Jagger in Philadelphia', Live Aid's unsourced duet passage\u2014alongside 70+ verbatim words from Live Aid's lead including its exact seven-country broadcast order\u2014was scraped by Far Out Magazine on June 24, 2020 and cited back onto the duet sentence on July 14, 2021 (revid 1033562118), remaining live at HEAD.",
-      "sha256_fingerprint": "c3b6d8ed7b8857327753dfbeeedd81c8cc373001aa33f52040ff0ba3fa1809c9"
+      "summary": "Introduced unsourced on March 20, 2004 (revid 2840224) and refined on September 14, 2008 (revid 238431290) to state that Mick Jagger and David Bowie intended to perform an intercontinental duet 'with Bowie in London and Jagger in Philadelphia', Live Aid's unsourced duet passage—alongside 70+ verbatim words from Live Aid's lead including its exact seven-country broadcast order—was scraped by Far Out Magazine on June 24, 2020 and cited back onto the duet sentence on July 14, 2021 (revid 1033562118), remaining live at HEAD.",
+      "sha256_fingerprint": "948fe7e0cb98ab0665849424b3b4ac48c622f6615c3ec7ca62ed0adf700e3e96"
     },
     {
       "cito_id": "CITO-10284",
       "monograph_slug": null,
       "wikipedia_article": "Highway to Hell",
       "pageid": 196946,
-      "cohort": "Wave 19 \u2014 Vector B: Off-Claim Lead Scrape Attached to Unrelated Book Quote",
+      "cohort": "Wave 19 — Vector B: Off-Claim Lead Scrape Attached to Unrelated Book Quote",
       "claim_text": "Former AC/DC manager Michael Browning recalls in the 1994 book Highway to Hell: The Life and Times of AC/DC Legend Bon Scott, \"I got a phone call from Malcolm in Florida, to say, 'This guy's hopeless, do something, he's trying to talk us into recording that Spencer Davis song,' 'Gimme Some Lovin',' 'I'm a Man,' whatever it was.\"",
       "t0_date": "2011-04-25",
       "t0_revid": 425816233,
@@ -1957,15 +1957,15 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Although Rock and Roll Garage (2022-01-31) copied 44+ words of Highway to Hell's Wikipedia lead verbatim, at T2 (revid 1105004756, 2022-08-18) the citation was attached strictly to a 1994 Michael Browning book quotation ('Gimme Some Lovin', I'm a Man') that does not appear in Rock and Roll Garage (which quotes a 2003 Guitar World interview instead).",
-      "sha256_fingerprint": "cd8ad2b4c9d1c3442ce9339efd644a26e1f57e88a5b009de967d3b9706cd8737"
+      "sha256_fingerprint": "834f581584327b1621290f753f0ff4e1c4e0f82b0da092f56002c8bd7e3e6169"
     },
     {
       "cito_id": "CITO-10285",
       "monograph_slug": null,
-      "wikipedia_article": "W\u00fcrzel",
+      "wikipedia_article": "Würzel",
       "pageid": 2292844,
-      "cohort": "Wave 19 \u2014 Vector B: Obituary Bio-Scrape Attached Only to Breaking Death Sentence",
-      "claim_text": "On 9 July 2011, Tim Butcher, Mot\u00f6rhead leader Lemmy's longtime bass technician, reported that W\u00fcrzel has died. The cause of death was ventricular fibrillation and was triggered by cardiomyopathy.",
+      "cohort": "Wave 19 — Vector B: Obituary Bio-Scrape Attached Only to Breaking Death Sentence",
+      "claim_text": "On 9 July 2011, Tim Butcher, Motörhead leader Lemmy's longtime bass technician, reported that Würzel has died. The cause of death was ventricular fibrillation and was triggered by cardiomyopathy.",
       "t0_date": "2007-04-02",
       "t0_revid": 119706970,
       "t1_stated_date": "2011-07-10",
@@ -1979,15 +1979,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
-      "summary": "Combined Trap B / Trap F control: Ultimate Classic Rock's July 10, 2011 obituary copied W\u00fcrzel's 2007 Wikipedia biography (British Army corporal, Bastard and Warfare, scarecrow hair), but at T2 (revid 438766483, 52 minutes post-publish) and live HEAD (1384948264) the footnote is attached solely to the breaking July 9, 2011 death announcement rather than the echoed biography.",
-      "sha256_fingerprint": "017654376383fe143b780c4d05a531c1f9f946a7e003c406d76cfbb96972fa86"
+      "summary": "Combined Trap B / Trap F control: Ultimate Classic Rock's July 10, 2011 obituary copied Würzel's 2007 Wikipedia biography (British Army corporal, Bastard and Warfare, scarecrow hair), but at T2 (revid 438766483, 52 minutes post-publish) and live HEAD (1384948264) the footnote is attached solely to the breaking July 9, 2011 death announcement rather than the echoed biography.",
+      "sha256_fingerprint": "59e5b27ba288eab2236e475d4aea8781a624e7d842859e081c1876e5951adcdd"
     },
     {
       "cito_id": "CITO-10286",
       "monograph_slug": null,
       "wikipedia_article": "Zack de la Rocha",
       "pageid": 222024,
-      "cohort": "Wave 19 \u2014 Vector A: Adjacent-Sentence Footnote Drift",
+      "cohort": "Wave 19 — Vector A: Adjacent-Sentence Footnote Drift",
       "claim_text": "Zacharias Manuel de la Rocha was born in Long Beach, California, on January 12, 1970, to Robert \"Beto\" de la Rocha, and Olivia Lorryne Carter.",
       "t0_date": "2013-06-03",
       "t0_revid": 558081833,
@@ -2003,14 +2003,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Falsified by T2 diff inspection: at revid 984919412 (2020-10-22) and live HEAD (1391570444), Grunge is attached only to the Long Beach birth sentence, while the proposed parents'-divorce / Irvine sentence was already sourced to Rolling Stone (November 25, 1999) before T1.",
-      "sha256_fingerprint": "636f2fbd5abaa8c6cc6b9361b3ca56c3100267865942ed4f90c581de4a8d0dd3"
+      "sha256_fingerprint": "01116e992148e25476cec68da5c0eb11de0fdc2f45b1dcab4d2bc01a1c347705"
     },
     {
       "cito_id": "CITO-10287",
       "monograph_slug": null,
       "wikipedia_article": "Criss Angel",
       "pageid": 2279619,
-      "cohort": "Wave 19 \u2014 Vector A: Adjacent-Sentence Footnote Drift",
+      "cohort": "Wave 19 — Vector A: Adjacent-Sentence Footnote Drift",
       "claim_text": "Angeldust released its debut album Musical Conjurings From the World of Illusion in 1998.",
       "t0_date": "2014-02-26",
       "t0_revid": 597269977,
@@ -2026,14 +2026,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Falsified by T2 diff inspection: Grunge (2020-09-28) explicitly attributes the 1998 Angeldust album to MTV (2006) and at T2 (revid 982187467) is attached solely to an earlier sentence about Criss Angel's 1989 hair-metal band rather than the 1998 Angeldust sentence.",
-      "sha256_fingerprint": "85aed81b35a30e1d688c09d358eb1e1e4758dc7b3afa04af8bf9699cc9ef738c"
+      "sha256_fingerprint": "bfec593d4db6e05f86fd3e9137275cec568ff41531ddbe16d9d597dcd2acf3f9"
     },
     {
       "cito_id": "CITO-10288",
       "monograph_slug": null,
       "wikipedia_article": "Aftermath Entertainment",
       "pageid": 529697,
-      "cohort": "Wave 19 \u2014 Vector C: Post-Citation Year & Clause Drift",
+      "cohort": "Wave 19 — Vector C: Post-Citation Year & Clause Drift",
       "claim_text": "That same year, Compton rapper The Game signed with the label in 2002 through a joint venture with 50 Cent's G-Unit Records, after a negotiation between Dre and Iovine.",
       "t0_date": "2005-01-18",
       "t0_revid": 9450978,
@@ -2049,14 +2049,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "TheThings (2020-05-20) does not copy Wikipedia's 'joint venture' phrasing and explicitly dates The Game's Aftermath signing to 2003 (and G-Unit alignment to late 2003), whereas Wikipedia HEAD (1391574732, carrying {{better source needed|date=May 2024}}) drifted to 'signed with the label in 2002' and extrapolated 'after a negotiation between Dre and Iovine'.",
-      "sha256_fingerprint": "320ca16eca1e64b6b2b4ee940b80629519cafdb0119c862a64a5da5b28913956"
+      "sha256_fingerprint": "34872bcc8bbd3c8315cc1c3a5a5b0b1a0a8fe39cda03ce1ee4ae218abe6b78a1"
     },
     {
       "cito_id": "CITO-10289",
       "monograph_slug": null,
       "wikipedia_article": "Sweet Home Alabama",
       "pageid": 917873,
-      "cohort": "Wave 19 \u2014 Vector B: Post-Citation Factual Distortion",
+      "cohort": "Wave 19 — Vector B: Post-Citation Factual Distortion",
       "claim_text": "American heavy metal band Metallica also used the intro riff for their 1983 song \"The Four Horsemen\", which gained controversy as the riff was used without permission from the band.",
       "t0_date": "2021-10-01",
       "t0_revid": 1047628331,
@@ -2072,14 +2072,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
       "summary": "Rock and Roll Garage (2018-03-05) predates Wikipedia's October 1, 2021 addition (revid 1047628331) by 3.5 years and reports Dave Mustaine's Rolling Stone anecdote about inserting the riff into the middle section of 'The Four Horsemen'; subsequent Wikipedia edits distorted 'middle section' into 'intro riff' and invented 'gained controversy as the riff was used without permission' (none of which appear in T1).",
-      "sha256_fingerprint": "70bc827cd4fa90ba6276c17254edc67394ac14c5b6b81929d74db1c01499e633"
+      "sha256_fingerprint": "42276deed29b98e0ae6da5c1b5f745b588631cb22f900209158cd58278d90b12"
     },
     {
       "cito_id": "CITO-10290",
       "monograph_slug": null,
       "wikipedia_article": "Hulk Hogan",
       "pageid": 301775,
-      "cohort": "Wave 19 \u2014 Vector C: Primary 1995 Album Credits Negative Control",
+      "cohort": "Wave 19 — Vector C: Primary 1995 Album Credits Negative Control",
       "claim_text": "Hogan released a music CD, Hulk Rules, as Hulk Hogan and the Wrestling Boot Band, which also included Jimmy \"Mouth of the South\" Hart, his then-wife Linda and J.J Maguire.",
       "t0_date": "2006-07-21",
       "t0_revid": 65060803,
@@ -2095,14 +2095,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: Hulk Hogan did not list the four Wrestling Boot Band members prior to T2 (revid 1144484004, 2023-03-14); the four-member clause and missing-period 'J.J Maguire' spelling flowed forward from WhatCulture (2014-08-15) onto Hulk Hogan after 2023, while all four credits are authentic primary liner-note credits on Select Records' July 11, 1995 release Hulk Rules.",
-      "sha256_fingerprint": "10d8ce354b0fa8dff5674a7b6be5e1276a7045384b8ce3326af1213710031e49"
+      "sha256_fingerprint": "a383fc1c24b59b2bde42e8727ab1978719a47b6f09cddc921350df9ef9134210"
     },
     {
       "cito_id": "CITO-10291",
       "monograph_slug": null,
       "wikipedia_article": "Deadpool",
       "pageid": 184420,
-      "cohort": "Wave 19 \u2014 Vector C: Pre-T0 Comics Press Negative Control",
+      "cohort": "Wave 19 — Vector C: Pre-T0 Comics Press Negative Control",
       "claim_text": "DC Rebirth has given Harley Quinn a stalker/friend named Wayne Wilkins, a.k.a. \"Red Tool\", who is a direct parody of Deadpool.",
       "t0_date": "2017-03-11",
       "t0_revid": 769831135,
@@ -2118,14 +2118,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: Red Tool debuted in Harley Quinn #26 (March 2016) and was widely reviewed as an explicit Deadpool parody by IGN (May 2016) and Screen Rant (August 2016, already cited on Deadpool before T1), with zero distinctive phrasing overlap in Looper (2021-06-14).",
-      "sha256_fingerprint": "a99d695f6ee4c9b007832be36254d4cc5060a4c656be91496d875f66d7a434c0"
+      "sha256_fingerprint": "0c0856acc1ccf4417cb046a1dae96b8e357270da8e66d9c49183e19edb1bc32c"
     },
     {
       "cito_id": "CITO-10292",
       "monograph_slug": null,
       "wikipedia_article": "Changes in Star Wars re-releases",
       "pageid": 1002690,
-      "cohort": "Wave 19 \u2014 Vector C: Pre-T0 Entertainment Press Negative Control",
+      "cohort": "Wave 19 — Vector C: Pre-T0 Entertainment Press Negative Control",
       "claim_text": "Starting with the 2011 edition, Vader mutters \"No\" and then yells a drawn-out \"No!\", creating a parallel with his near-identical cry at the end of Revenge of the Sith.",
       "t0_date": "2018-08-28",
       "t0_revid": 856912675,
@@ -2140,15 +2140,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control: Darth Vader's added 'No!' scream on the September 2011 Return of the Jedi Blu-ray and its parallel to Revenge of the Sith were major entertainment news in August\u2013September 2011 (New York Times, CBS, PC Magazine), and Showbiz Cheat Sheet (2020-10-11) exhibits zero distinctive lexical echo of Wikipedia.",
-      "sha256_fingerprint": "881f0eeef7c33993c3ea72edecd2bb62cff5217e14d9ed5eebb065d6a2c872c7"
+      "summary": "Negative control: Darth Vader's added 'No!' scream on the September 2011 Return of the Jedi Blu-ray and its parallel to Revenge of the Sith were major entertainment news in August–September 2011 (New York Times, CBS, PC Magazine), and Showbiz Cheat Sheet (2020-10-11) exhibits zero distinctive lexical echo of Wikipedia.",
+      "sha256_fingerprint": "0271efa275e84d1665048651c7350fc6091412147313ed70320ac6a065014886"
     },
     {
       "cito_id": "CITO-10293",
       "monograph_slug": null,
       "wikipedia_article": "Deals with the Devil in popular culture",
       "pageid": 22496965,
-      "cohort": "Wave 19 \u2014 Vector B: Normal Forward Citation Negative Control",
+      "cohort": "Wave 19 — Vector B: Normal Forward Citation Negative Control",
       "claim_text": "Deals with the devil in music has been a constant figure in many genres, from classical music to heavy metal.",
       "t0_date": "2021-01-13",
       "t0_revid": 1000099392,
@@ -2164,14 +2164,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
       "summary": "Negative control: full revision bisection shows the sentence and Rock and Roll Garage footnote were added simultaneously at revid 1000099392 (2021-01-13), more than three years after Rock and Roll Garage published (2017-10-31).",
-      "sha256_fingerprint": "8604c191836d565f2f80145f0ceebeb37f2be588fb35f974f39a95d0b4854491"
+      "sha256_fingerprint": "ef0d30b246b51a410a2752f07f450a7b2ebe62a53867ab5f44602096a85511b5"
     },
     {
       "cito_id": "CITO-10294",
       "monograph_slug": null,
       "wikipedia_article": "Top of the World (Van Halen song)",
       "pageid": 14640864,
-      "cohort": "Wave 19 \u2014 Vector B: Corrective Musician Interview Negative Control",
+      "cohort": "Wave 19 — Vector B: Corrective Musician Interview Negative Control",
       "claim_text": "The song includes Toto lead guitarist Steve Lukather on background vocals.",
       "t0_date": "2020-05-08",
       "t0_revid": 955632769,
@@ -2186,15 +2186,15 @@
       "lexical_echo_level": "NONE",
       "verification_status": "independently_agent_reviewed",
       "verdict": "TRAP_A_ANACHRONISTIC_CITE",
-      "summary": "Negative control: Wikipedia's unsourced May 2020 edit (revid 955632769) erroneously claimed Steve Lukather played rhythm guitar on 'Top of the World'; Rock and Roll Garage (2020-08-15) quoted Lukather's Tone Talk interview explicitly refuting the guitar rumor ('I did some background vocals \u2013 that's all'), which T2 (revid 1011065896, 2021-03-08) used to correct Wikipedia.",
-      "sha256_fingerprint": "c4f1b33f6a488806c26f8d5928c55fe5faaee475f7bb25596fd64e14e8ed1d44"
+      "summary": "Negative control: Wikipedia's unsourced May 2020 edit (revid 955632769) erroneously claimed Steve Lukather played rhythm guitar on 'Top of the World'; Rock and Roll Garage (2020-08-15) quoted Lukather's Tone Talk interview explicitly refuting the guitar rumor ('I did some background vocals – that's all'), which T2 (revid 1011065896, 2021-03-08) used to correct Wikipedia.",
+      "sha256_fingerprint": "3fe6cc52eb8f3ce48062013da461f472cae86cc1b6b3d1a12a80c7d55526a353"
     },
     {
       "cito_id": "CITO-10295",
       "monograph_slug": "public-security-section-9-mobile-armored-riot-police-cbr",
       "wikipedia_article": "Public Security Section 9",
       "pageid": 1998495,
-      "cohort": "Wave 20 \u2014 Vector B: Manga Subtitle-to-Agency Conflation & Paired-Sentence Listicle Laundering (Wikipedia -> CBR -> Wikipedia)",
+      "cohort": "Wave 20 — Vector B: Manga Subtitle-to-Agency Conflation & Paired-Sentence Listicle Laundering (Wikipedia -> CBR -> Wikipedia)",
       "claim_text": "In the original publication of the manga, Public Security Section 9 was known as Mobile Armored Riot Police Section 9.",
       "t0_date": "2017-04-24",
       "t0_revid": 777047445,
@@ -2210,14 +2210,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
       "summary": "An unsourced April 2017 edit to Public Security Section 9 conflated the Ghost in the Shell manga's English cover subtitle ('Mobile Armored Riot Police') with the fictional agency's name to invent 'Mobile Armored Riot Police Section 9'; Comic Book Resources echoed that invented title alongside the adjacent 'Shell Squad' / 'Security Police Section 9' film sentence on April 7, 2020, and Wikipedia cited CBR back 62 days later on June 8, 2020.",
-      "sha256_fingerprint": "31cb1cd093d92d462f25edf18e8c23cd168c1ae5ae47d2774d3d944ea9bd54b1"
+      "sha256_fingerprint": "5062baabf9897b4bbf2d1301d4defb3c6263d301511142ead41dc56419fee8eb"
     },
     {
       "cito_id": "CITO-10296",
       "monograph_slug": "features-marvel-universe-vorozheika-northeast-chechnya-cbr",
       "wikipedia_article": "Features of the Marvel Universe",
       "pageid": 4483267,
-      "cohort": "Wave 20 \u2014 Vector B: Cross-Article 17-Year Parenthetical Gloss Laundering (Wikipedia -> CBR -> Wikipedia)",
+      "cohort": "Wave 20 — Vector B: Cross-Article 17-Year Parenthetical Gloss Laundering (Wikipedia -> CBR -> Wikipedia)",
       "claim_text": "Vorozheika is a fictional country to the northeast of Chechnya.",
       "t0_date": "2006-10-08",
       "t0_revid": 80306146,
@@ -2232,15 +2232,15 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced 2006 Wikipedia geographic gloss locating Marvel's fictional ex-Soviet republic Vorozheika 'to the northeast of Chechnya' (shared across Druig and Features of the Marvel Universe) was copied verbatim\u2014parenthetical and all\u2014by CBR on August 25, 2019, and cited back onto Features of the Marvel Universe on February 1, 2024.",
-      "sha256_fingerprint": "b6892785e538dea33381f9025999dd3e8c03240f8e960005bfb7712f26fc08fc"
+      "summary": "An unsourced 2006 Wikipedia geographic gloss locating Marvel's fictional ex-Soviet republic Vorozheika 'to the northeast of Chechnya' (shared across Druig and Features of the Marvel Universe) was copied verbatim—parenthetical and all—by CBR on August 25, 2019, and cited back onto Features of the Marvel Universe on February 1, 2024.",
+      "sha256_fingerprint": "c502326a449ed3105a1d4a49c94fa1c786689775952a77d61d51b989e984f786"
     },
     {
       "cito_id": "CITO-10297",
       "monograph_slug": "sledge-hammer-leonard-stern-hbo-recommendation-mentalfloss",
       "wikipedia_article": "Sledge Hammer!",
       "pageid": 870082,
-      "cohort": "Wave 20 \u2014 Vector C: 9.5-Year [citation needed] Laundering via 9-Point Listicle Mirror (Wikipedia -> Mental Floss -> Wikipedia)",
+      "cohort": "Wave 20 — Vector C: 9.5-Year [citation needed] Laundering via 9-Point Listicle Mirror (Wikipedia -> Mental Floss -> Wikipedia)",
       "claim_text": "When HBO approached Leonard Stern, former producer of Get Smart, about developing such a show, Stern recommended Alan Spencer's 'Sledge Hammer!' idea.",
       "t0_date": "2006-03-19",
       "t0_revid": 44453533,
@@ -2256,14 +2256,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Added unsourced to Sledge Hammer! on March 19, 2006 and tagged {{Citation needed|date=July 2013}}, the claim that Get Smart producer Leonard Stern recommended Alan Spencer's script to HBO was echoed in an unsourced February 11, 2018 Mental Floss listicle (9 of whose 16 facts mirrored Wikipedia's February 3, 2018 text) and cited back on January 16, 2023 to clear the 9.5-year-old [citation needed] tag.",
-      "sha256_fingerprint": "fcef223e42de775bcf5bd947e9788b44ea79113a61569b0185e5b72f678d5332"
+      "sha256_fingerprint": "3145c44692bcdb37545a4148c0a0be55e500f63e6d792c90992ba8dd70cda437"
     },
     {
       "cito_id": "CITO-10298",
       "monograph_slug": "the-everly-brothers-keep-a-lovin-me-columbia-drop-grunge",
       "wikipedia_article": "The Everly Brothers",
       "pageid": 102943,
-      "cohort": "Wave 20 \u2014 Vector A: [citation needed] Clearance via Multi-Beat Biography Echo (Wikipedia -> Grunge -> Wikipedia)",
+      "cohort": "Wave 20 — Vector A: [citation needed] Clearance via Multi-Beat Biography Echo (Wikipedia -> Grunge -> Wikipedia)",
       "claim_text": "Their 'Keep a-Lovin' Me', which Don wrote and composed, flopped, and they were dropped from the Columbia label.",
       "t0_date": "2016-01-04",
       "t0_revid": 698123108,
@@ -2279,14 +2279,14 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "An unsourced January 4, 2016 edit to The Everly Brothers recounting how Don Everly's 'Keep A' Lovin' Me' flopped, Columbia dropped the duo, and Chet Atkins introduced them to Acuff-Rose's Wesley Rose sat tagged {{Citation needed|date=April 2020}} until Grunge echoed the multi-sentence sequence without inline attribution on July 22, 2021 and was cited back 51 days later on September 11, 2021.",
-      "sha256_fingerprint": "bb2b8d20a547658caa9d18aa40bfd572f8f75ed39a3a59c0e5d66034f230f5b3"
+      "sha256_fingerprint": "c795c6cba43ea231c6161245b2b3b970de517558efa2bffdf823c829258f71e7"
     },
     {
       "cito_id": "CITO-10299",
       "monograph_slug": null,
       "wikipedia_article": "The Miracle (album)",
       "pageid": 913228,
-      "cohort": "Wave 20 \u2014 Vector B: Contaminated Source Flag (Verbatim Lead Paste Alongside Real Interview Quote)",
+      "cohort": "Wave 20 — Vector B: Contaminated Source Flag (Verbatim Lead Paste Alongside Real Interview Quote)",
       "claim_text": "It is one of May's favourite songs.",
       "t0_date": "2006-07-06",
       "t0_revid": 62458312,
@@ -2302,7 +2302,7 @@
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
       "summary": "Tier-2 contaminated-source flag: Rock and Roll Garage (2020-10-09) pasted an entire 28-word sentence verbatim from The Miracle (album)'s Wikipedia lead ('The album was recorded as the band recovered from Brian May's marital problems and Freddie Mercury's AIDS diagnosis in 1987 (which was known to the band, though not publicised at the time)', preserving British 'publicised'), though the specifically cited 'one of May's favourite songs' claim independently quoted Brian May's October 2020 Queen YouTube Q&A.",
-      "sha256_fingerprint": "677f2fb8d599c51f8184a44c47b8591e2a2ca68fa003002d1df511ff194d2ba6"
+      "sha256_fingerprint": "090097cd660c140518903c3cc51e07d9704e4fc1c294e951f0010f10e9a84b63"
     }
   ]
 }

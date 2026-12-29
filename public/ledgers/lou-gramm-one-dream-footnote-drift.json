@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1004271662&diff=prev",
       "edit_comment": "cleared {{cn|date=August 2019}} by citing Grunge article",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Five days after revid=971548071, Grunge rewrote five consecutive sentences from Lou Gramm's 1990s section\u2014even misattaching Wikipedia's 1999 Las Vegas Sun hyperlink onto Wikipedia's unsourced sentence about 1995's Mr. Moonlight ('saw relative success in Europe despite a lackluster release in the United States')."
+      "secondary_propagation_note": "Five days after revid=971548071, Grunge rewrote five consecutive sentences from Lou Gramm's 1990s section—even misattaching Wikipedia's 1999 Las Vegas Sun hyperlink onto Wikipedia's unsourced sentence about 1995's Mr. Moonlight ('saw relative success in Europe despite a lackluster release in the United States')."
     },
     "lag_years_t0_to_t1": 5.17,
     "launder_delay_days_t1_to_t2": 174
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Highlander II: The Quickening closing film credits (1991) & Original Motion Picture Soundtrack CD (WEA 73657, Track 2: 'One Dream', written by Lou Gramm & Bruce Turgon, performed by The Lou Gramm Band)."
     ],
-    "summary": "'One Dream' is a real 1991 soundtrack recording by Lou Gramm and Bruce Turgon (`WEA 73657`). However, Grunge (`2020-08-11`) unmistakably scraped Wikipedia (`revid=971548071`) sentence-by-sentence\u2014cloning 'Gramm went on to form the short-lived [band -> act] Shadow King... self-titled album in October 1991' + 'One Dream' / Highlander II + the 1992 LA riots reunion, and accidentally drifting Wikipedia's Las Vegas Sun footnote from sentence 4 onto Wikipedia's unsourced sentence 5 (Mr. Moonlight's European vs. U.S. release)\u2014before being cited back on 2021-02-01 (oldid=1004271662) to delete {{cn|date=August 2019}}."
+    "summary": "'One Dream' is a real 1991 soundtrack recording by Lou Gramm and Bruce Turgon (`WEA 73657`). However, Grunge (`2020-08-11`) unmistakably scraped Wikipedia (`revid=971548071`) sentence-by-sentence—cloning 'Gramm went on to form the short-lived [band -> act] Shadow King... self-titled album in October 1991' + 'One Dream' / Highlander II + the 1992 LA riots reunion, and accidentally drifting Wikipedia's Las Vegas Sun footnote from sentence 4 onto Wikipedia's unsourced sentence 5 (Mr. Moonlight's European vs. U.S. release)—before being cited back on 2021-02-01 (oldid=1004271662) to delete {{cn|date=August 2019}}."
   },
-  "sha256_fingerprint": "5fd97439b9db97fe2bfab64ab6afc210287eb55220106d1f1fbd2e3cf6f6f36f"
+  "sha256_fingerprint": "2b0982ec265f753de7a7762c0d5ef40bc10fade0a4a77e49d510f9f6213589c8"
 }

@@ -1,11 +1,15 @@
 #!/usr/bin/env node
 /**
  * Validates all Tier-1 ledgers (`public/ledgers/*.json`) and Tier-2 block-sharded packs
- * (`public/packs/pack-*.json`), verifies or stamps deterministic SHA-256 material fingerprints,
+ * (`public/packs/pack-*.json`), verifies deterministic SHA-256 material fingerprints,
  * and compiles `public/packs/catalog.min.json` when `--write-catalog` is passed.
  */
 
-import crypto from 'node:crypto';
+import Ajv from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
+import { chronology, caseDates, interval } from './chronology.mjs';
+import { computeCaseFingerprint, computePackEntryFingerprint } from './material.mjs';
+export { computeCaseFingerprint, computePackEntryFingerprint };
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -31,54 +35,55 @@ const CIRCULAR_VERDICTS = new Set([
   'CIRCULAR_TEXTUAL_ECHO',
 ]);
 
-export function computeCaseFingerprint(ledger) {
-  const material = {
-    domain: 'anticitogenesis-case-v1',
-    case_id: ledger.case_id,
-    slug: ledger.slug,
-    wikipedia_article: ledger.wikipedia_article,
-    pageid: ledger.pageid,
-    claim_text: ledger.claim_text,
-    t0_revid: ledger.timeline?.t0_origin?.revid,
-    t1_verified_date: ledger.timeline?.t1_external_source?.verified_true_pub_date_iso,
-    t1_url: ledger.timeline?.t1_external_source?.url,
-    t2_revid: ledger.timeline?.t2_launder_attachment?.revid,
-    verdict: ledger.verdict,
-  };
-  return crypto.createHash('sha256').update(JSON.stringify(material)).digest('hex');
+const ajv = new Ajv({ allErrors: true, strictTypes: false });
+addFormats(ajv);
+const schema = name => ajv.compile(JSON.parse(fs.readFileSync(path.join(ROOT, 'schemas', name + '.schema.json'), 'utf8')));
+const observationSchema = schema('observations');
+const ledgerSchema = schema('citogenesis-case');
+const packSchema = schema('citopack');
+function check(data, validator, name, errors) {
+  const valid = validator(data);
+  if (!valid) errors.push(name + ': ' + ajv.errorsText(validator.errors));
+  JSON.stringify(data, (key, value) => {
+    if (/^(?:(?:t\d|editor|wiki|wikipedia)_?)?(?:user(?:name|id)?|ip(?:_?address)?)$/i.test(key))
+      errors.push(name + ': forbidden editor PII field ' + key);
+    if (typeof value === 'string' && /\/working_dir\/|[a-z]:\\Users\\/i.test(value))
+      errors.push(name + ': private path');
+    return value;
+  });
+  return valid;
 }
 
-export function computePackEntryFingerprint(entry) {
-  const material = {
-    domain: 'anticitogenesis-pack-entry-v1',
-    cito_id: entry.cito_id,
-    wikipedia_article: entry.wikipedia_article,
-    pageid: entry.pageid,
-    claim_text: entry.claim_text,
-    t0_revid: entry.t0_revid,
-    t1_verified_date: entry.t1_verified_date,
-    t1_url: entry.t1_url,
-    t2_revid: entry.t2_revid,
-    verdict: entry.verdict,
-  };
-  return crypto.createHash('sha256').update(JSON.stringify(material)).digest('hex');
-}
-
-export function validatePacks({ rootDir = ROOT, writeCatalog = false, stampFingerprints = false } = {}) {
+export function validatePacks({ rootDir = ROOT, writeCatalog = false } = {}) {
   const errors = [];
   const packsDir = path.join(rootDir, 'public', 'packs');
   const ledgersDir = path.join(rootDir, 'public', 'ledgers');
 
-  // 1. Stamp/check Tier-1 case ledgers
+  const monitor = path.join(rootDir, 'public', 'observations.json');
+  const snapshot = fs.existsSync(monitor) ? JSON.parse(fs.readFileSync(monitor, 'utf8')) : null;
+  const rows = snapshot && check(snapshot, observationSchema, 'observations.json', errors) ? snapshot.cases : {};
+  // 1. Check Tier-1 case ledgers
   if (fs.existsSync(ledgersDir)) {
     for (const fn of fs.readdirSync(ledgersDir).filter((f) => f.endsWith('.json')).sort()) {
       const fp = path.join(ledgersDir, fn);
       const data = JSON.parse(fs.readFileSync(fp, 'utf-8'));
+      if (!check(data, ledgerSchema, fn, errors)) continue;
+      const row = rows[data.case_id];
+      if (row?.removal && row.fingerprint === data.sha256_fingerprint) {
+        const { head, removal, state } = row;
+        const t2 = data.timeline.t2_launder_attachment;
+        if (removal.parentid < t2.revid || removal.parentid >= removal.revid ||
+            removal.revid > head.revid || removal.timestamp > head.timestamp ||
+            removal.timestamp < t2.timestamp ||
+            (state === 'PRE_FIXED') !== (removal.timestamp < data.red_team_audit.reviewed_at))
+          errors.push(fn + ': invalid removal chain or audit boundary');
+      }
+      const dates = caseDates(data.timeline);
+      if (!dates.valid || data.timeline.lag_years_t0_to_t1 !== dates.lag ||
+          data.timeline.launder_delay_days_t1_to_t2 !== dates.delay)
+        errors.push(fn + ': invalid dates or stale lag/delay');
       const expected = computeCaseFingerprint(data);
-      if (stampFingerprints && data.sha256_fingerprint !== expected) {
-        data.sha256_fingerprint = expected;
-        fs.writeFileSync(fp, JSON.stringify(data, null, 2) + '\n');
-      } else if (data.sha256_fingerprint !== expected) {
+      if (data.sha256_fingerprint !== expected) {
         errors.push(`Ledger ${fn}: sha256_fingerprint mismatch (expected ${expected}, got ${data.sha256_fingerprint})`);
       }
     }
@@ -87,6 +92,7 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false, stampFinge
   // 2. Validate Tier-2 pack shards
   const allEntries = [];
   const seenIds = new Set();
+  const evidence = new Set();
   const packFiles = fs.existsSync(packsDir)
     ? fs.readdirSync(packsDir).filter((f) => /^pack-\d{5}\.json$/.test(f)).sort()
     : [];
@@ -94,49 +100,42 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false, stampFinge
   for (const fn of packFiles) {
     const fp = path.join(packsDir, fn);
     const pack = JSON.parse(fs.readFileSync(fp, 'utf-8'));
-    if (pack.schema_version !== '1.0.0') {
-      errors.push(`${fn}: invalid schema_version '${pack.schema_version}'`);
-    }
-    if (!Array.isArray(pack.entries) || pack.entries.length > 100) {
-      errors.push(`${fn}: entries must be an array of <= 100 items`);
-      continue;
-    }
-    let dirty = false;
+    if (!check(pack, packSchema, fn, errors)) continue;
+    if (pack.pack_id + '.json' !== fn || pack.pack_id !== 'pack-' + pack.block_start || pack.block_start % 100)
+      errors.push(fn + ': inconsistent block identity');
     for (const entry of pack.entries) {
-      if (!/^CITO-\d{5}$/.test(entry.cito_id || '')) {
-        errors.push(`${fn}: invalid cito_id '${entry.cito_id}'`);
-      }
       if (seenIds.has(entry.cito_id)) {
         errors.push(`${fn}: duplicate cito_id '${entry.cito_id}'`);
       }
       seenIds.add(entry.cito_id);
+      const key = JSON.stringify([entry.pageid, entry.t0_revid, entry.t2_revid,
+        entry.t1_url.trim(), entry.claim_text.trim().replace(/\s+/g, ' ').toLowerCase()]);
+      if (evidence.has(key)) errors.push(entry.cito_id + ': duplicate evidence identity');
+      evidence.add(key);
 
       if (!VALID_PACK_VERDICTS.has(entry.verdict)) {
         errors.push(`${fn} (${entry.cito_id}): invalid verdict '${entry.verdict}'`);
       }
+      const n = Number(entry.cito_id.slice(5));
+      if (n < pack.block_start || n >= pack.block_start + 100) errors.push(fn + ': ID outside block');
+      const dates = chronology(entry.t0_date, entry.t1_verified_date, entry.t2_date);
+      if (!dates.valid || dates.lag !== entry.lag_years) errors.push(entry.cito_id + ': invalid dates or stale lag');
+      if (entry.t1_stated_date !== null && !interval(entry.t1_stated_date))
+        errors.push(entry.cito_id + ': invalid stated date');
       if (CIRCULAR_VERDICTS.has(entry.verdict)) {
-        if (!(entry.t0_date < entry.t1_verified_date)) {
-          errors.push(`${fn} (${entry.cito_id}): circular verdict requires t0_date (${entry.t0_date}) < t1_verified_date (${entry.t1_verified_date})`);
-        }
-        if (!(entry.t1_verified_date <= entry.t2_date)) {
-          errors.push(`${fn} (${entry.cito_id}): circular verdict requires t1_verified_date (${entry.t1_verified_date}) <= t2_date (${entry.t2_date})`);
-        }
+        if (!URL.canParse(entry.t1_url) || /(^|\.)wikipedia\.org$/i.test(new URL(entry.t1_url).hostname))
+          errors.push(entry.cito_id + ': T1 must identify the outside source');
+        if (!dates.ordered) errors.push(entry.cito_id + ': unproven T0 < T1 <= T2');
         if (entry.verification_status !== 'independently_agent_reviewed' && entry.verification_status !== 'human_verified') {
           errors.push(`${fn} (${entry.cito_id}): circular verdict requires independently_agent_reviewed or human_verified status`);
         }
       }
 
       const expectedHash = computePackEntryFingerprint(entry);
-      if (stampFingerprints && entry.sha256_fingerprint !== expectedHash) {
-        entry.sha256_fingerprint = expectedHash;
-        dirty = true;
-      } else if (entry.sha256_fingerprint !== expectedHash) {
+      if (entry.sha256_fingerprint !== expectedHash) {
         errors.push(`${fn} (${entry.cito_id}): sha256_fingerprint mismatch (expected ${expectedHash})`);
       }
       allEntries.push({ ...entry, pack_id: pack.pack_id });
-    }
-    if (dirty) {
-      fs.writeFileSync(fp, JSON.stringify(pack, null, 2) + '\n');
     }
   }
 
@@ -160,7 +159,7 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false, stampFinge
     fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n');
   } else if (fs.existsSync(catalogPath)) {
     const existing = JSON.parse(fs.readFileSync(catalogPath, 'utf-8'));
-    if (existing.total_entries !== catalog.total_entries) {
+    if (JSON.stringify(existing) !== JSON.stringify(catalog)) {
       errors.push(`catalog.min.json out of sync (has ${existing.total_entries} entries, packs have ${catalog.total_entries}); run npm run build:packs`);
     }
   } else if (packFiles.length > 0) {
@@ -172,7 +171,7 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false, stampFinge
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const writeCatalog = process.argv.includes('--write-catalog');
-  const res = validatePacks({ writeCatalog, stampFingerprints: writeCatalog });
+  const res = validatePacks({ writeCatalog });
   if (!res.ok) {
     console.error('Pack validation failed:\n' + res.errors.map((e) => `  - ${e}`).join('\n'));
     process.exit(1);

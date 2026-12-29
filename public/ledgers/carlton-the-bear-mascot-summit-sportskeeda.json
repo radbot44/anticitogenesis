@@ -4,7 +4,7 @@
   "slug": "carlton-the-bear-mascot-summit-sportskeeda",
   "wikipedia_article": "List of NHL mascots",
   "pageid": 3273619,
-  "cohort": "Wave 14 \u2014 Vector B: Sports Mascot Trivia & 12-Year [citation needed] Clearance (Wikipedia -> Fandom -> Sportskeeda -> Wikipedia)",
+  "cohort": "Wave 14 — Vector B: Sports Mascot Trivia & 12-Year [citation needed] Clearance (Wikipedia -> Fandom -> Sportskeeda -> Wikipedia)",
   "claim_text": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th National Hockey League All-Star Game in Toronto.",
   "core_anchor": "chairing the first annual Mascot Summit in 2000",
   "timeline": {
@@ -24,7 +24,7 @@
         "source": "English Wikipedia List of NHL mascots maintenance tag",
         "url": "https://en.wikipedia.org/w/index.php?title=List_of_NHL_mascots&oldid=1203759418",
         "verbatim_quote": "Carlton is also credited with chairing the first annual Mascot Summit in 2000, which took place at the 50th [[National Hockey League All-Star Game]] in Toronto.{{Citation needed|date=April 2012}}",
-        "note": "Sentence remained continuously flagged as unsourced on English Wikipedia for 12 years (April 2012 \u2013 June 2024) while Fandom wikis scraped it and mutated '50th' into '69th All-Star Game held in Toronto in 2000'."
+        "note": "Sentence remained continuously flagged as unsourced on English Wikipedia for 12 years (April 2012 – June 2024) while Fandom wikis scraped it and mutated '50th' into '69th All-Star Game held in Toronto in 2000'."
       }
     ],
     "t1_minus_1d_snapshot": {
@@ -66,5 +66,5 @@
     "prior_art_citations": [],
     "summary": "Exhaustive pre-2008 archival sweeps and complete revision bisection of both List of NHL mascots and the standalone Carlton the Bear stub (53 revisions from 2005-08-06) found zero pre-T0 evidence for a 'first annual Mascot Summit' chaired by Carlton in 2000. Downstream propagation displays a decisive chronological mutation tracer: toronto-maple-leafs.fandom.com altered Wikipedia's '50th' to '69th All-Star Game held in Toronto in 2000' (the 69th NHL All-Star Game took place in February 2024), which Sportskeeda (2024-02-06) reproduced verbatim before being cited back onto Wikipedia on 2024-06-15 to remove the 12-year [citation needed] tag. Verified still live at HEAD (oldid=1391734563)."
   },
-  "sha256_fingerprint": "41eb3453cc103505a5326283b80530129b9b52f9d0866afcc42eb72e92d4b7cc"
+  "sha256_fingerprint": "e35376a9f8fd7e8db580a363bfa98464eaed1fabafb22132384853b398440b85"
 }

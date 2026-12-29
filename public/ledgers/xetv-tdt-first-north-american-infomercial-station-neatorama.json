@@ -4,8 +4,8 @@
   "slug": "xetv-tdt-first-north-american-infomercial-station-neatorama",
   "wikipedia_article": "XETV-TDT",
   "pageid": 1645718,
-  "cohort": "Wave 27 \u2014 Vector A: Unsourced 'First Infomercial in North America' Claim Propagated via Sister Article Infomercial Into Neatorama ('Sources: Wikipedia #1') and Cited Back to Clear 2008 [citation needed] Tag",
-  "claim_text": "every Sunday, the station\u2014in a forerunner to future changes in the U.S.\u2014in effect, became the first station in North America to carry an infomercial, which consisted of a one-hour advertisement of listings of local houses for sale.",
+  "cohort": "Wave 27 — Vector A: Unsourced 'First Infomercial in North America' Claim Propagated via Sister Article Infomercial Into Neatorama ('Sources: Wikipedia #1') and Cited Back to Clear 2008 [citation needed] Tag",
+  "claim_text": "every Sunday, the station—in a forerunner to future changes in the U.S.—in effect, became the first station in North America to carry an infomercial, which consisted of a one-hour advertisement of listings of local houses for sale.",
   "core_anchor": "first station in North America to carry an",
   "timeline": {
     "t0_origin": {
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "Broadcast advertising history contradicts the claim that 1970s XETV was the first station in North America to air an infomercial: William 'Papa' Barnard's Natural Foods Institute (Vitamix) produced and broadcast paid long-form television infomercials with Cinecraft Productions on WEWS-TV Cleveland and U.S. stations in 1949\u20131950 (two decades prior to XETV's 1970s real-estate broadcasts)."
+      "Broadcast advertising history contradicts the claim that 1970s XETV was the first station in North America to air an infomercial: William 'Papa' Barnard's Natural Foods Institute (Vitamix) produced and broadcast paid long-form television infomercials with Cinecraft Productions on WEWS-TV Cleveland and U.S. stations in 1949–1950 (two decades prior to XETV's 1970s real-estate broadcasts)."
     ],
     "summary": "Revision bisection uncovered a closed cross-article citogenesis loop with explicit Wikipedia attribution. On January 2, 2008 at 17:37:53Z (revid 181642524 on XETV-TDT, parent 181327641), an editor added the unsourced claim that XETV 'became, in effect, the first station in North America to carry an infomercial, which consisted of a one-hour advertisement of listings of local houses for sale' due to an 18-minute/hour FCC commercial limit; 8 minutes and 25 seconds later (17:46:18Z, revid 181644905), the same claim was copied unsourced into sister article Infomercial ('during the 1970s ran a one-hour television program every Sunday consisting of advertisements for local homes for sale'). Tagged {{Citation needed|date=April 2008}} on XETV-TDT for over four years, the sister-article text was echoed by Jill Harness on Neatorama on April 10, 2012 (HTTP 200), which explicitly hyperlinked https://en.wikipedia.org/wiki/Infomercial as 'Sources: Wikipedia #1'. On September 16, 2012 (revid 512973857), an editor replaced {{Citation needed|date=April 2008}} on XETV-TDT directly with Neatorama, where it has remained live at HEAD (oldid=1390267371) for over fourteen years."
   },
-  "sha256_fingerprint": "2ed2d66de876f3a2ef5baa206aa46ff657dd4674e1be39861559bfd9775fe8c2"
+  "sha256_fingerprint": "f189f693c7f2fc7df1cb8164e70ead00c9f6d0e09bb236e405e90f187b876702"
 }

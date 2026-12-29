@@ -4,7 +4,7 @@
   "slug": "animal-muppet-john-bonham-bushy-eyebrows-far-out",
   "wikipedia_article": "Animal (Muppet)",
   "pageid": 742072,
-  "cohort": "Wave 17 \u2014 Vector B: Composite Rock-Trivia [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
+  "cohort": "Wave 17 — Vector B: Composite Rock-Trivia [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
   "claim_text": "Animal's bushy eyebrows and hair, outrageous behavior, and wild drumming has been compared to several classical hard-partying Id-worshipping rock drummers, such as the Who's Keith Moon, Led Zeppelin's John Bonham, and Cream's Ginger Baker.",
   "core_anchor": "bushy eyebrows and hair, outrageous behavior, and wild drumming",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://faroutmagazine.co.uk/the-five-drummers-inspired-by-john-bonham/",
       "title": "The five greatest drummers inspired by John Bonham",
       "publisher_or_work": "Far Out Magazine",
-      "verbatim_echo_quote": "Of course, his bushy eyebrows and hair, outrageous behaviour, and loose drumming style were all somewhat based on the day's premier drummers \u2014 these being Ginger Baker, Keith Moon, and Led Zeppelin's John Bonham.",
+      "verbatim_echo_quote": "Of course, his bushy eyebrows and hair, outrageous behaviour, and loose drumming style were all somewhat based on the day's premier drummers — these being Ginger Baker, Keith Moon, and Led Zeppelin's John Bonham.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -55,7 +55,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Four-edit composite assembly verified on Animal (Muppet): 'bushy eyebrows and hair' entered at revid=294760334 (2009-06-06); 'outrageous behavior' entered at revid=376923527 (2010-08-03); revid=677992175 (2015-08-26T19:44:47Z) forged the exact unsourced triplet ('Animal's bushy eyebrows and hair, outrageous behavior, and wild drumming style') while musing in its edit summary about linking John Bonham; Ginger Baker was appended unsourced at revid=687835318 (2015-10-28); and John Bonham was inserted unsourced at revid=785860671 (2017-06-15). Seven days after Wikipedia snapshot oldid=1044963214 (2021-09-18), Far Out Magazine (2021-09-25, HTTP 200) lifted the exact three-part descriptor and drummer trio while escalating Wikipedia's hedged 'can be associated with' into 'were all somewhat based on'\u2014even though Jim Henson biographer Brian Jay Jones confirms Animal's early sketches were not modeled on any real-life rock drummer. Attached on 2021-12-21 (revid=1061432712) to clear {{fact|date=November 2021}} and still live at HEAD (oldid=1387374117)."
+    "summary": "Four-edit composite assembly verified on Animal (Muppet): 'bushy eyebrows and hair' entered at revid=294760334 (2009-06-06); 'outrageous behavior' entered at revid=376923527 (2010-08-03); revid=677992175 (2015-08-26T19:44:47Z) forged the exact unsourced triplet ('Animal's bushy eyebrows and hair, outrageous behavior, and wild drumming style') while musing in its edit summary about linking John Bonham; Ginger Baker was appended unsourced at revid=687835318 (2015-10-28); and John Bonham was inserted unsourced at revid=785860671 (2017-06-15). Seven days after Wikipedia snapshot oldid=1044963214 (2021-09-18), Far Out Magazine (2021-09-25, HTTP 200) lifted the exact three-part descriptor and drummer trio while escalating Wikipedia's hedged 'can be associated with' into 'were all somewhat based on'—even though Jim Henson biographer Brian Jay Jones confirms Animal's early sketches were not modeled on any real-life rock drummer. Attached on 2021-12-21 (revid=1061432712) to clear {{fact|date=November 2021}} and still live at HEAD (oldid=1387374117)."
   },
-  "sha256_fingerprint": "501e99517cd0e74545549a51ce6a0366722ae8fa0294d8d90d0b8c87d71741a3"
+  "sha256_fingerprint": "ea293aa8ffe7e203db5a076b0a36e4e77b022c99d04e08411bf11e91e5167a3c"
 }

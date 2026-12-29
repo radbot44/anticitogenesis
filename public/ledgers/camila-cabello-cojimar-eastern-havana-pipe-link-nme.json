@@ -4,8 +4,8 @@
   "slug": "camila-cabello-cojimar-eastern-havana-pipe-link-nme",
   "wikipedia_article": "Camila Cabello",
   "pageid": 37607535,
-  "cohort": "Wave 27 \u2014 Vector B: Infobox Pipe-Link Display Label ('[[Habana del Este|Eastern Havana]]') Leaked Into NME Listicle and Cited Back as 'Better Source'",
-  "claim_text": "Karla Camila Cabello Estrabao was born on March 3, 1997, in Coj\u00edmar, within the Habana del Este district of Havana, Cuba, to Alejandro Cabello and Sinuhe Estrabao.",
+  "cohort": "Wave 27 — Vector B: Infobox Pipe-Link Display Label ('[[Habana del Este|Eastern Havana]]') Leaked Into NME Listicle and Cited Back as 'Better Source'",
+  "claim_text": "Karla Camila Cabello Estrabao was born on March 3, 1997, in Cojímar, within the Habana del Este district of Havana, Cuba, to Alejandro Cabello and Sinuhe Estrabao.",
   "core_anchor": "Eastern Havana",
   "timeline": {
     "t0_origin": {
@@ -23,7 +23,7 @@
       "timestamp": "2018-03-04T08:44:27Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "| birth_place = [[Coj\u00edmar]], [[Habana del Este|Eastern Havana]], Cuba ... Cabello was born in [[Cojimar]], [[Habana del Este|Eastern Havana]], [[Cuba]]"
+      "verbatim_clause": "| birth_place = [[Cojímar]], [[Habana del Este|Eastern Havana]], Cuba ... Cabello was born in [[Cojimar]], [[Habana del Este|Eastern Havana]], [[Cuba]]"
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2018-03-06",
@@ -31,7 +31,7 @@
       "url": "https://www.nme.com/blogs/camila-cabello-facts-2252388",
       "title": "21 geeky facts about Camila Cabello",
       "publisher_or_work": "NME",
-      "verbatim_echo_quote": "1. She was brought up in Cuba and Mexico \u2014 Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997. As a small child, she moved back and forth between Havana and Mexico City with her family before they settled in Miami, Florida, when she was aged five.",
+      "verbatim_echo_quote": "1. She was brought up in Cuba and Mexico — Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997. As a small child, she moved back and forth between Havana and Mexico City with her family before they settled in Miami, Florida, when she was aged five.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Camila Cabello personal essay on PopSugar Latina (October 5, 2016) and Neil Z. Yeung, AllMusic artist biography (accessed May 1, 2017, documenting Cojimar / Habana del Este, Cuba and March 3, 1997 birth date without the Wikipedia pipe-link rendering 'Cojimar, Eastern Havana, Cuba')."
     ],
-    "summary": "Revision inspection revealed an unmistakable MediaWiki pipe-link display-label fingerprint by the same NME author (Ella Braidwood) twelve days after CASE-0161. While parent revision 804748968 (2017-10-10) formatted Cabello's birthplace as '[[Cojimar]], [[Habana del Este]], Cuba', revid 804925533 (2017-10-11T23:39:17Z) inserted the unsourced English pipe-link alias '|Eastern Havana' ('[[Cojimar]], [[Habana del Este|Eastern Havana]], Cuba'), rendered identically in both the infobox and Early life at T1-1d (revid 828712334, 2018-03-04). Two days later, on March 6, 2018, Ella Braidwood's NME listicle '21 geeky facts about Camila Cabello' (HTTP 200) opened Item 1 with 'Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997. As a small child, she moved back and forth between Havana and Mexico City with her family before they settled in Miami, Florida, when she was aged five'\u2014reproducing both the rendered pipe-link label and the following Wikipedia sentence. On February 6, 2019 (revid 882069877, edit summary 'Replaced with better source'), an editor deleted Cabello's primary 18th-birthday tweet and replaced it with NME, which remains live on her birthplace/birth-date sentence at HEAD (oldid=1393276887)."
+    "summary": "Revision inspection revealed an unmistakable MediaWiki pipe-link display-label fingerprint by the same NME author (Ella Braidwood) twelve days after CASE-0161. While parent revision 804748968 (2017-10-10) formatted Cabello's birthplace as '[[Cojimar]], [[Habana del Este]], Cuba', revid 804925533 (2017-10-11T23:39:17Z) inserted the unsourced English pipe-link alias '|Eastern Havana' ('[[Cojimar]], [[Habana del Este|Eastern Havana]], Cuba'), rendered identically in both the infobox and Early life at T1-1d (revid 828712334, 2018-03-04). Two days later, on March 6, 2018, Ella Braidwood's NME listicle '21 geeky facts about Camila Cabello' (HTTP 200) opened Item 1 with 'Cabello was born in Cojimar, Eastern Havana, Cuba on March 3 1997. As a small child, she moved back and forth between Havana and Mexico City with her family before they settled in Miami, Florida, when she was aged five'—reproducing both the rendered pipe-link label and the following Wikipedia sentence. On February 6, 2019 (revid 882069877, edit summary 'Replaced with better source'), an editor deleted Cabello's primary 18th-birthday tweet and replaced it with NME, which remains live on her birthplace/birth-date sentence at HEAD (oldid=1393276887)."
   },
-  "sha256_fingerprint": "1334065451fcd6f6419f53af6204b37d3e4d18aa31ba34f257f509adb2d5b3d4"
+  "sha256_fingerprint": "c328215631a108f8cf834067c79e60106764ca6d954dfc4c86e34c5408954e0f"
 }

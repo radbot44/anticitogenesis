@@ -16,14 +16,14 @@
       "edit_comment": "unsourced translation calquing Japanese unten handoru as 'with its operating handle tied down'",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "The {{nihongo|'''Mitaka incident'''|\u4e09\u9df9\u4e8b\u4ef6|Mitaka jiken}} was an incident that took place on [[July 15]] [[1949]] when an unmanned [[runaway train]] with its operating handle tied down drove into [[Mitaka Station]] on the [[Ch\u016b\u014d Main Line|Ch\u016b\u014d Line]] in [[Tokyo]], [[Japan]] killed 6 people and injured 20."
+      "verbatim_clause": "The {{nihongo|'''Mitaka incident'''|三鷹事件|Mitaka jiken}} was an incident that took place on [[July 15]] [[1949]] when an unmanned [[runaway train]] with its operating handle tied down drove into [[Mitaka Station]] on the [[Chūō Main Line|Chūō Line]] in [[Tokyo]], [[Japan]] killed 6 people and injured 20."
     },
     "t1_minus_1d_snapshot": {
       "revid": 832547125,
       "timestamp": "2018-03-26T17:19:25Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "The {{nihongo|'''Mitaka incident'''|\u4e09\u9df9\u4e8b\u4ef6|Mitaka jiken}} was an incident that took place on July 15, 1949, when an unmanned [[63 series]] train with its operating handle tied down drove into [[Mitaka Station]] on the [[Ch\u016b\u014d Main Line|Ch\u016b\u014d Line]] in Tokyo, Japan, killing 6 people and injuring 20."
+      "verbatim_clause": "The {{nihongo|'''Mitaka incident'''|三鷹事件|Mitaka jiken}} was an incident that took place on July 15, 1949, when an unmanned [[63 series]] train with its operating handle tied down drove into [[Mitaka Station]] on the [[Chūō Main Line|Chūō Line]] in Tokyo, Japan, killing 6 people and injuring 20."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2018-05-02",
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1972-01-01",
     "prior_art_citations": [
-      "Chalmers Johnson, Conspiracy at Matsukawa (University of California Press, 1972) \u2014 describes the July 15, 1949 Mitaka runaway 63-series train ('Its controls had been tied down', 6 killed, 20 injured) without using the non-idiomatic kanji calque 'operating handle'."
+      "Chalmers Johnson, Conspiracy at Matsukawa (University of California Press, 1972) — describes the July 15, 1949 Mitaka runaway 63-series train ('Its controls had been tied down', 6 killed, 20 injured) without using the non-idiomatic kanji calque 'operating handle'."
     ],
-    "summary": "While the July 15, 1949 runaway JNR 63-series crash at Mitaka Station is authentic postwar history (with the driver's master controller, unten handoru, tied with cord), standard English railway terminology never calls an EMU master controller an 'operating handle'. Zero pre-2008 English sources contain 'operating handle tied down'\u2014minted unsourced on en.wikipedia at T0 (oldid=205101321), copied across 19 consecutive words by Tokyo Weekender (2018-05-02), and cited back three times on Mitaka incident at T2 (oldid=957562178)."
+    "summary": "While the July 15, 1949 runaway JNR 63-series crash at Mitaka Station is authentic postwar history (with the driver's master controller, unten handoru, tied with cord), standard English railway terminology never calls an EMU master controller an 'operating handle'. Zero pre-2008 English sources contain 'operating handle tied down'—minted unsourced on en.wikipedia at T0 (oldid=205101321), copied across 19 consecutive words by Tokyo Weekender (2018-05-02), and cited back three times on Mitaka incident at T2 (oldid=957562178)."
   },
-  "sha256_fingerprint": "8e2e1abd622b6a025343d6c7351f50e77ff7c406fc0c14e381d4f2733195db71"
+  "sha256_fingerprint": "bfd7cdd8229b706584144475e65095f066b31f05ce98ec647f29c295225c8573"
 }

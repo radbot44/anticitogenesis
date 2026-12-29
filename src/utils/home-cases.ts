@@ -3,18 +3,10 @@ import path from 'node:path';
 import { getCollection } from 'astro:content';
 import catalog from '../../public/packs/catalog.min.json';
 
-export type WikiRemediationState = 'LIVE' | 'FIXED' | 'PRE_FIXED';
+import snapshot from '../../public/observations.json';
+import { observation } from './observations.mjs';
 
-export function classifyRemediation(ledger: any): WikiRemediationState {
-  const t3 = ledger?.timeline?.t3_remediation;
-  if (!t3) return 'LIVE';
-  if (t3.status === 'RESOLVED_PRE_AUDIT') return 'PRE_FIXED';
-  const reviewedAt = ledger?.red_team_audit?.reviewed_at || '';
-  if (t3.timestamp && reviewedAt && t3.timestamp < reviewedAt) {
-    return 'PRE_FIXED';
-  }
-  return 'FIXED';
-}
+export const wikiObservation = (ledger: any) => observation(ledger, snapshot);
 
 export async function getHomeCases() {
   const entries = (await getCollection('cases')).sort((a, b) => a.data.caseId.localeCompare(b.data.caseId));
@@ -22,7 +14,6 @@ export async function getHomeCases() {
     const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
     const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
     const tl = ledger.timeline;
-    const wikiStatus = classifyRemediation(ledger);
     return {
       entry,
       ledger,
@@ -30,15 +21,16 @@ export async function getHomeCases() {
       t1Year: tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4),
       t2Year: tl.t2_launder_attachment.timestamp.slice(0, 4),
       publisher: tl.t1_external_source.publisher_or_work,
-      t3: tl.t3_remediation ?? null,
-      wikiStatus,
+      ...wikiObservation(ledger),
     };
   });
 }
 
 export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
   const fixedOnWikipedia = cases.filter((c) => c.wikiStatus === 'FIXED').length;
-  const stillLiveOnWikipedia = cases.filter((c) => c.wikiStatus === 'LIVE').length;
+  const taggedOnWikipedia = cases.filter((c) => c.wikiStatus === 'TAGGED').length;
+  const needsConfirmation = cases.filter((c) => c.wikiStatus === 'UNCERTAIN').length;
+  const stillLiveOnWikipedia = cases.filter((c) => c.wikiStatus === 'LIVE').length + taggedOnWikipedia;
   const resolvedPreAudit = cases.filter((c) => c.wikiStatus === 'PRE_FIXED').length;
   const certifiedCases = cases.filter((c) => c.entry.data.verdict === 'CERTIFIED_CITOGENESIS').length;
   const echoCases = cases.length - certifiedCases;
@@ -50,7 +42,10 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
   } = catalog.counts;
   return {
     publishedCases: cases.length,
-    liveAtAuditCases: fixedOnWikipedia + stillLiveOnWikipedia,
+    liveAtAuditCases: cases.filter(c => c.ledger.timeline.t3_remediation?.status !== 'RESOLVED_PRE_AUDIT').length,
+    checkedAt: snapshot.checked_at,
+    needsConfirmation,
+    taggedOnWikipedia,
     fixedOnWikipedia,
     stillLiveOnWikipedia,
     resolvedPreAudit,
@@ -59,7 +54,7 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
     circularLoops: certified_citogenesis + circular_textual_echo,
     negativeControls: negative_controls,
     trapFFlags: trap_f_hygiene_flags,
-    longestUnsourcedYears: Math.max(...cases.map((c) => c.entry.data.lagYears), 0),
+    longestUnsourcedYears: Math.max(...cases.map((c) => c.ledger.timeline.lag_years_t0_to_t1 ?? 0), 0),
     claimsChecked: catalog.total_entries,
   };
 }

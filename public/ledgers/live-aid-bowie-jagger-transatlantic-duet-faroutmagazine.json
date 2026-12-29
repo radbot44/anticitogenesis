@@ -4,7 +4,7 @@
   "slug": "live-aid-bowie-jagger-transatlantic-duet-faroutmagazine",
   "wikipedia_article": "Live Aid",
   "pageid": 143446,
-  "cohort": "Wave 19 \u2014 Vector B: 16-Year Unsourced Concert Lore & 7-Nation Lead Scrape (Wikipedia -> Far Out Magazine -> Wikipedia)",
+  "cohort": "Wave 19 — Vector B: 16-Year Unsourced Concert Lore & 7-Nation Lead Scrape (Wikipedia -> Far Out Magazine -> Wikipedia)",
   "claim_text": "Mick Jagger and David Bowie intended to perform a transatlantic duet, with Bowie in London and Jagger in Philadelphia.",
   "core_anchor": "with Bowie in London and Jagger in Philadelphia",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://faroutmagazine.co.uk/david-bowie-heroes-live-aid/",
       "title": "Watch David Bowie's iconic performance of 'Heroes' at 'Live Aid' in 1985",
       "publisher_or_work": "Far Out Magazine",
-      "verbatim_echo_quote": "The event was largely known as the \u201cglobal jukebox\u201d, as on 13th July, 1985, a concert was held simultaneously at Wembley Stadium in London and John F. Kennedy Stadium in Philadelphia... Some concerts were also broadcast from other venues in other countries, such as the Soviet Union, Canada, Japan, Yugoslavia, Austria, Australia and West Germany. It remains one of the largest-scale satellite link-ups and television broadcasts of all time with an estimated audience of 1.9 billion, across 150 nations, watching the live broadcast, nearly 40% of the world\u2019s population. ... plan to duet with Mick Jagger on \u2018Dancing In The Street\u2019. The plan was to link up Bowie\u2019s London show with Jagger who was stationed at Philadelphia\u2019s JFK Stadium.",
+      "verbatim_echo_quote": "The event was largely known as the “global jukebox”, as on 13th July, 1985, a concert was held simultaneously at Wembley Stadium in London and John F. Kennedy Stadium in Philadelphia... Some concerts were also broadcast from other venues in other countries, such as the Soviet Union, Canada, Japan, Yugoslavia, Austria, Australia and West Germany. It remains one of the largest-scale satellite link-ups and television broadcasts of all time with an estimated audience of 1.9 billion, across 150 nations, watching the live broadcast, nearly 40% of the world’s population. ... plan to duet with Mick Jagger on ‘Dancing In The Street’. The plan was to link up Bowie’s London show with Jagger who was stationed at Philadelphia’s JFK Stadium.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Contemporary 1985 Live Aid broadcast histories documenting the aborted satellite link-up plan for David Bowie and Mick Jagger's 'Dancing in the Street' music video."
     ],
-    "summary": "Bisected exact unsourced birth of the Bowie/Jagger intercontinental duet passage on Live Aid to revid 2840224 (2004-03-20, absent in parent 2840209), refined at revid 238431290 (2008-09-14) to 'with Bowie in London and Jagger in Philadelphia', and still unsourced two days before T1 at revid 963937887 (2020-06-22). Far Out Magazine (2020-06-24, verified by Wayback capture 20200729030909) lifted Live Aid's Wikipedia lead paragraph almost word-for-word\u2014including the identical non-alphabetical 7-country sequence 'Soviet Union, Canada, Japan, Yugoslavia, Austria, Australia and West Germany' and '1.9 billion, across 150 nations, watching the live broadcast, nearly 40% of the world\u2019s population'\u2014followed immediately by a direct paraphrase of the unsourced Bowie-London / Jagger-Philadelphia duet sentence. At T2 revid 1033562118 (2021-07-14), Wikipedia wired <ref name='Duet'> pointing to Far Out Magazine directly onto that Bowie/Jagger sentence, where it remains live at HEAD revid 1392537610."
+    "summary": "Bisected exact unsourced birth of the Bowie/Jagger intercontinental duet passage on Live Aid to revid 2840224 (2004-03-20, absent in parent 2840209), refined at revid 238431290 (2008-09-14) to 'with Bowie in London and Jagger in Philadelphia', and still unsourced two days before T1 at revid 963937887 (2020-06-22). Far Out Magazine (2020-06-24, verified by Wayback capture 20200729030909) lifted Live Aid's Wikipedia lead paragraph almost word-for-word—including the identical non-alphabetical 7-country sequence 'Soviet Union, Canada, Japan, Yugoslavia, Austria, Australia and West Germany' and '1.9 billion, across 150 nations, watching the live broadcast, nearly 40% of the world’s population'—followed immediately by a direct paraphrase of the unsourced Bowie-London / Jagger-Philadelphia duet sentence. At T2 revid 1033562118 (2021-07-14), Wikipedia wired <ref name='Duet'> pointing to Far Out Magazine directly onto that Bowie/Jagger sentence, where it remains live at HEAD revid 1392537610."
   },
-  "sha256_fingerprint": "393c10a32f2fe98661a76d6198430bb2f0562be2fd501b5ffe623a2dd5ea9512"
+  "sha256_fingerprint": "b9f47c037bb1b258c1e67f292c4ba65b8cf5cdf0479482a540889633907cbb92"
 }

@@ -58,7 +58,8 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "No T2 attachment of loudersound.com to the 14 million sentence occurred. Wikipedia talk:List of citogenesis incidents (2024-05-16) documents the exact 3-step inflation chain (405086100 -> 407751765 -> 439709121)."
     },
-    "lag_years_t0_to_t1": 5.25
+    "lag_years_t0_to_t1": 5.25,
+    "launder_delay_days_t1_to_t2": 3676
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -71,5 +72,5 @@
     "prior_art_citations": [],
     "summary": "Zero reliable pre-2011-07-16 sources state Follow the Leader sold 14 million copies. Revision lineage proves footnote-laundering inflation: <ref name='fieldy 118'/> backed 'five million' on 2010-12-31 (revid 405086100), was silently retained when inflated to 'twelve million' on 2011-01-14 (revid 407751765), and retained again when inflated to '14 million' on 2011-07-16 (revid 439709121, T0). LouderSound (2016-10-14, HTTP 200) echoed 'over 14 million copies worldwide' 5.25 years later. HEAD (2026-11-07) is clean (5x Platinum RIAA)."
   },
-  "sha256_fingerprint": "6f7378ea696f645ec692977fd57296ceefa3a3003c144cd0b2b744b91733a795"
+  "sha256_fingerprint": "cddd49ce7044ff6d8a43a6ff780d4c5969140d390a4dec2b79a93609e18de4a5"
 }

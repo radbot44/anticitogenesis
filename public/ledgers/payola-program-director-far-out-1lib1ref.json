@@ -4,7 +4,7 @@
   "slug": "payola-program-director-far-out-1lib1ref",
   "wikipedia_article": "Payola",
   "pageid": 53692,
-  "cohort": "Wave 14 \u2014 Vector B: #1Lib1Ref [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
+  "cohort": "Wave 14 — Vector B: #1Lib1Ref [citation needed] Laundering (Wikipedia -> Far Out Magazine -> Wikipedia)",
   "claim_text": "Programming decisions became the responsibility of station program directors. However, this had the result of simplifying the process of payola: instead of reaching numerous DJs, record labels only had to persuade the station's program director.",
   "core_anchor": "simplifying the process of payola",
   "timeline": {
@@ -40,7 +40,7 @@
       "url": "https://faroutmagazine.co.uk/payola-dark-practice-bribing-radio/",
       "title": "Payola: exploring the dark practice of bribing radio stations",
       "publisher_or_work": "Far Out Magazine",
-      "verbatim_echo_quote": "After the investigation, American DJs were stripped of the authority to make programming decisions, and payola became an offence. The choice of the music played on the radio became the responsibility of a station\u2019s program director. However, this did not have the desired effect, as it trusted people too much. It simplified payola, with record labels now only needing to schmooze the director at a station rather than multiple DJs.",
+      "verbatim_echo_quote": "After the investigation, American DJs were stripped of the authority to make programming decisions, and payola became an offence. The choice of the music played on the radio became the responsibility of a station’s program director. However, this did not have the desired effect, as it trusted people too much. It simplified payola, with record labels now only needing to schmooze the director at a station rather than multiple DJs.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -65,5 +65,5 @@
     "prior_art_citations": [],
     "summary": "Blind Red-Team bisection pushed T0 back from the 2021 copyedit (revid=1006765125) to its true unsourced birth on 2013-03-04 (revid=542111004) and verified that the earlier Congressional Payola Investigations stub did not contain the passage prior to the merge. While post-1959 Top 40 centralization of playlist control under program directors is discussed in radio scholarship (Segrave 1994; Dannen 1990), Far Out Magazine (2023-02-24, verified HTTP 200) closely paraphrases all four consecutive clauses of Wikipedia's 2021 [citation needed]-tagged paragraph in identical rhetorical sequence before being attached via #1Lib1Ref on 2023-06-08 (revid=1159111438). Remains live at HEAD (oldid=1386718454)."
   },
-  "sha256_fingerprint": "313e2705c161b5517ccfe1748d42bd782ba0658ca8a95b9f9ed9a5a1d9fdf75e"
+  "sha256_fingerprint": "9ba551a8ced2ca8d6576006b4862e3d911dfe89a49f6830b385ef25ab049c19e"
 }

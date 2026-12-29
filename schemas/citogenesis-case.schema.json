@@ -70,16 +70,20 @@
           ],
           "properties": {
             "revid": {
-              "type": "integer"
+              "type": "integer",
+              "minimum": 1
             },
             "parentid": {
               "type": "integer"
             },
             "timestamp": {
-              "type": "string"
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
             },
             "diff_url": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^https?://[^\\s]+$"
             },
             "edit_comment": {
               "type": "string"
@@ -91,7 +95,8 @@
               "type": "boolean"
             },
             "verbatim_clause": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             }
           }
         },
@@ -113,7 +118,8 @@
                 "type": "string"
               },
               "url": {
-                "type": "string"
+                "type": "string",
+                "pattern": "^https?://[^\\s]+$"
               },
               "verbatim_quote": {
                 "type": "string"
@@ -135,10 +141,13 @@
           ],
           "properties": {
             "revid": {
-              "type": "integer"
+              "type": "integer",
+              "minimum": 1
             },
             "timestamp": {
-              "type": "string"
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
             },
             "had_citation_needed_tag": {
               "type": "boolean"
@@ -147,7 +156,8 @@
               "type": "boolean"
             },
             "verbatim_clause": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             }
           }
         },
@@ -167,19 +177,24 @@
               "type": "string"
             },
             "verified_true_pub_date_iso": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
             },
             "url": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^https?://[^\\s]+$"
             },
             "title": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "publisher_or_work": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "verbatim_echo_quote": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "lexical_echo_level": {
               "type": "string",
@@ -202,13 +217,17 @@
           ],
           "properties": {
             "revid": {
-              "type": "integer"
+              "type": "integer",
+              "minimum": 1
             },
             "timestamp": {
-              "type": "string"
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
             },
             "diff_url": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^https?://[^\\s]+$"
             },
             "edit_comment": {
               "type": "string"
@@ -222,7 +241,10 @@
           }
         },
         "lag_years_t0_to_t1": {
-          "type": "number"
+          "type": [
+            "number",
+            "null"
+          ]
         },
         "launder_delay_days_t1_to_t2": {
           "type": [
@@ -250,16 +272,20 @@
               ]
             },
             "revid": {
-              "type": "integer"
+              "type": "integer",
+              "minimum": 1
             },
             "parentid": {
               "type": "integer"
             },
             "timestamp": {
-              "type": "string"
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
             },
             "diff_url": {
-              "type": "string"
+              "type": "string",
+              "pattern": "^https?://[^\\s]+$"
             },
             "note": {
               "type": "string"
@@ -294,13 +320,17 @@
       ],
       "properties": {
         "review_id": {
-          "type": "string"
+          "type": "string",
+          "minLength": 1
         },
         "auditor_role": {
-          "type": "string"
+          "type": "string",
+          "minLength": 1
         },
         "reviewed_at": {
-          "type": "string"
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
         },
         "pre_t0_prior_art_found": {
           "type": "boolean"
@@ -312,10 +342,43 @@
           ]
         },
         "prior_art_citations": {
-          "type": "array"
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "object",
+                "required": [
+                  "title"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "url": {
+                    "type": "string",
+                    "pattern": "^https?://[^\\s]+$"
+                  },
+                  "date": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "note": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            ]
+          }
         },
         "summary": {
-          "type": "string"
+          "type": "string",
+          "minLength": 1
         }
       }
     },

@@ -4,7 +4,7 @@
   "slug": "tom-hamilton-bass-age-14-open-position-rockandrollgarage",
   "wikipedia_article": "Tom Hamilton (musician)",
   "pageid": 505336,
-  "cohort": "Wave 18 \u2014 Vector B: Verbatim Music-Bio Copy Laundering (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+  "cohort": "Wave 18 — Vector B: Verbatim Music-Bio Copy Laundering (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
   "claim_text": "He switched to bass when he was 14 due to an open position in a local band.",
   "core_anchor": "switched to bass when he was 14",
   "timeline": {
@@ -56,5 +56,5 @@
     "prior_art_citations": [],
     "summary": "Verified exact four-stage unsourced MediaWiki accumulation: revid 49826264 (2006-04-23) introduced switching from guitar at 12 to bass for a local band; revid 96357876 (2006-12-25, parent 96357241) introduced age 14 unsourced; revid 224288547 (2008-07-08) appended 'because they had an open space at that position'; and revid 689379733 (2015-11-06) merged 'when his older brother Scott taught him his first chords at age 12.' Pre-2006 online archival sweeps found zero independent attestations of the age-14 open-position formulation. Rock and Roll Garage (2021-04-21, JSON-LD datePublished and same-day Wayback capture 20210421231825) reproduced all 37 consecutive words verbatim and was cited back at revid 1176370844 (2023-09-21), remaining live at HEAD revid 1387473037."
   },
-  "sha256_fingerprint": "9787f4ef0706ae0aaeeb1544fd9273504700c65029dafcf8b49dd0bfb2605ba3"
+  "sha256_fingerprint": "a7ccdc0122813f55ed7cc99b7c95370afc879e15dc395b7f246f68334fff6072"
 }

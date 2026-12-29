@@ -13,7 +13,7 @@
       "parentid": 590862542,
       "timestamp": "2014-01-16T11:07:36Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=590950806&diff=prev",
-      "edit_comment": "/* 1986\u20132001: Early years */",
+      "edit_comment": "/* 1986–2001: Early years */",
       "created_with_article": false,
       "unsourced_at_birth": true,
       "verbatim_clause": "Burney owned a Wichita Falls coffeehouse \"The Refuge,\" with a music stage and played there with his first band \"The Persecuted\", where he and Reddick met bassist Erik Chandler (born December 22, 1974) and drummer Gary Wiseman (born January 6, 1979) in the early 1990s (although Wiseman wouldn't come into the band until 1998)."
@@ -56,5 +56,5 @@
     "prior_art_citations": [],
     "summary": "Two-stage smoking-gun Wikipedia invention. At T0 (revid=590950806, 2014-01-16), an unsourced edit claimed Chris Burney owned 'The Refuge' and fronted 'The Persecuted'. On 2016-05-28 (revid=722429972), an editor changed 'Burney owned' to 'Burney's family owned' purely from age arithmetic (edit comment: '- he would not have owned a coffee bar at the age of 21.'), contradicting Bowling for Soup's official band biographies which describe The Refuge as a church-affiliated coffeehouse where Burney booked shows. Twenty-five hours after T1-1d (revid=1139511574), American Songwriter (2023-02-16) reproduced 'Burney's family's coffee shop and live music venue, The Refuge', 'the Persecuted, Folkadots, Slaw, and Terminal Seasons', and Wikipedia's exact #IABot Wayback timestamp URL, before being cited back at T2 (revid=1291689854)."
   },
-  "sha256_fingerprint": "6e065322842669f989fe3c567eccdb67aabfa209cd9bad0dc65e8854b81e4362"
+  "sha256_fingerprint": "5a1cace9105a168f93c1b7ae8dcd95bb8000266bff102a16f02aff1605a14817"
 }

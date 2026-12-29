@@ -4,7 +4,7 @@
   "slug": "creditanstalt-rothschild-archive-nazi-propaganda-loop",
   "wikipedia_article": "Creditanstalt",
   "pageid": 1865004,
-  "cohort": "Wave 14 \u2014 Vector A: Institutional Archive Contamination (Wikipedia -> The Rothschild Archive -> Wikipedia)",
+  "cohort": "Wave 14 — Vector A: Institutional Archive Contamination (Wikipedia -> The Rothschild Archive -> Wikipedia)",
   "claim_text": "The Creditanstalt's bankruptcy and its impact in producing a global banking crisis provided a major propaganda opportunity for Adolf Hitler and the Nazi Party in which they further blamed the Jews for German and international economic and social troubles.",
   "core_anchor": "major propaganda opportunity for Adolf Hitler",
   "timeline": {
@@ -68,10 +68,10 @@
         "date": "2014-03-18",
         "title": "Wayback capture of BuyandHold.com ('The Collapse of Austria's Creditanstalt Bank', 2012)",
         "url": "https://web.archive.org/web/20140318080458/http://www.buyandhold.com/bh/en/education/history/2012/collapse.html",
-        "note": "Proves the URL appended at revid 600114890 contained zero occurrences of 'propaganda', 'Jew', 'blame', 'opportunity', 'victory', or 'social troubles'\u2014confirming the sentence was composed entirely on Wikipedia."
+        "note": "Proves the URL appended at revid 600114890 contained zero occurrences of 'propaganda', 'Jew', 'blame', 'opportunity', 'victory', or 'social troubles'—confirming the sentence was composed entirely on Wikipedia."
       }
     ],
-    "summary": "Blind Red-Team audit of the March 18, 2014 Wayback snapshot of buyandhold.com (the bare link appended when revid 600114890 introduced the claim) confirmed zero occurrences of 'propaganda', 'Jew', 'blame', or 'social troubles' in that source. Sequential Wayback snapshots of guide-to-the-archive.rothschildarchive.org confirm The Rothschild Archive page lacked the sentence through October 4, 2022 and added Wikipedia's December 25, 2014 36-word sentence nearly word-for-word (preserving the exact colon and tail clause) by February 2, 2023\u201437 days before revid 1144108193 cited RothschildArchive back onto Creditanstalt, where it remains live at HEAD."
+    "summary": "Blind Red-Team audit of the March 18, 2014 Wayback snapshot of buyandhold.com (the bare link appended when revid 600114890 introduced the claim) confirmed zero occurrences of 'propaganda', 'Jew', 'blame', or 'social troubles' in that source. Sequential Wayback snapshots of guide-to-the-archive.rothschildarchive.org confirm The Rothschild Archive page lacked the sentence through October 4, 2022 and added Wikipedia's December 25, 2014 36-word sentence nearly word-for-word (preserving the exact colon and tail clause) by February 2, 2023—37 days before revid 1144108193 cited RothschildArchive back onto Creditanstalt, where it remains live at HEAD."
   },
-  "sha256_fingerprint": "9458185222c609250fe511b3472c900c4ecfb384dc43cb292b93256e7cc0dc61"
+  "sha256_fingerprint": "5734dc49286da6b90d2b2fcbf079777d4df7f2cfdd36517c512ad0128ccf92cc"
 }

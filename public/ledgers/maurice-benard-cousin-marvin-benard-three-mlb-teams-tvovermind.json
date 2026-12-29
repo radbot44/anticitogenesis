@@ -4,7 +4,7 @@
   "slug": "maurice-benard-cousin-marvin-benard-three-mlb-teams-tvovermind",
   "wikipedia_article": "Maurice Benard",
   "pageid": 762651,
-  "cohort": "Wave 27 \u2014 Vector C: Wikilink-Click Section-Heading Misread ('Three MLB Teams') Proving TVOvermind Scraped Wikipedia Before Being Cited Back",
+  "cohort": "Wave 27 — Vector C: Wikilink-Click Section-Heading Misread ('Three MLB Teams') Proving TVOvermind Scraped Wikipedia Before Being Cited Back",
   "claim_text": "His cousin, Marvin Benard, played professional baseball.",
   "core_anchor": "Marvin Benard",
   "timeline": {
@@ -32,7 +32,8 @@
       "title": "Maurice Benard: 5 Fascinating Facts About the Emmy-Winning General Hospital Star",
       "publisher_or_work": "TVOvermind",
       "verbatim_echo_quote": "His cousin, Marvin Benard, played major league baseball for three teams: the Blue Jays, the White Sox, and the Giants.",
-      "lexical_echo_level": "NEAR_VERBATIM"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "NEAR_VERBATIM"
     },
     "t2_launder_attachment": {
       "revid": 903370926,
@@ -56,7 +57,7 @@
     "prior_art_citations": [
       "Henry Schulman, 'TV juror? That's Rich / Aurilia makes a short stop in General Hospital', San Francisco Chronicle / SFGate (November 23, 2003, HTTP 200: 'The Emmy-award winning actor who plays Sonny Corinthos is Maurice Benard, cousin of Aurilia's former teammate Marvin')."
     ],
-    "summary": "Revision bisection confirmed revid 39306386 (2006-02-12, parent 38271078) added 'His cousin, [[Marvin Benard]], plays professional baseball' without citation, where it sat unsourced through T1-1d (revid 895886454, 2019-05-07). Five days later, on May 12, 2019, Tiffany Raiford's TVOvermind listicle (at the misspelled slug '.../fun-facts-about-general-hopsitals-emmy-winning-maurice-benard/', HTTP 200) echoed the sentence and introduced a diagnostic Wikipedia-scrape artifact: 'His cousin, Marvin Benard, played major league baseball for three teams: the Blue Jays, the White Sox, and the Giants.' In reality, Marvin Benard played all nine of his MLB seasons exclusively for the San Francisco Giants (1995\u20132003), while his Wikipedia article on May 7, 2019 (revid 894532810) displayed three career subheadings ('San Francisco Giants (1995\u20132003)', 'Chicago White Sox', and 'Toronto Blue Jays') for spring-training and Triple-A stints. Forty-four days later, on June 25, 2019 (revid 903370926), Wikipedia cited TVOvermind back onto Maurice Benard, where it remains live at HEAD (oldid=1363132426)."
+    "summary": "Revision bisection confirmed revid 39306386 (2006-02-12, parent 38271078) added 'His cousin, [[Marvin Benard]], plays professional baseball' without citation, where it sat unsourced through T1-1d (revid 895886454, 2019-05-07). Five days later, on May 12, 2019, Tiffany Raiford's TVOvermind listicle (at the misspelled slug '.../fun-facts-about-general-hopsitals-emmy-winning-maurice-benard/', HTTP 200) echoed the sentence and introduced a diagnostic Wikipedia-scrape artifact: 'His cousin, Marvin Benard, played major league baseball for three teams: the Blue Jays, the White Sox, and the Giants.' In reality, Marvin Benard played all nine of his MLB seasons exclusively for the San Francisco Giants (1995–2003), while his Wikipedia article on May 7, 2019 (revid 894532810) displayed three career subheadings ('San Francisco Giants (1995–2003)', 'Chicago White Sox', and 'Toronto Blue Jays') for spring-training and Triple-A stints. Forty-four days later, on June 25, 2019 (revid 903370926), Wikipedia cited TVOvermind back onto Maurice Benard, where it remains live at HEAD (oldid=1363132426)."
   },
-  "sha256_fingerprint": "63580d5332fa970ae5762d291a865e65825e45063af5ac70343ee3926cd33699"
+  "sha256_fingerprint": "50f57a73281bb82c5ac30e9ce2db5f854b635e780129db87643503dd5627f75e"
 }

@@ -23,7 +23,7 @@
       "timestamp": "2024-01-04T04:08:04Z",
       "had_citation_needed_tag": true,
       "unsourced": true,
-      "verbatim_clause": "[[Fascist Italy (1922\u20131943)|Fascist Italy]] allowed the use of Esperanto, finding its phonology similar to that of Italian and publishing some tourist material in the language.{{Citation needed|date=April 2021|reason=Needs offline (literature) citation to prevent citogenesis.}}"
+      "verbatim_clause": "[[Fascist Italy (1922–1943)|Fascist Italy]] allowed the use of Esperanto, finding its phonology similar to that of Italian and publishing some tourist material in the language.{{Citation needed|date=April 2021|reason=Needs offline (literature) citation to prevent citogenesis.}}"
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2024-01-05",
@@ -63,9 +63,9 @@
     "earliest_prior_art_date": "1934-01-01",
     "prior_art_citations": [
       "Enciklopedio de Esperanto (Budapest: Literatura Mondo, 1934), s.v. 'Italujo' and 'Turismo': documents Touring Club Italiano and ENIT Esperanto tourist brochures and Mussolini-era tolerance through the 1935 Rome Universal Congress.",
-      "Peter G. Forster, The Esperanto Movement (Mouton, 1982); Ulrich Lins, Die gef\u00e4hrliche Sprache (Bleicher, 1988); & Carlo Minnaja, L'esperanto in Italia (Il Poligrafo, 2007): attest Fascist Italy's conditional tolerance and tourist pamphlets, without claiming Mussolini tolerated Esperanto because of phonological similarity to Italian."
+      "Peter G. Forster, The Esperanto Movement (Mouton, 1982); Ulrich Lins, Die gefährliche Sprache (Bleicher, 1988); & Carlo Minnaja, L'esperanto in Italia (Il Poligrafo, 2007): attest Fascist Italy's conditional tolerance and tourist pamphlets, without claiming Mussolini tolerated Esperanto because of phonological similarity to Italian."
     ],
-    "summary": "Pre-2012 Esperanto historiography (Enciklopedio de Esperanto 1934; Forster 1982; Lins 1988; Minnaja 2007) genuinely attests that Fascist Italy tolerated apolitical Esperanto into the mid-1930s and issued tourist pamphlets via ENIT and Touring Club Italiano\u2014ruling out CERTIFIED_CITOGENESIS on the tourism kernel (though zero pre-2012 sources support Wikipedia's phonology rationale). Paragraph-by-paragraph comparison proves TheCollector (2024-01-05) walked sequentially down English Wikipedia's Esperanto history section (1895 Borovko letter -> Boulogne-sur-Mer + COVID-19 suspension -> Neutral Moresnet -> Iranian League of Nations proposal -> Wikipedia's unique 'Yugoslavia and Korea' pairing -> 'In Fascist Italy, however... promoted tourism in Esperanto' -> Stalin studied Esperanto -> concentration-camp Italian excuse), before a Citation Hunt edit attached TheCollector at T2 (oldid=1220093927) to delete a literal anti-citogenesis warning tag."
+    "summary": "Pre-2012 Esperanto historiography (Enciklopedio de Esperanto 1934; Forster 1982; Lins 1988; Minnaja 2007) genuinely attests that Fascist Italy tolerated apolitical Esperanto into the mid-1930s and issued tourist pamphlets via ENIT and Touring Club Italiano—ruling out CERTIFIED_CITOGENESIS on the tourism kernel (though zero pre-2012 sources support Wikipedia's phonology rationale). Paragraph-by-paragraph comparison proves TheCollector (2024-01-05) walked sequentially down English Wikipedia's Esperanto history section (1895 Borovko letter -> Boulogne-sur-Mer + COVID-19 suspension -> Neutral Moresnet -> Iranian League of Nations proposal -> Wikipedia's unique 'Yugoslavia and Korea' pairing -> 'In Fascist Italy, however... promoted tourism in Esperanto' -> Stalin studied Esperanto -> concentration-camp Italian excuse), before a Citation Hunt edit attached TheCollector at T2 (oldid=1220093927) to delete a literal anti-citogenesis warning tag."
   },
-  "sha256_fingerprint": "7d4a08cabd0be4c4c1ac88856593cacc8f9274e1601a6d8dcdedb682490702ea"
+  "sha256_fingerprint": "31e0e475deb04b80670bc0ea326ac4a5890aa3847d25a92f8015a5b7fcc4dbe3"
 }

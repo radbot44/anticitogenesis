@@ -51,7 +51,8 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "Mashed also links Thrillist ('approximately 26 by 24 millimeters'). By HEAD (revid 1391858413, 2026-12-16), Quartz (2023-11-15) further echoed '26 x 24 mm (1.0 by 0.94 in), making them technically rectangular' and replaced Mashed on that exact sentence while Mashed remained cited on the following sentence."
     },
-    "lag_years_t0_to_t1": 14.04
+    "lag_years_t0_to_t1": 14.04,
+    "launder_delay_days_t1_to_t2": 604
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
@@ -64,5 +65,5 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2005-06-02 print, newspaper, trade, or web sources report 26 by 24 mm / 2.6 by 2.4 cm / 1.0 by 0.95 inch dimensions or describe Cheez-It crackers as rectangular rather than square. Pre-2005 references treat cheese crackers as generic squares. Although Wikipedia had drifted to 26x26 mm square by T1-1d (2019-05-31), Mashed (2019-06-18, HTTP 200) reproduced the propagated 2005 26x24 mm figure via Thrillist, and T2 (2021-02-11) used Mashed to restore Wikipedia's own 2005 dimensions."
   },
-  "sha256_fingerprint": "5b9dd37ecf63267b665527ebbd59214dc505573fd32e89ea27a5e860030d7a0d"
+  "sha256_fingerprint": "a4ad8f265269604a55eca9932af12bdf7fb08a2a71944e4a666296e742d67716"
 }

@@ -4,8 +4,8 @@
   "slug": "victor-lustig-andre-poisson-insecure-parisian-inner-circles-todayifoundout",
   "wikipedia_article": "Victor Lustig",
   "pageid": 48656,
-  "cohort": "Wave 29 \u2014 Vector A: 2002 Unsourced Creation Prose ('inner circles of the Parisian business community') Echoed via Collapsed 'Victor Lustig \u2013 Wikipedia' Footer and Cited Back 16 Years Later",
-  "claim_text": "During his time with the dealers, Lustig kept watch on who would be the most likely to fall for his scam and found his mark in Andre Poisson\u2014an insecure man who wished to rise up amongst the inner circles of the Parisian business community.",
+  "cohort": "Wave 29 — Vector A: 2002 Unsourced Creation Prose ('inner circles of the Parisian business community') Echoed via Collapsed 'Victor Lustig – Wikipedia' Footer and Cited Back 16 Years Later",
+  "claim_text": "During his time with the dealers, Lustig kept watch on who would be the most likely to fall for his scam and found his mark in Andre Poisson—an insecure man who wished to rise up amongst the inner circles of the Parisian business community.",
   "core_anchor": "inner circles of the Parisian business community",
   "timeline": {
     "t0_origin": {
@@ -31,7 +31,7 @@
       "url": "https://www.todayifoundout.com/index.php/2015/01/man-sold-eiffel-tower-twice/",
       "title": "The Man Who Sold the Eiffel Tower",
       "publisher_or_work": "Today I Found Out",
-      "verbatim_echo_quote": "Despite the interest of the six Parisian scrap metal business, Lustig had already identified his mark \u2013 Andre Poisson. As mentioned, Poisson was new to the business community and was wanting to make a splash. ... Negotiations began in earnest with Andre Poisson winning the bid for seventy thousand dollars (about a million dollars today). It was a lot of money, but to Poisson, who was new in town and wanted to establish a reputation, it was worth the huge contract.",
+      "verbatim_echo_quote": "Despite the interest of the six Parisian scrap metal business, Lustig had already identified his mark – Andre Poisson. As mentioned, Poisson was new to the business community and was wanting to make a splash. ... Negotiations began in earnest with Andre Poisson winning the bid for seventy thousand dollars (about a million dollars today). It was a lot of money, but to Poisson, who was new in town and wanted to establish a reputation, it was worth the huge contract.",
       "lexical_echo_level": "MEDIUM"
     },
     "t2_launder_attachment": {
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "James F. Johnson & Floyd Miller, The Man Who Sold the Eiffel Tower (Garden City, NY: Doubleday, 1961), popularizing Secret Service agent Johnson's narrative of Lustig's 1925 Eiffel Tower scrap-metal con against provincial dealer Andre Poisson."
     ],
-    "summary": "Verified across all revisions from article creation (revid 110450, 2002-04-11T03:14:03Z) through HEAD (revid 1382456092): Wikipedia's creation stub introduced the unsourced characterization 'Poisson was insecure, feeling he was not in the inner circles of the Parisian business community.' That exact uncited sentence persisted through revid 635665925 (2014-11-27), seven weeks before Matt Blitz published 'The Man Who Sold the Eiffel Tower' on Today I Found Out (2015-01-14). Blitz's collapsed 'Expand for References' block explicitly credits and links 'Victor Lustig \u2013 Wikipedia' (http://en.wikipedia.org/wiki/Victor_Lustig) while paraphrasing Poisson's motive. On May 2, 2018 (revid 839273212), an editor attached Today I Found Out directly onto the 2002 'insecure man... inner circles of the Parisian business community' sentence, where it remains the sole footnote at HEAD."
+    "summary": "Verified across all revisions from article creation (revid 110450, 2002-04-11T03:14:03Z) through HEAD (revid 1382456092): Wikipedia's creation stub introduced the unsourced characterization 'Poisson was insecure, feeling he was not in the inner circles of the Parisian business community.' That exact uncited sentence persisted through revid 635665925 (2014-11-27), seven weeks before Matt Blitz published 'The Man Who Sold the Eiffel Tower' on Today I Found Out (2015-01-14). Blitz's collapsed 'Expand for References' block explicitly credits and links 'Victor Lustig – Wikipedia' (http://en.wikipedia.org/wiki/Victor_Lustig) while paraphrasing Poisson's motive. On May 2, 2018 (revid 839273212), an editor attached Today I Found Out directly onto the 2002 'insecure man... inner circles of the Parisian business community' sentence, where it remains the sole footnote at HEAD."
   },
-  "sha256_fingerprint": "9ef853d278df546d6abb3dba970fd7c2ed79e525095d1991f4a62b1af3f3ca19"
+  "sha256_fingerprint": "facff5b28a7b4480425a69fe348aa0b16461ca2a95f44b949429bc4eaee4ac60"
 }

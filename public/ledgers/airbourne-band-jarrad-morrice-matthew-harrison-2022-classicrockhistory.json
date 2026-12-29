@@ -4,7 +4,7 @@
   "slug": "airbourne-band-jarrad-morrice-matthew-harrison-2022-classicrockhistory",
   "wikipedia_article": "Airbourne (band)",
   "pageid": 13078470,
-  "cohort": "Wave 22 \u2014 Vector B: Unsourced 2022 Lineup-Succession Chain Echoed by ClassicRockHistory & Cited Back (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
+  "cohort": "Wave 22 — Vector B: Unsourced 2022 Lineup-Succession Chain Echoed by ClassicRockHistory & Cited Back (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
   "claim_text": "Harrison was replaced by Jarrad Morrice on rhythm guitar and backing vocals during mid-2022.",
   "core_anchor": "replaced by Jarrad Morrice",
   "timeline": {
@@ -58,5 +58,5 @@
     ],
     "summary": "Revision diffing confirmed revid 1085037533 (2022-04-28, parent 1082654591) added the unsourced three-guitarist succession sentence ('Roads amicably left in 2017, after a short tenure Mathew Harrison was replaced by Jarrad Morrice on rhythm guitar and backing vocals in 2022'). Because Airbourne issued no formal trade-press announcement when Morrice took over live rhythm-guitar duties in 2022, rock outlets carried zero pre-November-2022 coverage of the change, whereas Wikipedia mirrors (Fandom, Music Festival Wizard, Metallian) copied Wikipedia's sentence verbatim. On 2022-11-26 (no dateModified header, HTTP 200), Millie Zeiler's ClassicRockHistory.com listicle 'Top 10 Airbourne Songs' echoed Wikipedia's three-step sequence ('as of 2017, Roads has moved on. He was first replaced by Matthew Harrison before Jarrad Morrice took over in 2022'), and on 2023-07-19 (revid 1166082353) an editor cited Zeiler (co-cited alongside a June 2023 Getty concert photo caption) to verify the 2022 succession, where it remains live at HEAD (oldid=1388142077)."
   },
-  "sha256_fingerprint": "1e649955000dcdaeabc6229849a476170db9a56f4ecf7cff6ed4272b2aa2fe38"
+  "sha256_fingerprint": "f430263ccdc68493a52dcb788a337635b2507a7e7c1a95d07eda37dc22c53df6"
 }

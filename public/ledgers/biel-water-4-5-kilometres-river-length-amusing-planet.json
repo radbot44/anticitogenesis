@@ -4,7 +4,7 @@
   "slug": "biel-water-4-5-kilometres-river-length-amusing-planet",
   "wikipedia_article": "Biel Water",
   "pageid": 27719864,
-  "cohort": "Wave 25 \u2014 Vector A: Unsourced River-Length Error Echoed With Explicit Wikipedia Footer Attribution and Cited Back (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "cohort": "Wave 25 — Vector A: Unsourced River-Length Error Echoed With Explicit Wikipedia Footer Attribution and Cited Back (Wikipedia -> Amusing Planet -> Wikipedia)",
   "claim_text": "It runs for 4.5 kilometres from the Luggate Burn and the Whittinghame Water, via Stenton, Biel House, West Barns, and finally to Belhaven Bay with its rather unusual bridge, whose ends are submerged at high tide.",
   "core_anchor": "runs for 4.5 kilometres from the",
   "timeline": {
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "Forth Rivers Trust ('Biel Water': Catchment Size 77 km2, River Length 22 km) and OpenStreetMap / WaterwayMap hydrological geometry (main stem Biel Water from Luggate Burn / Whittinghame Water confluence to Belhaven Bay ~8.0\u20138.8 km); exhaustive pre-2010 Scottish gazetteer and hydrological searches returned zero attestations of a 4.5 km length prior to Wikipedia revids 368184603 / 368266103."
+      "Forth Rivers Trust ('Biel Water': Catchment Size 77 km2, River Length 22 km) and OpenStreetMap / WaterwayMap hydrological geometry (main stem Biel Water from Luggate Burn / Whittinghame Water confluence to Belhaven Bay ~8.0–8.8 km); exhaustive pre-2010 Scottish gazetteer and hydrological searches returned zero attestations of a 4.5 km length prior to Wikipedia revids 368184603 / 368266103."
     ],
-    "summary": "Revision bisection confirmed that Biel Water's creation stub (revid 368183779, 2010-06-15T14:42:57Z) contained no length figure; six minutes later, revid 368184603 (14:49:10Z) added the unsourced sentence 'It runs for 4.5 metres from the [[Luggate Burn]] and the [[Whittinghame Water]]... and finally to [[Belhaven Bay]] with its rather unusual bridge,' which revid 368266103 (22:46:53Z, edit summary 'Lengthened river') amended from '4.5 metres' to '4.5 kilometres.' On April 28, 2015, Kaushik Patowary's Amusing Planet post echoed that exact sentence ('It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay') and explicitly hyperlinked en.wikipedia.org/wiki/Biel_Water in its footer ('Sources: VisitScotland / Photos of Edinburg / Wikipedia'). On May 7, 2018 (revid 840004415), an editor attached Amusing Planet to the end of that sentence to explain the tidal bridge, inadvertently citing a Wikipedia-derived blog post for Wikipedia's erroneous 4.5 km river length\u2014which remains live at HEAD (oldid=1362492220) and has since spread into STV News (June 12, 2022)."
+    "summary": "Revision bisection confirmed that Biel Water's creation stub (revid 368183779, 2010-06-15T14:42:57Z) contained no length figure; six minutes later, revid 368184603 (14:49:10Z) added the unsourced sentence 'It runs for 4.5 metres from the [[Luggate Burn]] and the [[Whittinghame Water]]... and finally to [[Belhaven Bay]] with its rather unusual bridge,' which revid 368266103 (22:46:53Z, edit summary 'Lengthened river') amended from '4.5 metres' to '4.5 kilometres.' On April 28, 2015, Kaushik Patowary's Amusing Planet post echoed that exact sentence ('It runs for 4.5 kilometers from the Luggate Burn and the Whittinghame Water, through the village and finally to Belhaven Bay') and explicitly hyperlinked en.wikipedia.org/wiki/Biel_Water in its footer ('Sources: VisitScotland / Photos of Edinburg / Wikipedia'). On May 7, 2018 (revid 840004415), an editor attached Amusing Planet to the end of that sentence to explain the tidal bridge, inadvertently citing a Wikipedia-derived blog post for Wikipedia's erroneous 4.5 km river length—which remains live at HEAD (oldid=1362492220) and has since spread into STV News (June 12, 2022)."
   },
-  "sha256_fingerprint": "9cd6fb219fc5b82fb9439f70946fa5837f0621d642c7adfef09ca1dc63bbd476"
+  "sha256_fingerprint": "ef6905a298758b94b7743076fde078bd1b102551a35ba10afc5a5c4596e1b0dc"
 }

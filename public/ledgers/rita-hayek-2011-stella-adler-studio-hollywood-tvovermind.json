@@ -4,7 +4,7 @@
   "slug": "rita-hayek-2011-stella-adler-studio-hollywood-tvovermind",
   "wikipedia_article": "Rita Hayek",
   "pageid": 25617020,
-  "cohort": "Wave 23 \u2014 Vector C: 7-Year Unsourced Bio Addition Garbled by TVOvermind & Used to Clear [citation needed] (Wikipedia -> TVOvermind -> Wikipedia)",
+  "cohort": "Wave 23 — Vector C: 7-Year Unsourced Bio Addition Garbled by TVOvermind & Used to Clear [citation needed] (Wikipedia -> TVOvermind -> Wikipedia)",
   "claim_text": "In 2011, she took acting courses at the Stella Adler Studio of Acting in Hollywood.",
   "core_anchor": "Stella Adler Studio of Acting",
   "timeline": {
@@ -54,7 +54,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-2011-02-22 archival searches across English, French, and Arabic press ('Rita Hayek' / '\u0631\u064a\u062a\u0627 \u062d\u0627\u064a\u0643' + 'Stella Adler' / '\u0633\u062a\u064a\u0644\u0627 \u0623\u062f\u0644\u0631') returned zero pre-T0 results; revid 415269053 inserted 'In 2011 She attended intensive acting courses at the Stella Adler studio of acting in Hollywood' in February 2011 without any reference. At T1-1d (revid 792747583, 2017-07-28), the unsourced sentence immediately followed Wikipedia's idiosyncratic phrasing 'studied acting at the Institut National des Beaux Arts... at Beirut Lebanese University.' On 2018-01-29, TVOvermind ('Five Things You Didn't Know About Rita Hayek', HTTP 200) compressed and garbled that exact two-sentence pair into 'attending the National Des Beaux-Arts school at Beirut Lebanese University. She also studied acting at the Stella Adler Studio of Acting once she arrived in Hollywood.' After a May 2018 maintenance pass tagged the sentence {{Citation needed|date= May 2018}} (present in parent revid 855462682), revid 855463040 (2018-08-18) cleared the tag by citing TVOvermind, where it remains live at HEAD (oldid=1357262594)."
+    "summary": "Pre-2011-02-22 archival searches across English, French, and Arabic press ('Rita Hayek' / 'ريتا حايك' + 'Stella Adler' / 'ستيلا أدلر') returned zero pre-T0 results; revid 415269053 inserted 'In 2011 She attended intensive acting courses at the Stella Adler studio of acting in Hollywood' in February 2011 without any reference. At T1-1d (revid 792747583, 2017-07-28), the unsourced sentence immediately followed Wikipedia's idiosyncratic phrasing 'studied acting at the Institut National des Beaux Arts... at Beirut Lebanese University.' On 2018-01-29, TVOvermind ('Five Things You Didn't Know About Rita Hayek', HTTP 200) compressed and garbled that exact two-sentence pair into 'attending the National Des Beaux-Arts school at Beirut Lebanese University. She also studied acting at the Stella Adler Studio of Acting once she arrived in Hollywood.' After a May 2018 maintenance pass tagged the sentence {{Citation needed|date= May 2018}} (present in parent revid 855462682), revid 855463040 (2018-08-18) cleared the tag by citing TVOvermind, where it remains live at HEAD (oldid=1357262594)."
   },
-  "sha256_fingerprint": "255f9047acd360fc7ea09ecc2eb7bcb7708d0f3ba1653bd6fde87abdc64be8be"
+  "sha256_fingerprint": "a75aa4ef1a7970bb81825eec05a52b0570594e25ea9bb4e65e01ace4e392f3ca"
 }

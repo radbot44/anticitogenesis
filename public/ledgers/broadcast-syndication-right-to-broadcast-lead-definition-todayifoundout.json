@@ -4,7 +4,7 @@
   "slug": "broadcast-syndication-right-to-broadcast-lead-definition-todayifoundout",
   "wikipedia_article": "Broadcast syndication",
   "pageid": 327785,
-  "cohort": "Wave 28 \u2014 Vector A: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Broadcast_syndication') Wired Back as Sole Footnote on Opening Lead Definition",
+  "cohort": "Wave 28 — Vector A: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Broadcast_syndication') Wired Back as Sole Footnote on Opening Lead Definition",
   "claim_text": "Broadcast syndication is the practice of content owners leasing the right to broadcast their content to other television stations or radio stations.",
   "core_anchor": "right to broadcast",
   "timeline": {
@@ -58,5 +58,5 @@
     ],
     "summary": "Direct HTML inspection of Today I Found Out's May 4, 2015 article ('What It Means for a Show to Be Syndicated and How the Practice Got Started', published 2015-05-04T07:10:42Z) revealed six explicit Wikipedia links in its 'Expand for References' block, including http://en.wikipedia.org/wiki/Broadcast_syndication#History alongside The_Adventures_of_Superman_(radio), List_of_longest-running_U.S._syndicated_television_series, List_of_most-listened-to_radio_programs, Network_affiliate, and Owned-and-operated_station. Twenty-one hours before T1, Broadcast syndication (revid 660564863, 2015-05-03T09:42:15Z, carrying {{refimprove|date=April 2008}} and {{original research|date=February 2011}}, descending from unsourced T0 revid 6881700 on 2004-10-08) opened with 'the licensing of the right to broadcast television and radio programs by multiple television and radio stations' followed by '* First-run syndication refers to...' and '* Off-network syndication...'. Today I Found Out opened with 'Selling the right to broadcast a television or radio program to independent stations...' and 'First-run syndication refers to... Off-network syndication refers to...'. On 2024-08-06 (revid 1238869228, under a {{More citations needed|date=July 2024}} banner), an editor attached Today I Found Out as the sole footnote on Broadcast syndication's opening sentence, where it remains live at HEAD (revid 1393555840)."
   },
-  "sha256_fingerprint": "85d9c6fc7ede2fe393c35ffc82233252647fe71d137a8517de2bfa5cbd434be0"
+  "sha256_fingerprint": "a20ef18c66d8b6ac6b4a2fc1a10961b6ebcf8c0cd4028b59aa5db7a23b5bf66e"
 }

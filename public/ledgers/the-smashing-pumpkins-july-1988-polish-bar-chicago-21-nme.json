@@ -4,7 +4,7 @@
   "slug": "the-smashing-pumpkins-july-1988-polish-bar-chicago-21-nme",
   "wikipedia_article": "The Smashing Pumpkins",
   "pageid": 31463,
-  "cohort": "Wave 27 \u2014 Vector B: Eleven-Year Unsourced 'Polish Bar Chicago 21' Debut-Gig Prose Scraped Into NME 50-Fact Listicle and Cited Back",
+  "cohort": "Wave 27 — Vector B: Eleven-Year Unsourced 'Polish Bar Chicago 21' Debut-Gig Prose Scraped Into NME 50-Fact Listicle and Cited Back",
   "claim_text": "The duo performed live for the first time on July 9, 1988, at the Polish bar Chicago 21.",
   "core_anchor": "Polish bar Chicago 21",
   "timeline": {
@@ -32,7 +32,8 @@
       "title": "50 incredibly geeky facts about Smashing Pumpkins",
       "publisher_or_work": "NME",
       "verbatim_echo_quote": "Smashing Pumpkins' first gig was on 9 July 1988 at a Polish bar called Chicago 21, and the line-up consisted of Corgan on bass, Iha on guitar, and a drum machine.",
-      "lexical_echo_level": "NEAR_VERBATIM"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "NEAR_VERBATIM"
     },
     "t2_launder_attachment": {
       "revid": 892550546,
@@ -58,5 +59,5 @@
     ],
     "summary": "Revision bisection confirmed that parent revision 75289048 (2006-09-12T13:40:29Z) lacked any mention of Chicago 21, and revid 75292536 (14:05:56Z) added the unsourced sentence 'The first performance of The Smashing Pumpkins was on [[July 9]], [[1998]] at the Polish bar Chicago 21. However, this performance only included Corgan and Iha with a drum machine' (year typo corrected to 1988 four hours later in revid 75338412). At T1-1d (revid 826647336, 2018-02-20), the 'July 9, 1988 at the Polish bar Chicago 21' sentence remained completely unsourced. Two days later, on February 22, 2018, Ella Braidwood's NME listicle '50 incredibly geeky facts about Smashing Pumpkins' (HTTP 200) lifted at least six early-career items straight from revid 826647336 ('at a Polish bar called Chicago 21, and the line-up consisted of Corgan on bass, Iha on guitar, and a drum machine', 'show by the Dan Reed Network, where Corgan and Wretzky argued over the merits', 'heavily influenced by The Cure and New Order', 'gothic-rock band called The Marked'). On April 15, 2019 (revid 892550546), an editor cited NME back onto the 'Polish bar Chicago 21' sentence, where it remains live at HEAD (oldid=1393002243)."
   },
-  "sha256_fingerprint": "81e2e1fd907c1defa6cdd21d504599d15b141988f6b48d13172dd8794ca2b15d"
+  "sha256_fingerprint": "7148e72594ed5af6b457cc98ee28beaf825dcb16f0c2184351af449978319b55"
 }

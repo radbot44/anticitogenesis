@@ -4,7 +4,7 @@
   "slug": "the-crickets-february-2016-clear-lake-final-performance-grunge",
   "wikipedia_article": "The Crickets",
   "pageid": 105435,
-  "cohort": "Wave 24 \u2014 Vector B: Unsourced 2016 Farewell-Concert Report Laundered via Two-Hop Listicle Echo (Wikipedia -> LiveAbout -> Grunge.com -> Wikipedia)",
+  "cohort": "Wave 24 — Vector B: Unsourced 2016 Farewell-Concert Report Laundered via Two-Hop Listicle Echo (Wikipedia -> LiveAbout -> Grunge.com -> Wikipedia)",
   "claim_text": "On February 6, 2016, 'The Crickets & Buddies' performed in Clear Lake, Iowa, at the Surf Ballroom, the site of Holly's last performance. ... After the show, Allison announced that it was the group's final performance.",
   "core_anchor": "announced that it was the group's final performance",
   "timeline": {
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Surf Ballroom Winter Dance Party 2016 event billing ('The Crickets & Buddies', Clear Lake, Iowa, February 6, 2016); pre-2016-02-13 news searches returned zero published reports documenting a post-show announcement by Jerry Allison before Wikipedia revid 704746219."
     ],
-    "summary": "Revision bisection pinpointed revid 704746219 (2016-02-13, parent 698123145, edit summary 'band finishes')\u2014seven days after the February 6, 2016 Surf Ballroom concert\u2014as the unsourced origin of the three-sentence report ('On February 6th, 2016 \"The Crickets & Buddies\" performed in Clear Lake, Iowa at the Surf Ballroom... After the show J.I. Allison announced that it was the group's final performance'). Augmented with 'the site of Holly's last performance' by T1-1d (revid 1025826066, 2021-05-29), that exact four-beat structure (date -> Clear Lake, Iowa -> parenthetical Holly's last show -> 'The Crickets & Buddies' -> Allison post-show final-performance confirmation) propagated across NTS Radio, Songfacts, LiveAbout, and Chris Littlechild's May 31, 2021 Grunge article (HTTP 200). A month after Allison's August 2022 death, revid 1112354285 (2022-09-25) attached Grunge.com directly onto the 2016 Wikipedia paragraph, where it remains live at HEAD (oldid=1391690000)."
+    "summary": "Revision bisection pinpointed revid 704746219 (2016-02-13, parent 698123145, edit summary 'band finishes')—seven days after the February 6, 2016 Surf Ballroom concert—as the unsourced origin of the three-sentence report ('On February 6th, 2016 \"The Crickets & Buddies\" performed in Clear Lake, Iowa at the Surf Ballroom... After the show J.I. Allison announced that it was the group's final performance'). Augmented with 'the site of Holly's last performance' by T1-1d (revid 1025826066, 2021-05-29), that exact four-beat structure (date -> Clear Lake, Iowa -> parenthetical Holly's last show -> 'The Crickets & Buddies' -> Allison post-show final-performance confirmation) propagated across NTS Radio, Songfacts, LiveAbout, and Chris Littlechild's May 31, 2021 Grunge article (HTTP 200). A month after Allison's August 2022 death, revid 1112354285 (2022-09-25) attached Grunge.com directly onto the 2016 Wikipedia paragraph, where it remains live at HEAD (oldid=1391690000)."
   },
-  "sha256_fingerprint": "758e4a7dcbc3c2d8a584ab2c7bd2ad054a508945f4c528702d51f094f5384aa2"
+  "sha256_fingerprint": "46238d421f2c24226decafd42f7794ddb8aa1a4cd1c32e01538efdbe195cddba"
 }

@@ -4,7 +4,7 @@
   "slug": "danish-americans-christian-febiger-fibiger-net-mirror",
   "wikipedia_article": "Danish Americans",
   "pageid": 5521547,
-  "cohort": "Wave 14 \u2014 Vector A: Genealogy Portal Mirror & 'Commonwealth of Philadelphia' Scar (Christian Febiger Wikipedia -> fibiger.net -> Danish Americans Wikipedia)",
+  "cohort": "Wave 14 — Vector A: Genealogy Portal Mirror & 'Commonwealth of Philadelphia' Scar (Christian Febiger Wikipedia -> fibiger.net -> Danish Americans Wikipedia)",
   "claim_text": "Known by the moniker 'Old Denmark', Febiger also served as Treasurer of Pennsylvania from November 13, 1789, until his death nearly seven years later.",
   "core_anchor": "from November 13, 1789, until his death nearly seven years later",
   "timeline": {
@@ -38,7 +38,7 @@
       "stated_pub_date_iso": "2007-11-19",
       "verified_true_pub_date_iso": "2007-11-19",
       "url": "https://web.archive.org/web/20080515063906/http://www.fibiger.net/e-christianfebiger.html",
-      "title": "Col. Christian Febiger (1749\u20131796)",
+      "title": "Col. Christian Febiger (1749–1796)",
       "publisher_or_work": "fibiger.net",
       "verbatim_echo_quote": "he eventually came to hold the post of Treasurer for the Commonwealth of Philadelphia, and was appointed to that post for every successive year until he died in 1796 (the cause of death is not quite clear). ... References: Wikipedia ... Updated 19 November 2007",
       "lexical_echo_level": "HIGH"
@@ -66,5 +66,5 @@
     "prior_art_citations": [],
     "summary": "Cross-article revision bisection confirmed that the two-sentence Christian Febiger summary entered Christian Febiger unsourced on 2007-07-26 (revid=147273865), alongside a companion body sentence (revid=147281528) containing the geographical malapropism 'Treasurer for the Commonwealth of Philadelphia'. The archived fibiger.net page (Wayback 20080515063906, HTTP 200, stamped 'Updated 19 November 2007') explicitly lists 'References: Wikipedia' and reproduces 'Commonwealth of Philadelphia' verbatim. On 2011-01-21 (revid=409248351), an editor pasted Christian Febiger's 2007 lead onto Danish Americans while citing fibiger.net as its external source. Remains live at HEAD (oldid=1390332010)."
   },
-  "sha256_fingerprint": "65765239e49223911bc8ff2902bb8f0ee48b0187f64c1b3fd3f673338ec73878"
+  "sha256_fingerprint": "5a955a9627c6cc37f74c2c1fb7de09f0ac8f9a034aa7892cd10e90a927b9643a"
 }

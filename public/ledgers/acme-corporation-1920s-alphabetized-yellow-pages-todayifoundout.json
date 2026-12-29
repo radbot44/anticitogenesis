@@ -4,7 +4,7 @@
   "slug": "acme-corporation-1920s-alphabetized-yellow-pages-todayifoundout",
   "wikipedia_article": "Acme Corporation",
   "pageid": 51843,
-  "cohort": "Wave 28 \u2014 Vector C: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Acme_Corporation') Cited Back Onto 1920s Yellow Pages Origin Sentence",
+  "cohort": "Wave 28 — Vector C: Explicit-Attribution Explainer ('Expand for References: en.wikipedia.org/wiki/Acme_Corporation') Cited Back Onto 1920s Yellow Pages Origin Sentence",
   "claim_text": "During the 1920s, the word was commonly used in the names of businesses to be listed toward the beginning of alphabetized telephone directories like the yellow pages, and implied being the best.",
   "core_anchor": "alphabetized]] telephone directories like the [[yellow pages]]",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://www.todayifoundout.com/index.php/2013/03/the-origin-of-the-looney-tunes-acme-name/",
       "title": "The Origin of the Looney Tune's \"ACME\" Corporation Name",
       "publisher_or_work": "Today I Found Out",
-      "verbatim_echo_quote": "In the 1920s alphabetized phone books \u2013 like the Yellow Pages \u2013 were growing in popularity, resulting in businesses re-branding under a different name in order to get to the top of the list and get seen by more people. ACME was a hugely popular choice for a name at the time, since the letters AC are close to the beginning of the alphabet and the definition of the word suggests superiority.",
+      "verbatim_echo_quote": "In the 1920s alphabetized phone books – like the Yellow Pages – were growing in popularity, resulting in businesses re-branding under a different name in order to get to the top of the list and get seen by more people. ACME was a hugely popular choice for a name at the time, since the letters AC are close to the beginning of the alphabet and the definition of the word suggests superiority.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Peggy Stern (dir.), Chuck Jones: Memories of Childhood (Turner Classic Movies premiere March 24, 2009, recording pre-2002 interviews in which Chuck Jones discussed businesses choosing 'Acme' to appear first in telephone directories) and pre-1920s Sears, Roebuck & Co. 'Acme' anvil/hardware catalogs."
     ],
-    "summary": "HTML inspection of Nicola Quinn's March 25, 2013 Today I Found Out article ('The Origin of the Looney Tune's \"ACME\" Corporation Name') confirmed explicit attribution to Wikipedia: its 'Expand for References' block directly links 'ACME Corporation' -> http://en.wikipedia.org/wiki/Acme_Corporation. Six days before Quinn's post, revid 545519830 (2013-03-19, descending from unsourced T0 revid 276707174 on 2009-03-12) stated: 'The name Acme became popular for businesses by the 1920s, when [[alphabetized]] business telephone directories such as the [[Yellow Pages]] began to be widespread,' with T0 adding 'A name implying that its company was the best was so much the better.' Quinn closely paraphrased every element ('In the 1920s alphabetized phone books \u2013 like the Yellow Pages \u2013 were growing in popularity... and the definition of the word suggests superiority'). Wikipedia cited Today I Found Out back on 2020-09-21 (revid 979567159) and positioned it directly on the 1920s telephone-directories sentence on 2026-08-27 (revid 1371624522), where it remains live at HEAD (revid 1392556742)."
+    "summary": "HTML inspection of Nicola Quinn's March 25, 2013 Today I Found Out article ('The Origin of the Looney Tune's \"ACME\" Corporation Name') confirmed explicit attribution to Wikipedia: its 'Expand for References' block directly links 'ACME Corporation' -> http://en.wikipedia.org/wiki/Acme_Corporation. Six days before Quinn's post, revid 545519830 (2013-03-19, descending from unsourced T0 revid 276707174 on 2009-03-12) stated: 'The name Acme became popular for businesses by the 1920s, when [[alphabetized]] business telephone directories such as the [[Yellow Pages]] began to be widespread,' with T0 adding 'A name implying that its company was the best was so much the better.' Quinn closely paraphrased every element ('In the 1920s alphabetized phone books – like the Yellow Pages – were growing in popularity... and the definition of the word suggests superiority'). Wikipedia cited Today I Found Out back on 2020-09-21 (revid 979567159) and positioned it directly on the 1920s telephone-directories sentence on 2026-08-27 (revid 1371624522), where it remains live at HEAD (revid 1392556742)."
   },
-  "sha256_fingerprint": "d8f7a34efa8fab5105a9edb758630de710c0eb316593462fbe8858c5258cd6c2"
+  "sha256_fingerprint": "d1c1910efd6cc8f30f6a6301f19556559d1e509b8dda73cdd2e45764ee10c06c"
 }

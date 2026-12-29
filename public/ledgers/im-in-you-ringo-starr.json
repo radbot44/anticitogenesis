@@ -59,7 +59,8 @@
       "timestamp": "2026-08-01T21:20:16Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1367230999&diff=prev",
       "note": "Circular Ultimate Classic Rock reference no longer present in live article text at HEAD (oldid=1367230999)."
-    }
+    },
+    "launder_delay_days_t1_to_t2": 5214
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -72,5 +73,5 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2007-10-04 sources credit Ringo Starr on Peter Frampton's 1977 album I'm in You. Original 1977 A&M LP liner notes credit drums/percussion solely to John Siomos, Peter Frampton, and Richie Hayward. Ultimate Classic Rock (2012-04-22, HTTP 200) echoed the exact ordered trio 'Stevie Wonder, Ringo Starr and Mick Jagger' while Wikipedia's sentence carried {{Citation needed|date=September 2010}}. No T2 loop occurred; HEAD (2026-08-01) is clean."
   },
-  "sha256_fingerprint": "670d8907b3098c6db6956cbd2c6a2b0870c8a6292566553785d7cf22270bd73c"
+  "sha256_fingerprint": "3939f31dd81c0794139abce872bffe990b69dc5626fc10a01521b5156c0fc0ab"
 }

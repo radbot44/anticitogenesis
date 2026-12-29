@@ -11,7 +11,6 @@ const cases = defineCollection({
     ledgerSlug: z.string(),
     wikipediaArticle: z.string(),
     verdict: z.enum(['CERTIFIED_CITOGENESIS', 'CIRCULAR_TEXTUAL_ECHO']),
-    lagYears: z.number(),
     pubDate: z.coerce.date(),
     author: z.string().default('Joshua Callahan'),
     summary: z.string(),

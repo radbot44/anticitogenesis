@@ -43,7 +43,7 @@
       "secondary_propagation_note": "Attached Messy Nessy Chic (with newsletter query string) to the end of the entire 2004 paragraph, including the trailing Charles Babbage sentence that Messy Nessy Chic never mentions."
     },
     "lag_years_t0_to_t1": 14.09,
-    "launder_delay_days_t1_to_t2": 1710
+    "launder_delay_days_t1_to_t2": 1711
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -55,9 +55,9 @@
     "earliest_prior_art_date": "2000-10-08",
     "prior_art_citations": [
       "Julie S. Porter, 'The unofficial Jaquet-Droz Home Page' (Wayback Machine capture October 8, 2000, https://web.archive.org/web/20001008191436/http://www.delectra.com:80/jporter/jspMDA.html): 'a stack of 40 cams (some upper case letters are not present) represents the read only program... predates Charles Babage by about 50 years.'",
-      "Alfred Chapuis & Edmond Droz, Automata: A Historical and Technological Study (Neuch\u00e2tel: \u00c9ditions du Griffon, 1958): documents that The Writer actually uses three stacked sets of 40 steel cams (120 cams in total controlling X, Y, and Z pen-lift axes across 40 character signs) paired with a 40-slot programmable wheel."
+      "Alfred Chapuis & Edmond Droz, Automata: A Historical and Technological Study (Neuchâtel: Éditions du Griffon, 1958): documents that The Writer actually uses three stacked sets of 40 steel cams (120 cams in total controlling X, Y, and Z pen-lift axes across 40 character signs) paired with a 40-slot programmable wheel."
     ],
-    "summary": "Pre-T0 Wayback forensics revealed that Wikipedia's January 2004 founding stub (oldid=2203027) lifted its prose unattributed from hobbyist Julie S. Porter's October 2000 homepage\u2014even copying Porter's single-'b' typo 'Charles Babage' alongside her simplified '40 cams... represents the read only program' (in reality three stacked 40-cam sets = 120 cams), ruling out CERTIFIED_CITOGENESIS. However, Messy Nessy Chic (2018-02-21) demonstrably copied English Wikipedia rather than Porter or horological texts: it fused Pierre Jaquet-Droz (oldid=822484007, '40 cams that represent the read-only programme') directly with the lead sentence of English Wikipedia's Read-only memory article (oldid=826702639: 'mainly used to store firmware... or application software' -> 'mainly still used to store firmware or application software on computers today'), before being cited back onto Pierre Jaquet-Droz at T2 (oldid=1118831977)."
+    "summary": "Pre-T0 Wayback forensics revealed that Wikipedia's January 2004 founding stub (oldid=2203027) lifted its prose unattributed from hobbyist Julie S. Porter's October 2000 homepage—even copying Porter's single-'b' typo 'Charles Babage' alongside her simplified '40 cams... represents the read only program' (in reality three stacked 40-cam sets = 120 cams), ruling out CERTIFIED_CITOGENESIS. However, Messy Nessy Chic (2018-02-21) demonstrably copied English Wikipedia rather than Porter or horological texts: it fused Pierre Jaquet-Droz (oldid=822484007, '40 cams that represent the read-only programme') directly with the lead sentence of English Wikipedia's Read-only memory article (oldid=826702639: 'mainly used to store firmware... or application software' -> 'mainly still used to store firmware or application software on computers today'), before being cited back onto Pierre Jaquet-Droz at T2 (oldid=1118831977)."
   },
-  "sha256_fingerprint": "b015dd154f2b90d3423b3a92cbf5e11aa7a4817cb00ceb3b1c132100d4c6337b"
+  "sha256_fingerprint": "d29ae46dc94dd6ebbed424c91647a0370fe3c418d7d715108de898bbd43ac4c1"
 }

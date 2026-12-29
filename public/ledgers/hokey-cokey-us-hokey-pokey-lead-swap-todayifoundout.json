@@ -4,7 +4,7 @@
   "slug": "hokey-cokey-us-hokey-pokey-lead-swap-todayifoundout",
   "wikipedia_article": "Hokey Cokey",
   "pageid": 377646,
-  "cohort": "Wave 28 \u2014 Vector A: Source-Degradation Swap Replacing BBC America Footnote With Wikipedia-Derived Today I Found Out Explainer ('Expand for References: en.wikipedia.org/wiki/Hokey_cokey')",
+  "cohort": "Wave 28 — Vector A: Source-Degradation Swap Replacing BBC America Footnote With Wikipedia-Derived Today I Found Out Explainer ('Expand for References: en.wikipedia.org/wiki/Hokey_cokey')",
   "claim_text": "The Hokey Cokey (also known as Hokey Pokey in the United States) is a participation dance with a distinctive accompanying tune and lyric structure.",
   "core_anchor": "Hokey Pokey",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://www.todayifoundout.com/index.php/2014/01/hokey-pokey/",
       "title": "The Origin of the Hokey Pokey",
       "publisher_or_work": "Today I Found Out",
-      "verbatim_echo_quote": "There's no one definitive answer to where the Hokey Pokey (or Hokey Cokey) ultimately derives from. ... after all, it's called 'Hokey Cokey' in the UK. ... Across the pond, supposedly independent of Tabor's or Kennedy's work, in 1944, two musicians from Scranton PA named Robert Degan and Joe Brier made a record of a song called \u2013 wait for it \u2013 'The Hokey Pokey Dance.'",
+      "verbatim_echo_quote": "There's no one definitive answer to where the Hokey Pokey (or Hokey Cokey) ultimately derives from. ... after all, it's called 'Hokey Cokey' in the UK. ... Across the pond, supposedly independent of Tabor's or Kennedy's work, in 1944, two musicians from Scranton PA named Robert Degan and Joe Brier made a record of a song called – wait for it – 'The Hokey Pokey Dance.'",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -58,5 +58,5 @@
     ],
     "summary": "HTML inspection of Kathy Padden's January 10, 2014 Today I Found Out article ('The Origin of the Hokey Pokey') confirmed explicit attribution to Wikipedia: its 'Expand for References' block directly links 'Hokey cokey' -> http://en.wikipedia.org/wiki/Hokey_cokey (published three days after revid 589567828 on 2014-01-07, which carried {{more references|date=December 2013}}) and mirrors Wikipedia's UK/US naming contrast alongside its Hinkum-Booby, Al Tabor, Jimmy Kennedy, and Scranton PA Robert Degen/Joe Brier origin sequence. On 2025-10-07 (revid 1315645235), while reordering the opening lead sentence, an editor removed an independent 2012 BBC America reference and substituted Today I Found Out, which remains live on the opening sentence at HEAD (revid 1391962740)."
   },
-  "sha256_fingerprint": "502ac60e10670de38655310516ebe67125c4676e0cde1c89523fe35f6e1a0add"
+  "sha256_fingerprint": "43b63acfea15c2567d83c07db4b2cfb238e5dff06103e573cfeddab577064503"
 }

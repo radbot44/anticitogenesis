@@ -5,7 +5,7 @@
   "wikipedia_article": "YOGTZE case",
   "pageid": 40261769,
   "cohort": "S4_TRANSLATION_SCAR",
-  "claim_text": "The YOGTZE case (German: YOGTZE-Fall, also BAB-R\u00e4tsel, 'Autobahn Riddle') refers to the death of unemployed German food engineer G\u00fcnther Stoll, which occurred on 26 October 1984.",
+  "claim_text": "The YOGTZE case (German: YOGTZE-Fall, also BAB-Rätsel, 'Autobahn Riddle') refers to the death of unemployed German food engineer Günther Stoll, which occurred on 26 October 1984.",
   "core_anchor": "unemployed food-engineer",
   "timeline": {
     "t0_origin": {
@@ -16,22 +16,22 @@
       "edit_comment": "i dont know how to add sources. sorry.",
       "created_with_article": true,
       "unsourced_at_birth": true,
-      "verbatim_clause": "The '''YOGTZE-Fall''' (german for YOGTZE-case, also '''BAB-R\u00e4tsel''', ''[[Autobahn]]-Riddle'') is the name of a murder of an unemployed food-engineer, which occured on 26th October 1984."
+      "verbatim_clause": "The '''YOGTZE-Fall''' (german for YOGTZE-case, also '''BAB-Rätsel''', ''[[Autobahn]]-Riddle'') is the name of a murder of an unemployed food-engineer, which occured on 26th October 1984."
     },
     "t1_minus_1d_snapshot": {
       "revid": 804886576,
       "timestamp": "2017-10-11T18:42:21Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "The '''YOGTZE case''' ({{lang-de|YOGTZE-Fall}}, also '''''BAB-R\u00e4tsel''''', \"[[Autobahn]] Riddle\") refers to the death of unemployed German food engineer G\u00fcnther Stoll, which occurred on 26 October 1984."
+      "verbatim_clause": "The '''YOGTZE case''' ({{lang-de|YOGTZE-Fall}}, also '''''BAB-Rätsel''''', \"[[Autobahn]] Riddle\") refers to the death of unemployed German food engineer Günther Stoll, which occurred on 26 October 1984."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2017-11-03",
       "verified_true_pub_date_iso": "2017-11-03",
       "url": "https://www.historicmysteries.com/unexplained-mysteries/gunther-stoll/9950/",
-      "title": "G\u00fcnther Stoll's Mysterious Final Moments: The YOGTZE Case",
+      "title": "Günther Stoll's Mysterious Final Moments: The YOGTZE Case",
       "publisher_or_work": "Historic Mysteries",
-      "verbatim_echo_quote": "As he was a food engineer by trade, it could be that the first three characters meant nothing at all \u2013 or didn't even exist \u2013 and Stoll put TZE on the notepaper, which is a flavoring that is often used in yogurts.",
+      "verbatim_echo_quote": "As he was a food engineer by trade, it could be that the first three characters meant nothing at all – or didn't even exist – and Stoll put TZE on the notepaper, which is a flavoring that is often used in yogurts.",
       "lexical_echo_level": "MEDIUM"
     },
     "t2_launder_attachment": {
@@ -54,11 +54,11 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1985-04-12",
     "prior_art_citations": [
-      "ZDF, Aktenzeichen XY... ungel\u00f6st, Episode 176 (1985-04-12), describing G\u00fcnther Stoll in German as an unemployed Lebensmitteltechniker ('food technician').",
+      "ZDF, Aktenzeichen XY... ungelöst, Episode 176 (1985-04-12), describing Günther Stoll in German as an unemployed Lebensmitteltechniker ('food technician').",
       "German Wikipedia de:YOGTZE-Fall (revid=118036428, 2013-04-29), 'Tod eines arbeitslosen Lebensmitteltechnikers...'",
       "Reddit r/UnresolvedMysteries (comments/1emlvr, 2013-05-19), pre-T0 English post translating Stoll's job accurately as a technician in the food industry rather than 'food engineer'."
     ],
     "summary": "German vocational terminology distinguishes a state-certified Lebensmitteltechniker ('food technician', used across ZDF and de:YOGTZE-Fall) from an academic Lebensmittelingenieur ('food engineer'). English Wikipedia's T0 translator (revid=568857475, 2013-08-16, edit comment: 'i dont know how to add sources. sorry.') coined 'unemployed food-engineer' with zero citations. Historic Mysteries (2017-11-03) walked English Wikipedia's exact paragraph sequence and repeated 'As he was a food engineer by trade', before being attached at T2 (revid=923704378) as Footnote [1] of YOGTZE case."
   },
-  "sha256_fingerprint": "76dc8ab2d84cd3751ff0ebc5f52653d75f2c246d00629ed2a9ab5d4c744f50b9"
+  "sha256_fingerprint": "ba2a7f1aa5a5c79689d08222f326c88e64a3b45759bbe461408f20cf67545b33"
 }

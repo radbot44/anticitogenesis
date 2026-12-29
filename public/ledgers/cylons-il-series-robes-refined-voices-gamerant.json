@@ -4,7 +4,7 @@
   "slug": "cylons-il-series-robes-refined-voices-gamerant",
   "wikipedia_article": "Cylons",
   "pageid": 880723,
-  "cohort": "Wave 17 \u2014 Vector B: 15-Year [citation needed] & Anti-OR Cleanup Irony (Wikipedia -> Game Rant -> Wikipedia)",
+  "cohort": "Wave 17 — Vector B: 15-Year [citation needed] & Anti-OR Cleanup Irony (Wikipedia -> Game Rant -> Wikipedia)",
   "claim_text": "The IL-Series possess humanoid bodies covered in long, sparkling robes, and speak in refined, masculine voices.",
   "core_anchor": "speak in refined, masculine voices",
   "timeline": {
@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1223727066&oldid=1222960322",
       "edit_comment": "Gut OR and trivia from original series section, add sources",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Editor intentionally sought to purge unsourced 2004\u20132005 Original Research (carrying {{Citation needed|date=January 2009}}), unknowingly replacing it with Game Rant's October 2023 paraphrase of that exact Wikipedia paragraph; remains live at HEAD (oldid=1373588473)."
+      "secondary_propagation_note": "Editor intentionally sought to purge unsourced 2004–2005 Original Research (carrying {{Citation needed|date=January 2009}}), unknowingly replacing it with Game Rant's October 2023 paraphrase of that exact Wikipedia paragraph; remains live at HEAD (oldid=1373588473)."
     },
     "lag_years_t0_to_t1": 18.08,
     "launder_delay_days_t1_to_t2": 199,
@@ -59,5 +59,5 @@
     ],
     "summary": "Pre-split and post-merge lineage traced across Cylons and Cylon (1978): revid=8827868 (2004-12-24T06:02:14Z) introduced unsourced 'glittering robes', and revid=24108824 (2005-09-26T21:33:10Z) introduced unsourced 'IL-series Cylons have an effete human-sounding voice, unlike the flat mechanical tones of Centurions'. Split to Cylon (1978) in 2006, tagged with {{Citation needed|date=January 2009}}, and merged back into Cylons at revid=950563456 (2020-04-12), the five-element paragraph sat unsourced on Wikipedia on 2023-10-15 (oldid=1180291499). Twelve days later, Game Rant (2023-10-27, HTTP 200) paraphrased all five elements ('Contrasting the monotonous tones of Centurions, IL-Series Cylons speak in a refined, masculine voice... human faces... glowing red eyes... transparent cranium... regal robes'). On 2024-05-13 (revid=1223727066, comment 'Gut OR and trivia from original series section, add sources'), a cleanup editor cleared the 15-year [citation needed] tag by rewriting the paragraph from Game Rant. Remains live at HEAD (oldid=1373588473)."
   },
-  "sha256_fingerprint": "67a6e2458f410b785afeca550663150721ef6f20a275e8deb803b5b079e6364e"
+  "sha256_fingerprint": "3848b9c3d3299a8f10402c9d1dfa7e118c7d9b183e7560de57101dbcc8f92c12"
 }

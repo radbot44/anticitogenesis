@@ -4,7 +4,7 @@
   "slug": "x-american-band-country-at-war-new-life-modern-rock-classicrockhistory",
   "wikipedia_article": "X (American band)",
   "pageid": 34191,
-  "cohort": "Wave 23 \u2014 Vector B: 18-Year Dual Chart-Peak Clause & 7-Year [citation needed] Tag Cleared via ClassicRockHistory (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
+  "cohort": "Wave 23 — Vector B: 18-Year Dual Chart-Peak Clause & 7-Year [citation needed] Tag Cleared via ClassicRockHistory (Wikipedia -> ClassicRockHistory.com -> Wikipedia)",
   "claim_text": "Despite this, it failed to become a hit, although two of its songs, \"Country at War\" and \"New Life,\" peaked at numbers 15 and 26 on the Billboard Modern Rock charts, respectively.",
   "core_anchor": "peaked at numbers 15 and 26 on the Billboard Modern Rock charts",
   "timeline": {
@@ -31,14 +31,14 @@
       "url": "https://www.classicrockhistory.com/top-10-x-songs-musical-group/",
       "title": "Top 10 X Songs (Musical Group)",
       "publisher_or_work": "ClassicRockHistory.com",
-      "verbatim_echo_quote": "# 9 \u2013 New Life: \u201cNew Life\u201d hit number twenty six on the Billboard Modern Rock Tracks chart. \u201cNew Life\u201d has a more indie and alternative rock sound than X\u2019s earlier straight punk rock songs. ... # 8 \u2013 Country At War: \u201cCountry at War\u201d peaked at number fifteen on the Billboard Modern Rock Tracks chart.",
+      "verbatim_echo_quote": "# 9 – New Life: “New Life” hit number twenty six on the Billboard Modern Rock Tracks chart. “New Life” has a more indie and alternative rock sound than X’s earlier straight punk rock songs. ... # 8 – Country At War: “Country at War” peaked at number fifteen on the Billboard Modern Rock Tracks chart.",
       "lexical_echo_level": "MEDIUM"
     },
     "t2_launder_attachment": {
       "revid": 1374701874,
       "timestamp": "2026-09-13T16:35:16Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1374701874&oldid=1372793353",
-      "edit_comment": "/*1993\u20131995: First reunion, ''Hey Zeus!'' and ''Unclogged''*/ Billboard Modern Rock chart",
+      "edit_comment": "/*1993–1995: First reunion, ''Hey Zeus!'' and ''Unclogged''*/ Billboard Modern Rock chart",
       "cleared_citation_needed_tag": true
     },
     "lag_years_t0_to_t1": 10.72,
@@ -58,5 +58,5 @@
     ],
     "summary": "Revision diffing confirmed revid 251908076 (2008-11-15, parent 251850238) introduced the unsourced Hey Zeus! chart sentence ('two of its songs, Country at War and New Life peaked at numbers 15 and 26 on the Billboard Modern Rock charts, respectively') right after describing the album's 'alternative rock sound'. In May 2019 the sentence was tagged {{citation needed|date=May 2019}}, present in snapshot revid 909207324 on 2019-08-03T21:36:56Z. Fifteen hours later, on 2019-08-04T13:19:22+00:00, Jack Blare's ClassicRockHistory.com listicle 'Top 10 X Songs (Musical Group)' (HTTP 200) ranked #9 'New Life' ('hit number twenty six on the Billboard Modern Rock Tracks chart... more indie and alternative rock sound') and #8 'Country At War' ('peaked at number fifteen on the Billboard Modern Rock Tracks chart') back-to-back with zero primary chart references. Seven years later, on 2026-09-13 (revid 1374701874), an editor removed {{citation needed|date=May 2019}} by citing ClassicRockHistory.com, which remains live at HEAD (oldid=1391553215)."
   },
-  "sha256_fingerprint": "44305e54b0dc271f2129cb1a04f7544ff0710b0ad4b4099be67b820145bd90c2"
+  "sha256_fingerprint": "a1ae2542d2abee1c0a96d37a0cc9b50d1e43d999a2de780cd03be46dd0a2b41e"
 }

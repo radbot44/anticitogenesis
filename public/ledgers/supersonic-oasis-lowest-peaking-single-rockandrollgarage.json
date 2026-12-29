@@ -4,7 +4,7 @@
   "slug": "supersonic-oasis-lowest-peaking-single-rockandrollgarage",
   "wikipedia_article": "Supersonic (Oasis song)",
   "pageid": 1745206,
-  "cohort": "Wave 18 \u2014 Vector B: 92-Word Double-Paragraph Paste with Duplicated-Date Stitch (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
+  "cohort": "Wave 18 — Vector B: 92-Word Double-Paragraph Paste with Duplicated-Date Stitch (Wikipedia -> Rock and Roll Garage -> Wikipedia)",
   "claim_text": "However, \"Supersonic\" remained the band's lowest-peaking single until 2015, when \"Half the World Away\" debuted at number 56.",
   "core_anchor": "lowest-peaking single",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://rockandrollgarage.com/lars-ulrich-reveals-which-song-makes-all-his-friends-get-excited/",
       "title": "Lars Ulrich reveals which song makes all his friends get excited",
       "publisher_or_work": "Rock and Roll Garage",
-      "verbatim_echo_quote": "Written by lead guitarist Noel Gallagher, it was released on 11 April 1994 as Oasis\u2019 debut single and later appeared on their debut album Definitely Maybe in August 1994. The song was released on 11 April 1994 and peaked at number 31 on the UK Singles Chart, the band\u2019s second lowest-peaking single, after Half The World Away which peaked at 56. However, over time it has amassed sales of over 215,000, making it their 13th biggest selling single ever in the UK, even outselling their 2002 number one \u201cThe Hindu Times\u201d, and both of their 2005 number ones, \u201cLyla\u201d and \u201cThe Importance of Being Idle\u201d.",
+      "verbatim_echo_quote": "Written by lead guitarist Noel Gallagher, it was released on 11 April 1994 as Oasis’ debut single and later appeared on their debut album Definitely Maybe in August 1994. The song was released on 11 April 1994 and peaked at number 31 on the UK Singles Chart, the band’s second lowest-peaking single, after Half The World Away which peaked at 56. However, over time it has amassed sales of over 215,000, making it their 13th biggest selling single ever in the UK, even outselling their 2002 number one “The Hindu Times”, and both of their 2005 number ones, “Lyla” and “The Importance of Being Idle”.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -59,5 +59,5 @@
     ],
     "summary": "Verified unsourced origin of 'lowest peaking single' at revid 300121734 (2009-07-03) and the post-2015 comparative clause 'the band's second lowest-peaking single, after [[Half The World Away]] which peaked at 56' at revid 800514441 (2017-09-14, parent 796983383). Nine days after T1-1d revid 877589774 (2019-01-09), Rock and Roll Garage (JSON-LD datePublished 2019-01-18T00:37:31+00:00, HTML byline 01/17/2019, Wayback 20190506080202) pasted 92 consecutive words from Supersonic (Oasis song) verbatim below a Forbes quote from Metallica drummer Lars Ulrich, preserving the mechanical stitch 'it was released on 11 April 1994 ... The song was released on 11 April 1994'. At T2 revid 1092331866 (2022-06-09), a Wikipedia editor attached the Lars Ulrich blog post back onto Supersonic (Oasis song), where <ref name='Rock and Roll Garage'> remains live on two separate chart/sales sentences at HEAD revid 1390410584."
   },
-  "sha256_fingerprint": "bd7846e24e8f688b675f1fbd1b4690ff1ffc13bb14903313154e66f676eabb94"
+  "sha256_fingerprint": "38962dbdfedc902d1d9382d4c4dce9db1676496171bed2ebe97fc840c15a7792"
 }

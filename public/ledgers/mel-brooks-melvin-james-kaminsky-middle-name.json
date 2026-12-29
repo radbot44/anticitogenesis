@@ -4,7 +4,7 @@
   "slug": "mel-brooks-melvin-james-kaminsky-middle-name",
   "wikipedia_article": "Mel Brooks",
   "pageid": 20218,
-  "cohort": "Wave 12 \u2014 Vector C: Biographical Middle-Name Vandalism Echo",
+  "cohort": "Wave 12 — Vector C: Biographical Middle-Name Vandalism Echo",
   "claim_text": "Mel Brooks was born 'Melvin James Kaminsky' (spurious middle name 'James' inserted into 'Melvin Kaminsky').",
   "core_anchor": "Melvin James Kaminsky",
   "timeline": {
@@ -57,5 +57,5 @@
     "prior_art_citations": [],
     "summary": "Annual English Wikipedia snapshots from 2002-02-27 (revid 170649) through 2012-09-22 (revid 513962739) contain zero instances of 'Melvin James Kaminsky'. Pre-2012 biographical dictionaries (including the Dictionary of International Biography cited nearby on the page) record only 'Melvin Kaminsky'. The Independent's December 4, 2015 profile copied 'Melvin James Kaminsky' (while also misstating his birth year as 1928 instead of 1926) and was wired back at revid 1112996378 to overturn a cleanup edit."
   },
-  "sha256_fingerprint": "8ec421e85e8e8ff307dcda7a2235de61efc1f9c296ed791d2a0027f0c1b1211b"
+  "sha256_fingerprint": "1710744a2343f36af0f1d08982d152c98322d256a72d0c2ceb51a2d8ce88fd3f"
 }

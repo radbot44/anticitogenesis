@@ -4,7 +4,7 @@
   "slug": "the-everly-brothers-keep-a-lovin-me-columbia-drop-grunge",
   "wikipedia_article": "The Everly Brothers",
   "pageid": 102943,
-  "cohort": "Wave 20 \u2014 Vector A: [citation needed] Clearance via Multi-Beat Biography Echo (Wikipedia -> Grunge -> Wikipedia)",
+  "cohort": "Wave 20 — Vector A: [citation needed] Clearance via Multi-Beat Biography Echo (Wikipedia -> Grunge -> Wikipedia)",
   "claim_text": "Their 'Keep a-Lovin' Me', which Don wrote and composed, flopped, and they were dropped from the Columbia label.",
   "core_anchor": "dropped from the Columbia label",
   "timeline": {
@@ -58,5 +58,5 @@
     ],
     "summary": "Exact binary bisection located the unsourced birth of the 'flopped, and they were dropped from the Columbia label' sentence at revid 698123108 (2016-01-04T03:46:46Z, absent in parent 698122699). By T1-1d (revid 1031881452, 2021-07-04), the sentence carried {{Citation needed|date=April 2020}}. While Grunge (2021-07-22, HTTP 200) links inline to external pages (studiob.org, kmaland.com, shsu.edu) for surrounding paragraphs, its 'Keep A' Lovin Me' flopped -> Columbia dropped the brothers -> Atkins introduced them to Wesley Rose of Acuff-Rose music publishers -> songwriter deal -> Cadence Records passage carries zero external citation and follows Wikipedia's exact six-beat narrative sequence and lexical verbs ('flopped', 'dropped', 'introduced... to... Wesley Rose of Acuff-Rose music publishers'). Fifty-one days later, at revid 1043750602 (2021-09-11), an editor replaced {{Citation needed|date=April 2020}} with that Grunge URL, where it remains live at HEAD revid 1390953240."
   },
-  "sha256_fingerprint": "2c00720c990c9472e9bbb7bbce49eb26e7dc4aa1d1f205285c536f1a48fbb6b2"
+  "sha256_fingerprint": "53a59533add61022c53b6879ab896c06f24309730659790111b4b9c7e4772558"
 }

@@ -45,9 +45,9 @@
       "stated_pub_date_iso": "2025-09-15",
       "verified_true_pub_date_iso": "2025-09-15",
       "url": "https://allhiphop.com/news/sidney-omen-brown-grammy-winning-producer-for-beyonce-drake-lil-wayne-dead-at-49/",
-      "title": "Sidney 'Omen' Brown, Grammy-Winning Producer For Beyonc\u00e9, Drake & Lil Wayne, Dead At 49",
+      "title": "Sidney 'Omen' Brown, Grammy-Winning Producer For Beyoncé, Drake & Lil Wayne, Dead At 49",
       "publisher_or_work": "AllHipHop",
-      "verbatim_echo_quote": "Born August 21, 1976, Brown began making noise in the late 1990s and early 2000s when his beats appeared on early Roc-A-Fella Records releases. He produced \"Everybody\" on Memphis Bleek\u2019s Coming of Age and \"No 1 Can Compare\" on Amil\u2019s debut All Money Is Legal.",
+      "verbatim_echo_quote": "Born August 21, 1976, Brown began making noise in the late 1990s and early 2000s when his beats appeared on early Roc-A-Fella Records releases. He produced \"Everybody\" on Memphis Bleek’s Coming of Age and \"No 1 Can Compare\" on Amil’s debut All Money Is Legal.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -58,7 +58,8 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "On HEAD (last modified 2026-07-10), {{Circular reporting|date=September 2025}} remains on the body birth-date citation, while infobox and lead still present August 21, 1976."
     },
-    "lag_years_t0_to_t1": 14.9
+    "lag_years_t0_to_t1": 14.9,
+    "launder_delay_days_t1_to_t2": 2
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CERTIFIED_CITOGENESIS",
@@ -71,5 +72,5 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2010 sources confirm August 21, 1976 (or August 26, 1976) or Harlem origin for Sidney 'Omen' Brown (though Memphis Bleek's 1999 'Everybody' credit is independently attested on Discogs). Unsourced T0 edit (revid=392331149, 2010-10-23) flipped Aug 26 -> Aug 21, 1976 in both Infobox and lead; AllHipHop's September 15, 2025 obituary echoed 'Born August 21, 1976' verbatim alongside the exact Memphis Bleek/Amil sequence, and T2 (revid=1311881405, 2025-09-17) attached AllHipHop directly to that birth date with {{Circular reporting|date=September 2025}}."
   },
-  "sha256_fingerprint": "2714a611e64bbae21f8eec6999d70ff8881055a58e3292f7d21bcc87b6e724c9"
+  "sha256_fingerprint": "d54e57b85244a3291f5449c7e17755d8966fbf64a4074e033f4f8c87dfe02320"
 }

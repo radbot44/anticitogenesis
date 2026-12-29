@@ -4,8 +4,8 @@
   "slug": "zuhair-nashed-university-central-florida-springer-typo-echo",
   "wikipedia_article": "Zuhair Nashed",
   "pageid": 51507024,
-  "cohort": "Wave 12 \u2014 Vector A: Academic Journal Typo-Preserving Circular Echo",
-  "claim_text": "In 2002, he moved to the University of Central Florida, Orlando, where he held the position of Professor and Chair 2002\u20132006. Since 2007 he is a professor at the University Central Florida, Orlando.",
+  "cohort": "Wave 12 — Vector A: Academic Journal Typo-Preserving Circular Echo",
+  "claim_text": "In 2002, he moved to the University of Central Florida, Orlando, where he held the position of Professor and Chair 2002–2006. Since 2007 he is a professor at the University Central Florida, Orlando.",
   "core_anchor": "University Central Florida, Orlando",
   "timeline": {
     "t0_origin": {
@@ -16,14 +16,14 @@
       "edit_comment": "",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "He moved to the University Central Florida, Orlando, in 2002, where he held the position of Professor and chair 2002 \u2013 2006. Since 2007 he is a Professor  at  the University Central Florida, Orlando."
+      "verbatim_clause": "He moved to the University Central Florida, Orlando, in 2002, where he held the position of Professor and chair 2002 – 2006. Since 2007 he is a Professor  at  the University Central Florida, Orlando."
     },
     "t1_minus_1d_snapshot": {
       "revid": 1334536443,
       "timestamp": "2026-01-24T03:57:58Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "He moved to the [[University of Central Florida]], Orlando, in 2002, where he held the position of Professor and Chair 2002 \u2013 2006. Since 2007 he is a professor  at  the University Central Florida, Orlando."
+      "verbatim_clause": "He moved to the [[University of Central Florida]], Orlando, in 2002, where he held the position of Professor and Chair 2002 – 2006. Since 2007 he is a professor  at  the University Central Florida, Orlando."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2026-05-13",
@@ -31,7 +31,7 @@
       "url": "https://link.springer.com/article/10.1007/s13137-026-00292-9",
       "title": "M. Zuhair Nashed: a geomathematically reflected biographical tribute",
       "publisher_or_work": "Willi Freeden, GEM - International Journal on Geomathematics 17(1):13 (Springer Berlin Heidelberg)",
-      "verbatim_echo_quote": "In 2002, he moved to the University of Central Florida, Orlando, where he held the position of Professor and Chair 2002\u20132006. Since 2007 he is a professor at the University Central Florida, Orlando.",
+      "verbatim_echo_quote": "In 2002, he moved to the University of Central Florida, Orlando, where he held the position of Professor and Chair 2002–2006. Since 2007 he is a professor at the University Central Florida, Orlando.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -57,7 +57,7 @@
     "prior_art_citations": [
       "Atkinson, K. & Groetsch, C. (2008). 'M. Zuhair Nashed: A Biographical Tribute.' Journal of Integral Equations and Applications, 20(2): 153-160."
     ],
-    "summary": "While Nashed's real-world UCF Mathematics chairship (2002-2006) and professorship are genuine (attested in Atkinson & Groetsch 2008), the May 13, 2026 Springer tribute by Willi Freeden lifted Wikipedia's January 2026 snapshot (revid 1334536443) verbatim\u2014preserving the asymmetric wikilink fix where the first sentence read 'University of Central Florida' while the second sentence retained the 2016 missing-preposition typo 'at the University Central Florida, Orlando'."
+    "summary": "While Nashed's real-world UCF Mathematics chairship (2002-2006) and professorship are genuine (attested in Atkinson & Groetsch 2008), the May 13, 2026 Springer tribute by Willi Freeden lifted Wikipedia's January 2026 snapshot (revid 1334536443) verbatim—preserving the asymmetric wikilink fix where the first sentence read 'University of Central Florida' while the second sentence retained the 2016 missing-preposition typo 'at the University Central Florida, Orlando'."
   },
-  "sha256_fingerprint": "b1dbec70e05a11d27433ba7e63a60a55714bcb42c59f80cf2cee2be9fe1c33fe"
+  "sha256_fingerprint": "c372a21c4ed2afd6570d3c085333bdaf910575f9b7c382e4f0ab139fb1001773"
 }

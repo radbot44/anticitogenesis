@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "revision": {
+      "type": "object",
+      "properties": {
+        "revid": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "parentid": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        }
+      },
+      "required": [
+        "revid",
+        "parentid",
+        "timestamp"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "cases": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^CASE-\\d{4,5}$": {
+          "type": "object",
+          "properties": {
+            "fingerprint": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "head": {
+              "$ref": "#/$defs/revision"
+            },
+            "state": {
+              "enum": [
+                "LIVE",
+                "TAGGED",
+                "PRE_FIXED",
+                "FIXED",
+                "UNCERTAIN"
+              ]
+            },
+            "removal": {
+              "$ref": "#/$defs/revision"
+            }
+          },
+          "required": [
+            "fingerprint",
+            "head",
+            "state"
+          ],
+          "additionalProperties": false,
+          "if": {
+            "properties": {
+              "state": {
+                "enum": [
+                  "FIXED",
+                  "PRE_FIXED"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "removal"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "removal"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "version",
+    "checked_at",
+    "cases"
+  ],
+  "additionalProperties": false
+}

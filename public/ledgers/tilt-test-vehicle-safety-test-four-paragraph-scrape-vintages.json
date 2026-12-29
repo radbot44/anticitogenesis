@@ -4,7 +4,7 @@
   "slug": "tilt-test-vehicle-safety-test-four-paragraph-scrape-vintages",
   "wikipedia_article": "Tilt test (vehicle safety test)",
   "pageid": 14642717,
-  "cohort": "Wave 31 \u2014 Vector B: Full-Article Four-Paragraph Verbatim Scrape (153 Matching 6-Grams) Cited Back on Lead Definition",
+  "cohort": "Wave 31 — Vector B: Full-Article Four-Paragraph Verbatim Scrape (153 Matching 6-Grams) Cited Back on Lead Definition",
   "claim_text": "The tilt test is a safety test that certain government vehicle certification bodies require new vehicle designs to pass before being allowed on the road, race, or rail track.",
   "core_anchor": "certain government vehicle certification bodies require new vehicle designs",
   "timeline": {
@@ -32,7 +32,8 @@
       "title": "These Amazing 'Tilt Test' Photos From the Past Prove That Double-Decker Buses Were Safe and Not a Tipping Hazard",
       "publisher_or_work": "Vintage Everyday",
       "verbatim_echo_quote": "The tilt test is a type of safety test that certain government vehicle certification bodies require new vehicle designs to pass before being allowed on the road or rail track. The test is an assessment of the weight distribution and hence the position of the centre of gravity of the vehicle, and can be carried out in a laden or unladen state, i.e. with or without passengers or freight.",
-      "lexical_echo_level": "VERBATIM"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "VERBATIM"
     },
     "t2_launder_attachment": {
       "revid": 1323954005,
@@ -56,7 +57,7 @@
     "prior_art_citations": [
       "UK House of Commons Hansard Written Answers, June 5, 1990, col. 512, and London Bus Museum Newsletter Issue 10 (Autumn 1995), confirming the statutory 28-degree double-decker (and 35-degree single-decker) stability tilt test."
     ],
-    "summary": "N-gram alignment confirmed a near-100% full-article verbatim scrape: Vintage Everyday's June 24, 2023 photo post shares 153 matching 6-grams and 149 matching 10-grams with Wikipedia's 196-word T1-1d revision (oldid=1094295023, 2022-06-21). When Tilt test (vehicle safety test) was created on December 10, 2007 (revid 176980272), its first three paragraphs\u2014defining the certification test, weight distribution / centre of gravity, laden or unladen state, and tilting platform\u2014were completely unsourced (only paragraph 4 carried a 1990 UK Parliament Hansard link, prompting {{refimprove|date=July 2018}}). On June 24, 2023, Vintage Everyday pasted all four paragraphs of revision 1094295023 word-for-word above historical bus tilt-test photographs. On November 24, 2025 (revid 1323954005, edit summary 'Edited text and added source.'), an editor cited Vintage Everyday (<ref name=':0'>) on the article, and subsequent edits attached <ref name=':0' /> directly to the unsourced-at-birth opening definition sentence as well, where both citations remain live at HEAD (oldid=1383574843)."
+    "summary": "N-gram alignment confirmed a near-100% full-article verbatim scrape: Vintage Everyday's June 24, 2023 photo post shares 153 matching 6-grams and 149 matching 10-grams with Wikipedia's 196-word T1-1d revision (oldid=1094295023, 2022-06-21). When Tilt test (vehicle safety test) was created on December 10, 2007 (revid 176980272), its first three paragraphs—defining the certification test, weight distribution / centre of gravity, laden or unladen state, and tilting platform—were completely unsourced (only paragraph 4 carried a 1990 UK Parliament Hansard link, prompting {{refimprove|date=July 2018}}). On June 24, 2023, Vintage Everyday pasted all four paragraphs of revision 1094295023 word-for-word above historical bus tilt-test photographs. On November 24, 2025 (revid 1323954005, edit summary 'Edited text and added source.'), an editor cited Vintage Everyday (<ref name=':0'>) on the article, and subsequent edits attached <ref name=':0' /> directly to the unsourced-at-birth opening definition sentence as well, where both citations remain live at HEAD (oldid=1383574843)."
   },
-  "sha256_fingerprint": "c4b390c59024e5ec6ef01d0f264d71e7c84c325fea716edbb95f74198ce84c41"
+  "sha256_fingerprint": "368c2dfa33c545894b392ae5a2d929f5040c73bddcbefa0a4292ae9cff202f1b"
 }

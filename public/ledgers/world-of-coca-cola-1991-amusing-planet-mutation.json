@@ -4,7 +4,7 @@
   "slug": "world-of-coca-cola-1991-amusing-planet-mutation",
   "wikipedia_article": "World of Coca-Cola",
   "pageid": 1414625,
-  "cohort": "Wave 15 \u2014 Vector A: Date-Mutation Echo & Multi-Ref Metastasis (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "cohort": "Wave 15 — Vector A: Date-Mutation Echo & Multi-Ref Metastasis (Wikipedia -> Amusing Planet -> Wikipedia)",
   "claim_text": "The original World of Coca-Cola was located in downtown Atlanta, Georgia, at 55 Martin Luther King Jr Drive, between the Georgia State Capitol and the Underground Atlanta shopping and entertainment district.",
   "core_anchor": "opened in 1991, and remained open for 16 years",
   "timeline": {
@@ -49,7 +49,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=764176994&oldid=764176828",
       "edit_comment": "/* Original museum */ adding citation",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "At live HEAD (oldid=1385814277), the circular Amusing Planet named reference (<ref name=':0'>) has expanded to 6 inline placements across 'Original museum: 1990\u20132007' and 'Relocation and new facilities'\u2014ironically cited directly on 'The museum opened in 1990' even though Amusing Planet still states 'It opened in 1991'."
+      "secondary_propagation_note": "At live HEAD (oldid=1385814277), the circular Amusing Planet named reference (<ref name=':0'>) has expanded to 6 inline placements across 'Original museum: 1990–2007' and 'Relocation and new facilities'—ironically cited directly on 'The museum opened in 1990' even though Amusing Planet still states 'It opened in 1991'."
     },
     "lag_years_t0_to_t1": 3.59,
     "launder_delay_days_t1_to_t2": 1624,
@@ -64,7 +64,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Exact-revision bisection isolated the smoking-gun error tracer: T0 (revid=266402913, 2009-01-25) wrote 'opened in 1990, and remained open for 17 years', which two unsourced edits on 2010-01-21 (revid=339201647) and 2010-02-02 (revid=341573561) corrupted into 'opened in 1991, and remained open for 16 years' (official Coca-Cola archives and 1992 Emory Southern Changes records confirm the original pavilion opened August 3, 1990). Amusing Planet (2012-08-28, live HTTP 200) copied the entire 35-word Wikipedia block verbatim\u2014false 1991 / 16 years mutation and 'around nine million visitors during that time' included\u2014and remains cited 6 times across live HEAD (oldid=1385814277)."
+    "summary": "Exact-revision bisection isolated the smoking-gun error tracer: T0 (revid=266402913, 2009-01-25) wrote 'opened in 1990, and remained open for 17 years', which two unsourced edits on 2010-01-21 (revid=339201647) and 2010-02-02 (revid=341573561) corrupted into 'opened in 1991, and remained open for 16 years' (official Coca-Cola archives and 1992 Emory Southern Changes records confirm the original pavilion opened August 3, 1990). Amusing Planet (2012-08-28, live HTTP 200) copied the entire 35-word Wikipedia block verbatim—false 1991 / 16 years mutation and 'around nine million visitors during that time' included—and remains cited 6 times across live HEAD (oldid=1385814277)."
   },
-  "sha256_fingerprint": "7ee82f235bf57bb71528bf60bac444fe4c6d73c8179b5986da4b751d4183dc6a"
+  "sha256_fingerprint": "db9d9ca56a58a4f8e5949f6c4f00fecbf8ab5bac190af0e658739569230222e1"
 }

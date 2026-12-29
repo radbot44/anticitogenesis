@@ -1,0 +1,1708 @@
+{
+  "version": 1,
+  "checked_at": "2026-12-29T17:35:02Z",
+  "cases": {
+    "CASE-0001": {
+      "fingerprint": "a99e41cd2299afaa5de6e074cf258651705a7ada36c6d1495082327f0416de0b",
+      "head": {
+        "revid": 1391540160,
+        "parentid": 1383005969,
+        "timestamp": "2026-12-14T22:22:06Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1391540160,
+        "parentid": 1383005969,
+        "timestamp": "2026-12-14T22:22:06Z"
+      }
+    },
+    "CASE-0002": {
+      "fingerprint": "c2633aba996f005ae2bf17de9caa2d0dfe0b156199743b0940f37f5b0e7d9cab",
+      "head": {
+        "revid": 1378265819,
+        "parentid": 1348455568,
+        "timestamp": "2026-10-03T19:06:43Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0003": {
+      "fingerprint": "bafd6d711b4282b8d05d7fd13f601ad12799ae4e1cae999b60179560b3079635",
+      "head": {
+        "revid": 1392853250,
+        "parentid": 1392853084,
+        "timestamp": "2026-12-22T15:43:05Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0004": {
+      "fingerprint": "7c7b0e81f26099346f7974468d4ff43043a8a37af9f6745b361ae94e62175016",
+      "head": {
+        "revid": 1385968127,
+        "parentid": 1368600817,
+        "timestamp": "2026-11-16T04:49:09Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0005": {
+      "fingerprint": "bc33cc49d1d34eac8387e41eb1a6e7d08a1e0a8c6cb03146a908dff5155b2f9d",
+      "head": {
+        "revid": 1391900362,
+        "parentid": 1391539804,
+        "timestamp": "2026-12-16T16:00:01Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0006": {
+      "fingerprint": "64e14bf06af74a4b21c069ca6d265bc27c6ec2590ebe255565f3a24176c90147",
+      "head": {
+        "revid": 1369358874,
+        "parentid": 1358084702,
+        "timestamp": "2026-08-14T13:45:24Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0007": {
+      "fingerprint": "2dae72790b6a460bd2f9bf56a8e3abc63943383462ec637cd1af3dadce4f8c9e",
+      "head": {
+        "revid": 1362503362,
+        "parentid": 1358411668,
+        "timestamp": "2026-07-04T11:12:13Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0008": {
+      "fingerprint": "68c2e667f174beb5887a0fbf73dfa82135db868a56b521f0e63d553c57132867",
+      "head": {
+        "revid": 1348420179,
+        "parentid": 1305773154,
+        "timestamp": "2026-04-12T15:34:11Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0009": {
+      "fingerprint": "51066048b2c7d75dfab639e37eef3c85f30bae4358ba271771ea01b4d595fef0",
+      "head": {
+        "revid": 1373927579,
+        "parentid": 1373927481,
+        "timestamp": "2026-09-08T20:05:44Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0010": {
+      "fingerprint": "50e132fdfad447e7591b1e92ef126303c60618b8f0899573745886c3e05759d7",
+      "head": {
+        "revid": 1274896006,
+        "parentid": 1274895756,
+        "timestamp": "2025-02-09T21:38:14Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0011": {
+      "fingerprint": "784ecd0118e9f74e75005d8e82b3d9b360c273bc63e4f60be9338aed86d2bc0e",
+      "head": {
+        "revid": 1391539935,
+        "parentid": 1375974533,
+        "timestamp": "2026-12-14T22:20:15Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1391539935,
+        "parentid": 1375974533,
+        "timestamp": "2026-12-14T22:20:15Z"
+      }
+    },
+    "CASE-0012": {
+      "fingerprint": "07807c662556612757b4b1b3ec242408626523fb783ed5a58d0bfe8f4c138e76",
+      "head": {
+        "revid": 1393563010,
+        "parentid": 1393080536,
+        "timestamp": "2026-12-27T18:00:43Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0013": {
+      "fingerprint": "50d8f87ca10c89c8c8681bd785213573e78cb23452873c182a0e272f1ed2f155",
+      "head": {
+        "revid": 1392848844,
+        "parentid": 1392811992,
+        "timestamp": "2026-12-22T15:00:44Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1391540060,
+        "parentid": 1391242288,
+        "timestamp": "2026-12-14T22:21:11Z"
+      }
+    },
+    "CASE-0014": {
+      "fingerprint": "bfd7cdd8229b706584144475e65095f066b31f05ce98ec647f29c295225c8573",
+      "head": {
+        "revid": 1383113155,
+        "parentid": 1367415934,
+        "timestamp": "2026-11-01T01:35:07Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0015": {
+      "fingerprint": "832552d4b925f44f7142a88a460876eff9bc14aabb78af59180cd2109833f201",
+      "head": {
+        "revid": 1390497013,
+        "parentid": 1387098847,
+        "timestamp": "2026-12-09T16:55:50Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0016": {
+      "fingerprint": "59e7f8428d80649505be823af90f9def0c60e7ead7baeb20d48bf0c474101d3d",
+      "head": {
+        "revid": 1392989386,
+        "parentid": 1390137522,
+        "timestamp": "2026-12-23T14:09:14Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0017": {
+      "fingerprint": "2b0982ec265f753de7a7762c0d5ef40bc10fade0a4a77e49d510f9f6213589c8",
+      "head": {
+        "revid": 1392025278,
+        "parentid": 1392009329,
+        "timestamp": "2026-12-17T08:18:36Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0018": {
+      "fingerprint": "0e7582880679a7d56807fb579afb4001b42eb9621dd67390c74d3dfb6838568a",
+      "head": {
+        "revid": 1392556614,
+        "parentid": 1390449832,
+        "timestamp": "2026-12-20T19:00:10Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0019": {
+      "fingerprint": "b8cc97b47a0d51c8bd0d907474c7786bc414f3b055c2b15917bd0d85a7219889",
+      "head": {
+        "revid": 1391578065,
+        "parentid": 1313108641,
+        "timestamp": "2026-12-15T02:44:10Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1391578065,
+        "parentid": 1313108641,
+        "timestamp": "2026-12-15T02:44:10Z"
+      }
+    },
+    "CASE-0020": {
+      "fingerprint": "b1799fdb1037d0f20c680957edba1f1cb74420279c2cca1a616989b608b4ceca",
+      "head": {
+        "revid": 1393644405,
+        "parentid": 1392827757,
+        "timestamp": "2026-12-28T05:29:32Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0021": {
+      "fingerprint": "5f129bd3367f906b5f5c1ecd45bb1701918b44a4da96741f4708fce1a63dea4e",
+      "head": {
+        "revid": 1391578390,
+        "parentid": 1390880808,
+        "timestamp": "2026-12-15T02:45:54Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1391578390,
+        "parentid": 1390880808,
+        "timestamp": "2026-12-15T02:45:54Z"
+      }
+    },
+    "CASE-0022": {
+      "fingerprint": "a053f1664e11a6940055fbb153a8129f047e0a915ed74a7083e53e7d8a3854d1",
+      "head": {
+        "revid": 1393823870,
+        "parentid": 1392836283,
+        "timestamp": "2026-12-29T08:54:18Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1391578485,
+        "parentid": 1390834931,
+        "timestamp": "2026-12-15T02:46:26Z"
+      }
+    },
+    "CASE-0023": {
+      "fingerprint": "28323f98d57224cacbde8b7045986f858c00afe38418c3a848883b7ce60a1b4b",
+      "head": {
+        "revid": 1381192351,
+        "parentid": 1381189406,
+        "timestamp": "2026-10-20T16:01:28Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0024": {
+      "fingerprint": "31e0e475deb04b80670bc0ea326ac4a5890aa3847d25a92f8015a5b7fcc4dbe3",
+      "head": {
+        "revid": 1393870902,
+        "parentid": 1392262176,
+        "timestamp": "2026-12-29T15:26:55Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0025": {
+      "fingerprint": "7d1c8c580ee6056ff6ba471598b6f29e0d9111e3bfa3ac8c2a0580804734ace1",
+      "head": {
+        "revid": 1384894975,
+        "parentid": 1384894478,
+        "timestamp": "2026-11-10T17:53:17Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0026": {
+      "fingerprint": "d29ae46dc94dd6ebbed424c91647a0370fe3c418d7d715108de898bbd43ac4c1",
+      "head": {
+        "revid": 1391154100,
+        "parentid": 1369343393,
+        "timestamp": "2026-12-12T18:06:00Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0027": {
+      "fingerprint": "70c11041acc76252318e568ec9e1f8cd7409a4e5c6141f5449cf3ad9cdeb5cc7",
+      "head": {
+        "revid": 1391578767,
+        "parentid": 1383081019,
+        "timestamp": "2026-12-15T02:48:04Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0028": {
+      "fingerprint": "615c1b1c4ab3599e69d99158fce0ec24cd2d5af5987675015415caa5170ff18c",
+      "head": {
+        "revid": 1388223493,
+        "parentid": 1371820401,
+        "timestamp": "2026-11-27T03:53:23Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0029": {
+      "fingerprint": "f60a39a29d068b8f8be0030279f08c76f14e6ee2596cd40c6e7d204a4df59bbc",
+      "head": {
+        "revid": 1392774891,
+        "parentid": 1391501123,
+        "timestamp": "2026-12-22T02:07:32Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0030": {
+      "fingerprint": "04ef19ed2167fe7e008eb6ebf157571705d936696b1b04ba727b126e7168bade",
+      "head": {
+        "revid": 1387936257,
+        "parentid": 1386224573,
+        "timestamp": "2026-11-26T02:25:25Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0031": {
+      "fingerprint": "ce1a82315f65408927644ec1391e2d2724c37990f8a9d4d7adb7c32c3b24940d",
+      "head": {
+        "revid": 1390726819,
+        "parentid": 1384830470,
+        "timestamp": "2026-12-10T17:41:34Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0032": {
+      "fingerprint": "7a6896711f09219c079d3d0b6aa7d1d62c24a9f7d1a0280036d492ca524df9f9",
+      "head": {
+        "revid": 1393567047,
+        "parentid": 1393567024,
+        "timestamp": "2026-12-27T18:31:19Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0033": {
+      "fingerprint": "5a1cace9105a168f93c1b7ae8dcd95bb8000266bff102a16f02aff1605a14817",
+      "head": {
+        "revid": 1393346665,
+        "parentid": 1392915824,
+        "timestamp": "2026-12-26T05:38:45Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0034": {
+      "fingerprint": "df9692a04d9e11559e46633d0488e42d034e9f68497508497e65a7b32b063d98",
+      "head": {
+        "revid": 1390924965,
+        "parentid": 1390924806,
+        "timestamp": "2026-12-11T13:40:11Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0035": {
+      "fingerprint": "ba2a7f1aa5a5c79689d08222f326c88e64a3b45759bbe461408f20cf67545b33",
+      "head": {
+        "revid": 1366981882,
+        "parentid": 1366981857,
+        "timestamp": "2026-07-31T06:08:52Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0036": {
+      "fingerprint": "7cb78757cb170d67fc9f22e7b9e97ff367c3ad543524ffb9d61a0210587e3abc",
+      "head": {
+        "revid": 1370583622,
+        "parentid": 1334715311,
+        "timestamp": "2026-08-21T23:46:50Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0037": {
+      "fingerprint": "8e79830f75fc665cc60ed4acb187e6aaec09b48eadab908f93bbc5a157583488",
+      "head": {
+        "revid": 1379886395,
+        "parentid": 1374339455,
+        "timestamp": "2026-10-12T13:08:02Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0038": {
+      "fingerprint": "a44ef1a40d2fd81e8ca0825ac26c214ecc7c2a731982238657d63a6299425d66",
+      "head": {
+        "revid": 1386454123,
+        "parentid": 1381301540,
+        "timestamp": "2026-11-18T17:11:24Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0039": {
+      "fingerprint": "6cec163d2cf35f2e04ead382c113205326d97484ca826e897f850c72c3168084",
+      "head": {
+        "revid": 1393273385,
+        "parentid": 1392856840,
+        "timestamp": "2026-12-25T15:19:49Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0040": {
+      "fingerprint": "d3bcb3b4e7705030021a0e8f2800ec3df64702d6111f3fa97fd97442c9b22db2",
+      "head": {
+        "revid": 1391500913,
+        "parentid": 1391365644,
+        "timestamp": "2026-12-14T17:47:24Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0041": {
+      "fingerprint": "9eea9f52622026b39fd41cc1d9ba3a5d69aa785cdbfc9efb3009aa6fca186722",
+      "head": {
+        "revid": 1393721223,
+        "parentid": 1391307258,
+        "timestamp": "2026-12-28T18:18:15Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0042": {
+      "fingerprint": "d0c21562f3c173aa4a6b2eba01a75d5d793e43ca00f9b510b27c6bce8686c22f",
+      "head": {
+        "revid": 1380918311,
+        "parentid": 1380918210,
+        "timestamp": "2026-10-18T19:43:58Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0043": {
+      "fingerprint": "3782dd317d81b665aa2890d7790192b1d63708de1d9f4048b03e8271fffe6e91",
+      "head": {
+        "revid": 1381054398,
+        "parentid": 1381051669,
+        "timestamp": "2026-10-19T18:44:35Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0044": {
+      "fingerprint": "cd42a529d74b90d21697011235da74f0c3ee55e53bfc4a1cb581f617ed8fbff8",
+      "head": {
+        "revid": 1393726786,
+        "parentid": 1393210004,
+        "timestamp": "2026-12-28T19:08:44Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0045": {
+      "fingerprint": "4e2f6404a6e1f069ed47849db83ebfe653c4c5ea718835d00e30a0ef98885664",
+      "head": {
+        "revid": 1380004287,
+        "parentid": 1380004091,
+        "timestamp": "2026-10-13T05:33:57Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0046": {
+      "fingerprint": "40bb227f7fc0f8bc491d989ce6eb95b2c1cb80475203c35d5cd57d6b326066cf",
+      "head": {
+        "revid": 1387231443,
+        "parentid": 1368762208,
+        "timestamp": "2026-11-23T02:43:09Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0047": {
+      "fingerprint": "e12f6e01be58f56afbeae44e725a1b07bc30053b4ee9b0d3605df986af63fbf2",
+      "head": {
+        "revid": 1387237836,
+        "parentid": 1385509042,
+        "timestamp": "2026-11-23T03:10:04Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0048": {
+      "fingerprint": "3ea1cbc4e8573b547bd339edbbc88bcd7b1d41b36c4c573fd8cd01a146163f5c",
+      "head": {
+        "revid": 1358696134,
+        "parentid": 1352286847,
+        "timestamp": "2026-06-10T10:08:35Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0049": {
+      "fingerprint": "865db5d5ea0f55ef52d2962fbe0afba8bb6a5e7736c42ca3f57bdeb095740622",
+      "head": {
+        "revid": 1393346600,
+        "parentid": 1388638229,
+        "timestamp": "2026-12-26T05:37:59Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0050": {
+      "fingerprint": "c8012b62a983879f1058645f9be83acd8bf967b223924e4bf75924c67d59495d",
+      "head": {
+        "revid": 1390520727,
+        "parentid": 1360637632,
+        "timestamp": "2026-12-09T19:03:02Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0051": {
+      "fingerprint": "06e97d5517cdd61ab122d17cddc3d8e77fbd57aa7db43044b946e04eda612576",
+      "head": {
+        "revid": 1392878789,
+        "parentid": 1392878752,
+        "timestamp": "2026-12-22T19:34:15Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0052": {
+      "fingerprint": "3b87a26d95d159171c6235dc5ecc79ce64136a408ccc68fd3e0b91e853aa042e",
+      "head": {
+        "revid": 1379245087,
+        "parentid": 1361662299,
+        "timestamp": "2026-10-08T20:43:43Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0053": {
+      "fingerprint": "0d9fa3fb3f5b199e255e7f857bc398bd48c1d98082c72ed73a524b4ed8f84997",
+      "head": {
+        "revid": 1393014438,
+        "parentid": 1393014393,
+        "timestamp": "2026-12-23T18:23:17Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0054": {
+      "fingerprint": "7d36b7eb3a7e86ede70d9fdc7aadedc2743cae2bda8cd9c323425f0d141fc9f3",
+      "head": {
+        "revid": 1384822933,
+        "parentid": 1381460326,
+        "timestamp": "2026-11-10T05:32:05Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0055": {
+      "fingerprint": "f0002141313babcc62f686cb326737fa86f0fb44aaed643fa94c34ee76a99491",
+      "head": {
+        "revid": 1381797686,
+        "parentid": 1381796088,
+        "timestamp": "2026-10-24T21:34:03Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0056": {
+      "fingerprint": "fa452bbf063783730d652a4c739239b44fa4e3dc0c501cae99e712bbb06a6b38",
+      "head": {
+        "revid": 1393580176,
+        "parentid": 1390897499,
+        "timestamp": "2026-12-27T20:01:59Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0057": {
+      "fingerprint": "9b6a45f5256f9248b92ab4c7daef587a5d2263d147a68a41db71e56c652169c4",
+      "head": {
+        "revid": 1393635677,
+        "parentid": 1392022486,
+        "timestamp": "2026-12-28T03:46:16Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0058": {
+      "fingerprint": "b8bff0fd27702f1b5c4a439fa238a0269a4f426f100d9bbbf766369072a591a7",
+      "head": {
+        "revid": 1391700785,
+        "parentid": 1391699161,
+        "timestamp": "2026-12-15T16:28:30Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0059": {
+      "fingerprint": "f47b14feefcc10f38d0c32a4f6a4f1d7b325b43a91f381081593d42be54c80ba",
+      "head": {
+        "revid": 1385918767,
+        "parentid": 1362276321,
+        "timestamp": "2026-11-15T23:35:36Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0060": {
+      "fingerprint": "bb8aa07b49ab15d7577a926131bc76d0d04e46e88d316649367445356e0327d0",
+      "head": {
+        "revid": 1365393983,
+        "parentid": 1363174878,
+        "timestamp": "2026-07-22T03:19:16Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0061": {
+      "fingerprint": "a4ad8f265269604a55eca9932af12bdf7fb08a2a71944e4a666296e742d67716",
+      "head": {
+        "revid": 1393008434,
+        "parentid": 1393008421,
+        "timestamp": "2026-12-23T17:22:02Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0062": {
+      "fingerprint": "3939f31dd81c0794139abce872bffe990b69dc5626fc10a01521b5156c0fc0ab",
+      "head": {
+        "revid": 1367230999,
+        "parentid": 1349677896,
+        "timestamp": "2026-08-01T21:20:16Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0063": {
+      "fingerprint": "3fd3504ca952c2788b8d9829356c29acc38ca25597650a83a59c660fe8e0b2b7",
+      "head": {
+        "revid": 1391020939,
+        "parentid": 1391018306,
+        "timestamp": "2026-12-11T23:10:35Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0064": {
+      "fingerprint": "cddd49ce7044ff6d8a43a6ff780d4c5969140d390a4dec2b79a93609e18de4a5",
+      "head": {
+        "revid": 1384229123,
+        "parentid": 1381995018,
+        "timestamp": "2026-11-07T06:33:55Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0065": {
+      "fingerprint": "d54e57b85244a3291f5449c7e17755d8966fbf64a4074e033f4f8c87dfe02320",
+      "head": {
+        "revid": 1363484625,
+        "parentid": 1353696278,
+        "timestamp": "2026-07-10T14:02:55Z"
+      },
+      "state": "TAGGED"
+    },
+    "CASE-0066": {
+      "fingerprint": "bf9644f24bd54369602d912067071c1cbc54cca9a4e238a802f4e5512737f8a9",
+      "head": {
+        "revid": 1383060557,
+        "parentid": 1383040902,
+        "timestamp": "2026-10-31T19:49:01Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0067": {
+      "fingerprint": "d66e04cbb1335117fb54c46bb9f9a83750b87227f3de4d031a9b405bce0f49c5",
+      "head": {
+        "revid": 1385079678,
+        "parentid": 1385079489,
+        "timestamp": "2026-11-11T19:50:06Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0068": {
+      "fingerprint": "8349c913b5acc9dba54e123ffad26984184bca4bbdfe2ee1b623dd2c3ef05488",
+      "head": {
+        "revid": 1355727712,
+        "parentid": 1307780000,
+        "timestamp": "2026-05-23T15:28:15Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0069": {
+      "fingerprint": "9f5d44ecfc6bb558d3f7a1d3834b7bc20146112dc4383a46a62f73fefd9e3947",
+      "head": {
+        "revid": 1393511865,
+        "parentid": 1391397068,
+        "timestamp": "2026-12-27T08:52:08Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0070": {
+      "fingerprint": "adb667ed2ed2883eb72f747ed605a061f391257c3928a09a2e2b41f05a40e3d2",
+      "head": {
+        "revid": 1390714583,
+        "parentid": 1387918269,
+        "timestamp": "2026-12-10T16:33:01Z"
+      },
+      "state": "TAGGED"
+    },
+    "CASE-0071": {
+      "fingerprint": "1c5bef725cad6bff39a5318ac77226b0b5707c5bbae62cfe7d6801eebba5e673",
+      "head": {
+        "revid": 1383410046,
+        "parentid": 1379667346,
+        "timestamp": "2026-11-02T15:07:46Z"
+      },
+      "state": "PRE_FIXED",
+      "removal": {
+        "revid": 1204385279,
+        "parentid": 1200720456,
+        "timestamp": "2024-02-07T01:25:38Z"
+      }
+    },
+    "CASE-0072": {
+      "fingerprint": "cfc55034a83806dffdec9d3e853e2bd6792ae7df51ec5b79118579dbb0fab3d4",
+      "head": {
+        "revid": 1378628062,
+        "parentid": 1366186599,
+        "timestamp": "2026-10-05T09:10:59Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0073": {
+      "fingerprint": "ef7319b2530498411d09427e62d67b207e7bbc807b4b98df31f1de1af740943c",
+      "head": {
+        "revid": 1393322674,
+        "parentid": 1391441480,
+        "timestamp": "2026-12-26T00:55:04Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0074": {
+      "fingerprint": "061e667b612dec6323d2bc75322031ade97f7887280a79f06218ad6e19dab1c1",
+      "head": {
+        "revid": 1393141377,
+        "parentid": 1390869429,
+        "timestamp": "2026-12-24T14:44:05Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0075": {
+      "fingerprint": "075ab3bfcccb25cd61b1c8221c0f65f4ace3c2b28f4ce0af9bec6ef81bc5000e",
+      "head": {
+        "revid": 1390798554,
+        "parentid": 1388608748,
+        "timestamp": "2026-12-11T00:43:28Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0076": {
+      "fingerprint": "d30e034429056b131e810c5aa9b57e23d67c740b5e666066bc80f35e9ce57f6a",
+      "head": {
+        "revid": 1388220642,
+        "parentid": 1387952346,
+        "timestamp": "2026-11-27T03:33:40Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0077": {
+      "fingerprint": "08de6b65a4a25e00689812a5febcbc362eccfb403f1fc83349f54f6c4a31ac55",
+      "head": {
+        "revid": 1388709976,
+        "parentid": 1383135722,
+        "timestamp": "2026-11-29T17:19:26Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0078": {
+      "fingerprint": "7794fec0f3e266c33ba42be677f5f4a9edac51bbeedc5e505393f263866b1caa",
+      "head": {
+        "revid": 1388101501,
+        "parentid": 1388099598,
+        "timestamp": "2026-11-26T16:21:18Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0079": {
+      "fingerprint": "c0c4e29138d1f53173c7d934075379c3edf573fe5cc2451d95ff510cf9764614",
+      "head": {
+        "revid": 1393406072,
+        "parentid": 1387219872,
+        "timestamp": "2026-12-26T17:19:10Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0080": {
+      "fingerprint": "1710744a2343f36af0f1d08982d152c98322d256a72d0c2ceb51a2d8ce88fd3f",
+      "head": {
+        "revid": 1393676876,
+        "parentid": 1393526492,
+        "timestamp": "2026-12-28T11:06:53Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0081": {
+      "fingerprint": "c372a21c4ed2afd6570d3c085333bdaf910575f9b7c382e4f0ab139fb1001773",
+      "head": {
+        "revid": 1392666495,
+        "parentid": 1387378858,
+        "timestamp": "2026-12-21T10:44:55Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0082": {
+      "fingerprint": "820d56c1860ba2abd5a9f1ecac8514120708255ccb6528acca08fe435c7a7917",
+      "head": {
+        "revid": 1393544067,
+        "parentid": 1392448948,
+        "timestamp": "2026-12-27T15:09:04Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0083": {
+      "fingerprint": "3a901ebfa32a5395c39b27e21e10111f9a26d20f5633b7351d8fff9b90daa43b",
+      "head": {
+        "revid": 1392485354,
+        "parentid": 1392484649,
+        "timestamp": "2026-12-20T05:06:37Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0084": {
+      "fingerprint": "9b83ee145219d5126ac40306e894b39785617ef8dce6d21bd6788b87ce16ea0f",
+      "head": {
+        "revid": 1393544594,
+        "parentid": 1393265270,
+        "timestamp": "2026-12-27T15:13:37Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0085": {
+      "fingerprint": "abc63510196bf3b29ce7fcda960631fb9a8da6c9c3f21dd9681d2e8222fe228a",
+      "head": {
+        "revid": 1392035040,
+        "parentid": 1388666660,
+        "timestamp": "2026-12-17T09:37:53Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0086": {
+      "fingerprint": "7db0b924f6412dc2cefa5ba04f2193fb94664a909734ced798636a1a51260011",
+      "head": {
+        "revid": 1389515668,
+        "parentid": 1389056844,
+        "timestamp": "2026-12-04T04:06:54Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0087": {
+      "fingerprint": "b0a272b78f419ff347e8920ecedac3ba9cce741a4fb9ba8bbf86aa6ea88479ad",
+      "head": {
+        "revid": 1389831475,
+        "parentid": 1389830501,
+        "timestamp": "2026-12-05T23:42:34Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0088": {
+      "fingerprint": "0d5fdcfed0defece09a8e0c052462ce0808b1d67dcc0c54bddb390b319236aee",
+      "head": {
+        "revid": 1393475796,
+        "parentid": 1393473429,
+        "timestamp": "2026-12-27T03:18:51Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0089": {
+      "fingerprint": "e82bffd31882d4755ddb240c73c58ebf5bb339571807e3818ed66fcda0a58595",
+      "head": {
+        "revid": 1393374756,
+        "parentid": 1393374703,
+        "timestamp": "2026-12-26T11:12:25Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0090": {
+      "fingerprint": "c064c4822f590cf98c2981ad8033ea0153d331d48781551f0610e5cd7195235f",
+      "head": {
+        "revid": 1341306121,
+        "parentid": 1341223497,
+        "timestamp": "2026-03-02T13:11:59Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0091": {
+      "fingerprint": "1179c1020426e6ef4bd0ef4cf09166476946a3d7a1c149028583d0a3cdf1fac2",
+      "head": {
+        "revid": 1371310319,
+        "parentid": 1301415245,
+        "timestamp": "2026-08-25T20:47:18Z"
+      },
+      "state": "PRE_FIXED",
+      "removal": {
+        "revid": 1269401111,
+        "parentid": 1269183939,
+        "timestamp": "2025-01-14T13:54:15Z"
+      }
+    },
+    "CASE-0092": {
+      "fingerprint": "cbad346d96227c63724475f489b6133b4e1cdc44d2e8189240ba55a4b16d0e52",
+      "head": {
+        "revid": 1377882742,
+        "parentid": 1377882640,
+        "timestamp": "2026-10-01T18:51:40Z"
+      },
+      "state": "PRE_FIXED",
+      "removal": {
+        "revid": 687854995,
+        "parentid": 687797414,
+        "timestamp": "2015-10-28T04:12:22Z"
+      }
+    },
+    "CASE-0093": {
+      "fingerprint": "b0759aeb42c455edf0f26071a19c5a41bec21e34fe4545f2e0d2641beba79cc1",
+      "head": {
+        "revid": 1391914535,
+        "parentid": 1391264347,
+        "timestamp": "2026-12-16T18:14:33Z"
+      },
+      "state": "PRE_FIXED",
+      "removal": {
+        "revid": 1386440968,
+        "parentid": 1386429293,
+        "timestamp": "2026-11-18T15:38:31Z"
+      }
+    },
+    "CASE-0094": {
+      "fingerprint": "a61066f58359ff7dd60d9b21ba2e83524646b74969c4d0491bd9297350723f60",
+      "head": {
+        "revid": 1375990629,
+        "parentid": 1332083694,
+        "timestamp": "2026-09-21T08:56:54Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0095": {
+      "fingerprint": "ce5591c8461a478ac5ed480da39f69fdf43b43ae8d9935a2ccce8265f99251d9",
+      "head": {
+        "revid": 1366654539,
+        "parentid": 1343446943,
+        "timestamp": "2026-07-29T09:24:23Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0096": {
+      "fingerprint": "5734dc49286da6b90d2b2fcbf079777d4df7f2cfdd36517c512ad0128ccf92cc",
+      "head": {
+        "revid": 1390459436,
+        "parentid": 1375206248,
+        "timestamp": "2026-12-09T13:06:50Z"
+      },
+      "state": "TAGGED"
+    },
+    "CASE-0097": {
+      "fingerprint": "d93a3b6e3addcf5ff25c20a5c0a1d98375227b9246923fca0787fbc059fa78c9",
+      "head": {
+        "revid": 1392605198,
+        "parentid": 1392585002,
+        "timestamp": "2026-12-21T01:11:44Z"
+      },
+      "state": "TAGGED"
+    },
+    "CASE-0098": {
+      "fingerprint": "fcc74c3bcececdfee082922b517ce865ff326a0430cea6ec6b9024f4a7bdd532",
+      "head": {
+        "revid": 1391273695,
+        "parentid": 1390479841,
+        "timestamp": "2026-12-13T09:35:02Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0099": {
+      "fingerprint": "0a7907fddeac8382da2802644ac758d1dda7218f7672683698494a1d06019ae6",
+      "head": {
+        "revid": 1392420467,
+        "parentid": 1387246937,
+        "timestamp": "2026-12-19T19:46:03Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0100": {
+      "fingerprint": "0e0422209a0c3054abbec216712f0da68844fc8b9832cb9565bd9bb89cbb59aa",
+      "head": {
+        "revid": 1362089578,
+        "parentid": 1360337982,
+        "timestamp": "2026-07-01T21:33:25Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0101": {
+      "fingerprint": "e35376a9f8fd7e8db580a363bfa98464eaed1fabafb22132384853b398440b85",
+      "head": {
+        "revid": 1393070383,
+        "parentid": 1391734563,
+        "timestamp": "2026-12-24T02:24:21Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0102": {
+      "fingerprint": "6451ba6a908a337a85a8ef5b3a5e1e5919fea145c366fe24557b73a2276aa29a",
+      "head": {
+        "revid": 1384563129,
+        "parentid": 1383261442,
+        "timestamp": "2026-11-08T21:53:21Z"
+      },
+      "state": "TAGGED"
+    },
+    "CASE-0103": {
+      "fingerprint": "9ba551a8ced2ca8d6576006b4862e3d911dfe89a49f6830b385ef25ab049c19e",
+      "head": {
+        "revid": 1386718454,
+        "parentid": 1385296029,
+        "timestamp": "2026-11-20T04:05:00Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0104": {
+      "fingerprint": "03428db2c1687122786698cb5ec4ac400495d13bc3ebc20ce81e7ca587cefc06",
+      "head": {
+        "revid": 1393185011,
+        "parentid": 1365800379,
+        "timestamp": "2026-12-24T22:13:23Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0105": {
+      "fingerprint": "4f869ff7d5a97edba1fdb04d4112477a6f8250f5d8a7b254d74af7c45e782ea2",
+      "head": {
+        "revid": 1389858118,
+        "parentid": 1389857924,
+        "timestamp": "2026-12-06T03:06:54Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0106": {
+      "fingerprint": "5a955a9627c6cc37f74c2c1fb7de09f0ac8f9a034aa7892cd10e90a927b9643a",
+      "head": {
+        "revid": 1393405595,
+        "parentid": 1393405546,
+        "timestamp": "2026-12-26T17:14:32Z"
+      },
+      "state": "TAGGED"
+    },
+    "CASE-0107": {
+      "fingerprint": "0231af7614cb0138e3d95b71fbf81938cbc1590c7f25ca870098528972a9cf36",
+      "head": {
+        "revid": 1390679806,
+        "parentid": 1369022557,
+        "timestamp": "2026-12-10T12:51:03Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0108": {
+      "fingerprint": "db9d9ca56a58a4f8e5949f6c4f00fecbf8ab5bac190af0e658739569230222e1",
+      "head": {
+        "revid": 1385814277,
+        "parentid": 1372679720,
+        "timestamp": "2026-11-15T09:32:12Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0109": {
+      "fingerprint": "6329b6bbdd3d2cea781a2bbc5a3b33a9d13de3c347df9f5cf8245989e0353144",
+      "head": {
+        "revid": 1375646116,
+        "parentid": 1371947244,
+        "timestamp": "2026-09-19T03:20:16Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0110": {
+      "fingerprint": "1277aa8d825f0ccebbe95e8547c0ac590bed62105cb1f943a40abbbc3d8cbbe9",
+      "head": {
+        "revid": 1388646750,
+        "parentid": 1378284402,
+        "timestamp": "2026-11-29T05:00:40Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0111": {
+      "fingerprint": "368f1e297caf21006c6f25f6e8712398ea3aadedcf55cc4686ece8c213bf3682",
+      "head": {
+        "revid": 1393163924,
+        "parentid": 1393162711,
+        "timestamp": "2026-12-24T18:38:59Z"
+      },
+      "state": "FIXED",
+      "removal": {
+        "revid": 1392994632,
+        "parentid": 1391415824,
+        "timestamp": "2026-12-23T15:04:16Z"
+      }
+    },
+    "CASE-0112": {
+      "fingerprint": "fb1049048c74a92a22cf8130b7009a7d68af4b8b1e1cd32c25ba5a9d4b36d9a4",
+      "head": {
+        "revid": 1393726142,
+        "parentid": 1392076302,
+        "timestamp": "2026-12-28T19:02:04Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0113": {
+      "fingerprint": "6e1ef3aed558341be40aada46df148ad2ce9b09d741f26d7c22a02213fdddb63",
+      "head": {
+        "revid": 1392851073,
+        "parentid": 1388752169,
+        "timestamp": "2026-12-22T15:22:37Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0114": {
+      "fingerprint": "2b089c684d4ed2db4ec91daa56e6fb320a9b284b33161334949c73441b993d4c",
+      "head": {
+        "revid": 1393629847,
+        "parentid": 1393629811,
+        "timestamp": "2026-12-28T02:49:59Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0115": {
+      "fingerprint": "a27e75e357d646b78e3a5c4c668e230303e16a6930b0f8eb41dea583ddbc17ba",
+      "head": {
+        "revid": 1375066781,
+        "parentid": 1375066758,
+        "timestamp": "2026-09-15T17:21:47Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0116": {
+      "fingerprint": "3d0dd9b0d9ff995a4cac626c056a1743707fc7715a0a7bd5bfc25c55a2d7bd42",
+      "head": {
+        "revid": 1393524120,
+        "parentid": 1390735074,
+        "timestamp": "2026-12-27T11:10:14Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0117": {
+      "fingerprint": "5e9e1514ad06ca696b695841d5d39fdaae27da6a66ee0bb2d6f2a22d14976471",
+      "head": {
+        "revid": 1393578807,
+        "parentid": 1393422636,
+        "timestamp": "2026-12-27T19:48:46Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0118": {
+      "fingerprint": "3d7672c50c8e410e8842df332962060eada4f1994250b0eb62274f408a01b660",
+      "head": {
+        "revid": 1371664250,
+        "parentid": 1346541909,
+        "timestamp": "2026-08-27T18:54:17Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0119": {
+      "fingerprint": "ea293aa8ffe7e203db5a076b0a36e4e77b022c99d04e08411bf11e91e5167a3c",
+      "head": {
+        "revid": 1387374117,
+        "parentid": 1387107033,
+        "timestamp": "2026-11-23T17:59:04Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0120": {
+      "fingerprint": "b6bc496241e2329c8e967524d182bb5fc496e64fae46fc65c636900adb6e454d",
+      "head": {
+        "revid": 1384722423,
+        "parentid": 1377124772,
+        "timestamp": "2026-11-09T20:16:06Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0121": {
+      "fingerprint": "3848b9c3d3299a8f10402c9d1dfa7e118c7d9b183e7560de57101dbcc8f92c12",
+      "head": {
+        "revid": 1373588473,
+        "parentid": 1349510553,
+        "timestamp": "2026-09-06T19:59:01Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0122": {
+      "fingerprint": "a7ccdc0122813f55ed7cc99b7c95370afc879e15dc395b7f246f68334fff6072",
+      "head": {
+        "revid": 1387473037,
+        "parentid": 1384256284,
+        "timestamp": "2026-11-24T02:32:24Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0123": {
+      "fingerprint": "d3ffea70f04eaa10bb9751872fc62956f465b179db2e061b64abdce1cf8e7894",
+      "head": {
+        "revid": 1374724270,
+        "parentid": 1374723678,
+        "timestamp": "2026-09-13T19:34:37Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0124": {
+      "fingerprint": "38962dbdfedc902d1d9382d4c4dce9db1676496171bed2ebe97fc840c15a7792",
+      "head": {
+        "revid": 1390410584,
+        "parentid": 1384122706,
+        "timestamp": "2026-12-09T06:45:24Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0125": {
+      "fingerprint": "7cb56420643a3faad55aa21f6725cdc38c26a53eb474b35e669e2c112fa53d7f",
+      "head": {
+        "revid": 1381828196,
+        "parentid": 1381828185,
+        "timestamp": "2026-10-25T01:32:25Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0126": {
+      "fingerprint": "fcd61f29346c7d4504ce6d2336a6158fcc983240e72e3fe90924327252a95326",
+      "head": {
+        "revid": 1274153110,
+        "parentid": 1215596976,
+        "timestamp": "2025-02-05T18:41:01Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0127": {
+      "fingerprint": "b3aab20fbb140b69b15a467bdce790389b9b8689eeb1f08e0bbcb832023fb29f",
+      "head": {
+        "revid": 1393623414,
+        "parentid": 1393623103,
+        "timestamp": "2026-12-28T01:57:04Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0128": {
+      "fingerprint": "b9f47c037bb1b258c1e67f292c4ba65b8cf5cdf0479482a540889633907cbb92",
+      "head": {
+        "revid": 1392537610,
+        "parentid": 1389224220,
+        "timestamp": "2026-12-20T16:12:31Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0129": {
+      "fingerprint": "141e809d8b3060b651597b47d009a3f5df3dfaafb6cb62d386aeb9a12715971d",
+      "head": {
+        "revid": 1391839021,
+        "parentid": 1391838286,
+        "timestamp": "2026-12-16T06:58:52Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0130": {
+      "fingerprint": "77a6fbe15c8d8793626569e6222a492a6c5ccbb8ea07108d3d0eda3ff140d42c",
+      "head": {
+        "revid": 1391605511,
+        "parentid": 1389182321,
+        "timestamp": "2026-12-15T05:44:42Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0131": {
+      "fingerprint": "aa80f407f5ad582231a990f32a36d89922130cf1c6fdbfbe5f73a3c675c29e97",
+      "head": {
+        "revid": 1390067858,
+        "parentid": 1388005590,
+        "timestamp": "2026-12-07T08:03:34Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0132": {
+      "fingerprint": "53a59533add61022c53b6879ab896c06f24309730659790111b4b9c7e4772558",
+      "head": {
+        "revid": 1393863196,
+        "parentid": 1393238339,
+        "timestamp": "2026-12-29T14:26:15Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0133": {
+      "fingerprint": "61b3c0d3bd25b35e833e1eec0db9380131e5802820b7b39171fc64e59c7eff47",
+      "head": {
+        "revid": 1390401155,
+        "parentid": 1388479129,
+        "timestamp": "2026-12-09T06:06:26Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0134": {
+      "fingerprint": "bb3e32800980e8f18f5a5c44cfdb653b54ae3a45e0c0add06fad370b0d4b1b8b",
+      "head": {
+        "revid": 1393222883,
+        "parentid": 1381188809,
+        "timestamp": "2026-12-25T03:33:41Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0135": {
+      "fingerprint": "efa728409403cb5f5a84bcbae0b7a75c8421ef2b6f8658fcc49f690636d8acca",
+      "head": {
+        "revid": 1393316968,
+        "parentid": 1390402837,
+        "timestamp": "2026-12-25T23:51:42Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0136": {
+      "fingerprint": "6902a9dfd54aa6a3516b67c960b817517d22f8657ca8dc3dfbedfe23da9ef52b",
+      "head": {
+        "revid": 1392829868,
+        "parentid": 1392829273,
+        "timestamp": "2026-12-22T11:31:18Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0137": {
+      "fingerprint": "fbca4eb615880498fc3a89b56bf215100029e90e70b4bad42d1aba9e663338e0",
+      "head": {
+        "revid": 1387339813,
+        "parentid": 1387228190,
+        "timestamp": "2026-11-23T14:00:44Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0138": {
+      "fingerprint": "c418b5c4e969a077948d2fc2a5911827af47a9ddb4525a8a671332256550d25e",
+      "head": {
+        "revid": 1390667090,
+        "parentid": 1385547816,
+        "timestamp": "2026-12-10T11:11:15Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0139": {
+      "fingerprint": "3954e8d99ddce506d9dbc77bcf835d59a58560a2f05d15e205fcea25ac74f72f",
+      "head": {
+        "revid": 1387449092,
+        "parentid": 1385168647,
+        "timestamp": "2026-11-24T00:17:14Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0140": {
+      "fingerprint": "dd7f445cd3168560081ca76853c7ae2792affad3db92d34cd8aa5d542baa30ba",
+      "head": {
+        "revid": 1392132142,
+        "parentid": 1387192379,
+        "timestamp": "2026-12-17T22:08:31Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0141": {
+      "fingerprint": "f430263ccdc68493a52dcb788a337635b2507a7e7c1a95d07eda37dc22c53df6",
+      "head": {
+        "revid": 1388142077,
+        "parentid": 1387860539,
+        "timestamp": "2026-11-26T19:56:11Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0142": {
+      "fingerprint": "a75aa4ef1a7970bb81825eec05a52b0570594e25ea9bb4e65e01ace4e392f3ca",
+      "head": {
+        "revid": 1357262594,
+        "parentid": 1334726758,
+        "timestamp": "2026-06-01T17:45:57Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0143": {
+      "fingerprint": "3f4b294820b25fda8135351b7f9b96877c14a807b2f83dbeacd30e051b63c318",
+      "head": {
+        "revid": 1380308467,
+        "parentid": 1369871195,
+        "timestamp": "2026-10-15T00:20:16Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0144": {
+      "fingerprint": "a1ae2542d2abee1c0a96d37a0cc9b50d1e43d999a2de780cd03be46dd0a2b41e",
+      "head": {
+        "revid": 1391553215,
+        "parentid": 1389203846,
+        "timestamp": "2026-12-15T00:06:15Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0145": {
+      "fingerprint": "41aed94f3812288431afaf2d2fbba72eeef9f8c3ec3037ac30e8272a4ff62faa",
+      "head": {
+        "revid": 1392659590,
+        "parentid": 1388497711,
+        "timestamp": "2026-12-21T09:06:23Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0146": {
+      "fingerprint": "838202f0be946f8a9a6b1a77ee63ec309c4bfcfbd6424c2ccab1dc5290993465",
+      "head": {
+        "revid": 1385234513,
+        "parentid": 1366613555,
+        "timestamp": "2026-11-12T12:34:57Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0147": {
+      "fingerprint": "6e587c2c5c5524c4029cdb96f366105560352bb8dad4511ef60ebd9a62a77cc2",
+      "head": {
+        "revid": 1361441420,
+        "parentid": 1336531822,
+        "timestamp": "2026-06-27T22:56:01Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0148": {
+      "fingerprint": "5ffbd7fb9b8182b3b6b09274a42e9ad2c18a3eafa4e4e9f4ecc3a88dc3e9b5d9",
+      "head": {
+        "revid": 1385001627,
+        "parentid": 1374451644,
+        "timestamp": "2026-11-11T09:22:42Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0149": {
+      "fingerprint": "46238d421f2c24226decafd42f7794ddb8aa1a4cd1c32e01538efdbe195cddba",
+      "head": {
+        "revid": 1391690000,
+        "parentid": 1382368851,
+        "timestamp": "2026-12-15T15:14:12Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0150": {
+      "fingerprint": "ef6905a298758b94b7743076fde078bd1b102551a35ba10afc5a5c4596e1b0dc",
+      "head": {
+        "revid": 1362492220,
+        "parentid": 1050669797,
+        "timestamp": "2026-07-04T08:44:11Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0151": {
+      "fingerprint": "2ee0dfa71209525c8daddc6e7cc6cc7f55573d0f70421956b91dc27ae751426a",
+      "head": {
+        "revid": 1389535413,
+        "parentid": 1389535370,
+        "timestamp": "2026-12-04T07:17:59Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0152": {
+      "fingerprint": "9248fcce0458057f4d1cec8d2e53c08a42d8f30bd8d1ed9dd8aef2dc820ca486",
+      "head": {
+        "revid": 1389155762,
+        "parentid": 1367823909,
+        "timestamp": "2026-12-02T02:55:01Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0153": {
+      "fingerprint": "cd13b94adf9f62217dab0b3fe218b2a0a55e5c2368ccd9f37b3023ff574fd018",
+      "head": {
+        "revid": 1386308756,
+        "parentid": 1380867004,
+        "timestamp": "2026-11-17T21:26:49Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0154": {
+      "fingerprint": "711d6f32e690401dec8c5b7607051b32334df8cc32fac413b5dc59c2433f827d",
+      "head": {
+        "revid": 1377356288,
+        "parentid": 1377356224,
+        "timestamp": "2026-09-29T02:01:41Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0155": {
+      "fingerprint": "82eed82bf8c699a348b4236e65c3e8a778ac2e40cf1ff5bb7df0c223557f32c1",
+      "head": {
+        "revid": 1392640433,
+        "parentid": 1392640273,
+        "timestamp": "2026-12-21T05:11:32Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0156": {
+      "fingerprint": "7923a889d7bcaa214b4bf3740fbd1865e31802ac6f5079df1c937a6a67605e23",
+      "head": {
+        "revid": 1393407101,
+        "parentid": 1391829538,
+        "timestamp": "2026-12-26T17:29:20Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0157": {
+      "fingerprint": "fc5671bdfd9557eb0d7ed6b7a8e0031b5136e26ac6b3532d7529761b5b813b77",
+      "head": {
+        "revid": 1354475370,
+        "parentid": 1354472395,
+        "timestamp": "2026-05-16T17:26:01Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0158": {
+      "fingerprint": "f189f693c7f2fc7df1cb8164e70ead00c9f6d0e09bb236e405e90f187b876702",
+      "head": {
+        "revid": 1390267371,
+        "parentid": 1390267351,
+        "timestamp": "2026-12-08T13:25:08Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0159": {
+      "fingerprint": "4ad42a2dc724872ee4a3d8c4c2a72319344059e4f936e0093dec4f2d2196d181",
+      "head": {
+        "revid": 1362128024,
+        "parentid": 1362122237,
+        "timestamp": "2026-07-02T02:41:04Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0160": {
+      "fingerprint": "50f57a73281bb82c5ac30e9ce2db5f854b635e780129db87643503dd5627f75e",
+      "head": {
+        "revid": 1363132426,
+        "parentid": 1357060404,
+        "timestamp": "2026-07-08T07:04:14Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0161": {
+      "fingerprint": "7148e72594ed5af6b457cc98ee28beaf825dcb16f0c2184351af449978319b55",
+      "head": {
+        "revid": 1393002243,
+        "parentid": 1392983262,
+        "timestamp": "2026-12-23T16:23:53Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0162": {
+      "fingerprint": "c328215631a108f8cf834067c79e60106764ca6d954dfc4c86e34c5408954e0f",
+      "head": {
+        "revid": 1393773520,
+        "parentid": 1393772880,
+        "timestamp": "2026-12-29T01:04:35Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0163": {
+      "fingerprint": "93ba6ca1bbb09b0cfc40838c85b7230cd05028892f02b0d30fc9c8fbebf3a40e",
+      "head": {
+        "revid": 1390440984,
+        "parentid": 1388910605,
+        "timestamp": "2026-12-09T10:07:22Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0164": {
+      "fingerprint": "d1c1910efd6cc8f30f6a6301f19556559d1e509b8dda73cdd2e45764ee10c06c",
+      "head": {
+        "revid": 1392556742,
+        "parentid": 1392226495,
+        "timestamp": "2026-12-20T19:01:24Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0165": {
+      "fingerprint": "a20ef18c66d8b6ac6b4a2fc1a10961b6ebcf8c0cd4028b59aa5db7a23b5bf66e",
+      "head": {
+        "revid": 1393555840,
+        "parentid": 1393321515,
+        "timestamp": "2026-12-27T16:54:54Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0166": {
+      "fingerprint": "43b63acfea15c2567d83c07db4b2cfb238e5dff06103e573cfeddab577064503",
+      "head": {
+        "revid": 1391962740,
+        "parentid": 1384180498,
+        "timestamp": "2026-12-17T00:58:48Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0167": {
+      "fingerprint": "facff5b28a7b4480425a69fe348aa0b16461ca2a95f44b949429bc4eaee4ac60",
+      "head": {
+        "revid": 1382456092,
+        "parentid": 1381014226,
+        "timestamp": "2026-10-28T20:14:40Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0168": {
+      "fingerprint": "4f355058c1664f243882e0c5997e72d8bad45a3469b5f8358e17061021789425",
+      "head": {
+        "revid": 1389002327,
+        "parentid": 1388598447,
+        "timestamp": "2026-12-01T08:02:43Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0169": {
+      "fingerprint": "cf7149c6b7be4333a1b0fdf52766beba621f14e58211bd83b531306368483248",
+      "head": {
+        "revid": 1393533245,
+        "parentid": 1390394986,
+        "timestamp": "2026-12-27T13:09:24Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0170": {
+      "fingerprint": "7207264035b9d38fc70620578f8a904635f5ac17c432ee70d6e05bf5fbc052c9",
+      "head": {
+        "revid": 1382315969,
+        "parentid": 1382315925,
+        "timestamp": "2026-10-28T00:20:00Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0171": {
+      "fingerprint": "6f14d01c78ad0f5d4a2edfb43d18551fe9828028a615e3d5280875a91f48300f",
+      "head": {
+        "revid": 1383599524,
+        "parentid": 1360062228,
+        "timestamp": "2026-11-03T16:37:25Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0172": {
+      "fingerprint": "a07799e22c5144ce523ac5a36ee358dc511858aad3e718f005e3b28e22edb8e4",
+      "head": {
+        "revid": 1371914526,
+        "parentid": 1371914267,
+        "timestamp": "2026-08-29T08:31:51Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0173": {
+      "fingerprint": "7192b6877d5e5d52edefd5096bf56586793124ab23b50cf3c67a3064d507a895",
+      "head": {
+        "revid": 1380716773,
+        "parentid": 1373506379,
+        "timestamp": "2026-10-17T12:04:08Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0174": {
+      "fingerprint": "1a3ec5044a4e0537e811186f94a4cb7cb7d4e17762d1e26774a94669fd8a2bb5",
+      "head": {
+        "revid": 1391466622,
+        "parentid": 1389860943,
+        "timestamp": "2026-12-14T12:20:19Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0175": {
+      "fingerprint": "475687ddf05617372390d4c187d583ff67767df55c75ecd4ee15affa718a722f",
+      "head": {
+        "revid": 1381017082,
+        "parentid": 1380893733,
+        "timestamp": "2026-10-19T13:31:08Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0176": {
+      "fingerprint": "ef1a76f504fa14e096c4e674812ed9550fee3c76ac850c229fe2e34f522b85b6",
+      "head": {
+        "revid": 1386330117,
+        "parentid": 1381383539,
+        "timestamp": "2026-11-17T23:49:57Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0177": {
+      "fingerprint": "51f5350eda6de28f4c3cec9002adb8563a67db3cef5a77dd37fa5a15fc851bf5",
+      "head": {
+        "revid": 1370025469,
+        "parentid": 1364650571,
+        "timestamp": "2026-08-18T17:57:09Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0178": {
+      "fingerprint": "c5852c2c0ebc1d2fb2f56820ff0a8e3f7103a4daa9f7e7ef6fdf553c3e6bf6c0",
+      "head": {
+        "revid": 1393881544,
+        "parentid": 1390415383,
+        "timestamp": "2026-12-29T16:50:47Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0179": {
+      "fingerprint": "368c2dfa33c545894b392ae5a2d929f5040c73bddcbefa0a4292ae9cff202f1b",
+      "head": {
+        "revid": 1383574843,
+        "parentid": 1364891989,
+        "timestamp": "2026-11-03T12:36:05Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0180": {
+      "fingerprint": "4a5f9bec7e0ed5cd6abefea3730f05aff9f05591a126f733ba2d74e155f692cf",
+      "head": {
+        "revid": 1393190008,
+        "parentid": 1392432831,
+        "timestamp": "2026-12-24T23:10:14Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0181": {
+      "fingerprint": "97a6354f3ff24ccb10ede570816e1a86cb72e7d8d905b7e0002896812cc6a937",
+      "head": {
+        "revid": 1365012724,
+        "parentid": 1338364486,
+        "timestamp": "2026-07-19T20:00:19Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0182": {
+      "fingerprint": "b0c6769838773c8ec43d3edb502d11d3344a8b590a25a72d29fabb957ebc6d29",
+      "head": {
+        "revid": 1384960707,
+        "parentid": 1325004926,
+        "timestamp": "2026-11-11T01:41:49Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0183": {
+      "fingerprint": "d0167e690d04ec65b1c46d88022d28bd1446bdf5dfffef2d17789155c84ce1be",
+      "head": {
+        "revid": 1374998066,
+        "parentid": 1364681557,
+        "timestamp": "2026-09-15T07:29:14Z"
+      },
+      "state": "UNCERTAIN"
+    }
+  }
+}

@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "case_id": "CASE-0182",
   "slug": "chateau-de-farcheville-2009-divorce-creditors-57m-messy-nessy-chic",
-  "wikipedia_article": "Ch\u00e2teau de Farcheville",
+  "wikipedia_article": "Château de Farcheville",
   "pageid": 23221248,
-  "cohort": "Wave 32 \u2014 Vector B: Unsourced Bankruptcy-Creditor Mutation & Rendered '{{convert|1000|acre|km2}}' String Echoed by Messy Nessy Chic",
+  "cohort": "Wave 32 — Vector B: Unsourced Bankruptcy-Creditor Mutation & Rendered '{{convert|1000|acre|km2}}' String Echoed by Messy Nessy Chic",
   "claim_text": "Following the Blixseth's 2009 divorce and bankruptcy, the castle was put up for sale by creditors for $57 million U.S. dollars.",
   "core_anchor": "put up for sale by creditors for $57 million U.S. dollars",
   "timeline": {
@@ -29,10 +29,11 @@
       "stated_pub_date_iso": "2016-01-26",
       "verified_true_pub_date_iso": "2016-01-26",
       "url": "https://www.messynessychic.com/2016/01/26/10-french-chateaux-for-sale-just-in-case-you-win-the-lottery/",
-      "title": "10 French Ch\u00e2teaux For Sale just in case You Win the Lottery",
+      "title": "10 French Châteaux For Sale just in case You Win the Lottery",
       "publisher_or_work": "Messy Nessy Chic",
       "verbatim_echo_quote": "Following their 2009 divorce and bankruptcy, the castle was put up for sale by creditors for $57 million U.S. dollars. The castle has its own moat, hunting grounds, 15 bedrooms, 1,000 acres (4.0 km 2 ), and a helipad.",
-      "lexical_echo_level": "EXACT"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "EXACT"
     },
     "t2_launder_attachment": {
       "revid": 846596658,
@@ -54,9 +55,9 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "Forbes, 'Edra Blixseth Gets The Yellowstone Club' (August 15, 2008) and Forbes, 'In Pictures: Billionaire Toys For Sale' (March 10, 2009), alongside Wayback snapshot 20090616052400 of offshoreinn.com, show Edra Blixseth took Chateau de Farcheville in the 2008 property settlement and personally listed it for $57 million in early 2009 to raise cash ('The ex-wife of billionaire Timothy Blixseth is hoping to raise some cash')\u2014mentioning neither a '2009 divorce' nor a sale 'by creditors'."
+      "Forbes, 'Edra Blixseth Gets The Yellowstone Club' (August 15, 2008) and Forbes, 'In Pictures: Billionaire Toys For Sale' (March 10, 2009), alongside Wayback snapshot 20090616052400 of offshoreinn.com, show Edra Blixseth took Chateau de Farcheville in the 2008 property settlement and personally listed it for $57 million in early 2009 to raise cash ('The ex-wife of billionaire Timothy Blixseth is hoping to raise some cash')—mentioning neither a '2009 divorce' nor a sale 'by creditors'."
     ],
-    "summary": "Blind Red-Team inspection of both the June 2009 base revision (revid 296433154) and its archived offshoreinn.com source (Wayback 20090616052400) proved that the original 2009 listing simply read 'The castle is currently for sale for $57 million U.S. dollars.' On April 28, 2011 (revid 426326618, parent 414146242), an editor rewrote the passage without adding any new citation\u2014leaving the 2009 offshoreinn.com URL behind\u2014to assert 'Following the Blixseth's 2009 divorce and bankruptcy, the castle is currently for sale by creditors for $57 million U.S. dollars' while wrapping '1000 acres' in MediaWiki's '{{convert|1000|acre|km2}}' template. On January 26, 2016 (datePublished 2016-01-26T15:58:34+00:00; Wayback 20160127031504), Messy Nessy Chic copied a 29-word span across both sentences ('Following their 2009 divorce and bankruptcy, the castle was put up for sale by creditors for $57 million U.S. dollars. The castle has its own moat, hunting grounds, 15 bedrooms, 1,000 acres (4.0 km 2 ), and a helipad.'), reproducing both the redundant '$57 million U.S. dollars' phrasing and MediaWiki's exact converted unit string '1,000 acres (4.0 km 2 )'. On June 19, 2018 (revid 846596658, summary 'cleanup'), an editor attached Messy Nessy Chic directly onto the creditor-sale sentence, where it remains the sole citation at HEAD (oldid=1384960707)."
+    "summary": "Blind Red-Team inspection of both the June 2009 base revision (revid 296433154) and its archived offshoreinn.com source (Wayback 20090616052400) proved that the original 2009 listing simply read 'The castle is currently for sale for $57 million U.S. dollars.' On April 28, 2011 (revid 426326618, parent 414146242), an editor rewrote the passage without adding any new citation—leaving the 2009 offshoreinn.com URL behind—to assert 'Following the Blixseth's 2009 divorce and bankruptcy, the castle is currently for sale by creditors for $57 million U.S. dollars' while wrapping '1000 acres' in MediaWiki's '{{convert|1000|acre|km2}}' template. On January 26, 2016 (datePublished 2016-01-26T15:58:34+00:00; Wayback 20160127031504), Messy Nessy Chic copied a 29-word span across both sentences ('Following their 2009 divorce and bankruptcy, the castle was put up for sale by creditors for $57 million U.S. dollars. The castle has its own moat, hunting grounds, 15 bedrooms, 1,000 acres (4.0 km 2 ), and a helipad.'), reproducing both the redundant '$57 million U.S. dollars' phrasing and MediaWiki's exact converted unit string '1,000 acres (4.0 km 2 )'. On June 19, 2018 (revid 846596658, summary 'cleanup'), an editor attached Messy Nessy Chic directly onto the creditor-sale sentence, where it remains the sole citation at HEAD (oldid=1384960707)."
   },
-  "sha256_fingerprint": "c245890e53d818ee50dcc60efd6e4ff5e2c210e0480471d8f36d1f122f746541"
+  "sha256_fingerprint": "b0c6769838773c8ec43d3edb502d11d3344a8b590a25a72d29fabb957ebc6d29"
 }

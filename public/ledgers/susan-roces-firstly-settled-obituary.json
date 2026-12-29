@@ -43,7 +43,7 @@
       "secondary_propagation_note": "Because Wikipedia had copy-edited 'firstly settled' to 'first settled' by revid 1088985971 (2022-05-21T06:30:19Z), Panay News's retention of 'firstly settled' proves it scraped an earlier Wikipedia revision. The circular ancestry paragraph was later removed after a May 22, 2022 Talk-page WP:CIRCULAR warning."
     },
     "lag_years_t0_to_t1": 14.51,
-    "launder_delay_days_t1_to_t2": 0,
+    "launder_delay_days_t1_to_t2": 1,
     "t3_remediation": {
       "status": "RESOLVED_PRE_AUDIT",
       "revid": 1390869429,
@@ -63,5 +63,5 @@
     "prior_art_citations": [],
     "summary": "Pre-2007 Philippine press sweeps found zero mentions of a 'French-American mother of Jewish descent' (independent genealogical reporting shows her maternal ancestor Adolphe Blum Levy emigrated directly from Alsace, France to Iloilo). Panay News copied three Wikipedia sentences verbatim including the non-idiomatic 'firstly settled' scar and was wired back 9 hours later to clear {{citation needed}}."
   },
-  "sha256_fingerprint": "38df76f3affbdf7b448772399f1622eaf7f2ad30f84113813d6a4482737fe735"
+  "sha256_fingerprint": "061e667b612dec6323d2bc75322031ade97f7887280a79f06218ad6e19dab1c1"
 }

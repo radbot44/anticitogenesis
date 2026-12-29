@@ -4,7 +4,7 @@
   "slug": "features-marvel-universe-vorozheika-northeast-chechnya-cbr",
   "wikipedia_article": "Features of the Marvel Universe",
   "pageid": 4483267,
-  "cohort": "Wave 20 \u2014 Vector B: Cross-Article 17-Year Parenthetical Gloss Laundering (Wikipedia -> CBR -> Wikipedia)",
+  "cohort": "Wave 20 — Vector B: Cross-Article 17-Year Parenthetical Gloss Laundering (Wikipedia -> CBR -> Wikipedia)",
   "claim_text": "Vorozheika is a fictional country to the northeast of Chechnya.",
   "core_anchor": "country to the northeast of Chechnya",
   "timeline": {
@@ -23,7 +23,7 @@
       "timestamp": "2019-08-20T01:20:06Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "* Vorozheika \u2013 a country to the northeast of [[Chechnya]], formerly part of the [[USSR]] and now ruled by the [[Eternal (comics)|Eternal]] [[Druig]]."
+      "verbatim_clause": "* Vorozheika – a country to the northeast of [[Chechnya]], formerly part of the [[USSR]] and now ruled by the [[Eternal (comics)|Eternal]] [[Druig]]."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2019-08-25",
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "2006-06-21",
     "prior_art_citations": [
-      "Neil Gaiman and John Romita Jr., Eternals Vol. 3 #1\u20134 (Marvel Comics, June\u2013October 2006), introducing the fictional former Soviet republic of Vorozheika and deputy Prime Minister 'Ivan Druig'."
+      "Neil Gaiman and John Romita Jr., Eternals Vol. 3 #1–4 (Marvel Comics, June–October 2006), introducing the fictional former Soviet republic of Vorozheika and deputy Prime Minister 'Ivan Druig'."
     ],
-    "summary": "Cross-article bisection traced the exact parenthetical string first to Druig revid 69689405 (2006-08-14, parent 69687343: 'deputy Prime Minister of Vorozheika (a country to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is using the name \"Ivan Druig\"') and 55 days later to Features of the Marvel Universe revid 80306146 (2006-10-08, parent 77834659), both completely unsourced. Less than 17 hours before CBR published on 2019-08-25, Druig revid 912325356 (2019-08-24T19:29:52Z) read 'deputy Prime Minister of Vorozheika (a [[fictional country]] to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is currently using the name Ivan Druig', while Features of the Marvel Universe revid 911617909 (2019-08-20) carried 'Vorozheika \u2013 a country to the northeast of Chechnya'. CBR reproduced the exact 18-word parenthetical sequence verbatim on 2019-08-25, and on 2024-02-01 (revid 1201835082) Wikipedia cited CBR back onto Features of the Marvel Universe, where it remains live at HEAD revid 1391605511."
+    "summary": "Cross-article bisection traced the exact parenthetical string first to Druig revid 69689405 (2006-08-14, parent 69687343: 'deputy Prime Minister of Vorozheika (a country to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is using the name \"Ivan Druig\"') and 55 days later to Features of the Marvel Universe revid 80306146 (2006-10-08, parent 77834659), both completely unsourced. Less than 17 hours before CBR published on 2019-08-25, Druig revid 912325356 (2019-08-24T19:29:52Z) read 'deputy Prime Minister of Vorozheika (a [[fictional country]] to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is currently using the name Ivan Druig', while Features of the Marvel Universe revid 911617909 (2019-08-20) carried 'Vorozheika – a country to the northeast of Chechnya'. CBR reproduced the exact 18-word parenthetical sequence verbatim on 2019-08-25, and on 2024-02-01 (revid 1201835082) Wikipedia cited CBR back onto Features of the Marvel Universe, where it remains live at HEAD revid 1391605511."
   },
-  "sha256_fingerprint": "7015e3b59e1ce63ff8ca2a7ad5d4e4974a72d3ef9746f974966872e171016217"
+  "sha256_fingerprint": "77a6fbe15c8d8793626569e6222a492a6c5ccbb8ea07108d3d0eda3ff140d42c"
 }

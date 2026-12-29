@@ -4,7 +4,7 @@
   "slug": "jeff-walker-liverpool-hunt-saboteur-louder",
   "wikipedia_article": "Jeff Walker (musician)",
   "pageid": 1348127,
-  "cohort": "Wave 14 \u2014 Vector B: Subject-Mediated Interview Citogenesis ('According to Wikipedia...')",
+  "cohort": "Wave 14 — Vector B: Subject-Mediated Interview Citogenesis ('According to Wikipedia...')",
   "claim_text": "Whilst in Liverpool, Walker was well known amongst radical animal rights activists, especially for his work as a hunt saboteur.",
   "core_anchor": "well known amongst radical",
   "timeline": {
@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1222858038&oldid=1176850707",
       "edit_comment": "restarted page, with citations",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Restored the standalone biography from its 2018\u20132024 Carcass (band) redirect, reviving the 2007 'well known amongst radical activists' prose and citing the 2021 Louder interview directly onto it."
+      "secondary_propagation_note": "Restored the standalone biography from its 2018–2024 Carcass (band) redirect, reviving the 2007 'well known amongst radical activists' prose and citing the 2021 Louder interview directly onto it."
     },
     "lag_years_t0_to_t1": 14.72,
     "launder_delay_days_t1_to_t2": 961,
@@ -55,7 +55,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-2007 metal press and Carcass interview searches found zero pre-T0 attestations calling Jeff Walker 'well known amongst radical activists' or a 'hunt saboteur' in Liverpool. In the September 20, 2021 Louder / Metal Hammer interview, interviewer Dave Everley explicitly credited Wikipedia ('According to Wikipedia, you were a hunt saboteur. Is that true?'), and Walker confirmed only brief teenage participation rather than being a prominent radical activist\u2014yet revid 1222858038 (2024-05-08) attached that interview to validate the inflated 2007 Wikipedia sentence, which remains live at HEAD (oldid=1366654539)."
+    "summary": "Pre-2007 metal press and Carcass interview searches found zero pre-T0 attestations calling Jeff Walker 'well known amongst radical activists' or a 'hunt saboteur' in Liverpool. In the September 20, 2021 Louder / Metal Hammer interview, interviewer Dave Everley explicitly credited Wikipedia ('According to Wikipedia, you were a hunt saboteur. Is that true?'), and Walker confirmed only brief teenage participation rather than being a prominent radical activist—yet revid 1222858038 (2024-05-08) attached that interview to validate the inflated 2007 Wikipedia sentence, which remains live at HEAD (oldid=1366654539)."
   },
-  "sha256_fingerprint": "2cfa32035542bec4bff9d8f81a2eccfdf13014d32169ddcc61d8e4e9b01d0c6c"
+  "sha256_fingerprint": "ce5591c8461a478ac5ed480da39f69fdf43b43ae8d9935a2ccce8265f99251d9"
 }

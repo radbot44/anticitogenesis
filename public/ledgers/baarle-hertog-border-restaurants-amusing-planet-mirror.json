@@ -4,7 +4,7 @@
   "slug": "baarle-hertog-border-restaurants-amusing-planet-mirror",
   "wikipedia_article": "Baarle-Hertog",
   "pageid": 156823,
-  "cohort": "Wave 15 \u2014 Vector A: Explicit Self-Citing Two-Paragraph Verbatim Copy (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "cohort": "Wave 15 — Vector A: Explicit Self-Citing Two-Paragraph Verbatim Copy (Wikipedia -> Amusing Planet -> Wikipedia)",
   "claim_text": "For some restaurants directly on the border, this simply meant that customers had to move to a table on the Belgian side.",
   "core_anchor": "change their tables to the Belgian side",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2012/11/the-curious-case-of-baarle-nassau-and.html",
       "title": "The Curious Case of Baarle-Nassau and Baarle-Hertog",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "There was a time when according to Dutch laws restaurants had to close earlier. For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side. ... Baarle-Hertog and Baarle-Nassau\u2019s bizarre geography results from a number of equally complex medieval treaties, agreements, land-swaps and sales between the Lords of Breda and the Dukes of Brabant ... Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu",
+      "verbatim_echo_quote": "There was a time when according to Dutch laws restaurants had to close earlier. For some restaurants on the border it meant that the clients simply had to change their tables to the Belgian side. ... Baarle-Hertog and Baarle-Nassau’s bizarre geography results from a number of equally complex medieval treaties, agreements, land-swaps and sales between the Lords of Breda and the Dukes of Brabant ... Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -56,5 +56,5 @@
     "prior_art_citations": [],
     "summary": "Verified unsourced birth on 2004-08-15 (revid=5346306, absent from parent 5221548 and early Baarle-Nassau revisions). Live HTTP 200 on amusingplanet.com (2012-11-06) confirms a 31-word verbatim copy of the two restaurant sentences plus an additional 19-word verbatim copy of the medieval treaties sentence, accompanied by an explicit footer credit 'Sources: Wikipedia, University at Buffalo, BBC, Exclave.eu'. Attached 69 days later on 2013-01-14 (revid=532943910) and still live on the sentence after nearly 14 years at HEAD (oldid=1375646116)."
   },
-  "sha256_fingerprint": "971de4c7c6f66712585c6ba2678b581c3917290e3755f56ead3ab1a70abd73d5"
+  "sha256_fingerprint": "6329b6bbdd3d2cea781a2bbc5a3b33a9d13de3c347df9f5cf8245989e0353144"
 }

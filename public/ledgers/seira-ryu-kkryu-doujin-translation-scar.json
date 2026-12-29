@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "case_id": "CASE-0060",
   "slug": "seira-ryu-kkryu-doujin-translation-scar",
-  "wikipedia_article": "Seira Ry\u016b",
+  "wikipedia_article": "Seira Ryū",
   "pageid": 48352343,
   "cohort": "S4_TRANSLATION_SCAR",
   "claim_text": "In high school she participated in the creation of doujin games, original drama CD, etc. and participated in voice actress/singer-related activities under the name of 'kkryu'.",
@@ -61,5 +61,5 @@
     ],
     "summary": "Confirmed cross-wiki translation scar circular echo. Pre-T0 Japanese primary/archival sources substantiate her pre-debut 'kkryu' doujin drama CD activity, and ja.wikipedia (revid 69175815) cited the 2004 drama CD site before en.wikipedia T0. However, en.wikipedia translated ja.wikipedia's prose verbatim at T0 (2018-09-15) while dropping the citation; CBR (2021-08-02) paraphrased en.wikipedia's unsourced biography in identical sequence while mutating 'doujin games, original drama CD' into 'dojinshi and video game projects'; and en.wikipedia (2021-10-29) cited CBR back onto the exact sentence CBR had paraphrased."
   },
-  "sha256_fingerprint": "3a52aa60aea954130bc442d7bc58bfaad9d28d8fb453b3524558349adbb7721e"
+  "sha256_fingerprint": "bb8aa07b49ab15d7577a926131bc76d0d04e46e88d316649367445356e0327d0"
 }

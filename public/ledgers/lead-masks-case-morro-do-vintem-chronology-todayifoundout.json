@@ -4,9 +4,9 @@
   "slug": "lead-masks-case-morro-do-vintem-chronology-todayifoundout",
   "wikipedia_article": "Lead masks case",
   "pageid": 39814311,
-  "cohort": "Wave 29 \u2014 Vector A: Unsourced {{refimprove}}-Tagged Narrative Paraphrased by Today I Found Out ('Expand for References: en.wikipedia.org/wiki/Lead_Masks_Case') and Wired Onto Two Events Paragraphs",
+  "cohort": "Wave 29 — Vector A: Unsourced {{refimprove}}-Tagged Narrative Paraphrased by Today I Found Out ('Expand for References: en.wikipedia.org/wiki/Lead_Masks_Case') and Wired Onto Two Events Paragraphs",
   "claim_text": "On the afternoon of August 20, 1966, a young boy was flying a kite on the Morro do Vintem (Vintem Hill) in Niteroi, Rio de Janeiro, when he came upon the corpses of two men. He reported the bodies to the authorities, who attempted to respond but struggled to climb the difficult terrain of the hill. A small group of police and firefighters eventually reached the bodies the day after they were reported.",
-  "core_anchor": "Morro do Vint\u00e9m",
+  "core_anchor": "Morro do Vintém",
   "timeline": {
     "t0_origin": {
       "revid": 158160333,
@@ -16,14 +16,14 @@
       "edit_comment": "Created page",
       "created_with_article": true,
       "unsourced_at_birth": true,
-      "verbatim_clause": "A boy named Jorge da Costa Alves (which was 18 at that time) was flying a [[Kite]] at the Morro do Vint\u00e9m (Vint\u00e9m Hill), in [[Niter\u00f3i]], [[Rio de Janeiro (state)|Rio de Janeiro]], [[Brazil]]. He eventually found two dead men."
+      "verbatim_clause": "A boy named Jorge da Costa Alves (which was 18 at that time) was flying a [[Kite]] at the Morro do Vintém (Vintém Hill), in [[Niterói]], [[Rio de Janeiro (state)|Rio de Janeiro]], [[Brazil]]. He eventually found two dead men."
     },
     "t1_minus_1d_snapshot": {
       "revid": 788835372,
       "timestamp": "2017-07-03T19:26:56Z",
       "had_citation_needed_tag": true,
       "unsourced": true,
-      "verbatim_clause": "On the afternoon of August 20, 1966, a young man was flying a kite on the Morro do Vint\u00e9m (Vint\u00e9m Hill) in [[Niter\u00f3i]], [[Rio de Janeiro (state)|Rio de Janeiro]], [[Brazil]], when he came upon the bodies of two deceased males and reported them to the authorities. The Morro do Vint\u00e9m had difficult terrain, and the police were unable to reach the bodies until the next day. When a small team of police and firefighters arrived, they encountered an odd scene: the bodies rested next to each other, partly covered by grass."
+      "verbatim_clause": "On the afternoon of August 20, 1966, a young man was flying a kite on the Morro do Vintém (Vintém Hill) in [[Niterói]], [[Rio de Janeiro (state)|Rio de Janeiro]], [[Brazil]], when he came upon the bodies of two deceased males and reported them to the authorities. The Morro do Vintém had difficult terrain, and the police were unable to reach the bodies until the next day. When a small team of police and firefighters arrived, they encountered an odd scene: the bodies rested next to each other, partly covered by grass."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2017-08-29",
@@ -58,5 +58,5 @@
     ],
     "summary": "Direct HTML inspection of Today I Found Out's August 29, 2017 article ('The Curious Case of the Lead Mask Deaths') confirmed an explicit link to https://en.wikipedia.org/wiki/Lead_Masks_Case inside its collapsed 'Expand for References' block. Eight weeks prior, revid 788835372 (2017-07-03, carrying {{refimprove|date=March 2015|talk=Questionable sources}} and descending from completely unsourced creation revid 158160333 on 2007-09-16) presented two completely uncited Events paragraphs detailing the August 20, 1966 Morro do Vintem kite-flier report, next-day ascent over difficult terrain, waterproof coats partly covered by grass, zero signs of trauma/struggle, Campos dos Goytacazes electronics technicians, and August 17 2:30 pm bus arrival in Niteroi. Today I Found Out reproduced that exact detail order. On June 3, 2019 (revid 900170682), an editor attached Today I Found Out to both Events paragraphs, where <ref name='todayifoundout.com'> remains live twice at HEAD (revid 1382315969)."
   },
-  "sha256_fingerprint": "a851207fe8e32a29545c9e6f3f7ae42b7db9fa9b5675ce0defdc2e51f3a9202c"
+  "sha256_fingerprint": "7207264035b9d38fc70620578f8a904635f5ac17c432ee70d6e05bf5fbc052c9"
 }

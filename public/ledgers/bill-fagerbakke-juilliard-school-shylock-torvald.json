@@ -42,7 +42,7 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "Survived on Bill Fagerbakke for 11.5 years after T2 until December 4, 2020."
     },
-    "lag_years_t0_to_t1": 1.0,
+    "lag_years_t0_to_t1": 1,
     "launder_delay_days_t1_to_t2": 75,
     "t3_remediation": {
       "status": "RESOLVED_PRE_AUDIT",
@@ -64,5 +64,5 @@
     "prior_art_citations": [],
     "summary": "All 209 pre-T0 Wikipedia revisions and pre-2008 entertainment archives contain zero mentions of Juilliard, Shylock, or Torvald for Bill Fagerbakke (who studied theater at the University of Idaho and Southern Methodist University). Moreover, 'Juilliard School of Performing Arts' is not the conservatory's real name ('The Juilliard School'), nor does Juilliard issue critical acting acclaim—proving Steve Crump's March 19, 2009 column copied Wikipedia's copy-edited prank verbatim."
   },
-  "sha256_fingerprint": "c85ac170a71a2eb0e56cc5798435ce0279e3db19d3bfb8574c360398d085561f"
+  "sha256_fingerprint": "0d5fdcfed0defece09a8e0c052462ce0808b1d67dcc0c54bddb390b319236aee"
 }

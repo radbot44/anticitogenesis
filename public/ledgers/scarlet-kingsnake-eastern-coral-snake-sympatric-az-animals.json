@@ -4,7 +4,7 @@
   "slug": "scarlet-kingsnake-eastern-coral-snake-sympatric-az-animals",
   "wikipedia_article": "Scarlet kingsnake",
   "pageid": 610844,
-  "cohort": "Wave 22 \u2014 Vector A: Explicit Wikipedia-Cited Species Profile Laundered onto 8-Year Unsourced Mimicry Clause (Wikipedia -> A-Z Animals -> Wikipedia)",
+  "cohort": "Wave 22 — Vector A: Explicit Wikipedia-Cited Species Profile Laundered onto 8-Year Unsourced Mimicry Clause (Wikipedia -> A-Z Animals -> Wikipedia)",
   "claim_text": "...which included the eastern coral snake (Micrurus fulvius), a venomous species which the scarlet kingsnake resembles and with which the scarlet kingsnake is partly sympatric.",
   "core_anchor": "partly sympatric",
   "timeline": {
@@ -58,5 +58,5 @@
     ],
     "summary": "MediaWiki bisection verified that revid 593056939 (2014-01-30, parent 589785810) introduced the unsourced clause comparing Scarlet kingsnake to the venomous eastern coral snake (Micrurus fulvius) 'with which the scarlet kingsnake is partly sympatric.' At T1-1d (revid 1065777092, 2022-01-15) the sentence remained completely uncited. Ten days later, on 2022-01-25 (verified via HTTP 200 Wayback snapshot 20220205165114), A-Z Animals published its Scarlet Kingsnake fact sheet echoing coral-snake venomous mimicry while explicitly citing https://en.wikipedia.org/wiki/Micrurus_fulvius in its bibliography (rendered on the live page as 'Wikipedia / Accessed January 23, 2022') and omitting the technical term 'sympatric' altogether. On 2023-06-11 (revid 1159542222, edit summary 'citations people, CITATIONS! I added a few!'), an editor attached A-Z Animals to the 2014 sentence while clearing a May 2023 {{cn}} tag in the same paragraph; the circular ref remains live at HEAD (oldid=1390667090)."
   },
-  "sha256_fingerprint": "7a148530850cc92d8257ef327c1616aa02a9f3a6f5df3e5d768d96d7c31fea4c"
+  "sha256_fingerprint": "c418b5c4e969a077948d2fc2a5911827af47a9ddb4525a8a671332256550d25e"
 }

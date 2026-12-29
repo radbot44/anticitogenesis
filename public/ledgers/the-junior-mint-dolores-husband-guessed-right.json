@@ -42,7 +42,7 @@
       "cleared_citation_needed_tag": true,
       "secondary_propagation_note": "Wikipedia's unsourced Production paragraph was pasted onto Reddit r/seinfeld on 2020-06-29, rewritten by Showbiz Cheat Sheet on 2020-10-26, and wired back onto both Plot (clearing an August 2018 [citation needed] tag) and Production on 2021-01-05; remains live at HEAD revid 1358696134."
     },
-    "lag_years_t0_to_t1": 8.0,
+    "lag_years_t0_to_t1": 8,
     "launder_delay_days_t1_to_t2": 71
   },
   "verification_status": "independently_agent_reviewed",
@@ -54,10 +54,10 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "2005-05-17",
     "prior_art_citations": [
-      "Sony Pictures Home Entertainment, Seinfeld: Season 4 DVD, Disc 4, 'The Junior Mint: Inside Look' (2005-05-17) \u2014 Castle Rock executive Glenn Padnick recounts taking 'Dolores' from the warm-up comic's audience poll and hearing the warm-up comic tell the woman 'Hey, you guessed the right name.'",
-      "WikiSein / Seinfeld Fandom 'Dolores' entry (archived 2010-04-24 through 2026-12-15) \u2014 names Glenn Padnick without mentioning 'Inside Look', 'Seinfeld' approving the rewrite, any producer/husband, or 'You guessed right!'"
+      "Sony Pictures Home Entertainment, Seinfeld: Season 4 DVD, Disc 4, 'The Junior Mint: Inside Look' (2005-05-17) — Castle Rock executive Glenn Padnick recounts taking 'Dolores' from the warm-up comic's audience poll and hearing the warm-up comic tell the woman 'Hey, you guessed the right name.'",
+      "WikiSein / Seinfeld Fandom 'Dolores' entry (archived 2010-04-24 through 2026-12-15) — names Glenn Padnick without mentioning 'Inside Look', 'Seinfeld' approving the rewrite, any producer/husband, or 'You guessed right!'"
     ],
-    "summary": "Smoking-gun misattribution circular echo. On the actual 2005 Season 4 DVD featurette, Castle Rock executive Glenn Padnick recalls hearing the warm-up comic say 'Hey, you guessed the right name' to the woman who suggested 'Dolores'. Showbiz Cheat Sheet (2020-10-26) claims 'WikiSein reported', yet archival snapshots confirm WikiSein never mentioned 'Inside Look', never credited Seinfeld with approving the script change, and contained zero mention of a producer, a husband, or the quote 'You guessed right!'\u2014all four of which originated exclusively in English Wikipedia's unsourced 2012-10-25 paragraph (revid 519808018). Seventy-one days later (revid 998441888), Showbiz Cheat Sheet was cited back onto both Plot (clearing {{Cn|date=August 2018}}) and Production."
+    "summary": "Smoking-gun misattribution circular echo. On the actual 2005 Season 4 DVD featurette, Castle Rock executive Glenn Padnick recalls hearing the warm-up comic say 'Hey, you guessed the right name' to the woman who suggested 'Dolores'. Showbiz Cheat Sheet (2020-10-26) claims 'WikiSein reported', yet archival snapshots confirm WikiSein never mentioned 'Inside Look', never credited Seinfeld with approving the script change, and contained zero mention of a producer, a husband, or the quote 'You guessed right!'—all four of which originated exclusively in English Wikipedia's unsourced 2012-10-25 paragraph (revid 519808018). Seventy-one days later (revid 998441888), Showbiz Cheat Sheet was cited back onto both Plot (clearing {{Cn|date=August 2018}}) and Production."
   },
-  "sha256_fingerprint": "a628c3b0fb8725027c1942b0b1878972b8b83e5d8d95b65008006f4cf805f7a4"
+  "sha256_fingerprint": "3ea1cbc4e8573b547bd339edbbc88bcd7b1d41b36c4c573fd8cd01a146163f5c"
 }

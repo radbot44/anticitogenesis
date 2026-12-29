@@ -4,7 +4,7 @@
   "slug": "roger-corman-cannes-producers-award",
   "wikipedia_article": "Roger Corman",
   "pageid": 88887,
-  "cohort": "Wave 10 \u2014 Vector A/C: Obituary Citation Rush",
+  "cohort": "Wave 10 — Vector A/C: Obituary Citation Rush",
   "claim_text": "In 1998, he won the first Producer's Award ever given by the Cannes Film Festival.",
   "core_anchor": "first Producer's Award ever given by the Cannes Film Festival",
   "timeline": {
@@ -42,7 +42,7 @@
       "cleared_citation_needed_tag": true,
       "secondary_propagation_note": "Variety's obituary lifted three consecutive Wikipedia sentences verbatim, including the title scar 'Fall of the House of Usher' (actual title House of Usher) and 'a compilation of significant films to be preserved by the Library of Congress'. Still live at HEAD (revid=1391397068, 2026-12-14) with {{Circular reporting?|date=May 2024}}."
     },
-    "lag_years_t0_to_t1": 13.03,
+    "lag_years_t0_to_t1": 13.04,
     "launder_delay_days_t1_to_t2": 3,
     "t3_remediation": null
   },
@@ -57,5 +57,5 @@
     "prior_art_citations": [],
     "summary": "Zero pre-2011 trade press or Cannes Film Festival archive records mention a 'first Producer's Award ever given by the Cannes Film Festival' won by Roger Corman in 1998. Variety's 2024 obituary copied three consecutive Wikipedia sentences including the erroneous film title 'Fall of the House of Usher'."
   },
-  "sha256_fingerprint": "c0c8533e51e9eeed462f02bf9e6b93eb9aaecc65d41c3f7470d923bda1ee0f4b"
+  "sha256_fingerprint": "9f5d44ecfc6bb558d3f7a1d3834b7bc20146112dc4383a46a62f73fefd9e3947"
 }

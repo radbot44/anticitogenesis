@@ -4,7 +4,7 @@
   "slug": "neve-campbell-first-starring-role-catwalk-faroutmagazine",
   "wikipedia_article": "Neve Campbell",
   "pageid": 83049,
-  "cohort": "Wave 19 \u2014 Vector B: 16-Year Unsourced Lead Sentence Verbatim Listicle Copy (Wikipedia -> Far Out Magazine -> Wikipedia)",
+  "cohort": "Wave 19 — Vector B: 16-Year Unsourced Lead Sentence Verbatim Listicle Copy (Wikipedia -> Far Out Magazine -> Wikipedia)",
   "claim_text": "Her first starring role was as Daisy in the Canadian drama series Catwalk.",
   "core_anchor": "first starring role",
   "timeline": {
@@ -23,7 +23,7 @@
       "timestamp": "2020-11-08T11:39:05Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "Her first starring role was as Daisy in the Canadian drama series ''[[Catwalk (Canadian TV series)|Catwalk]]'' (1992\u20131994)."
+      "verbatim_clause": "Her first starring role was as Daisy in the Canadian drama series ''[[Catwalk (Canadian TV series)|Catwalk]]'' (1992–1994)."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2020-11-11",
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "1992",
     "prior_art_citations": [
-      "Canadian television broadcast credits for YTV drama series Catwalk (1992\u20131994), starring Neve Campbell as Daisy McKenzie."
+      "Canadian television broadcast credits for YTV drama series Catwalk (1992–1994), starring Neve Campbell as Daisy McKenzie."
     ],
     "summary": "Bisected exact unsourced genesis of the ballet-injury -> age-15 transition -> 'Her first starring role was on the short-lived Canadian television series Catwalk' two-sentence sequence to revid 6071249 (2004-09-19, absent in parent 5980420), and verified its copyedit into the exact 12-word string 'Her first starring role was as Daisy in the Canadian drama series Catwalk' at revid 589920763 (2014-01-09), standing unsourced at T1-1d revid 987646627 (2020-11-08). Three days later, Far Out Magazine (2020-11-11, Wayback capture 20201116064816 five days post-publish) paraphrased the ballet-injury/age-15 clause and copied all 12 words of the Catwalk sentence verbatim. At T2 revid 1040440331 (2021-08-24), Far Out Magazine was cited back onto that exact clause, where it remains live at HEAD revid 1392840308."
   },
-  "sha256_fingerprint": "84061bd11dd368de6c349076c2ac552fa18e1e055e06b3c923823caf9a05b9b7"
+  "sha256_fingerprint": "b3aab20fbb140b69b15a467bdce790389b9b8689eeb1f08e0bbcb832023fb29f"
 }

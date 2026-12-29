@@ -21,7 +21,7 @@ jobs:
   ingest-drive-outbox:
     name: Ingest Verified *.citopack.zip Bundles from Google Drive
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
     env:
       PYTHONUNBUFFERED: '1'
       GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
@@ -54,8 +54,11 @@ jobs:
 
       - name: Poll Drive outbox, validate schemas/fingerprints, and auto-commit
         if: env.GOOGLE_SERVICE_ACCOUNT_JSON != ''
+        env:
+          MAX_JOBS: ${{ inputs.max_jobs || '25' }}
         run: |
+          npm ci --no-audit --no-fund
           pip install --quiet google-api-python-client google-auth pyyaml
           python3 scripts/poll_drive_outbox.py \
-            --max-jobs "${{ inputs.max_jobs || '25' }}" \
+            --max-jobs "$MAX_JOBS" \
             --repo-dir "${GITHUB_WORKSPACE}"

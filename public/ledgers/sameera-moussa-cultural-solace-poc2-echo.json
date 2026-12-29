@@ -4,7 +4,7 @@
   "slug": "sameera-moussa-cultural-solace-poc2-echo",
   "wikipedia_article": "Sameera Moussa",
   "pageid": 1514861,
-  "cohort": "Wave 14 \u2014 Vector B: Explicit Self-Citing Wikipedia Mirror & Typo Echo (Wikipedia -> POC Squared -> Wikipedia)",
+  "cohort": "Wave 14 — Vector B: Explicit Self-Citing Wikipedia Mirror & Typo Echo (Wikipedia -> POC Squared -> Wikipedia)",
   "claim_text": "In recognition to her efforts, she was granted many awards.",
   "core_anchor": "In recognition to her efforts, she was granted many awards",
   "timeline": {
@@ -29,9 +29,9 @@
       "stated_pub_date_iso": "2018-10-09",
       "verified_true_pub_date_iso": "2018-10-09",
       "url": "https://poc2.co.uk/2018/10/09/dr-sameera-moussa-nuclear-medicine/",
-      "title": "Dr. Sameera Moussa \u2013 Nuclear Medicine",
+      "title": "Dr. Sameera Moussa – Nuclear Medicine",
       "publisher_or_work": "POC Squared",
-      "verbatim_echo_quote": "Dr. Sameera Moussa was granted several awards posthumously, as her work was invaluable. These include: Being honoured by the Egyptian Army ... In 1998, while celebrating Egyptian Woman Day, it was decided to establish a cultural solace in her birthplace bearing her name. ... [1] \u2013 Wikipedia \u2013 en.wikipedia.org/wiki/Sameera_Moussa",
+      "verbatim_echo_quote": "Dr. Sameera Moussa was granted several awards posthumously, as her work was invaluable. These include: Being honoured by the Egyptian Army ... In 1998, while celebrating Egyptian Woman Day, it was decided to establish a cultural solace in her birthplace bearing her name. ... [1] – Wikipedia – en.wikipedia.org/wiki/Sameera_Moussa",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -55,7 +55,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Verified live HTTP 200 on poc2.co.uk (2018-10-09). Although Sameera Moussa genuinely received posthumous Egyptian state honors (Order of Science and Arts, First Class, 1981), POC Squared explicitly lists en.wikipedia.org/wiki/Sameera_Moussa as Reference [1] at the bottom of its post and copies all six unsourced Wikipedia bullet points verbatim\u2014including Wikipedia's distinctive malapropism 'establish a cultural solace in her birthplace' (mistranslating Arabic qasr thaqafa, 'cultural palace'). Both the ungrammatical lead-in ('In recognition to her efforts, she was granted many awards') and the circular poc2.co.uk reference remain live at HEAD (oldid=1384563129)."
+    "summary": "Verified live HTTP 200 on poc2.co.uk (2018-10-09). Although Sameera Moussa genuinely received posthumous Egyptian state honors (Order of Science and Arts, First Class, 1981), POC Squared explicitly lists en.wikipedia.org/wiki/Sameera_Moussa as Reference [1] at the bottom of its post and copies all six unsourced Wikipedia bullet points verbatim—including Wikipedia's distinctive malapropism 'establish a cultural solace in her birthplace' (mistranslating Arabic qasr thaqafa, 'cultural palace'). Both the ungrammatical lead-in ('In recognition to her efforts, she was granted many awards') and the circular poc2.co.uk reference remain live at HEAD (oldid=1384563129)."
   },
-  "sha256_fingerprint": "88ffebcfa09d29d584cb1b7580c0afed2da8cd3d7ae05b1696384938a3afa39e"
+  "sha256_fingerprint": "6451ba6a908a337a85a8ef5b3a5e1e5919fea145c366fe24557b73a2276aa29a"
 }

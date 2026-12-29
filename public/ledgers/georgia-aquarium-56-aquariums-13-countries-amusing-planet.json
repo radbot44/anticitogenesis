@@ -4,7 +4,7 @@
   "slug": "georgia-aquarium-56-aquariums-13-countries-amusing-planet",
   "wikipedia_article": "Georgia Aquarium",
   "pageid": 695644,
-  "cohort": "Wave 31 \u2014 Vector C: Explicit 'Sources: Wikipedia' Footer Attribution Used to Clear [citation needed] Tag on '56 Aquariums in 13 Countries'",
+  "cohort": "Wave 31 — Vector C: Explicit 'Sources: Wikipedia' Footer Attribution Used to Clear [citation needed] Tag on '56 Aquariums in 13 Countries'",
   "claim_text": "After visiting 56 aquariums in 13 countries with his wife, Billi Marcus, he donated $250 million toward what was to become Georgia Aquarium.",
   "core_anchor": "56 aquariums in 13 countries",
   "timeline": {
@@ -16,7 +16,7 @@
       "edit_comment": "",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "Marcus and his wife, Billi visited 56 aquariums in 13 countries to research and design a structure and finally, donated $250 million toward Georgia Aquarium\u2019s construction."
+      "verbatim_clause": "Marcus and his wife, Billi visited 56 aquariums in 13 countries to research and design a structure and finally, donated $250 million toward Georgia Aquarium’s construction."
     },
     "t1_minus_1d_snapshot": {
       "revid": 541578127,
@@ -32,7 +32,8 @@
       "title": "Georgia Aquarium: The Largest Aquarium in the World",
       "publisher_or_work": "Amusing Planet",
       "verbatim_echo_quote": "Marcus was so inspired by aquariums that after visiting 56 of them in 13 countries with his wife, he donated $250 million toward what was to become Georgia Aquarium. ... Sources: Wikipedia, How Stuff Works",
-      "lexical_echo_level": "VERBATIM"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "VERBATIM"
     },
     "t2_launder_attachment": {
       "revid": 930453212,
@@ -54,9 +55,9 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "2005-11-23",
     "prior_art_citations": [
-      "Georgia Aquarium opening-era institutional publicity and HowStuffWorks feature on Bernard Marcus's $250 million founding gift and international aquarium research tour (circa 2005\u20132006)."
+      "Georgia Aquarium opening-era institutional publicity and HowStuffWorks feature on Bernard Marcus's $250 million founding gift and international aquarium research tour (circa 2005–2006)."
     ],
     "summary": "Direct HTML inspection confirmed an explicit 'Sources: Wikipedia' self-link cleared a [citation needed] tag on Georgia Aquarium. On February 25, 2007 (revid 110946529), an editor added the unsourced sentence 'Marcus and his wife, Billi visited 56 aquariums in 13 countries to research and design a structure and finally, donated $250 million toward Georgia Aquarium's construction.' By March 1, 2013 (T1-1d, revid 541578127), that clause had evolved to 'After visiting 56 aquariums in 13 countries with his wife Billi, he donated $250 million toward what was to become Georgia Aquarium.' Ten days later, on March 11, 2013, Kaushik Patowary's Amusing Planet post copied that phrasing almost verbatim ('after visiting 56 of them in 13 countries with his wife, he donated $250 million toward what was to become Georgia Aquarium') and explicitly credited '<p>Sources: <a href='https://en.wikipedia.org/wiki/Georgia_Aquarium'>Wikipedia</a>, How Stuff Works</p>' at the bottom of the post. After a September 2018 {{citation needed|reason=Previous statements not sourced}} tag was placed on the '56 aquariums in 13 countries' clause, revision 930453212 (December 12, 2019) replaced the tag with Patowary's Amusing Planet post, where it remains live at HEAD (oldid=1390415383)."
   },
-  "sha256_fingerprint": "e75afb61cfef0f616a1c4c76fa95164afb83596227f7ce2f0761469e1e350e99"
+  "sha256_fingerprint": "c5852c2c0ebc1d2fb2f56820ff0a8e3f7103a4daa9f7e7ef6fdf553c3e6bf6c0"
 }

@@ -4,7 +4,7 @@
   "slug": "boy-george-lieutenant-lush-smooth-radio-8day-loop",
   "wikipedia_article": "Boy George",
   "pageid": 24935995,
-  "cohort": "Wave 15 \u2014 Vector B: 8-Day Synonym-Swap [citation needed] Laundering (Wikipedia -> Smooth Radio -> Wikipedia)",
+  "cohort": "Wave 15 — Vector B: 8-Day Synonym-Swap [citation needed] Laundering (Wikipedia -> Smooth Radio -> Wikipedia)",
   "claim_text": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer Annabella Lwin.",
   "core_anchor": "Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic",
   "timeline": {
@@ -59,5 +59,5 @@
     ],
     "summary": "While Boy George's brief stint as 'Lieutenant Lush' with Bow Wow Wow and friction with Annabella Lwin are genuine pre-2014 biographical facts, Smooth Radio (verified original publication 2018-06-19 via same-day Wayback capture 20180619204331, HTTP 200) lifted three consecutive sentences directly from Wikipedia's May 13, 2014 draft (revid=608436615), substituting only three single-word synonyms ('tenure'->'time', 'problematic'->'difficult', 'George'->'He'). Eight days later (2018-06-27, revid=847791637), Smooth Radio was cited back to clear {{Citation needed|date=April 2018}}, and remains live at HEAD (oldid=1392076302)."
   },
-  "sha256_fingerprint": "06866ddd5ab9c82d13c7aff8abfd78260c940d84ffaf60181d8dc5f4b6656691"
+  "sha256_fingerprint": "fb1049048c74a92a22cf8130b7009a7d68af4b8b1e1cd32c25ba5a9d4b36d9a4"
 }

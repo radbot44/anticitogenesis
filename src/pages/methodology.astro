@@ -4,9 +4,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout title="How It Works">
   <section class="hero" style="padding-bottom:1.6rem;">
     <span class="badge badge-g">HOW WE VERIFY LOOPS</span>
-    <h1>Cold Hard Diffs, Zero Guesswork</h1>
+    <h1>How a citation can lead back to Wikipedia</h1>
     <p>
-      Just because a Wikipedia sentence is from 2008 and its footnote is from 2021 doesn&rsquo;t mean Wikipedia invented it. Nine times out of ten, the fact was already true and an editor just grabbed a newer link. Before we publish a case, it has to survive four false-alarm filters.
+      Just because a Wikipedia sentence is from 2008 and its footnote is from 2021 doesn&rsquo;t mean Wikipedia invented it. A newer link can support a fact that appeared in print long before Wikipedia. Before we publish a case, it has to survive four false-alarm filters.
     </p>
   </section>
 
@@ -26,7 +26,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <div class="card">
         <span class="badge badge-g">3 · VERBATIM FINGERPRINTS</span>
         <h3 style="margin:0.15rem 0;">Did the outside writer actually copy Wikipedia?</h3>
-        <p style="margin:0;color:var(--muted);font-size:0.91rem;">The smoking gun is when an outside article repeats Wikipedia&rsquo;s exact phrasing, awkward translation quirks, or math typos from the day before it was published.</p>
+        <p style="margin:0;color:var(--muted);font-size:0.91rem;">We compare the last available Wikipedia revision before publication with the outside article. Shared mistakes can be revealing. A phrase match alone cannot prove copying.</p>
       </div>
       <div class="card">
         <span class="badge badge-t">4 · DRIFTED FOOTNOTES</span>
@@ -34,5 +34,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p style="margin:0;color:var(--muted);font-size:0.91rem;">Sometimes an outside source is completely innocent—an editor just tacked its footnote onto a compound sentence where half the claim isn&rsquo;t in the article at all. We flag those separately.</p>
       </div>
     </div>
+  </section>
+  <section class="section prose">
+    <h2>How we check the current page</h2>
+    <p>We look for the cited URL beside the wording under investigation. A circularity tag beside that reference appears separately in the tracker. A citation can still be present even if the claim itself is true.</p>
+    <p>We count a removal only when we can compare the edit with its parent and trace the absence forward to the checked revision. We compare its timestamp with the original audit to distinguish earlier cleanups from later ones. The timing alone cannot tell us why an editor acted.</p>
+    <p>Changed wording, a reused source or incomplete history can leave a case marked “Needs confirmation.” Each case links to the revision we checked. The original research ledger preserves the audit as recorded.</p>
   </section>
 </BaseLayout>

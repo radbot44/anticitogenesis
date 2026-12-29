@@ -4,7 +4,7 @@
   "slug": "art-scholl-top-gun-pitts-s2-spin-crash-listverse",
   "wikipedia_article": "Art Scholl",
   "pageid": 2148116,
-  "cohort": "Wave 25 \u2014 Vector C: Listicle Item Titled 'Top Gun Wikipedia Death' With Direct Outbound Wiki Link Cited Back onto Source Biography (Wikipedia -> Listverse -> Wikipedia)",
+  "cohort": "Wave 25 — Vector C: Listicle Item Titled 'Top Gun Wikipedia Death' With Direct Outbound Wiki Link Cited Back onto Source Biography (Wikipedia -> Listverse -> Wikipedia)",
   "claim_text": "He died during the filming of Top Gun when his Pitts S-2 camera plane failed to recover from a spin and plunged into the Pacific Ocean.",
   "core_anchor": "Pitts S-2",
   "timeline": {
@@ -41,7 +41,7 @@
       "edit_comment": "more detail, refs",
       "cleared_citation_needed_tag": false
     },
-    "lag_years_t0_to_t1": 2.44,
+    "lag_years_t0_to_t1": 2.43,
     "launder_delay_days_t1_to_t2": 2589,
     "t3_remediation": null
   },
@@ -58,5 +58,5 @@
     ],
     "summary": "Revision verification confirmed Art Scholl opened unsourced on July 1, 2005 (revid 17938072, parentid=0) stating 'He perished during filming of \"Top Gun\" when his Pitts S-2 camera plane never recovered from an inverted spin and plunged into the Pacific Ocean,' expanded by T1-1d (revid 171418400, 2007-11-14) with 'Renowned aerobatic pilot' framing, 'flat spin', and 'The exact cause of the fatal crash remains unknown.' On December 7, 2007, Listverse published 'Top 10 Tragic Movie Set Deaths' (HTTP 200), embedding an explicit HTML link to en.wikipedia.org/wiki/Art_Scholl right inside the entry header ('8. Top Gun Wikipedia Death: Art Scholl') and paraphrasing the unsourced Wikipedia text. On January 8, 2015 (revid 641524240, parent 641460113, following a source-cleanup tag), an editor wired Listverse back onto Art Scholl, where it currently anchors the crash sentence at HEAD (oldid=1389155762)."
   },
-  "sha256_fingerprint": "bcbc9d230848f6d1166a215524c00fb7e98d8fa39f641f858954b58b07ee6383"
+  "sha256_fingerprint": "9248fcce0458057f4d1cec8d2e53c08a42d8f30bd8d1ed9dd8aef2dc820ca486"
 }

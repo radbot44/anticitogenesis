@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import os from 'node:os';
+fs.mkdirSync('scratch', { recursive: true });
 import path from 'node:path';
 import test from 'node:test';
 import { computeCaseFingerprint, validatePacks } from '../scripts/validate-packs.mjs';
@@ -19,7 +19,7 @@ test('live repository passes full pack and site pre-build validation', () => {
 });
 
 test('validator rejects T1 <= T0 temporal violation and leaked PII keys', () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'anticito-test-'));
+  const tmp = fs.mkdtempSync(path.join('scratch', 'anticito-test-'));
   fs.cpSync(path.resolve('./src'), path.join(tmp, 'src'), { recursive: true });
   fs.cpSync(path.resolve('./public'), path.join(tmp, 'public'), { recursive: true });
 
@@ -38,7 +38,7 @@ test('validator rejects T1 <= T0 temporal violation and leaked PII keys', () => 
 });
 
 test('validator rejects unescaped double quotes in Markdown YAML frontmatter', () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'anticito-yaml-test-'));
+  const tmp = fs.mkdtempSync(path.join('scratch', 'anticito-yaml-test-'));
   fs.cpSync(path.resolve('./src'), path.join(tmp, 'src'), { recursive: true });
   fs.cpSync(path.resolve('./public'), path.join(tmp, 'public'), { recursive: true });
 
@@ -54,7 +54,7 @@ test('validator rejects unescaped double quotes in Markdown YAML frontmatter', (
 });
 
 test('validator enforces RESOLVED_PRE_AUDIT when t3_remediation precedes red_team_audit.reviewed_at', () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'anticito-t3-test-'));
+  const tmp = fs.mkdtempSync(path.join('scratch', 'anticito-t3-test-'));
   fs.cpSync(path.resolve('./src'), path.join(tmp, 'src'), { recursive: true });
   fs.cpSync(path.resolve('./public'), path.join(tmp, 'public'), { recursive: true });
 
@@ -86,4 +86,61 @@ test('homepage template wires FeaturedLoop, search-first controls, and orthogona
   assert.ok(featuredSrc.includes('hardline-vegan-straight-edge'), 'FeaturedLoop must link to Hardline case');
   assert.ok(featuredSrc.includes('songhai-empire-gao-hunters'), 'FeaturedLoop must link to Songhai Empire case');
   assert.ok(cssSrc.includes('grid-template-columns: repeat(2, minmax(0, 1fr))'), 'Mobile 2x2 KPI grid rule must exist');
+});
+
+import { chronology } from '../scripts/chronology.mjs';
+import { observation } from '../src/utils/observations.mjs';
+
+const ledger = JSON.parse(fs.readFileSync('public/ledgers/kfar-hounah.json'));
+
+test('calendar dates preserve leap days and imprecise windows', () => {
+  assert.equal(chronology('2010-04-01','2024-02-28','2024-03-01').delay, 2);
+  assert.equal(chronology('2010-04-01','2024-02-30','2024-03-01').valid, false);
+  assert.equal(chronology('2019-12-01','2020','2020-12-30').ordered, false);
+  const partial = chronology('2019-12-01','2020-02','2020-03-01');
+  assert.equal(partial.ordered, true);
+  assert.equal(partial.lag, null);
+  assert.equal(partial.delay, null);
+});
+
+test('monitoring stays separate and invalidates on research changes', () => {
+  const row = { fingerprint: ledger.sha256_fingerprint, state:'TAGGED', head:{ revid:1 } };
+  const snapshot = { cases:{ [ledger.case_id]:row } };
+  assert.equal(observation(ledger, snapshot).wikiStatus, 'TAGGED');
+  assert.equal(observation(ledger, { cases:{} }).wikiStatus, 'UNCERTAIN');
+  const modified = structuredClone(ledger);
+  modified.timeline.t3_remediation = { revid:321 };
+  assert.equal(computeCaseFingerprint(modified), ledger.sha256_fingerprint);
+  for (const mutate of [
+    l => l.timeline.t1_minus_1d_snapshot.revid++,
+    l => l.timeline.t1_external_source.verbatim_echo_quote += ' changed',
+    l => l.timeline.t0_origin.verbatim_clause += ' changed',
+    l => l.red_team_audit.prior_art_citations.pop(),
+  ]) {
+    const updated = structuredClone(ledger);
+    mutate(updated);
+    updated.sha256_fingerprint = computeCaseFingerprint(updated);
+    assert.equal(observation(updated, snapshot).wikiStatus, 'UNCERTAIN');
+  }
+});
+
+test('catalog rebuild cannot restamp a changed quote or ignore same-count drift', t => {
+  const tmp = fs.mkdtempSync(path.join('scratch', 'catalog-'));
+  t.after(() => fs.rmSync(tmp, {recursive:true, force:true}));
+  fs.cpSync('public/packs', path.join(tmp, 'public/packs'), {recursive:true});
+  const cat = path.join(tmp, 'public/packs/catalog.min.json');
+  const data = JSON.parse(fs.readFileSync(cat));
+  data.entries[0].summary = 'Wrong';
+  fs.writeFileSync(cat, JSON.stringify(data));
+  assert.ok(validatePacks({rootDir:tmp}).errors.some(e => e.includes('out of sync')));
+  fs.mkdirSync(path.join(tmp, 'public/ledgers'));
+  const file = path.join(tmp, 'public/ledgers/kfar-hounah.json');
+  const bad = structuredClone(ledger);
+  bad.timeline.t1_external_source.verbatim_echo_quote = 'Altered';
+  fs.writeFileSync(file, JSON.stringify(bad));
+  assert.ok(validatePacks({rootDir:tmp, writeCatalog:true}).errors.some(e => e.includes('fingerprint mismatch')));
+  assert.equal(fs.readFileSync(file, 'utf8'), JSON.stringify(bad));
+  bad.timeline.t0_origin.revid = -1;
+  fs.writeFileSync(file, JSON.stringify(bad));
+  assert.ok(validatePacks({rootDir:tmp}).errors.some(e => e.includes('revid')));
 });

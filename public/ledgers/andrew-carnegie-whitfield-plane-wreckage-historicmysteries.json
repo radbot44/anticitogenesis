@@ -4,7 +4,7 @@
   "slug": "andrew-carnegie-whitfield-plane-wreckage-historicmysteries",
   "wikipedia_article": "Andrew Carnegie Whitfield",
   "pageid": 8010084,
-  "cohort": "Wave 19 \u2014 Vector A: Explicit 'Wikipedia, Pulled 2/28/13' Footer Re-Cited on Wikipedia (Wikipedia -> Historic Mysteries -> Wikipedia)",
+  "cohort": "Wave 19 — Vector A: Explicit 'Wikipedia, Pulled 2/28/13' Footer Re-Cited on Wikipedia (Wikipedia -> Historic Mysteries -> Wikipedia)",
   "claim_text": "Although a thorough search of the coastal areas surrounding Long Island was conducted, no plane wreckage was ever discovered.",
   "core_anchor": "no plane wreckage was ever discovered",
   "timeline": {
@@ -31,7 +31,7 @@
       "url": "https://www.historicmysteries.com/aerial-disappearances/",
       "title": "Five Aerial Disappearances Shrouded in Mystery",
       "publisher_or_work": "Historic Mysteries",
-      "verbatim_echo_quote": "Sources: \u201cTop 10 People who have Vanished in Airplanes,\u201d Listverse website, pulled 2/28/13; Wikipedia, various articles, pulled 2/28/13",
+      "verbatim_echo_quote": "Sources: “Top 10 People who have Vanished in Airplanes,” Listverse website, pulled 2/28/13; Wikipedia, various articles, pulled 2/28/13",
       "lexical_echo_level": "MEDIUM"
     },
     "t2_launder_attachment": {
@@ -59,5 +59,5 @@
     ],
     "summary": "Verified page creation at revid 88743455 (2006-11-19, parentid 0) with zero inline <ref> tags across the entire article, and confirmed the target sentence stood unsourced at T1-1d revid 540227699 (2013-02-25, three days before T1's pull date). Historic Mysteries (published 2013-03-01, verified by Wayback snapshot 20130316143200) explicitly discloses at the bottom of the page: 'Sources: \"Top 10 People who have Vanished in Airplanes,\" Listverse website, pulled 2/28/13; Wikipedia, various articles, pulled 2/28/13' (and Listverse's 2011-03-14 listicle had likewise lifted Wikipedia's 2006 prose). At T2 revid 912284415 (2019-08-24), a Wikipedia editor cited that Wikipedia-derived Historic Mysteries URL back onto Andrew Carnegie Whitfield, where it remains live at HEAD revid 1381828196."
   },
-  "sha256_fingerprint": "fa6f7669055dea7d3d338761e2ffab007df75cc37478f5cda4c8de02f2a3ce05"
+  "sha256_fingerprint": "7cb56420643a3faad55aa21f6725cdc38c26a53eb474b35e669e2c112fa53d7f"
 }

@@ -1,140 +1,92 @@
-#!/usr/bin/env python3
-"""
-Checks live English Wikipedia HEAD revisions (strictly omitting editor usernames/IPs)
-for any published Anticitogenesis case whose circular T1 citation URL has been removed
-or replaced, pinpointing the exact cleanup revision after T2 and stamping
-`FIXED_ON_WIKIPEDIA` (when fixed >= reviewed_at) or `RESOLVED_PRE_AUDIT` (if fixed < reviewed_at).
-"""
-
-import glob
+"""Read-only Wikipedia monitor. Never edit a case ledger or infer fixes from errors."""
+import argparse
 import json
-import os
-import urllib.parse
-import urllib.request
+import sys
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
-
-
-def unwrap_wayback(t1_url: str) -> str:
-    if "web.archive.org/web/" in t1_url and "/http" in t1_url:
-        return "http" + t1_url.split("/http", 1)[1]
-    return t1_url
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "research-system"))
+from wiki import WikiForensicsClient, history, inspect_text, revisions, stamp
 
 
-def extract_t1_needle(t1_url: str) -> str:
-    target = unwrap_wayback(t1_url)
-    parsed = urllib.parse.urlparse(target)
-    host = parsed.netloc.lower().replace("www.", "")
-    path_seg = [s for s in parsed.path.split("/") if len(s) >= 5]
-    if path_seg:
-        return f"{host}/{path_seg[0]}" if len(path_seg) == 1 else path_seg[-1].lower()
-    return host
+def observe(client, case, head, previous, limit):
+    tl = case["timeline"]
+    t2 = tl["t2_launder_attachment"]["revid"]
+    fingerprint = case["sha256_fingerprint"]
+    result = dict(fingerprint=fingerprint, head=stamp(head), state="UNCERTAIN")
 
+    def state(rev):
+        if not rev["text"].strip() or rev["text"].lstrip().lower().startswith("#redirect"):
+            return "UNCERTAIN"
+        return inspect_text(rev["text"], case["core_anchor"], tl["t1_external_source"]["url"],
+                            case["claim_text"], monitoring=True)["state"]
 
-def is_t1_absent(wt: str, domain: str, needle: str) -> bool:
-    low = wt.lower()
-    return domain not in low and needle not in low
-
-
-def find_exact_removal_rev(title: str, t2_revid: int, domain: str, needle: str, head_rev: dict) -> dict:
-    """Walks up to 50 recent revisions back toward t2_revid to locate the exact removal revision."""
-    api_url = (
-        "https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=revisions"
-        "&rvprop=ids|timestamp|content&rvslots=main&rvlimit=50&titles=" + urllib.parse.quote(title)
-    )
-    req = urllib.request.Request(api_url, headers={"User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=25) as r:
-            resp = json.loads(r.read().decode("utf-8"))
-        for _, p in resp.get("query", {}).get("pages", {}).items():
-            revs = p.get("revisions", [])  # newest -> oldest
-            earliest_absent = head_rev
-            for rv in revs:
-                if int(rv["revid"]) <= t2_revid:
-                    break
-                wt = rv.get("slots", {}).get("main", {}).get("*", "")
-                if is_t1_absent(wt, domain, needle):
-                    earliest_absent = rv
-                else:
-                    # Preceding newer revision (`earliest_absent`) is the exact removal edit
-                    return earliest_absent
-            return earliest_absent
-    except Exception:
-        return head_rev
-    return head_rev
-
-
-def main() -> int:
-    ledgers = sorted(glob.glob(os.path.join(ROOT, "public", "ledgers", "*.json")))
-    open_cases = []
-    for lfp in ledgers:
-        data = json.load(open(lfp, "r", encoding="utf-8"))
-        if not data.get("timeline", {}).get("t3_remediation"):
-            open_cases.append((lfp, data))
-
-    if not open_cases:
-        print("[sync_wikipedia_fixes] All published cases already carry a t3_remediation record.")
-        return 0
-
-    fixed_now = 0
-    for i in range(0, len(open_cases), 20):
-        chunk = open_cases[i : i + 20]
-        titles = "|".join(d["wikipedia_article"] for _, d in chunk)
-        api_url = (
-            "https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=revisions"
-            "&rvprop=ids|timestamp|content&rvslots=main&titles=" + urllib.parse.quote(titles)
-        )
-        req = urllib.request.Request(api_url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            resp = json.loads(r.read().decode("utf-8"))
-
-        norm_map = {}
-        for n in resp.get("query", {}).get("normalized", []):
-            norm_map[n["from"]] = n["to"]
-        for rd in resp.get("query", {}).get("redirects", []):
-            norm_map[rd["from"]] = rd["to"]
-
-        pages_by_title = {}
-        for _, p in resp.get("query", {}).get("pages", {}).items():
-            if "revisions" in p:
-                pages_by_title[p["title"]] = p["revisions"][0]
-
-        for lfp, data in chunk:
-            art = data["wikipedia_article"]
-            resolved = norm_map.get(art, art)
-            head_rev = pages_by_title.get(resolved) or pages_by_title.get(art)
-            if not head_rev:
+    if previous and previous["fingerprint"] == fingerprint and previous["head"] == result["head"]:
+        return previous
+    current = state(head)
+    if current in {"LIVE", "TAGGED"}:
+        result["state"] = current
+    elif current == "ABSENT" and head["revid"] > t2:
+        # Walk back from the pinned HEAD. The last uninterrupted absence must
+        # begin at an edit whose direct parent still has this exact attachment.
+        child = head
+        for parent in history(client, case["pageid"], start=head["revid"], limit=limit):
+            if parent["revid"] == head["revid"]:
                 continue
-            wt = head_rev["slots"]["main"]["*"]
-            t1_url = data["timeline"]["t1_external_source"]["url"]
-            domain = urllib.parse.urlparse(unwrap_wayback(t1_url)).netloc.lower().replace("www.", "")
-            needle = extract_t1_needle(t1_url)
-            if is_t1_absent(wt, domain, needle):
-                t2_revid = int(data["timeline"]["t2_launder_attachment"]["revid"])
-                fix_rev = find_exact_removal_rev(resolved, t2_revid, domain, needle, head_rev)
-                revid = int(fix_rev["revid"])
-                fix_ts = fix_rev["timestamp"]
-                rev_at = data.get("red_team_audit", {}).get("reviewed_at", "")
-                status = "RESOLVED_PRE_AUDIT" if (rev_at and fix_ts < rev_at) else "FIXED_ON_WIKIPEDIA"
-                data["timeline"]["t3_remediation"] = {
-                    "status": status,
-                    "revid": revid,
-                    "parentid": int(fix_rev.get("parentid", 0)),
-                    "timestamp": fix_ts,
-                    "diff_url": f"https://en.wikipedia.org/w/index.php?oldid={revid}&diff=prev",
-                    "note": f"Circular {data['timeline']['t1_external_source']['publisher_or_work']} reference removed from article text (oldid={revid}).",
-                }
-                with open(lfp, "w", encoding="utf-8") as fh:
-                    json.dump(data, fh, indent=2, ensure_ascii=False)
-                    fh.write("
-")
-                fixed_now += 1
-                print(f"[sync_wikipedia_fixes] {status}: {data['case_id']} ({art}, oldid={revid}, ts={fix_ts})")
+            if parent["revid"] < t2 or child["parentid"] != parent["revid"]:
+                break
+            prior = state(parent)
+            if prior in {"LIVE", "TAGGED"}:
+                result["removal"] = stamp(child)
+                result["state"] = ("PRE_FIXED" if child["timestamp"] < case["red_team_audit"]["reviewed_at"]
+                                   else "FIXED")
+                break
+            if prior != "ABSENT" or parent["revid"] == t2:
+                break
+            child = parent
+    return result
 
-    print(f"[sync_wikipedia_fixes] Checked {len(open_cases)} open cases; newly marked remediated: {fixed_now}.")
-    return 0
+
+def scan(client, cases, previous, limit):
+    rows = {}
+    for i in range(0, len(cases), 12):
+        chunk = cases[i:i+12]
+        ids = sorted({c["pageid"] for c in chunk})
+        pages, more = revisions(client, pageids="|".join(map(str, ids)))
+        heads = {p["pageid"]: p["revisions"][0] for p in pages}
+        if more or set(heads) != set(ids):
+            raise ValueError("Incomplete HEAD response")
+        for case in chunk:
+            key = case["case_id"]
+            rows[key] = observe(client, case, heads[case["pageid"]], previous.get(key), limit)
+        print(f"Checked {len(rows)} of {len(cases)}", dict(Counter(r["state"] for r in rows.values())), flush=True)
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--history-limit", type=int, default=180)
+    parser.add_argument("--refresh", action="store_true", help="Re-evaluate unchanged HEAD revisions too")
+    parser.add_argument("--write", action="store_true", help="Publish a complete observation snapshot locally")
+    args = parser.parse_args()
+    cases = sorted((json.loads(p.read_text(encoding="utf8")) for p in (ROOT / "public/ledgers").glob("*.json")),
+                   key=lambda c: c["case_id"])
+    if not cases or args.history_limit < 2:
+        parser.error("Need ledgers and at least two revisions")
+    output = ROOT / "public/observations.json"
+    previous = json.loads(output.read_text(encoding="utf8"))["cases"] if output.exists() and not args.refresh else {}
+    start = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = scan(WikiForensicsClient(), cases, previous, args.history_limit)
+    if args.write:
+        # A network failure never replaces the last successful snapshot.
+        scratch = ROOT / "scratch"
+        scratch.mkdir(exist_ok=True)
+        temp = scratch / "observations.json"
+        temp.write_text(json.dumps(dict(version=1, checked_at=start, cases=rows), indent=2) + "\n", encoding="utf8")
+        temp.replace(output)
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    main()

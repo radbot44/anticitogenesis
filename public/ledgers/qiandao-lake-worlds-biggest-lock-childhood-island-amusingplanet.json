@@ -4,7 +4,7 @@
   "slug": "qiandao-lake-worlds-biggest-lock-childhood-island-amusingplanet",
   "wikipedia_article": "Qiandao Lake",
   "pageid": 1827473,
-  "cohort": "Wave 24 \u2014 Vector A: 24-Word Verbatim Parenthetical ('Supposedly the World's Biggest Lock') Copied by Wikipedia-Citing Blog & Laundered as 'Reportedly' (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "cohort": "Wave 24 — Vector A: 24-Word Verbatim Parenthetical ('Supposedly the World's Biggest Lock') Copied by Wikipedia-Citing Blog & Laundered as 'Reportedly' (Wikipedia -> Amusing Planet -> Wikipedia)",
   "claim_text": "Its more popular attractions include Bird Island, Snake Island, Monkey Island, Lock Island (reportedly featuring the world's biggest lock), and the Island to Remind You of Your Childhood.",
   "core_anchor": "world's biggest lock",
   "timeline": {
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Pre-2006 archival searches returned zero hits for 'world's biggest lock' at Qiandao Lake; an October 27, 2004 Chinese Embassy tourism brief mentioned 'an island that will bring you back to your childhood' using unrelated wording and made zero mention of Lock Island or any world-record lock."
     ],
-    "summary": "Revision diffing confirmed revid 66545144 (2006-07-29, parent 44346858) introduced the unsourced clause 'Bird Island, Snake Island, Lock Island (featuring supposedly the world's biggest lock), and, bizarrely enough, the Island to Remind You of Your Childhood' (expanded with 'Monkey Island' by T1-1d revid 475657391 on 2012-02-07). On 2012-05-30, Kaushik Patowary's Amusing Planet article (HTTP 200) copied all 24 consecutive words character-for-character\u2014including the parenthetical '(featuring supposedly the world's biggest lock)'\u2014and explicitly linked https://en.wikipedia.org/wiki/Qiandao_Lake as Source 4 in its footer. Nearly ten years later, on 2021-12-22 (revid 1061578780), an editor attached Amusing Planet directly to that sentence (subsequently smoothed to 'reportedly featuring the world's biggest lock'), where it remains live at HEAD (oldid=1385234513)."
+    "summary": "Revision diffing confirmed revid 66545144 (2006-07-29, parent 44346858) introduced the unsourced clause 'Bird Island, Snake Island, Lock Island (featuring supposedly the world's biggest lock), and, bizarrely enough, the Island to Remind You of Your Childhood' (expanded with 'Monkey Island' by T1-1d revid 475657391 on 2012-02-07). On 2012-05-30, Kaushik Patowary's Amusing Planet article (HTTP 200) copied all 24 consecutive words character-for-character—including the parenthetical '(featuring supposedly the world's biggest lock)'—and explicitly linked https://en.wikipedia.org/wiki/Qiandao_Lake as Source 4 in its footer. Nearly ten years later, on 2021-12-22 (revid 1061578780), an editor attached Amusing Planet directly to that sentence (subsequently smoothed to 'reportedly featuring the world's biggest lock'), where it remains live at HEAD (oldid=1385234513)."
   },
-  "sha256_fingerprint": "639f2c46d63598f29f56feedf6aec4ee82f71c78a89d2f107daedfd687fbb8e8"
+  "sha256_fingerprint": "838202f0be946f8a9a6b1a77ee63ec309c4bfcfbd6424c2ccab1dc5290993465"
 }

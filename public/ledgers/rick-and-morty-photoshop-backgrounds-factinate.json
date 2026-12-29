@@ -4,7 +4,7 @@
   "slug": "rick-and-morty-photoshop-backgrounds-factinate",
   "wikipedia_article": "Rick and Morty",
   "pageid": 41185040,
-  "cohort": "Wave 14 \u2014 Vector A: [citation needed] Listicle Laundering (Wikipedia -> Factinate -> Wikipedia)",
+  "cohort": "Wave 14 — Vector A: [citation needed] Listicle Laundering (Wikipedia -> Factinate -> Wikipedia)",
   "claim_text": "The post-production work is done in Adobe After Effects, and background art is done in Adobe Photoshop.",
   "core_anchor": "background art for the show is done in",
   "timeline": {
@@ -57,5 +57,5 @@
     "prior_art_citations": [],
     "summary": "Pre-T0 practitioner forum posts (August 2015 r/animation discussion referencing Bardel Entertainment technical directors using Toon Boom Harmony, After Effects, and Photoshop) attest the underlying animation software stack, classifying this as CIRCULAR_TEXTUAL_ECHO. Factinate's June 7, 2017 listicle lifted Wikipedia's exact May 2017 sentence structure ('The animation [is of the show] is done using Toon Boom Harmony, while background art for the show is done in Adobe Photoshop. Post production is done in Adobe After Effects') while a {{citation needed|date=March 2017}} tag was active, and revid 794475168 (2017-08-08) cited Factinate back to strip that tag. Both the sentence and Factinate ref remain live and untagged at HEAD (oldid=1392420467)."
   },
-  "sha256_fingerprint": "d382e29d9811bc90c2daeee622d366ee6133199ee0d48603763cc2d0eb262aa7"
+  "sha256_fingerprint": "0a7907fddeac8382da2802644ac758d1dda7218f7672683698494a1d06019ae6"
 }

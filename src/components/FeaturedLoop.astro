@@ -3,11 +3,12 @@
  * First-screen worked citation loop component pairing a desktop return-arrow SVG
  * with a mobile-readable vertical loop rail and verifiable cleanup/mutation excerpts.
  */
-const hardlineDiffUrl = [
-  'https:',
-  '',
-  'en.wikipedia.org/w/index.php?oldid=1391540160&diff=prev',
-].join('/');
+import hardline from '../../public/ledgers/hardline-vegan-straight-edge.json';
+import songhai from '../../public/ledgers/songhai-empire-gao-hunters.json';
+import { wikiObservation } from '../utils/home-cases';
+import { statusLabels } from '../utils/observations.mjs';
+const hardlineState = wikiObservation(hardline).wikiStatus;
+const hardlineDiffUrl = hardline.timeline.t3_remediation.diff_url;
 ---
 <aside class="featured-loop-card" aria-label="Featured circular citation examples">
   <div class="fl-top">
@@ -22,7 +23,7 @@ const hardlineDiffUrl = [
         aria-controls="fl-panel-hardline"
         data-fl-target="hardline"
       >
-        Hardline · Fixed
+        Hardline
       </button>
       <button
         id="fl-tab-songhai"
@@ -41,13 +42,9 @@ const hardlineDiffUrl = [
   <!-- Panel 1: Hardline (CASE-0001) -->
   <div id="fl-panel-hardline" class="fl-panel" role="tabpanel" aria-labelledby="fl-tab-hardline">
     <div class="fl-status-row">
-      <a
-        href={hardlineDiffUrl}
-        rel="noopener noreferrer"
-        class="status-fixed"
-      >
-        &#10003; Fixed on Wikipedia · Dec 14, 2026
-      </a>
+      <span class={hardlineState === 'FIXED' ? 'status-fixed' : 'status-prefixed'}>
+        {statusLabels[hardlineState]}
+      </span>
       <span class="mono fl-article-tag">Hardline (subculture) · CASE-0001</span>
     </div>
 
@@ -172,7 +169,7 @@ const hardlineDiffUrl = [
   <!-- Panel 2: Songhai Empire (CASE-0003) -->
   <div id="fl-panel-songhai" class="fl-panel" role="tabpanel" aria-labelledby="fl-tab-songhai" hidden>
     <div class="fl-status-row">
-      <span class="status-live">Still Live on Wikipedia</span>
+      <span class="status-live">{statusLabels[wikiObservation(songhai).wikiStatus]}</span>
       <span class="mono fl-article-tag">Songhai Empire · CASE-0003</span>
     </div>
 
@@ -271,7 +268,6 @@ const hardlineDiffUrl = [
 
     <div class="fl-actions">
       <a href="/cases/songhai-empire-gao-hunters/" class="btn fl-btn-primary">See the receipts &rarr;</a>
-      <a href="/cases/songhai-empire-gao-hunters/?view=talk-slip" class="btn">Grab Talk-page fix &rarr;</a>
     </div>
   </div>
 </aside>

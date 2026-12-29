@@ -4,7 +4,7 @@
   "slug": "ring-of-honor-rob-feinstein-trying-to-join-czw-whatculture",
   "wikipedia_article": "Ring of Honor",
   "pageid": 1068310,
-  "cohort": "Wave 28 \u2014 Vector C: Unsourced Wrestling Promotion Founding Clause ('After months of trying to join CZW') Echoed by WhatCulture Listicle and Wired Back Onto History Section",
+  "cohort": "Wave 28 — Vector C: Unsourced Wrestling Promotion Founding Clause ('After months of trying to join CZW') Echoed by WhatCulture Listicle and Wired Back Onto History Section",
   "claim_text": "After months of trying to join Combat Zone Wrestling (CZW), RF Video's owner, Rob Feinstein, decided to fill the ECW void by starting his own pro wrestling promotion, and distributing its made-for-DVD/VHS productions exclusively through RF Video.",
   "core_anchor": "After months of trying to join",
   "timeline": {
@@ -58,5 +58,5 @@
     ],
     "summary": "Revision bisection corrected both T0 and T2: while revid 142366535 (2007-07-04) introduced the 'fill the ECW void' clause without mentioning CZW, revid 537991019 (2013-02-13T04:30:05Z) prepended the unsourced clause 'After months of trying to join CZW,' oversimplifying RF Video's existing 2000-2001 CZW video-distribution partnership and late-2001 buyout dispute with John Zandig into an outsider 'trying to join' narrative. Three years later (2016-04-27), Jamie Kennedy's WhatCulture listicle ('10 Things You Didn't Know About Ring Of Honor', page 3) echoed that unsourced Wikipedia framing ('Originally, RF owner Rob Feinstein tried to make links with CZW, but was rebuffed'). Wikipedia first added the WhatCulture URL lower in the History section on 2021-10-28 (revid 1052320512) and moved it directly onto 'exclusively through RF Video.' on 2021-11-16 (revid 1055580419), where it remains the sole citation for the sentence at HEAD (revid 1390440984)."
   },
-  "sha256_fingerprint": "41cd521ad8f6d6bece382a88101de94f89bf7873a7e51261c973ebd04c3e6c43"
+  "sha256_fingerprint": "93ba6ca1bbb09b0cfc40838c85b7230cd05028892f02b0d30fc9c8fbebf3a40e"
 }

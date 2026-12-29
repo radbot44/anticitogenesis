@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FeaturedLoop from '../components/FeaturedLoop.astro';
 import { humanizeVerdict } from '../utils/sequencing';
+import { statusLabels } from '../utils/observations.mjs';
 import { getHomeCases, getHomeStats } from '../utils/home-cases';
 
 const cases = await getHomeCases();
@@ -9,6 +10,7 @@ const {
   fixedOnWikipedia: fixedCount,
   stillLiveOnWikipedia: stillLiveCount,
   resolvedPreAudit: preFixedCount,
+  checkedAt, needsConfirmation, taggedOnWikipedia,
   certifiedCases,
   echoCases,
   circularLoops: circularTotal,
@@ -23,7 +25,7 @@ const {
         <span class="badge badge-a">OPEN WIKIPEDIA CITATION AUDIT</span>
         <h1>Every claim has an ancestor.</h1>
         <p>
-          Someone drops an unsourced claim into Wikipedia. Years later, a blog, book, or reporter repeats it as fact&mdash;and someone else cites that piece right back onto Wikipedia as &ldquo;proof.&rdquo; We trace those loops down to the exact edit that started them and publish ready-to-post receipts so editors can clean them up.
+          Someone drops an unsourced claim into Wikipedia. Years later, a blog, book, or reporter repeats it as fact&mdash;and someone else cites that piece right back onto Wikipedia as &ldquo;proof.&rdquo; We trace those loops down to the exact edit that started them and link to the revisions so readers can inspect the evidence.
         </p>
 
         <div class="hero-cta-row">
@@ -31,7 +33,7 @@ const {
             Browse {cases.length} cases &darr;
           </a>
           <a href="#cases" class="btn" data-jump-status="LIVE">
-            Needs Wiki fix ({stillLiveCount})
+            Citation present ({stillLiveCount})
           </a>
           <a href="/methodology/" class="hero-text-link">How we verify &rarr;</a>
         </div>
@@ -51,7 +53,7 @@ const {
       <a href="/packs/" class="kpi-card kpi-c kpi-link">
         <div class="kpi-val">{claimsChecked}</div>
         <div class="kpi-lbl">Claims Checked &nearr;</div>
-        <div class="kpi-sub">Audit log incl. {negativeControls} verified pre-Wiki facts</div>
+        <div class="kpi-sub">Audit log incl. {negativeControls} excluded leads</div>
       </a>
       <a href="#cases" class="kpi-card kpi-g kpi-link" data-jump-status="ALL">
         <div class="kpi-val">{cases.length}</div>
@@ -60,8 +62,8 @@ const {
       </a>
       <a href="#cases" class="kpi-card kpi-t kpi-link" data-jump-status="LIVE">
         <div class="kpi-val">{stillLiveCount}</div>
-        <div class="kpi-lbl">Still Live on Wiki</div>
-        <div class="kpi-sub">Active loops with Talk-page fixes</div>
+        <div class="kpi-lbl">Citations Present</div>
+        <div class="kpi-sub">{taggedOnWikipedia} tagged · {needsConfirmation} need confirmation</div>
       </a>
       <a
         href="#cases"
@@ -78,12 +80,13 @@ const {
 
   <section class="section" id="cases">
     <div class="section-head">
-      <h2>Verified Circular Cases</h2>
+      <h2>Published Cases</h2>
       <span id="case-visible-count" class="mono" role="status" style="color:var(--muted);">
-        Showing {cases.length} of {cases.length} cases ({stillLiveCount} still live, {fixedCount} fixed, {preFixedCount} prior cleanups)
+        Showing {cases.length} of {cases.length} cases
       </span>
     </div>
 
+    <p class="mono">Wikipedia checked {checkedAt.slice(0,10)} UTC. Presence describes the citation at that check. A wording match alone cannot establish copying.</p>
     <div class="archive-controls">
       <div class="archive-search-row">
         <input
@@ -106,7 +109,13 @@ const {
               All ({cases.length})
             </button>
             <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="LIVE">
-              Still Live ({stillLiveCount})
+              Present ({stillLiveCount})
+            </button>
+            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="TAGGED">
+              Tagged ({taggedOnWikipedia})
+            </button>
+            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="UNCERTAIN">
+              Needs confirmation ({needsConfirmation})
             </button>
             <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="FIXED">
               Fixed ({fixedCount})
@@ -167,7 +176,7 @@ const {
                   Prior Cleanup
                 </a>
               ) : (
-                <span class="status-live">Live on Wiki</span>
+                <span class={wikiStatus === 'UNCERTAIN' ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
               )}
             </div>
 
@@ -183,7 +192,7 @@ const {
                 <span class="yt-node"><i class="yt-dot yt-c"></i>{t1Year}</span>
                 <span class="yt-arrow">&rarr;</span>
                 <span class="yt-node"><i class="yt-dot yt-t"></i>{t2Year}</span>
-                <span class="yt-lag">{entry.data.lagYears.toFixed(1)}y</span>
+                <span class="yt-lag">{ledger.timeline.lag_years_t0_to_t1 == null ? '—' : ledger.timeline.lag_years_t0_to_t1.toFixed(1) + 'y'}</span>
               </div>
               <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
                 {humanizeVerdict(entry.data.verdict)}
@@ -202,8 +211,8 @@ const {
                     Prior diff &nearr;
                   </a>
                 ) : (
-                  <a href={`/cases/${entry.data.ledgerSlug}/?view=talk-slip`} class="mono" style="color:var(--muted);font-size:0.78rem;">
-                    Talk-page fix
+                  <a href={`/cases/${entry.data.ledgerSlug}/#paper-trail`} class="mono" style="color:var(--muted);font-size:0.78rem;">
+                    Paper trail
                   </a>
                 )}
                 <span class="case-card-id mono">{entry.data.caseId}</span>
@@ -253,7 +262,7 @@ const {
         for (const [i, card] of cards.entries()) {
           const st = card.getAttribute('data-status');
           const vd = card.getAttribute('data-verdict');
-          const matchStatus = activeStatus === 'ALL' || st === activeStatus;
+          const matchStatus = activeStatus === 'ALL' || st === activeStatus || (activeStatus === 'LIVE' && st === 'TAGGED');
           const matchEvidence = activeEvidence === 'ALL' || vd === activeEvidence;
           const matchText = !q || searchText[i].includes(q);
           const vis = matchStatus && matchEvidence && matchText;

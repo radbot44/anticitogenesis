@@ -1,0 +1,40 @@
+name: Check Wikipedia citation status
+on:
+  schedule:
+    - cron: '37 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: wikipedia-status
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: python -m pip install -r requirements.txt
+      - run: npm run validate
+      - run: python scripts/sync_wikipedia_fixes.py --write
+      - run: npm run validate
+      - name: Publish only checked observations
+        run: |
+          git add public/observations.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=anticitogenesis-bot -c user.email=actions@users.noreply.github.com commit -m "chore(monitor): refresh Wikipedia observations"
+          git pull --rebase origin main
+          npm run validate
+          git push origin HEAD:main
+      - if: failure()
+        run: echo "::error::Wikipedia check failed. Inspect this run and retry. Prior published observations retain their check date."

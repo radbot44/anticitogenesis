@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "case_id": "CASE-0148",
   "slug": "escadaria-selaron-neighbours-mocked-brazilian-flag-tiles-amusingplanet",
-  "wikipedia_article": "Escadaria Selar\u00f3n",
+  "wikipedia_article": "Escadaria Selarón",
   "pageid": 11140044,
-  "cohort": "Wave 24 \u2014 Vector A: 28-Word Verbatim UK-to-US Spelling Copy with Explicit 'Sources: Wikipedia' Footer Cited Back 18 Years After T0 (Wikipedia -> Amusing Planet -> Wikipedia)",
-  "claim_text": "At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles \u2013 the colours of the Brazilian flag.",
+  "cohort": "Wave 24 — Vector A: 28-Word Verbatim UK-to-US Spelling Copy with Explicit 'Sources: Wikipedia' Footer Cited Back 18 Years After T0 (Wikipedia -> Amusing Planet -> Wikipedia)",
+  "claim_text": "At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag.",
   "core_anchor": "neighbours mocked him for his choice of colours",
   "timeline": {
     "t0_origin": {
@@ -16,14 +16,14 @@
       "edit_comment": "",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles \u2013 the colours of the Brazilian flag."
+      "verbatim_clause": "At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag."
     },
     "t1_minus_1d_snapshot": {
       "revid": 719586287,
       "timestamp": "2016-05-10T15:56:42Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles \u2013 the colours of the Brazilian flag."
+      "verbatim_clause": "At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag."
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2016-06-27",
@@ -31,7 +31,7 @@
       "url": "https://www.amusingplanet.com/2016/06/the-selaron-steps-of-rio-de-janeiro.html",
       "title": "The Selaron Steps of Rio de Janeiro",
       "publisher_or_work": "Amusing Planet",
-      "verbatim_echo_quote": "At first, neighbors mocked him for his choice of colors, as he covered the steps in fragments of blue, green and yellow tiles \u2013 the colors of the Brazilian flag, but he remained undeterred. ... Sources: Wikipedia / The Guardian",
+      "verbatim_echo_quote": "At first, neighbors mocked him for his choice of colors, as he covered the steps in fragments of blue, green and yellow tiles – the colors of the Brazilian flag, but he remained undeterred. ... Sources: Wikipedia / The Guardian",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -54,9 +54,9 @@
     "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": "2004-05-01",
     "prior_art_citations": [
-      "2000s Rio de Janeiro travel journalism documenting Chilean-born artist Jorge Selar\u00f3n tiling the Lapa steps in blue, green, and yellow Brazilian national colors beginning in 1990; pre-2008 searches returned zero hits for Wikipedia's 28-word 'neighbours mocked him for his choice of colours' sentence."
+      "2000s Rio de Janeiro travel journalism documenting Chilean-born artist Jorge Selarón tiling the Lapa steps in blue, green, and yellow Brazilian national colors beginning in 1990; pre-2008 searches returned zero hits for Wikipedia's 28-word 'neighbours mocked him for his choice of colours' sentence."
     ],
-    "summary": "Revision diffing verified that revid 227487112 (2008-07-23, parent 227468980) introduced the unsourced 28-word UK-spelled sentence 'At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles \u2013 the colours of the Brazilian flag.' Nearly eight years later, with the sentence completely unchanged and unsourced at T1-1d (revid 719586287, 2016-05-10), Kaushik Patowary's Amusing Planet post (2016-06-27, HTTP 200) copied all 28 words in lockstep\u2014merely converting UK 'neighbours'/'colours' to US 'neighbors'/'colors' while keeping the exact en-dash clause\u2014and explicitly hyperlinked Escadaria_Selar\u00f3n on English Wikipedia in its 'Sources: Wikipedia / The Guardian' footer. Ten years after T1 (and 18 years after T0), revid 1368888447 (2026-08-11, 'added missing citation') attached Amusing Planet directly onto that sentence, where it remains live at HEAD (oldid=1385001627)."
+    "summary": "Revision diffing verified that revid 227487112 (2008-07-23, parent 227468980) introduced the unsourced 28-word UK-spelled sentence 'At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag.' Nearly eight years later, with the sentence completely unchanged and unsourced at T1-1d (revid 719586287, 2016-05-10), Kaushik Patowary's Amusing Planet post (2016-06-27, HTTP 200) copied all 28 words in lockstep—merely converting UK 'neighbours'/'colours' to US 'neighbors'/'colors' while keeping the exact en-dash clause—and explicitly hyperlinked Escadaria_Selarón on English Wikipedia in its 'Sources: Wikipedia / The Guardian' footer. Ten years after T1 (and 18 years after T0), revid 1368888447 (2026-08-11, 'added missing citation') attached Amusing Planet directly onto that sentence, where it remains live at HEAD (oldid=1385001627)."
   },
-  "sha256_fingerprint": "59630eb589eec67849f385416a67963ba1d3bb1d631662cb8798b8a5a4f6ec86"
+  "sha256_fingerprint": "5ffbd7fb9b8182b3b6b09274a42e9ad2c18a3eafa4e4e9f4ecc3a88dc3e9b5d9"
 }

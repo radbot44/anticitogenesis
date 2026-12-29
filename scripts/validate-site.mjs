@@ -6,12 +6,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { computeCaseFingerprint, validatePacks } from './validate-packs.mjs';
+import { load as jsYamlLoad } from 'js-yaml';
+import { caseDates } from './chronology.mjs';
+import { validatePacks } from './validate-packs.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
-const FORBIDDEN_PII_KEYS = new Set(['t0_user', 't2_user', 'ip_address', 'editor_username']);
 const REQUIRED_FM_KEYS = [
   'title',
   'subtitle',
@@ -20,40 +21,24 @@ const REQUIRED_FM_KEYS = [
   'ledgerSlug',
   'wikipediaArticle',
   'verdict',
-  'lagYears',
   'pubDate',
   'summary',
 ];
 
-let jsYamlLoad = null;
-try {
-  const mod = await import('js-yaml');
-  jsYamlLoad = mod.load || mod.default?.load || null;
-} catch {
-  // Zero-dependency fallback used when node_modules is not installed (e.g. fast outbox poller)
-}
-
 function validateFrontmatterBlock(fm, mdFile, errors) {
-  if (jsYamlLoad) {
-    try {
-      const parsed = jsYamlLoad(fm);
-      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-        errors.push(`Monograph ${mdFile}: YAML frontmatter did not parse to an object`);
-        return null;
-      }
-      for (const reqKey of REQUIRED_FM_KEYS) {
-        if (!(reqKey in parsed)) {
-          errors.push(`Monograph ${mdFile}: missing required frontmatter key '${reqKey}'`);
-        }
-      }
-    } catch (err) {
-      errors.push(`Monograph ${mdFile}: invalid YAML frontmatter (${err.message})`);
-      return null;
+  let parsed;
+  try {
+    parsed = jsYamlLoad(fm);
+    for (const key of REQUIRED_FM_KEYS) {
+      if (key === 'pubDate' ? !Number.isFinite(Date.parse(parsed[key])) :
+          typeof parsed[key] !== 'string' || !parsed[key].trim())
+        errors.push(mdFile + ': invalid or missing ' + key);
     }
+  } catch (err) {
+    errors.push(mdFile + ': invalid YAML (' + err.message + ')');
+    return null;
   }
 
-  // Always run strict zero-dependency line-level quote & key validation too
-  const seenKeys = new Set();
   const lines = fm.split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
     const raw = lines[i].trim();
@@ -64,7 +49,6 @@ function validateFrontmatterBlock(fm, mdFile, errors) {
       continue;
     }
     const [, key, valRaw] = m;
-    seenKeys.add(key);
     const val = valRaw.trim();
     if (val.startsWith('"')) {
       if (!val.endsWith('"') || val.length < 2) {
@@ -90,31 +74,12 @@ function validateFrontmatterBlock(fm, mdFile, errors) {
     }
   }
 
-  for (const reqKey of REQUIRED_FM_KEYS) {
-    if (!seenKeys.has(reqKey)) {
-      errors.push(`Monograph ${mdFile}: missing required frontmatter key '${reqKey}'`);
-    }
-  }
-  return seenKeys;
-}
-
-function scanForPiiKeys(obj, ctx, errors) {
-  if (!obj || typeof obj !== 'object') return;
-  if (Array.isArray(obj)) {
-    obj.forEach((item, i) => scanForPiiKeys(item, `${ctx}[${i}]`, errors));
-    return;
-  }
-  for (const [k, v] of Object.entries(obj)) {
-    if (FORBIDDEN_PII_KEYS.has(k)) {
-      errors.push(`${ctx}: forbidden editor PII field '${k}' present`);
-    }
-    scanForPiiKeys(v, `${ctx}.${k}`, errors);
-  }
+  return parsed;
 }
 
 export function validateSite(rootDir = ROOT) {
   const errors = [];
-  const packRes = validatePacks({ rootDir, writeCatalog: false, stampFingerprints: false });
+  const packRes = validatePacks({ rootDir, writeCatalog: false });
   if (!packRes.ok) {
     errors.push(...packRes.errors);
   }
@@ -125,6 +90,18 @@ export function validateSite(rootDir = ROOT) {
     ? fs.readdirSync(casesDir).filter((f) => f.endsWith('.md')).sort()
     : [];
 
+  const seen = new Set();
+  const links = new Map();
+  for (const e of packRes.catalog.entries) {
+    if (!e.monograph_slug) continue;
+    if (links.has(e.monograph_slug)) errors.push('Duplicate monograph link ' + e.monograph_slug);
+    links.set(e.monograph_slug, e);
+    if (!caseMdFiles.includes(e.monograph_slug + '.md')) errors.push(e.cito_id + ': missing monograph');
+  }
+  for (const file of fs.readdirSync(ledgersDir)) {
+    if (file.endsWith('.json') && !caseMdFiles.includes(file.slice(0, -5) + '.md'))
+      errors.push('Orphan ledger ' + file);
+  }
   for (const mdFile of caseMdFiles) {
     const slug = mdFile.replace(/\.md$/, '');
     const mdText = fs.readFileSync(path.join(casesDir, mdFile), 'utf-8');
@@ -134,7 +111,8 @@ export function validateSite(rootDir = ROOT) {
       continue;
     }
     const fm = fmMatch[1];
-    validateFrontmatterBlock(fm, mdFile, errors);
+    const meta = validateFrontmatterBlock(fm, mdFile, errors);
+    if (!meta) continue;
 
     const ledgerMatch = fm.match(/^ledgerSlug:\s*["']?([a-z0-9-]+)["']?\s*$/m);
     const ledgerSlug = ledgerMatch ? ledgerMatch[1] : '';
@@ -149,7 +127,36 @@ export function validateSite(rootDir = ROOT) {
     }
 
     const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
-    scanForPiiKeys(ledger, `public/ledgers/${slug}.json`, errors);
+    if (!ledger?.timeline?.t1_external_source || !ledger.red_team_audit ||
+        !['t0_origin','t2_launder_attachment','t1_minus_1d_snapshot'].every(k =>
+          typeof ledger.timeline[k]?.timestamp === 'string')) {
+      errors.push(mdFile + ': incomplete ledger');
+      continue;
+    }
+    if (seen.has(ledger.case_id)) errors.push('Duplicate case ID ' + ledger.case_id);
+    seen.add(ledger.case_id);
+    const e = links.get(slug);
+    const t = ledger.timeline;
+    if (!e || meta.caseId !== ledger.case_id || meta.citoId !== e.cito_id ||
+        meta.verdict !== ledger.verdict || meta.wikipediaArticle !== ledger.wikipedia_article)
+      errors.push(mdFile + ': mismatched monograph identity');
+    const expected = {
+      ...Object.fromEntries(['pageid', 'wikipedia_article', 'claim_text', 'verdict', 'verification_status']
+        .map(key => [key, ledger[key]])),
+      t0_revid: t.t0_origin?.revid, t0_date: t.t0_origin?.timestamp?.slice(0, 10),
+      t1_url: t.t1_external_source.url, t1_verified_date: t.t1_external_source.verified_true_pub_date_iso,
+      t2_revid: t.t2_launder_attachment?.revid, t2_date: t.t2_launder_attachment?.timestamp?.slice(0, 10),
+      t1_publisher: t.t1_external_source.publisher_or_work,
+      t1_stated_date: t.t1_external_source.stated_pub_date_iso,
+      had_cn_tag: t.t1_minus_1d_snapshot.had_citation_needed_tag,
+      lexical_echo_level: t.t1_external_source.lexical_echo_level,
+      lexical_echo_detail: t.t1_external_source.lexical_echo_detail,
+    };
+    for (const [key, value] of Object.entries(expected)) {
+      if (e?.[key] !== value) errors.push(mdFile + ': pack disagrees on ' + key);
+    }
+    if (ledger.verdict === 'CERTIFIED_CITOGENESIS' && ledger.red_team_audit.pre_t0_prior_art_found)
+      errors.push(mdFile + ': certification conflicts with prior art');
 
     if (ledger.slug !== slug) {
       errors.push(`Ledger ${slug}.json: slug '${ledger.slug}' does not match '${slug}'`);
@@ -162,15 +169,20 @@ export function validateSite(rootDir = ROOT) {
     }
 
     const t0Iso = (ledger.timeline?.t0_origin?.timestamp || '').slice(0, 10);
-    const t1Iso = ledger.timeline?.t1_external_source?.verified_true_pub_date_iso || '';
+    const t1Iso = ledger.timeline.t1_external_source.verified_true_pub_date_iso || '';
     const t2Iso = (ledger.timeline?.t2_launder_attachment?.timestamp || '').slice(0, 10);
-    if (!(t0Iso < t1Iso && t1Iso <= t2Iso)) {
+    const snap = t.t1_minus_1d_snapshot;
+    if (!snap?.unsourced || snap.timestamp < t.t0_origin?.timestamp || snap.timestamp?.slice(0,10) > t1Iso)
+      errors.push(mdFile + ': invalid pre-publication snapshot');
+    if (!t0Iso || !t2Iso || !caseDates(t).ordered) {
       errors.push(`Ledger ${slug}.json: violates T0 (${t0Iso}) < T1 (${t1Iso}) <= T2 (${t2Iso})`);
     }
     if (!ledger.timeline?.t0_origin?.unsourced_at_birth) {
       errors.push(`Ledger ${slug}.json: t0_origin.unsourced_at_birth must be true`);
     }
 
+    if (t.t2_launder_attachment.timestamp > ledger.red_team_audit.reviewed_at)
+      errors.push(mdFile + ': audit before attachment');
     const t3 = ledger.timeline?.t3_remediation;
     if (t3) {
       if (t3.status !== 'FIXED_ON_WIKIPEDIA' && t3.status !== 'RESOLVED_PRE_AUDIT') {
@@ -191,10 +203,6 @@ export function validateSite(rootDir = ROOT) {
       }
     }
 
-    const expectedFp = computeCaseFingerprint(ledger);
-    if (ledger.sha256_fingerprint !== expectedFp) {
-      errors.push(`Ledger ${slug}.json: invalid sha256_fingerprint`);
-    }
   }
 
   return {
@@ -211,7 +219,7 @@ export function validateSite(rootDir = ROOT) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const result = validateSite();
+  const result = validateSite(process.argv[2] || ROOT);
   if (!result.ok) {
     console.error('Site validation failed:\n' + result.errors.map((e) => `  - ${e}`).join('\n'));
     process.exit(1);

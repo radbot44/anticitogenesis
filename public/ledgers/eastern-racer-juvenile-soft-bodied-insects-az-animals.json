@@ -4,7 +4,7 @@
   "slug": "eastern-racer-juvenile-soft-bodied-insects-az-animals",
   "wikipedia_article": "Eastern racer",
   "pageid": 4958245,
-  "cohort": "Wave 22 \u2014 Vector A: 16-Year [citation needed] Laundering via Explicit Wikipedia-Sourced Explainer (Wikipedia -> A-Z Animals -> Wikipedia)",
+  "cohort": "Wave 22 — Vector A: 16-Year [citation needed] Laundering via Explicit Wikipedia-Sourced Explainer (Wikipedia -> A-Z Animals -> Wikipedia)",
   "claim_text": "Juveniles often consume soft-bodied insects and other small invertebrates.",
   "core_anchor": "soft-bodied insects",
   "timeline": {
@@ -41,7 +41,7 @@
       "edit_comment": "/* Behavior */",
       "cleared_citation_needed_tag": true
     },
-    "lag_years_t0_to_t1": 15.97,
+    "lag_years_t0_to_t1": 15.96,
     "launder_delay_days_t1_to_t2": 82,
     "t3_remediation": null
   },
@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Shewchuk, C. H., & Austin, J. D. (2001), 'Food habits of the racer (Coluber constrictor mormon) in the northern part of its range', The Herpetological Journal, 11(4), documenting insectivory in juvenile and small Coluber constrictor."
     ],
-    "summary": "Binary bisection across Eastern racer's 2006\u20132022 history isolated revid 54083646 (2006-05-19, parent 50990190) as the unsourced birth of 'Juveniles often consume soft-bodied insects, such as crickets and moths.' By April 2011 the sentence was tagged {{Citation needed|date=April 2011}}, remaining unsourced at revid 1081990234 (2022-04-10). On 2022-05-06, A-Z Animals published its Eastern Racer profile explicitly listing 'Wikipedia / Accessed May 3, 2022' as its lead source while mirroring both juvenile insect/invertebrate diet and Wikipedia's geographic distribution list ('United States east of the Rocky Mountains... Mexico, Belize, Guatemala'). On 2022-07-27 (revid 1100780263), an editor cleared the 11-year-old [citation needed] tag by attaching A-Z Animals directly to the clause, where it remains live at HEAD (oldid=1387339813)."
+    "summary": "Binary bisection across Eastern racer's 2006–2022 history isolated revid 54083646 (2006-05-19, parent 50990190) as the unsourced birth of 'Juveniles often consume soft-bodied insects, such as crickets and moths.' By April 2011 the sentence was tagged {{Citation needed|date=April 2011}}, remaining unsourced at revid 1081990234 (2022-04-10). On 2022-05-06, A-Z Animals published its Eastern Racer profile explicitly listing 'Wikipedia / Accessed May 3, 2022' as its lead source while mirroring both juvenile insect/invertebrate diet and Wikipedia's geographic distribution list ('United States east of the Rocky Mountains... Mexico, Belize, Guatemala'). On 2022-07-27 (revid 1100780263), an editor cleared the 11-year-old [citation needed] tag by attaching A-Z Animals directly to the clause, where it remains live at HEAD (oldid=1387339813)."
   },
-  "sha256_fingerprint": "e177f875fe287f7423c557191d05d94130d2fd5a32b3254c9d3f7c29a70c1a5d"
+  "sha256_fingerprint": "fbca4eb615880498fc3a89b56bf215100029e90e70b4bad42d1aba9e663338e0"
 }

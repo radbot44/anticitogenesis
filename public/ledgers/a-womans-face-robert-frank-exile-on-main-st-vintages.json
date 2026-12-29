@@ -4,7 +4,7 @@
   "slug": "a-womans-face-robert-frank-exile-on-main-st-vintages",
   "wikipedia_article": "A Woman's Face",
   "pageid": 11635934,
-  "cohort": "Wave 30 \u2014 Vector B: Multi-Paragraph Verbatim Lead Scrape ('later was included') Echoed by Vintage Everyday and Cited Back Under Marketing",
+  "cohort": "Wave 30 — Vector B: Multi-Paragraph Verbatim Lead Scrape ('later was included') Echoed by Vintage Everyday and Cited Back Under Marketing",
   "claim_text": "Advertising for the film appears in a photograph by Robert Frank. One of the images of Crawford used in the advertising later was included in the album artwork for the Rolling Stones album Exile on Main St. (1972).",
   "core_anchor": "later was included in the album artwork",
   "timeline": {
@@ -32,7 +32,8 @@
       "title": "30 Vintage Photos of Joan Crawford During the Filming of 'A Woman's Face' (1941)",
       "publisher_or_work": "Vintage Everyday",
       "verbatim_echo_quote": "Advertising for the film appears in a photograph by Robert Frank. One of the images of Crawford used in the advertising later was included in the album artwork for The Rolling Stones album Exile on Main St. (1972).",
-      "lexical_echo_level": "VERBATIM"
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "VERBATIM"
     },
     "t2_launder_attachment": {
       "revid": 1371914267,
@@ -56,7 +57,7 @@
     "prior_art_citations": [
       "Museum of Modern Art (MoMA) object 185436 and Art Institute of Chicago object 156015 (Robert Frank, 'Tattoo Parlor, 8th Avenue, New York City', reproduced on the 1972 Rolling Stones Exile on Main St. sleeve collage showing a theater display for Joan Crawford's A Woman's Face)."
     ],
-    "summary": "Blind Red-Team audit confirmed a 100% word-for-word three-paragraph scrape of Wikipedia's lead by Vintage Everyday (vintag.es). On November 14, 2018 (revid 868807219), an editor added an unsourced two-sentence note linking A Woman's Face advertising to a Robert Frank photograph used on the Rolling Stones' Exile on Main St. (1972); six days later (revid 869861597) and through subsequent copyedits before T1-1d (revid 1271383811, 2025-01-23), Wikipedia arrived at the idiosyncratic transposed-adverb wording 'One of the images of Crawford used in the advertising later was included in the album artwork for The Rolling Stones album Exile on Main St. (1972).' On May 14, 2025, Vintage Everyday published '30 Vintage Photos of Joan Crawford During the Filming of A Woman's Face (1941)', lifting all three lead paragraphs of Wikipedia's revision 1271383811 verbatim\u2014including 'later was included'. On August 29, 2026 (revid 1371914267), an editor cited Vintage Everyday directly onto that exact sentence under Marketing, where it remains live at HEAD (oldid=1371914526)."
+    "summary": "Blind Red-Team audit confirmed a 100% word-for-word three-paragraph scrape of Wikipedia's lead by Vintage Everyday (vintag.es). On November 14, 2018 (revid 868807219), an editor added an unsourced two-sentence note linking A Woman's Face advertising to a Robert Frank photograph used on the Rolling Stones' Exile on Main St. (1972); six days later (revid 869861597) and through subsequent copyedits before T1-1d (revid 1271383811, 2025-01-23), Wikipedia arrived at the idiosyncratic transposed-adverb wording 'One of the images of Crawford used in the advertising later was included in the album artwork for The Rolling Stones album Exile on Main St. (1972).' On May 14, 2025, Vintage Everyday published '30 Vintage Photos of Joan Crawford During the Filming of A Woman's Face (1941)', lifting all three lead paragraphs of Wikipedia's revision 1271383811 verbatim—including 'later was included'. On August 29, 2026 (revid 1371914267), an editor cited Vintage Everyday directly onto that exact sentence under Marketing, where it remains live at HEAD (oldid=1371914526)."
   },
-  "sha256_fingerprint": "69d686e4b05b7462f7652d6143f6bd45e50244fa28e25fdb411d46b6be96b0e8"
+  "sha256_fingerprint": "a07799e22c5144ce523ac5a36ee358dc511858aad3e718f005e3b28e22edb8e4"
 }

@@ -29,10 +29,10 @@ import catalog from '../../../public/packs/catalog.min.json';
 
     <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.85rem;" id="filter-bar">
       <button class="btn active" data-filter="ALL">All Checked ({catalog.total_entries})</button>
-      <button class="btn" data-filter="CIRCULAR">Confirmed Loops ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
+      <button class="btn" data-filter="CIRCULAR">Recorded loops ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
       <button class="btn" data-filter="OPEN_ECHO">Open Echoes ({catalog.counts.stage_1_open_echo})</button>
       <button class="btn" data-filter="TRAP_F">Mismatched Footnotes ({catalog.counts.trap_f_hygiene_flags})</button>
-      <button class="btn" data-filter="NEG">Checked &amp; Legit ({catalog.counts.negative_controls})</button>
+      <button class="btn" data-filter="NEG">Excluded leads ({catalog.counts.negative_controls})</button>
     </div>
   </section>
 
@@ -75,7 +75,7 @@ import catalog from '../../../public/packs/catalog.min.json';
                 </td>
                 <td class="mono" style="white-space:nowrap;font-size:0.8rem;">
                   <span style="color:var(--base-a);">T0</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
-                  <span style="color:var(--base-c);">T1</span> <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date}</a> ({e.lag_years}y)<br />
+                  <span style="color:var(--base-c);">T1</span> {new URL(e.t1_url).hostname.endsWith('wikipedia.org') ? e.t1_verified_date : <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date}</a>} {e.lag_years == null ? '' : '(' + e.lag_years + 'y)'}<br />
                   <span style="color:var(--base-t);">T2</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a>
                 </td>
                 <td>
@@ -85,7 +85,7 @@ import catalog from '../../../public/packs/catalog.min.json';
                 </td>
                 <td>
                   <div style="margin-bottom:0.28rem;">“{e.claim_text}”</div>
-                  <div style="color:var(--muted);font-size:0.83rem;">{e.summary} <span class="mono">({e.t1_publisher})</span></div>
+                  <div style="color:var(--muted);font-size:0.83rem;">{e.summary} {e.t1_publisher && <span class="mono">({e.t1_publisher})</span>}</div>
                 </td>
               </tr>
             );

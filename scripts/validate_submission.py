@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 
 try:
     import yaml
@@ -54,17 +55,20 @@ def check_frontmatter(raw: str, rel: str, errors: list[str]):
 
 
 def main() -> int:
+    staging = len(sys.argv) == 3 and sys.argv[1] == "--stage"
+    root = sys.argv[2] if staging else ROOT
     errors = []
     json_files = (
-        glob.glob(os.path.join(ROOT, "public", "ledgers", "*.json"))
-        + glob.glob(os.path.join(ROOT, "public", "packs", "*.json"))
-        + glob.glob(os.path.join(ROOT, "schemas", "*.json"))
+        glob.glob(os.path.join(root, "public", "ledgers", "*.json"))
+        + glob.glob(os.path.join(root, "public", "packs", "*.json"))
+        + glob.glob(os.path.join(root, "schemas", "*.json"))
+        + glob.glob(os.path.join(root, "public", "observations.json"))
     )
     if not json_files:
         errors.append("No JSON ledgers, packs, or schemas found.")
 
     for fp in sorted(json_files):
-        rel = os.path.relpath(fp, ROOT)
+        rel = os.path.relpath(fp, root)
         raw = open(fp, "r", encoding="utf-8").read()
         try:
             json.loads(raw)
@@ -74,15 +78,18 @@ def main() -> int:
             if pat.search(raw):
                 errors.append(f"{rel}: matched forbidden PII or sandbox path pattern '{pat.pattern}'")
 
-    md_files = sorted(glob.glob(os.path.join(ROOT, "src", "content", "cases", "*.md")))
+    md_files = sorted(glob.glob(os.path.join(root, "src", "content", "cases", "*.md")))
     for fp in md_files:
-        rel = os.path.relpath(fp, ROOT)
+        rel = os.path.relpath(fp, root)
         raw = open(fp, "r", encoding="utf-8").read()
         check_frontmatter(raw, rel, errors)
         for pat in FORBIDDEN_PATTERNS:
             if pat.search(raw):
                 errors.append(f"{rel}: matched forbidden PII or sandbox path pattern '{pat.pattern}'")
 
+    if not staging:
+        # Use exactly the same Draft 2020-12 implementation as the production build.
+        subprocess.run(["node", "scripts/validate-site.mjs"], cwd=ROOT, check=True)
     if errors:
         print("validate_submission.py FAILED:", file=sys.stderr)
         for err in errors:

@@ -31,7 +31,7 @@
       "url": "https://www.loudersound.com/news/korn-to-play-1st-album-live-in-full",
       "title": "Korn to play 1st album live in full",
       "publisher_or_work": "LouderSound",
-      "verbatim_echo_quote": "Korn , released in October 1994, is considered to have established the nu metal genre, and it\u2019s sold more than 10 million copies worldwide to date.",
+      "verbatim_echo_quote": "Korn , released in October 1994, is considered to have established the nu metal genre, and it’s sold more than 10 million copies worldwide to date.",
       "lexical_echo_level": "HIGH"
     },
     "t2_launder_attachment": {
@@ -42,7 +42,8 @@
       "cleared_citation_needed_tag": false,
       "secondary_propagation_note": "No T2 attachment of loudersound.com to the 10 million sentence occurred. Wikipedia talk:List of citogenesis incidents (2024-05-16) documents oldid=438876714 as the unsourced origin."
     },
-    "lag_years_t0_to_t1": 3.2
+    "lag_years_t0_to_t1": 3.2,
+    "launder_delay_days_t1_to_t2": 4463
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -55,5 +56,5 @@
     "prior_art_citations": [],
     "summary": "Zero reliable pre-2011-07-11 sources state that Korn's 1994 debut sold 10 million copies worldwide. Blind Red-Team directly fetched the August 14, 2009 NME listicle ('100 greatest heavy metal albums', HTTP 200) and falsified Google's search snippet splicing: '10 million copies sold' belonged to an adjacent Diamond-certified album, not entry #35 Korn. LouderSound (2014-09-22, HTTP 200) echoed both clauses of Wikipedia's lead sentence. HEAD (2026-12-11) is clean (2.1M US, 2x Platinum)."
   },
-  "sha256_fingerprint": "d51e28e5de5b45264410b19bebbab34778b5a2b98ab476184070e1ebf9fdeb54"
+  "sha256_fingerprint": "3fd3504ca952c2788b8d9829356c29acc38ca25597650a83a59c660fe8e0b2b7"
 }
