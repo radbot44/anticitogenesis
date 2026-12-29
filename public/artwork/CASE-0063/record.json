@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0063",
+  "copy": {
+    "authentic": true,
+    "alt": "Korn playing under red lights with their name on the bass drum. Large type asks whether their debut sold over 10 million worldwide.",
+    "caption": "Wikipedia and Louder both paired worldwide sales above ten million for Korn’s debut with a claim about nu metal. The Billboard figure covers the US alone. The worldwide total remains open, and no edit citing Louder for it has been identified. Pete Still’s photograph shows Korn in London in 1997. Cropped, color adjusted and annotated under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "korn.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Korn_London_1997.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Korn_London_1997.jpg",
+        "credit": "Pete Still, Brixton Academy, London, 24 February 1997 · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The 2011 worldwide sales edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=438876714&oldid=437086452"
+      },
+      {
+        "label": "The sales and genre claims together",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=625046166"
+      },
+      {
+        "label": "LouderSound",
+        "url": "https://www.loudersound.com/news/korn-to-play-1st-album-live-in-full"
+      }
+    ]
+  },
+  "originals": {
+    "korn.jpg": "c744ec8abb06a1f2f8ef9d58c3b86bde363b7b6179c341273e2665c77d7420f0"
+  },
+  "outputs": {
+    "small": "42531e8502d28e4941be045ab8f15a4daf80459e7b2ccf0f5f8d3874537ff84b",
+    "card": "1cb226639ba8656e01d6970ef5e12ae6d77e0abde80d309d8421139ad53269f3",
+    "large": "3bf74336d79c31d917b0a36ab98b720e3de4780cc35a6b8e252081eb43b44767"
+  }
+}

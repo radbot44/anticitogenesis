@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "caseId": "CASE-0020",
+  "copy": {
+    "authentic": true,
+    "alt": "Steve Vai with a triple-neck guitar and Zakk Wylde at a microphone, split by a jagged cut. A 2006 Wikipedia excerpt reads “replaced by Zakk Wylde.”",
+    "caption": "A 2006 Wikipedia edit said Vai’s guitar parts were “replaced by Zakk Wylde.” Ultimate Classic Rock repeated the claim in 2011. Vai’s songwriting credit on “My Little Man” does not establish a studio replacement. These are separate concert photographs in Madrid and Los Angeles, cropped and color adjusted. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "steve.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Steve_Vai_with_Triple_neck_guitar.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Steve_Vai_with_Triple_neck_guitar.jpg",
+        "credit": "AlbertoCarrasco · Steve Vai with Triple neck guitar · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      },
+      {
+        "file": "wylde.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cwg.blacklabelsociety.wiltern.nov2010.reed_035_(5221568239).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Cwg.blacklabelsociety.wiltern.nov2010.reed_035_%285221568239%29.jpg",
+        "credit": "Chicks With Guns Magazine · Black Label Society at the Wiltern, November 2010 · Flickr via Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia edit about the guitar parts, 2006",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=86017176&diff=prev"
+      },
+      {
+        "label": "Ultimate Classic Rock, 2011",
+        "url": "https://ultimateclassicrock.com/10-things-you-didnt-know-about-steve-vai/"
+      },
+      {
+        "label": "Return citation, 2015",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=696640153&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "steve.jpg": "6d17392aa69d295ba75de8a53a02dc558331e4d95a890df1a302a8bf7e5a032d",
+    "wylde.jpg": "f8cf443e201fd00557f634b2e76c5513aac05d7e11a86d63b092f48a0e5c36a3"
+  },
+  "outputs": {
+    "small": "74a6ce4bba6e96b249e96b2931d9aee3198bd641f1384a4c3b1fc6c2682c83b1",
+    "card": "291b6c261bed101c7916f855ea26c3172f38e5e766bb52c16adcc19c0c0a08c1",
+    "large": "a9a777800153827e517619c9e85f799b6d928a54d2d1d6acf45622ec18fa0b70"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0178",
+  "copy": {
+    "authentic": true,
+    "alt": "A whale shark seen from below at Georgia Aquarium beside the question “56 aquariums in 13 countries?”",
+    "caption": "How far did Bernard and Billi Marcus travel before Georgia Aquarium opened? Wikipedia reported 56 aquariums in 13 countries. Amusing Planet repeated both numbers and listed Wikipedia among its sources. The cropped, color-adjusted 2024 whale shark photograph shows the Atlanta aquarium, years after the planning trip.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Whale_Shark_Georgia_Aquarium.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Whale_Shark_Georgia_Aquarium.jpg/1280px-Whale_Shark_Georgia_Aquarium.jpg",
+        "file": "subject.jpg",
+        "credit": "Tim-desser · Whale Shark Georgia Aquarium, 19 July 2024 · Wikimedia Commons",
+        "rights": "CC0 1.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · 2013 wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=541578127"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=110946529&oldid=110903755"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2013/03/georgia-aquarium-largest-aquarium-in.html"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=930453212&oldid=925672279"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "107509bb60b38d22981c0edfdf89c9643e0586de8ffed3bac16d7f8e37be98df"
+  },
+  "outputs": {
+    "small": "3824bc1252313924988f9d86d32693ecd9ff322cc85572ea6a098adcf91ca700",
+    "card": "a37d98ee614e5c9d88ee96aca0d48a0d0a0ec03ec241797ffa045a531a221535",
+    "large": "a1ff50b9ad879a4329deed0d8e5aa4566662a68ebdac365576f3000c418af202"
+  }
+}

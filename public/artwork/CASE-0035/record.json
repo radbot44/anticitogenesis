@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0035",
+  "copy": {
+    "authentic": true,
+    "alt": "A photograph of Stoll’s damaged VW Golf pairs the German job title Lebensmitteltechniker with English Wikipedia’s “food-engineer,” underlined in red.",
+    "caption": "Hagen police photograph of Stoll’s VW Golf, cropped and angled. German accounts described Stoll as a Lebensmitteltechniker, or food technician. English Wikipedia introduced “food-engineer” in 2013. Historic Mysteries later used “food engineer” and became the opening citation. The labels are translations and excerpts added for this comparison.",
+    "sources": [
+      {
+        "file": "golf.webp",
+        "page": "https://www.lokalplus.nrw/aus-der-region/raetselhafter-yogtze-fall-nach-mehr-als-40-jahren-aufgeklaert-94094",
+        "image": "https://media1.lokalplus.nrw/articles/2025/04/94094/19100-15345-a-956220.webp",
+        "credit": "© Polizei Hagen · photograph published by LokalPlus, April 2025",
+        "rights": "pending — police photograph published with a copyright credit, no reuse license established",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "German Wikipedia, April 2013",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=118036428"
+      },
+      {
+        "label": "English Wikipedia, August 2013",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=568857475&diff=prev"
+      },
+      {
+        "label": "Historic Mysteries, 2017",
+        "url": "https://www.historicmysteries.com/unexplained-mysteries/gunther-stoll/9950/"
+      },
+      {
+        "label": "Wikipedia adds the footnote, 2019",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=923704378&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "golf.webp": "bb380fc6e4e565a7af475137289e7eb569cf4109ac330c2068243d70ce1c3937"
+  },
+  "outputs": {
+    "small": "5cf2abd90ba8e18f0239fe950976ca06e7a5d5f8e699a3193f35ff8d079f53b7",
+    "card": "7ed632296d82ed7f45421c58f03ac6bb3a95471c7923e081c81fdbc816ef745a",
+    "large": "47e5f37d9cb58b35370fc9264be52106a3f197a7523adb51543db1ac6bc0b6a4"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0119",
+  "copy": {
+    "authentic": true,
+    "alt": "John Bonham at his drum kit. An arrow connects Wikipedia’s “associated with” to Far Out’s “somewhat based on” in descriptions of Animal.",
+    "caption": "Wikipedia compared Animal’s appearance and drumming to several musicians, including John Bonham. Far Out shifted the comparison into a claim about the Muppet’s design. The wording alone cannot establish whom the creators had in mind. The two excerpts sit beside a cropped photograph by Dina Regine. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "drums.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Bonham_1975.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/John_Bonham_1975.jpg",
+        "credit": "Dina Regine, John Bonham with Led Zeppelin · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · Bonham added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=785860671"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1044963214"
+      },
+      {
+        "label": "Far Out Magazine",
+        "url": "https://faroutmagazine.co.uk/the-five-drummers-inspired-by-john-bonham/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1061432712&oldid=1060547998"
+      }
+    ]
+  },
+  "originals": {
+    "drums.jpg": "6f51153064596a7766130d5095aa654c7f36c9a7a51fd7abc8b6787762483088"
+  },
+  "outputs": {
+    "small": "c0c91b40fe54a689b8eb551a61f505d1af644fd50ecb404d4893a713440c264c",
+    "card": "140d64f646fa6ced5ebbca99d7d55a271f49ca928d11e9a2da73a977eb9e5e0c",
+    "large": "037f516ef840dd57c405dd1a5c6df091413c853e77acaed5bfc5615f68dce32e"
+  }
+}

@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { load as jsYamlLoad } from 'js-yaml';
+import {checkArtwork} from '../src/utils/artwork.mjs';
 import {validateInvestigations} from '../src/utils/investigations.mjs';
 import { editorial } from '../src/utils/editorial.mjs';
 import { caseDates } from './chronology.mjs';
@@ -209,6 +210,7 @@ export function validateSite(rootDir = ROOT) {
 
   try {
     const copy = editorial(rootDir, seen);
+    checkArtwork(rootDir,ledgers,copy);
     errors.push(...validateInvestigations(ledgers, copy, packRes.catalog.entries));
   } catch (err) { errors.push(err.message); }
   return {

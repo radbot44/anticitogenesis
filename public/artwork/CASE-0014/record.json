@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0014",
+  "copy": {
+    "authentic": true,
+    "alt": "The derailed train at Mitaka under a comparison of the phrase “operating handle” in Wikipedia in 2008 and Tokyo Weekender in 2018.",
+    "caption": "The train at Mitaka on July 16, 1949, the day after the crash. The phrase “operating handle” appeared in English Wikipedia in 2008 and in Tokyo Weekender a decade later. The wording describes a control inside the train, outside this photograph. Cropped, with a warm tint and editorial annotations.",
+    "sources": [
+      {
+        "file": "mitaka.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mitaka_Incident.JPG",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mitaka_Incident.JPG/1280px-Mitaka_Incident.JPG",
+        "credit": "Photographer unknown · Kokusai-Bunka Johosha, Pictorial Modern History, vol. 7 (1954) · scan by Abasaa, Wikimedia Commons",
+        "rights": "Public domain in Japan and the US per Wikimedia Commons (PD-Japan-oldphoto)",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "English Wikipedia introduces the wording, 2008",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=205101321&diff=prev"
+      },
+      {
+        "label": "Text before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=832547125"
+      },
+      {
+        "label": "Tokyo Weekender, May 2018",
+        "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/the-three-big-rail-mysteries-that-defined-japans-summer-of-1949/"
+      },
+      {
+        "label": "Wikipedia adds the magazine, 2020",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=957562178&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "mitaka.jpg": "59f1b27ae9dbaa774ee8ad4baf656c7362f8ecdd062595b0a51df3fbae1578fc"
+  },
+  "outputs": {
+    "small": "9fc98468431cf140e85a7c85a64609f0d05156a8266d9e82817f65e8f37f8553",
+    "card": "1c3a47db31da7feab66618e83056147755c841809919f3d5880b873ad3d79d5f",
+    "large": "28ac13b48da5dc7121ba204562286913b3b470dcf872a9ffdce95867fc94835d"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0155",
+  "copy": {
+    "authentic": true,
+    "alt": "A plate of Mongolian beef and rice noodles beside a shared description of the dish’s name. Wikipedia in 2006 and Mashed in 2020 both say “somewhat misleading.”",
+    "caption": "Wikipedia and Mashed used “somewhat misleading” to describe the name Mongolian beef. The photograph shows Craig Dugas’s slow-cooked version with rice noodles and white rice. It illustrates the dish and offers no evidence about its origin. Cropped and color adjusted. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "dish.jpg",
+        "image": "https://live.staticflickr.com/4024/4452204871_20bc6c622c_b.jpg",
+        "page": "https://www.flickr.com/photos/crd/4452204871/",
+        "credit": "Craig Dugas (crd!) · Mongolian Beef, 21 March 2010 · Flickr",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia on the name in 2006",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=61361149"
+      },
+      {
+        "label": "Mashed on the name",
+        "url": "https://www.mashed.com/222090/the-untold-truth-of-mongolian-beef/"
+      },
+      {
+        "label": "The citation added in 2023",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1190394441&oldid=1190377577"
+      },
+      {
+        "label": "Flickr license review",
+        "url": "https://commons.wikimedia.org/wiki/File:Mongolian_Beef_with_rice_and_noodles.jpg"
+      }
+    ]
+  },
+  "originals": {
+    "dish.jpg": "668b097c654ffcadc3266c1767536dc22710721536912293cd408a3644fb027e"
+  },
+  "outputs": {
+    "small": "7789d71c3c86ee98b5be3ab3a60ae95b315fd2300d403e913d8489322e45e1da",
+    "card": "4031c25a268a34f957725c4123a0280afc4f4d7bbfe4252619cf4b126281dbd1",
+    "large": "2162dc61effe21b6e32f146b8d258cc47042fb0300d609d2c9dd644995fe68ad"
+  }
+}

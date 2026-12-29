@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "caseId": "CASE-0068",
+  "copy": {
+    "authentic": true,
+    "alt": "A drawn portrait of Anyte faces a marble bust of Homer. The question “Cleitagora?” sits below the words “female Homer.”",
+    "caption": "The Greek Anthology calls Anyte the “female Homer.” Wikipedia applied the phrase to Cleitagora in 2009. The passage later cited in Paul Chrystal’s book remains unconfirmed. Left, Lucien Lévy-Dhurmer’s imagined Anyte, modeled on Anna de Noailles. Right, a Roman portrait of Homer. Both are cropped and tonally adjusted.",
+    "sources": [
+      {
+        "file": "poet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anyte_L%C3%A9vy-Dhurmer.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Anyte_L%C3%A9vy-Dhurmer.jpg",
+        "credit": "Lucien Lévy-Dhurmer, Anyte for Renée Vivien’s Les Kitharèdes · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "subject"
+      },
+      {
+        "file": "homer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bust_Homer_BM_1825.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bust_Homer_BM_1825.jpg",
+        "credit": "Marie-Lan Nguyen, 2006 · Roman bust of Homer, British Museum, Townley Collection, Sculpture 1825 · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Greek Anthology · Antipater on Anyte, 9.26",
+        "url": "https://topostext.org/work/534"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=329535511"
+      },
+      {
+        "label": "Paul Chrystal / Fonthill Media Limited",
+        "url": "https://books.google.com/books?id=fjMqDwAAQBAJ&pg=PT156"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=975406515&oldid=956167386"
+      },
+      {
+        "label": "Wikipedia · comparison removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1125988916"
+      }
+    ]
+  },
+  "originals": {
+    "poet.jpg": "493ca6e792884bd5ab2b0784a92bf86a7beb712d174ca9d97e408108cd3ac010",
+    "homer.jpg": "bf1de81460c53d96b52356c5e1a1afe62f47560140c0495678a30bc126e00021"
+  },
+  "outputs": {
+    "small": "186b4e0efb5e8ce23462396f9d9098c2c1a48a15a3d05c29ae6900ce3b1dfd36",
+    "card": "628cef366bb25d26886d6b9da670421b61ab23b073d61d783141d47bc078310d",
+    "large": "53a0dc26b10418d08b8a7e2d522ade22980ec3b504499a90f85acb0410de4dd0"
+  }
+}

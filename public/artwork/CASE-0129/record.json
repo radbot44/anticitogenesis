@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0129",
+  "copy": {
+    "authentic": true,
+    "alt": "Motoko Kusanagi and the Japanese manga cover beside the phrase used in a 2017 Wikipedia edit.",
+    "caption": "Motoko Kusanagi and the first volume cover come from the official comic gallery. The paper strips quote the Wikipedia edit, which added the unit number to an English rendering of the Japanese title. This cover prints “The Ghost in the Shell” in English. Art by Shirow Masamune, Kodansha.",
+    "sources": [
+      {
+        "file": "ghost7.jpg",
+        "page": "https://theghostintheshell.jp/en/series/original_comic",
+        "credit": "Volume 1 cover · Shirow Masamune / Kodansha",
+        "rights": "Copyright · pending review",
+        "image": "https://d1admssb6xldlj.cloudfront.net/images/series/kv/comics_1.jpg",
+        "role": "subject"
+      },
+      {
+        "file": "ghost10.jpg",
+        "page": "https://theghostintheshell.jp/en/series/original_comic",
+        "credit": "Motoko Kusanagi · Shirow Masamune / Kodansha",
+        "rights": "Copyright · pending review",
+        "image": "https://d1admssb6xldlj.cloudfront.net/images/series/original_comics/koukakukidoutai_kusanagi.jpg",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=777047445"
+      },
+      {
+        "label": "Comic Book Resources (CBR)",
+        "url": "https://www.cbr.com/ghost-in-the-shell-section-9-never-knew/"
+      }
+    ]
+  },
+  "originals": {
+    "ghost7.jpg": "1b17909beae5f8337c4968490ef80f90c493560e08cb7b8a0f1dc3f4f9e35db8",
+    "ghost10.jpg": "440756bbf94cc411df968ed6b7efb4ab6610ac54550e8f6f75b4eab7ec98cc90"
+  },
+  "outputs": {
+    "small": "6d6aac820807d6fcdb073b5fc4d019f5e08f4f25e63e87a6fb5bf3ec20f8c012",
+    "card": "3cf7de9967ba792e444b67a928910bbd4590f23d6749a31a2ca1d68b9ea51b3a",
+    "large": "380368ed08fcc508dbb07f605a299b061db91d1b3a00abee1b583546f69a9971"
+  }
+}

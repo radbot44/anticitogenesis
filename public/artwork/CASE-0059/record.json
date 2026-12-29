@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0059",
+  "copy": {
+    "authentic": true,
+    "alt": "A Super Famicom and controller sit beside two Wikipedia sums for Ogre Battle. Nine rows yield 1,944,419 and ten rows give 2,081,160.",
+    "caption": "Wikipedia added a row and revised several figures. The sum for the Ogre Battle series passed two million. TheGamer repeated that milestone, and 28 days later the report became Wikipedia’s citation. The figures are Wikipedia’s calculations. Evan-Amos’s cutout shows the Japanese Super Famicom, one of the series’ platforms. The estimate concerns games across platforms.",
+    "sources": [
+      {
+        "file": "console.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Nintendo-Super-Famicom-Set-FL.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nintendo-Super-Famicom-Set-FL.png",
+        "credit": "Evan-Amos, Nintendo Super Famicom set · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · nine rows",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=885412714"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=885882939"
+      },
+      {
+        "label": "TheGamer",
+        "url": "https://www.thegamer.com/eidos-montreal-final-fantasy-tactics-geforce-now-remaster-leak/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?title=Ogre_Battle&diff=1056646577&oldid=1055038742"
+      }
+    ]
+  },
+  "originals": {
+    "console.png": "6a365b0f9771d663c5f860e8da1422f19916539ca9701239c8dbe38d0b53560b"
+  },
+  "outputs": {
+    "small": "52769f3e7457d744aa6464f575ef57dfefe2d5351c1e68c98999f396ce4d21a6",
+    "card": "88330a642cc271d1067a4c7641880a7c309bffacf7555b15b7317e69fab36650",
+    "large": "d66e53d383bf4d0980bb0808916c93527a779b3f415b657903c588c447abca27"
+  }
+}

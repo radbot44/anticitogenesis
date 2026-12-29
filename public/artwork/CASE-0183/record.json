@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0183",
+  "copy": {
+    "authentic": true,
+    "alt": "Two views of Tbilisi’s Hotel Iveria, before and after renovation. The same $7,000 amount sits above “per family” in Civil Georgia and “per room” in Amusing Planet.",
+    "caption": "Civil Georgia reported $7,000 for each displaced family in 2004. Wikipedia and Amusing Planet give a rate per room. The sum alone cannot tell us how many people shared a room. Cropped and toned views of the Iveria in May 2002 and October 2016 show the building before and after renovation. The photographic adaptation uses CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "before.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Downtown_Tbilisi,_Georgia,_in_the_forefront_Hotel_Iveria,_May_2002.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Downtown_Tbilisi%2C_Georgia%2C_in_the_forefront_Hotel_Iveria%2C_May_2002.jpg",
+        "credit": "A. Darmochwal · Downtown Tbilisi, Hotel Iveria in the foreground, May 2002 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0 photograph. Review of Georgian architectural rights for the hotel crop pending.",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "after.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tbilisi_(30203392892).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Tbilisi_%2830203392892%29.jpg",
+        "credit": "Beniamin Netan · First Republic Square, Tbilisi, 7 October 2016 · Flickr via Wikimedia Commons",
+        "rights": "CC BY-SA 2.0 photograph. Review of Georgian architectural rights for the hotel crop pending.",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Civil Georgia, 8 September 2004",
+        "url": "https://civil.ge/archives/115972"
+      },
+      {
+        "label": "Wikipedia in 2010",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=341247648"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2014/07/radisson-blu-iveria-luxury-hotel-that.html"
+      },
+      {
+        "label": "Footnote added in 2025",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1304009213"
+      }
+    ]
+  },
+  "originals": {
+    "before.jpg": "1d2dc20ec7e63271e3e565fa1d47d5f646607b90e7c613e771cddc95c102b2b4",
+    "after.jpg": "e7d16462ae02f04a233a20324e560535497fc2ec03ada7bd78b9c5eea5f0f1db"
+  },
+  "outputs": {
+    "small": "6dec9462c3ea2b37bbc8ed012aea0cbc04de1bbdf1d2b676bf61844ed6a537b4",
+    "card": "b4bcad1c2b5cc958e080f3d59e2a9b27d74590649144dc1a06ad4c5f1cc2aec1",
+    "large": "086b5c10e67288103c1d26b7b964e3d355841df81db93bbc3bc007aefbe57526"
+  }
+}

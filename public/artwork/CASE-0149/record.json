@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0149",
+  "copy": {
+    "authentic": true,
+    "alt": "The Surf Ballroom sign in Clear Lake and a small portrait of J. I. Allison above two dates. The Crickets played February 6, 2016. Wikipedia reported the farewell on February 13.",
+    "caption": "The Crickets & Buddies played the Surf Ballroom on February 6, 2016. A week later Wikipedia reported that J. I. Allison had announced the group’s final performance after the show. Grunge later credited Live About. The cropped venue photograph dates to 2015. The inset isolates Allison from a Coral Records group portrait made around 1957–58. Neither image documents the announcement.",
+    "sources": [
+      {
+        "file": "hall.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Surf_Ballroom%2C_Clear_Lake%2C_Iowa_%282015%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Surf_Ballroom%2C_Clear_Lake%2C_Iowa_%282015%29.jpg",
+        "credit": "David Wilson, Surf Ballroom, Clear Lake, Iowa, 17 August 2015 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "file": "coral.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Buddy_Holly_%26_The_Crickets_publicity_portrait.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Buddy_Holly_%26_The_Crickets_publicity_portrait.jpg",
+        "credit": "Coral Records, Buddy Holly & The Crickets publicity portrait, circa 1957–58 · Wikimedia Commons",
+        "rights": "Public domain in the United States, issued without copyright notice per the Commons file record.",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=704746219"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1025826066"
+      },
+      {
+        "label": "Grunge",
+        "url": "https://www.grunge.com/424482/why-the-beatles-wouldnt-have-existed-without-buddy-hollys-band/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1112354285&oldid=1106044233"
+      }
+    ]
+  },
+  "originals": {
+    "hall.jpg": "64d4a562276dcc711d91b3002b7c4a75d761e7c72f1da177df9ed743b271db03",
+    "coral.jpg": "07f140d0fc3d20fe6d85dd2471a840001640c621e2c088142995a7dc6b835574"
+  },
+  "outputs": {
+    "small": "7435b9bf0afb7bad428b0f028f052c5169cb01b8a1dc1b8f1173fc9caa65d9ce",
+    "card": "cc538106a50bf4874614afc3905d265f88c397cb8e7c542f979acc90490aa796",
+    "large": "e4fa2decb1654f825ffffadde4c2c266f43d8189d94bc22b70c4b9bd1b1ef0f2"
+  }
+}

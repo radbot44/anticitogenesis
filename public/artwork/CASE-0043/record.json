@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0043",
+  "copy": {
+    "authentic": true,
+    "alt": "Nintendo’s e-Reader against blue. Game Rant gives 2008 for Japan. Wikipedia gives September 2008, with the month underlined.",
+    "caption": "Game Rant gave the year for Japan. Wikipedia’s table also supplied a month. Both dates received the same reference in January 2022. The photo, cut out and rotated, shows the accessory for identification and does not establish the Japanese production schedule. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Nintendo_E-Reader.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Nintendo_E-Reader.jpg",
+        "file": "reader.jpg",
+        "credit": "Synyster Zombie · Nintendo E-Reader, 2012 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Early estimate on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?diff=653643195&oldid=650840007"
+      },
+      {
+        "label": "September in the table",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1030422654"
+      },
+      {
+        "label": "Game Rant, July 2021",
+        "url": "https://gamerant.com/rare-e3-nintendo-e-reader-card-worth-thousands-dollars/"
+      },
+      {
+        "label": "Reference added to both dates",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1064382484&oldid=1064382100"
+      }
+    ]
+  },
+  "originals": {
+    "reader.jpg": "9c3684ec739f9b0e3e1087b231b5640b816640a71ec8ff42a7518add702bebb8"
+  },
+  "outputs": {
+    "small": "3736ba1b071e35420f40990edc18b3a2ef34c70f759013fdf449d343211e44d1",
+    "card": "e4da2c4468fd29a7c3ec0421110901590cd4305565954259ac622c04a94222e4",
+    "large": "408a9bea579fd90daa55df19bbad6a9b6d40b798856e68d306e8c1d11667e573"
+  }
+}

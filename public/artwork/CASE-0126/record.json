@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0126",
+  "copy": {
+    "authentic": true,
+    "alt": "Colin Evans appears suspended above a seated crowd. Beside him, the word “Welsh” links the 2013 Wikipedia entry to a 2017 article and a 2018 citation.",
+    "caption": "The séance photograph shows Colin Evans above his audience. It cannot establish his nationality. “Welsh” appeared in Wikipedia’s opening sentence in 2013 and in All That’s Interesting in 2017. The article became a citation for the same line in 2018. The image is cropped and tinted, with a detail repeated behind the dates.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Colin_Evans_fraud_in_1938.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Colin_Evans_fraud_in_1938.jpg",
+        "file": "evans.jpg",
+        "credit": "Colin Evans, as credited by Wikimedia Commons · source listed as Daily Mirror, 13 June 1938",
+        "rights": "Commons marks public domain. Authorship and term for the UK newspaper photograph pending confirmation.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Article creation in 2013",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=543446296"
+      },
+      {
+        "label": "Opening before the article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=783506698"
+      },
+      {
+        "label": "All That’s Interesting, page 3",
+        "url": "https://allthatsinteresting.com/famous-fake-photos/3"
+      },
+      {
+        "label": "Wikipedia citation in 2018",
+        "url": "https://en.wikipedia.org/w/index.php?diff=855479561&oldid=847106304"
+      }
+    ]
+  },
+  "originals": {
+    "evans.jpg": "2db13f27508bc650a40aeceeaac8def2b42f6a2acc86ed936410c1139f5e4fe6"
+  },
+  "outputs": {
+    "small": "38afb8acc967244cfc19fecb3acf1f5d3558215d9183de6bd000974674f88ed9",
+    "card": "46b1d8817a0e0d2b3ca2b7bd4c929ebb443010932386aacfc328e6297a4fc1be",
+    "large": "694f3848fd3480abf59de0f6d8861f2a6f3e19232d1b3db0c8b82fe322a73c37"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0050",
+  "copy": {
+    "authentic": true,
+    "alt": "An aerial view of the Sennichi site beside CO. SoraNews24 says “carbon dioxide”. Wikipedia’s correction reads “carbon monoxide”.",
+    "caption": "The reference added in 2022 agrees on 93 deaths but names the wrong gas. Wikipedia restored carbon monoxide in 2017. Osaka site photographed in 1975, three years after the fire. Cropped and tinted. Made based on National Land Image Information (Color Aerial Photographs), Ministry of Land, Infrastructure, Transport and Tourism.",
+    "sources": [
+      {
+        "file": "osaka.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sennichi_Department_Store_Building_aerial_photograph.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sennichi_Department_Store_Building_aerial_photograph.jpg",
+        "credit": "Copyright © National Land Image Information (Color Aerial Photographs), Ministry of Land, Infrastructure, Transport and Tourism · CKK-74-8, C16, 19 · retouched by Mukasora, Wikimedia Commons",
+        "rights": "Attribution required by MLIT. Derivative use permitted per Commons.",
+        "role": "context",
+        "license": "https://service.gsi.go.jp/map-photos/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Horikawa, Failure Knowledge Database",
+        "url": "https://www.shippai.org/fkd/en/cfen/CD1000133.html"
+      },
+      {
+        "label": "2011 expansion of CO",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=432790441"
+      },
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2013/08/08/is-one-of-osakas-largest-electronics-stores-haunted-japanese-netizens-say-sure-its-summer/"
+      },
+      {
+        "label": "2017 correction",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=811051521"
+      },
+      {
+        "label": "2022 citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1079196077"
+      }
+    ]
+  },
+  "originals": {
+    "osaka.jpg": "83acbe4e7e4abbc1e091211e057e82bff928a4fb5882059fe94fa92ca5a8b844"
+  },
+  "outputs": {
+    "small": "ae79f84ed34a41d0c1e60455353ca55b7fc3d734a6ab860cf2695d47604aa016",
+    "card": "386ab25487fde179238d74d86ddae5f124c31990915381264aa7b10090207f8e",
+    "large": "47ddf9f0542f6704f60e6386b6fde276a1023938dcf4e6491590c1f820393911"
+  }
+}

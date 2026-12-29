@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0004",
+  "copy": {
+    "authentic": true,
+    "alt": "A McChicken on a yellow field. The word Cajun is struck through beside 2001. A question about the date points to the breaded patty.",
+    "caption": "Chowhound dates the loss of the Cajun name to 2001. When did the patty change? Wikipedia put the two events together, but Chowhound gives no date for a milder recipe. Evan-Amos photographed this American McChicken in 2011. The cutout illustrates the sandwich, not its seasoning in 2001.",
+    "sources": [
+      {
+        "file": "chicken.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:McD-McChicken.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/McD-McChicken.jpg",
+        "credit": "Evan-Amos · Wikimedia Commons",
+        "rights": "Public domain, released by the photographer",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia links the name and recipe",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=868849731&diff=prev"
+      },
+      {
+        "label": "Chowhound",
+        "url": "https://www.chowhound.com/1760908/mcdonalds-mcchicken-vs-mccrispy-difference/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1312348701&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "chicken.jpg": "3fb10d5fa234a7b249422c447caa3d1ce52cd9920c5729ad919887bfebabda94"
+  },
+  "outputs": {
+    "small": "cb8cfc5786a63c19fad0aec1f904c58fc78ef2c837e9a7864a56a88bd232c654",
+    "card": "6aa1b7c26c430926e08328bf79861b7ea0d434bcad33cb2b45e78a3a576cde8b",
+    "large": "edcad9229b9cea6238e88ad0bb8508b9e27945d406d3045ccda7d038cb5624e6"
+  }
+}

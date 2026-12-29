@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0033",
+  "copy": {
+    "authentic": true,
+    "alt": "Chris Burney plays guitar. Two Wikipedia excerpts about The Refuge change from “Burney owned” in 2014 to “Burney’s family owned” in 2016. The word “family” is circled.",
+    "caption": "Who owned The Refuge? A Wikipedia editor added “family” on the strength of a guess about Chris Burney’s age. American Songwriter later referred to his family’s coffee shop. The photograph shows Burney onstage in Newcastle in 2004. The collage crops the concert photograph and repeats a tinted guitar detail.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Chris_Burney.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chris_Burney.jpg/960px-Chris_Burney.jpg",
+        "file": "burney.jpg",
+        "credit": "classicrockchick.com · Chris Burney, Newcastle, 2004 · Wikimedia Commons",
+        "rights": "Attribution required. Reuse and adaptation permitted by the copyright holder.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original ownership claim",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=590950806&diff=prev"
+      },
+      {
+        "label": "The change to “family”",
+        "url": "https://en.wikipedia.org/w/index.php?diff=722429972&oldid=prev"
+      },
+      {
+        "label": "American Songwriter, 2023",
+        "url": "https://americansongwriter.com/behind-the-band-name-bowling-for-soup/"
+      },
+      {
+        "label": "Citation added in 2025",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1291689854&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "burney.jpg": "b6b5b91e5699426b7238267bd4c960a289ef500b092d25afa10d001a64f451a7"
+  },
+  "outputs": {
+    "small": "bf56372a8bf753082094979ab2e508199a5649b587870466deeb6021e64b8932",
+    "card": "7f4d3ce6de8214442bfe598a140a663d146a2d13c9aeb32d96cfe8e9ff6145e4",
+    "large": "a694e101a2ccb92fbd41a78b883b33fd493bd3b12ea8fc7d09ad6593657a1289"
+  }
+}

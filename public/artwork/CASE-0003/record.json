@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0003",
+  "copy": {
+    "authentic": true,
+    "alt": "Pirogues on the Niger at Gao. An arrow traces the change from “Gow” to “Gao” in Wikipedia’s 2021 edit, with the new spelling circled.",
+    "caption": "Albert Backer photographed the riverbank at Gao, Mali, in 1990. The picture locates the city. It does not identify the people in the boats as hunters. A 2021 edit changed the hunters’ name from Gow to Gao. Historic Mysteries repeated Gao in 2023. The hunting story itself predates the edit. Cropped and color adjusted with annotations. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "river.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:GaoPirogeNiger1990.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/GaoPirogeNiger1990.jpg",
+        "credit": "Albert Backer · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The two spelling changes",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1015814842&diff=prev"
+      },
+      {
+        "label": "Historic Mysteries",
+        "url": "https://www.historicmysteries.com/history/songhai/32758/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1343557284&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "river.jpg": "b3010c22e701866d13fa10976eb49028b32468490a924d7a8ef3bdc3abebb96d"
+  },
+  "outputs": {
+    "small": "e0974dd47b01591d46d40a385386c690b0a15f6ef516d9bdb252bb054db27757",
+    "card": "2063eca1077bbd6b7dfdecf6f183bd8223dd7b2c926b1610ff358c5de4316254",
+    "large": "2f41279559f5ea0cf150c3f18c8fe8385f6b04a2d6a2702f4e4761cbf7bd2a0e"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0040",
+  "copy": {
+    "authentic": true,
+    "alt": "Utena’s pink 1999 theatre flyer and an enlarged Japanese title detail beside the English words “Advent of the Nirvanic Beauty” on Wikipedia and CBR.",
+    "caption": "The 1999 production flyer prints 麗人ニルヴァーナ来駕. Wikipedia used “Advent of the Nirvanic Beauty” in 2007 and CBR printed the same English subtitle in 2020. The angled flyer and enlarged crop share one scan. The English strips are editorial annotations.",
+    "sources": [
+      {
+        "file": "flyer.jpg",
+        "image": "https://db.epad.jp/view/image/12540",
+        "page": "https://db.epad.jp/s/4740",
+        "credit": "Gesshoku Kagekidan · 1999 Utena flyer via EPAD. Illustration by Chiho Saito, publicity art by Chiho Saito and O-Five remix.",
+        "rights": "pending — EPAD archives the production. Confirm illustration, flyer and reproduction rights.",
+        "role": "evidence"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "EPAD performance record and flyer",
+        "url": "https://db.epad.jp/s/4740"
+      },
+      {
+        "label": "Wikipedia theatre edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=131201025"
+      },
+      {
+        "label": "CBR’s history of the adaptations",
+        "url": "https://www.cbr.com/revolutionary-girl-utena-stage-adaptations-history/"
+      },
+      {
+        "label": "Wikipedia’s CBR citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1140782721"
+      }
+    ]
+  },
+  "originals": {
+    "flyer.jpg": "4a2324fae1089ca82ba32fe1b36c4635a58367957b1c964b5bc4247bf7a1bd0c"
+  },
+  "outputs": {
+    "small": "e9e16e3a5d8713231822f169a89c7a6e88cfe0833bbf5860d429a8b7c53c7167",
+    "card": "5e97dd627b88a183838dbfe0d18e8b28bfd132bdbf5a00060894203b8d05fb2a",
+    "large": "59866e5f6f6be6bf65cf059ebec9494aef4cc695fd3adba2129f0935ee481259"
+  }
+}

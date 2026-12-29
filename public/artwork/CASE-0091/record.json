@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0091",
+  "copy": {
+    "authentic": true,
+    "alt": "A school photograph traditionally identified as Fatima Sheikh and Savitribai Phule with pupils. Beside it, a question mark challenges Wikipedia’s death_date entry of 1900/10/09.",
+    "caption": "M. G. Mali’s book identifies Fatima Sheikh at left and Savitribai Phule at right. The cropped, warm-toned photograph supplies context only. The date is transcribed from a 2022 Wikipedia edit. The Indian Express later printed the same date, but the investigation found no contemporary death notice to support that precision.",
+    "sources": [
+      {
+        "file": "school.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Savitribai_Phule_with_Fatima_Sheikh.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Savitribai_Phule_with_Fatima_Sheikh.jpg",
+        "credit": "Photographer unidentified · Group portrait reproduced in M. G. Mali, Krantijyoti Savitribai Jyotirao Phule (1980) · Wikimedia Commons",
+        "rights": "pending — Commons notes uncertainty about the photographer and term. Verify first publication and US reuse before release.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The unsourced date field",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1111642852"
+      },
+      {
+        "label": "The date in prose",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1194137105"
+      },
+      {
+        "label": "The Indian Express (Devanshi Srivastava)",
+        "url": "https://indianexpress.com/article/cities/pune/fatima-sheikh-savitribai-phule-friend-set-up-india-first-girls-school-9103180/"
+      },
+      {
+        "label": "Restored with citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1269022995"
+      },
+      {
+        "label": "Dates removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1269401111"
+      }
+    ]
+  },
+  "originals": {
+    "school.jpg": "8464e1ac7a8b696da13e7efa04a417c0702eb7876a786efa2b9646b4130b8482"
+  },
+  "outputs": {
+    "small": "198b11bbe2f2c7046040c9373870fd712faf4565d3b323877ca508513e5b05bc",
+    "card": "293380890f6b2125b5707879ce5aaf18cb168c337116476158e29e923dab56af",
+    "large": "fc26aee0e02ba2ca9d71f439e183d40733f38e93be73f1282ebcb63e82f4dca4"
+  }
+}

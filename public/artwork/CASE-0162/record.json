@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0162",
+  "copy": {
+    "authentic": true,
+    "alt": "Camila Cabello’s concert portrait overlaps the Cojímar shoreline. Two labels show the link destination “Habana del Este” and the displayed text “Eastern Havana”.",
+    "caption": "The 2017 Wikipedia link pointed to Habana del Este but displayed “Eastern Havana.” NME used the English wording. Its citation reached the birthplace field in September 2019, when the Spanish label was back. The cropped, color-adjusted Cojímar shoreline and 2025 Sydney performance are separate views. Collage under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "cojimar.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cojimar%28Cachon%29.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Cojimar%28Cachon%29.JPG",
+        "credit": "Cryptus84 · El Cachón, Cojímar · Wikimedia Commons",
+        "rights": "CC BY-SA 2.5",
+        "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "role": "context"
+      },
+      {
+        "file": "cabello.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Camila_Cabello_in_Sydney%2C_Australia.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Camila_Cabello_in_Sydney%2C_Australia.jpg",
+        "credit": "Avatar5991 · Camila Cabello at Hordern Pavilion, Sydney, 30 August 2025 · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The display label changes",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=804925533"
+      },
+      {
+        "label": "Both occurrences in March 2018",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=828712334"
+      },
+      {
+        "label": "NME",
+        "url": "https://www.nme.com/blogs/camila-cabello-facts-2252388"
+      },
+      {
+        "label": "Citation for the birth date",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=882069877"
+      },
+      {
+        "label": "Citation for the birthplace",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=915580539"
+      }
+    ]
+  },
+  "originals": {
+    "cojimar.jpg": "d469ade732cbacdde71b30ad5abc50fe0e2834c4665e63cdee44106c3465efa2",
+    "cabello.jpg": "cb58293bf6cebc40b43230012472bcedffd2d6f8fe8eeb934090e9e8f1559549"
+  },
+  "outputs": {
+    "small": "298d22363e236d31f38a0723efef2572ce907964b9d553d50dcae4a897abe9f1",
+    "card": "6bf84f5bd47bec217cf4c8cecad3635d01765161ab6b75089c25648e3d3fdbf6",
+    "large": "f4291df24a4b54075caf195ba0e69208d380ab0b96601eb7e2b3d05d6a39ec5d"
+  }
+}

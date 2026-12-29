@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0072",
+  "copy": {
+    "authentic": true,
+    "alt": "Brazo de Oro grapples with a masked wrestler. His Wikipedia infobox reads 1950 while the births category reads 1959. The final digit is circled.",
+    "caption": "One Wikipedia revision gave Brazo de Oro’s birth year as 1950 in the infobox and placed him in the 1959 births category. La Opinión printed 1950. Wikipedia cited the obituary on April 28, 2017, then restored 1959 the next day. Cropped and color adjusted from El Informador’s archive photograph, published with its own obituary. The match date is unspecified.",
+    "sources": [
+      {
+        "file": "brazo.jpg",
+        "page": "https://www.informador.mx/Deportes/Fallece-el-Brazo-de-Oro-20170428-0096.html",
+        "image": "https://www.informador.mx/__export/1506098156245/sites/elinformador/img/historico/1/1424332.jpg_1970638775.jpg",
+        "credit": "El Informador / Archivo · “Fallece el Brazo de Oro”, 28 April 2017",
+        "rights": "Editorial archive photo. Reproduction and crop permission pending.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The infobox edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=279830708&oldid=273424005"
+      },
+      {
+        "label": "The conflicting years on one page",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=770358215"
+      },
+      {
+        "label": "The change back to 1959",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=777813017"
+      },
+      {
+        "label": "La Opinión (Agencia Reforma)",
+        "url": "https://web.archive.org/web/20170428220503/https://laopinion.com/2017/04/28/murio-el-luchador-brazo-de-oro/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=777728862&oldid=777727561"
+      }
+    ]
+  },
+  "originals": {
+    "brazo.jpg": "fea9356c0edcf4c18886cca2a39b10c7b209a3119a76a353e8f8914b6a3117e7"
+  },
+  "outputs": {
+    "small": "d38baf59cf21f7083ee4dbe5360ace7b694750a568c3dcf21bae1438b822054d",
+    "card": "c943208357e1a646e26cc1636743412fd3003bf149a3bb6b3b01bb2fcba4e79c",
+    "large": "b8329421c58c85a22a6eb7cef9d8a09ef3870b53df5b35479400aee4c5ef04ae"
+  }
+}

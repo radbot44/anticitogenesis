@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0146",
+  "copy": {
+    "authentic": true,
+    "alt": "A large padlock sculpture and a boat by Lock Island, Qiandao Lake. The word “supposedly” is circled above the claim “the world’s biggest lock.”",
+    "caption": "Wikipedia and Amusing Planet both qualified the Lock Island claim with “supposedly.” A later edit cited the feature for the record. These two cropped and color-adjusted photographs from July 2011 show Lock Island and the Happy Lock sculpture there. The photographs neither identify the lock meant in the claim nor establish a size record.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%B7%A8%E5%A4%A7%E7%9A%84%E5%BC%80%E5%BF%83%E9%94%81_-_panoramio.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%E5%B7%A8%E5%A4%A7%E7%9A%84%E5%BC%80%E5%BF%83%E9%94%81_-_panoramio.jpg/960px-%E5%B7%A8%E5%A4%A7%E7%9A%84%E5%BC%80%E5%BF%83%E9%94%81_-_panoramio.jpg",
+        "file": "giant.jpg",
+        "credit": "江上清风1961 · 巨大的开心锁, 2 July 2011 · Panoramio via Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%94%81%E5%B2%9B_-_panoramio.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%E9%94%81%E5%B2%9B_-_panoramio.jpg/960px-%E9%94%81%E5%B2%9B_-_panoramio.jpg",
+        "file": "island.jpg",
+        "credit": "江上清风1961 · 锁岛, 2 July 2011 · Panoramio via Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Earlier island list",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=475657391"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2012/05/qiandao-lake-thousand-island-lake-and.html"
+      },
+      {
+        "label": "Archived sources, including Wikipedia",
+        "url": "https://web.archive.org/web/20211222153434/https://www.amusingplanet.com/2012/05/qiandao-lake-thousand-island-lake-and.html"
+      },
+      {
+        "label": "Citation added in 2021",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1061578780&oldid=1060195254"
+      }
+    ]
+  },
+  "originals": {
+    "giant.jpg": "5aa4fec9baa02736027cbe40d39495383f1db45858b13fb834f03ad7968ab0c9",
+    "island.jpg": "957a5aa006538163639834d648d172d19ecbadc536b7343a80ac130742d72a56"
+  },
+  "outputs": {
+    "small": "673bb9bfec05834c46f5988276278d373d098108939ba7a2e6eee4617a015401",
+    "card": "a604e42c6417c4901a4bc4d2bbad15cbba04cb0484e720aeb4d9ea3144878d06",
+    "large": "1be99b099be9773f837dff2e1f7439977da8dd0e48c1e0170e78aec520ad3055"
+  }
+}

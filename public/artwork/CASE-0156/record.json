@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "caseId": "CASE-0156",
+  "copy": {
+    "authentic": true,
+    "alt": "A red lipstick cutout beside a Poison Ivy cosplayer frames the question “Love potions?” under Batman #181, her 1966 debut.",
+    "caption": "Wikipedia joined “love potions” to Poison Ivy’s debut by 3 October 2017. Four days later Screen Rant made the same link. An account of Batman #181 describes chloroformed lipstick. William Tung’s 2018 Comic-Con portrait shows a cosplayer. Thomas Steiner’s lipstick illustrates the plot detail. Neither image is a panel from the comic. Cropped and color adjusted, with a CC BY-SA 3.0 adaptation subject to character rights review.",
+    "sources": [
+      {
+        "file": "ivy.jpg",
+        "credit": "William Tung, Poison Ivy cosplay, San Diego Comic-Con, 21 July 2018 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Poison_Ivy_Cosplayer_at_the_2018_Comic-Con_International.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Poison_Ivy_Cosplayer_at_the_2018_Comic-Con_International.jpg/500px-Poison_Ivy_Cosplayer_at_the_2018_Comic-Con_International.jpg",
+        "rights": "CC BY-SA 2.0 photograph, underlying DC character and costume rights pending editorial review",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "file": "lipstick.jpg",
+        "credit": "Thomas Steiner, lipstick, Vienna, 11 May 2006 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Lippenstift1.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lippenstift1.jpg/960px-Lippenstift1.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia describes a general power",
+        "url": "https://en.wikipedia.org/w/index.php?diff=57358601&oldid=57305708"
+      },
+      {
+        "label": "First appearance wording by 3 October 2017",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=803665888"
+      },
+      {
+        "label": "Screen Rant, 7 October 2017",
+        "url": "https://screenrant.com/batman-poison-ivy-facts-trivia/"
+      },
+      {
+        "label": "Citation attached to the sentence",
+        "url": "https://en.wikipedia.org/w/index.php?diff=870615354&oldid=870469924"
+      },
+      {
+        "label": "DC on the 1966 debut",
+        "url": "https://www.dc.com/blog/2019/04/24/brilliant-women-of-batman-poison-ivy-steals-it-with-a-kiss"
+      },
+      {
+        "label": "Atomic Junk Shop on the lipstick in Batman #181",
+        "url": "https://atomicjunkshop.com/shes-pretty-as-a-daisy-but-look-out-man-shes-crazy/"
+      }
+    ]
+  },
+  "originals": {
+    "ivy.jpg": "83ff2d2f1c73d39473dd57d9872bffff5cf5b5ecab470cfc8b44600f38d3cedc",
+    "lipstick.jpg": "e407bf51e8b9e34905ce914b42412e42977d7596731fd3d98d56eba5e48150c8"
+  },
+  "outputs": {
+    "small": "2c7a8773896e47c9f91d5502cbed2f32c09107aa1487a795c1fb400615ccfc6d",
+    "card": "04db8e01e0b03bee97580a4d2d5aa6a20f0dae262da13fdae7ade029a6deac86",
+    "large": "6d05da046d3adfd7990b33d91ba2508a65a4560018176b24dd4dd640936f9a37"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0079",
+  "copy": {
+    "authentic": true,
+    "alt": "Rachael Lillis smiling at a microphone. A small 46 from early reports gives way to 55, the age confirmed by her family.",
+    "caption": "The 1978 birth year in an early Wikipedia biography resurfaced in obituaries reporting Lillis’s age as 46. Her sister confirmed that Lillis was born in 1969 and died at 55. The portrait, cropped from a photograph by Super Festivals, shows Lillis at Animate Florida in 2017.",
+    "sources": [
+      {
+        "file": "lillis.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rachael_Lillis_%2838162592572%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Rachael_Lillis_%2838162592572%29.jpg",
+        "credit": "Super Festivals, Rachael Lillis at Animate Florida · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · original Rachel Lillis stub",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=22030384"
+      },
+      {
+        "label": "The Hollywood Reporter · archived obituary",
+        "url": "https://web.archive.org/web/20240812190928/https://www.hollywoodreporter.com/tv/tv-news/rachael-lillis-dead-pokemon-misty-jessie-voice-actor-1235972345/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1239968475&oldid=1239967790"
+      },
+      {
+        "label": "The New York Times · family account",
+        "url": "https://www.nytimes.com/2024/08/12/arts/television/rachael-lillis-dead.html"
+      },
+      {
+        "label": "Wikipedia · corrected biography",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387219872"
+      }
+    ]
+  },
+  "originals": {
+    "lillis.jpg": "c1a7ce32423865ae630a15fd024444c5692d92f02e026805181c9a174cd23149"
+  },
+  "outputs": {
+    "small": "658c38d594858c0ea4054708237240c56acef93503e419b667163413bae5ed06",
+    "card": "f19c77db72b98f93051e4a96d54207f341480b2f99c794bff4f4a12624359e41",
+    "large": "5f261b36e999e5415ffea5a129d70a0540a476a2af08fa3aa6dfe3bde76cd2d9"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "caseId": "CASE-0025",
+  "copy": {
+    "authentic": true,
+    "alt": "A portrait of Zdzisław Beksiński beside a satellite view of Burning Man in 2005. TheCollector’s phrase “in his memory” is underlined.",
+    "caption": "TheCollector added a motive in 2021. Wikipedia picked it up in 2022. A photograph of a cross alone cannot establish who put it up or why. These cropped, toned images show Beksiński in 2003 and Black Rock City in 2005. The satellite view supplies context and does not identify the cross.",
+    "sources": [
+      {
+        "file": "playa.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2005-Black-Rock-City.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2005-Black-Rock-City.jpg",
+        "credit": "NASA World Wind · Black Rock City, 2005 · Wikimedia Commons",
+        "rights": "Public domain per Commons (NASA)",
+        "role": "context"
+      },
+      {
+        "file": "artist.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Zdzis%C5%82aw_Beksi%C5%84ski_i_Piotr_Dmochowski_(28.06.2003)_(cropped).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Zdzis%C5%82aw_Beksi%C5%84ski_i_Piotr_Dmochowski_%2828.06.2003%29_%28cropped%29.jpg",
+        "credit": "Piotr Dmochowski · Zdzisław Beksiński, 28 June 2003 · crop by Xabier, Wikimedia Commons",
+        "rights": "CC BY 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia with the photograph link",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=241227209"
+      },
+      {
+        "label": "Wikipedia before TheCollector",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1021301435"
+      },
+      {
+        "label": "TheCollector",
+        "url": "https://www.thecollector.com/zdzislaw-beksinski-the-dystopian-surrealist-painter-you-should-know/"
+      },
+      {
+        "label": "Memorial wording added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1086996953"
+      },
+      {
+        "label": "Burning Man 2005 installations",
+        "url": "https://history.burningman.org/brc-history/event-archives/2005-2/2005-art-installations/"
+      }
+    ]
+  },
+  "originals": {
+    "playa.jpg": "0b074f4b3746f2f124db9230a2506955d190677851a6393fb7ef7052db695a2d",
+    "artist.jpg": "9eeee41901660f5275a3cdd3b1e840d4b7f2bc3a4f22b4f9b249db541c7e2752"
+  },
+  "outputs": {
+    "small": "3f5716a95e0cca71ad0c348fb82d1ca42edf3e51dea47b5bd9f22aecd7ee4bcf",
+    "card": "c2d99abd5d6da314e765fc7f9e80b905d628dfea88d1985a94d8d442c4d43863",
+    "large": "c4b6231777e14017cf3f7ef03db9815e1404403cc329bf6c5ff87624da29385e"
+  }
+}

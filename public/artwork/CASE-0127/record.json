@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0127",
+  "copy": {
+    "authentic": true,
+    "alt": "A tilted portrait of Neve Campbell beside two matching excerpts that highlight “first starring role” on Wikipedia in 2014 and in Far Out in 2020.",
+    "caption": "The words introducing Daisy in Catwalk match through the series title. Far Out omits Wikipedia’s parenthetical dates. In 2021 the profile became a footnote on Campbell’s biography. Phil Chapell’s 2009 portrait is a later photograph of Campbell, not a production still. Cropped, color adjusted and annotated under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "neve.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:NeveCampbell2009.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/NeveCampbell2009.jpg",
+        "credit": "Phil Chapell · Neve Campbell, July 2009 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The earlier Catwalk wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=6071249&oldid=5980420"
+      },
+      {
+        "label": "2014 revision naming Daisy",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=589920763"
+      },
+      {
+        "label": "Wikipedia before Far Out",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=987646627"
+      },
+      {
+        "label": "Far Out Magazine",
+        "url": "https://faroutmagazine.co.uk/neve-campbell-5-favourite-films-list/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1040440331&oldid=1040435376"
+      }
+    ]
+  },
+  "originals": {
+    "neve.jpg": "d3fa1bd45f42f83289d661d91b05253cfe1a2bd95341dbd7dbb99ccb1d2b4ca4"
+  },
+  "outputs": {
+    "small": "52c594172dbb224a5b01c64e6109db0ac076dbe8db4e57b6cef609296fd8f0e8",
+    "card": "57f220344ded25d7c1bbe110a304c3cc43bda8745bc384dd1396bd646550e8ec",
+    "large": "69ae3500d12797798622b0d1f08baad5f554f39f5cb17e2959100eac1558b9a2"
+  }
+}

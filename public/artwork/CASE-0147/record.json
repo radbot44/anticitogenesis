@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0147",
+  "copy": {
+    "authentic": true,
+    "alt": "Denmark’s flag rises above stone islands on the Lake Klejtrup map. An inset shows the model of Africa. The shared phrase reads “a small world of his own”.",
+    "caption": "Søren Poulsen found a stone shaped like Jutland, the story goes. Wikipedia in 2005 and Amusing Planet in 2015 both described “a small world of his own”. These cropped views show the finished map at Lake Klejtrup, with Denmark in 1980 and Africa in 2008. They do not identify the stone from the story. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Verdenskortet_ved_Klejtrup_S%C3%B8_002.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Verdenskortet_ved_Klejtrup_S%C3%B8_002.jpg/1280px-Verdenskortet_ved_Klejtrup_S%C3%B8_002.jpg",
+        "file": "map.jpg",
+        "credit": "Jens Bludau · Verdenskortet ved Klejtrup Sø, May 1980 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Viborg_Kommune_-_Klejtrup_-_Verdenskortet_06_ies.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Viborg_Kommune_-_Klejtrup_-_Verdenskortet_06_ies.jpg/1280px-Viborg_Kommune_-_Klejtrup_-_Verdenskortet_06_ies.jpg",
+        "file": "lake.jpg",
+        "credit": "Frank Vincentz · Viborg Kommune, Klejtrup, Verdenskortet 06, June 2008 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The 2005 phrasing",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=29471315"
+      },
+      {
+        "label": "Two sentences in 2013",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=559187420"
+      },
+      {
+        "label": "Amusing Planet, November 2015",
+        "url": "https://www.amusingplanet.com/2015/11/the-world-map-at-lake-klejtrup.html"
+      },
+      {
+        "label": "Wikipedia’s citation",
+        "url": "https://en.wikipedia.org/w/index.php?diff=738566594&oldid=692693858"
+      }
+    ]
+  },
+  "originals": {
+    "map.jpg": "21b29a2dfb9cbbf1d39ad1f32c238f2f10c22444a1883ee4753b37f450a996c7",
+    "lake.jpg": "a7f518acbfa733158583cc6dfe4815b4671a5098ac04200f221d97b9e4437e60"
+  },
+  "outputs": {
+    "small": "017f05e11c6c8c32c9216ae4f3e6f4440eb682e01b1bed0e3f0213a825757c8a",
+    "card": "01c8f08de3b94a7c10f97da4db4ada179a29182e806ab00aa6184460599bdea5",
+    "large": "8466764bd8119253da7891c3a3a48be4ce4eb9d5ee6c6f8dd6a54021b13ef3e4"
+  }
+}

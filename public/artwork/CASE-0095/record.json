@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0095",
+  "copy": {
+    "authentic": true,
+    "alt": "Jeff Walker plays bass at a microphone. Wikipedia’s “well known” is set above Walker’s own words “I was involved” about hunt sabotage.",
+    "caption": "Asked about hunt sabotage in Metal Hammer, Walker recalled brief teenage involvement. His reply leaves open how well Liverpool activists knew him. The upper excerpt comes from the Wikipedia biography and the lower one from his answer. Birgit Fostervold’s photo of Carcass at Tons of Rock in Oslo in 2025 is cropped and repeated with a blue tint. Collage under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "jeff.jpg",
+        "credit": "Birgit Fostervold, Jeff Walker with Carcass, Tons of Rock, 26 June 2025 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Jeff_Walker-Carcass_TonsOfRock-2025-7.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jeff_Walker-Carcass_TonsOfRock-2025-7.jpg/500px-Jeff_Walker-Carcass_TonsOfRock-2025-7.jpg",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "“well known” on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?diff=97876880&oldid=90650488"
+      },
+      {
+        "label": "Shorter statement on the Carcass page",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1044981136"
+      },
+      {
+        "label": "Dave Everley interviews Jeff Walker, Metal Hammer",
+        "url": "https://www.loudersound.com/features/jeff-walker-tom-hanks-used-to-play-carcass-to-his-friends"
+      },
+      {
+        "label": "Interview cited in Walker’s biography",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1222858038&oldid=1176850707"
+      }
+    ]
+  },
+  "originals": {
+    "jeff.jpg": "cfaeac4c55d36274685bf488edf729b940351fc6f1dede3e5675692462f62725"
+  },
+  "outputs": {
+    "small": "5ea6db26cb93a281632cce7541da5986848d1d2e7489c699cc058be143514fcc",
+    "card": "361caba3a380cf736e4804967ffa748e5eb97f842d688f5a11bffdfae500b013",
+    "large": "c21e0b32bf34a6374b69862f847846035fdc089bff07c4aca5a1b4a461ecab39"
+  }
+}

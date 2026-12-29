@@ -1,6 +1,6 @@
 ---
-title: "Subtitle Into Squad Name: How Wikipedia and CBR Invented 'Mobile Armored Riot Police Section 9'"
-subtitle: "An unsourced 2017 edit conflated Masamune Shirow's Ghost in the Shell series subtitle with its fictional agency, got scraped by CBR in April 2020, and returned as an inline citation 62 days later"
+title: "Title Into Squad Name: How Wikipedia and CBR Invented 'Mobile Armored Riot Police Section 9'"
+subtitle: "An editor gave Section 9 a new name in 2017. CBR repeated it in April 2020, and Wikipedia cited CBR 62 days later."
 caseId: "CASE-0129"
 citoId: "CITO-10295"
 ledgerSlug: "public-security-section-9-mobile-armored-riot-police-cbr"
@@ -9,12 +9,12 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 2.95
 pubDate: "2026-12-24"
 author: "Anticitogenesis Forensic Pipeline (Wave 20)"
-summary: "In Masamune Shirow's 1989 manga Kōkaku Kidōtai (The Ghost in the Shell), 'Mobile Armored Riot Police' is the English cover translation of the series title Kōkaku Kidōtai, while the government agency led by Daisuke Aramaki is Kōan Kyūka ('Public Security Section 9'). In April 2017, an unsourced Wikipedia edit fused the series subtitle onto the agency name to claim that in the original manga it was called 'Mobile Armored Riot Police Section 9'. Three years later, Comic Book Resources scraped that sentence alongside its neighboring anime-naming sentence, and within 62 days a Wikipedia editor cited CBR back to authenticate Wikipedia's own hybrid title."
+summary: "In Masamune Shirow's 1989 manga Kōkaku Kidōtai (The Ghost in the Shell), 'Mobile Armored Riot Police' is one English rendering of the series title Kōkaku Kidōtai, while the government agency led by Daisuke Aramaki is Kōan Kyūka ('Public Security Section 9'). In April 2017, an unsourced Wikipedia edit attached the translated title to the agency name to claim that in the original manga it was called 'Mobile Armored Riot Police Section 9'. Three years later, Comic Book Resources scraped that sentence alongside its neighboring anime-naming sentence, and within 62 days a Wikipedia editor cited CBR back to authenticate Wikipedia's own hybrid title."
 ---
 
 ## Forensic Overview
 
-On the cover of Masamune Shirow's 1989 Kodansha *Young Magazine* tankōbon *Kōkaku Kidōtai* (`攻殻機動隊`), Shirow printed the bilingual English title *THE GHOST IN THE SHELL — MOBILE ARMORED RIOT POLICE*, rendering the series title *Kōkaku Kidōtai* literally while calling the fictional Ministry of Home Affairs unit inside the story *Kōan Kyūka* (`公安9課`, **Public Security Section 9**, or simply *Section 9*). Prior to April 2017, no published translation, Dark Horse Comics edition, or anime reference work called the agency `"Mobile Armored Riot Police Section 9"`.
+The [first volume cover in the official gallery](https://theghostintheshell.jp/en/series/original_comic) pairs Masamune Shirow’s Japanese title *Kōkaku Kidōtai* (`攻殻機動隊`) with *THE GHOST IN THE SHELL*. “Mobile Armored Riot Police” is another rendering of the Japanese title. The fictional unit has its own name, *Kōan Kyūka* (`公安9課`, **Public Security Section 9**, or simply *Section 9*). We found no translation or reference work before April 2017 that called the agency `"Mobile Armored Riot Police Section 9"`.
 
 On April 24, 2017, an editor added an unsourced sentence to English Wikipedia's `Public Security Section 9` (`pageid=1998495`) asserting that `"In the original publication of the manga, it was known as Mobile Armored Riot Police Section 9."` Nearly three years later, on April 7, 2020, *Comic Book Resources* (*CBR*) lifted both that unsourced sentence and the adjacent Wikipedia sentence on the 1995 anime film's naming variants (`"Shell Squad"` / `"Security Police Section 9"`). Sixty-two days after *CBR* published its listicle, an editor wired the *CBR* URL directly onto Wikipedia's 2017 sentence (**CASE-0129**), where both the hybrid title and its circular citation remain live at `HEAD` ([oldid=1391839021](https://en.wikipedia.org/w/index.php?oldid=1391839021)).
 

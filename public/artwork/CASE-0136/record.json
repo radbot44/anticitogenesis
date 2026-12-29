@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0136",
+  "copy": {
+    "authentic": true,
+    "alt": "Beside Dakota Fanning’s portrait, an editorial label on a television dates the Tide ad to 1999. Another dates Towne Lake Arts Center’s founding to 2002.",
+    "caption": "Wikipedia’s January 2023 text and Showbiz Cheat Sheet put plays at Towne Lake Arts Center before a 1999 Tide commercial. Woodstock Arts dates the center’s founding to 2002. The 2012 edit had said 2000. Anthony Citrano’s portrait shows Fanning at the 2009 Push premiere. Morn’s 1995-model television is illustrative. The dates are added annotations. Both photos cropped for this CC BY-SA 4.0 collage.",
+    "sources": [
+      {
+        "file": "dakota.jpg",
+        "credit": "Anthony Citrano, Dakota Fanning at the Push premiere, 29 January 2009 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Dakota_Fanning,_2009.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Dakota_Fanning%2C_2009.jpg/960px-Dakota_Fanning%2C_2009.jpg",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "file": "tv.jpg",
+        "credit": "Morn, Loewe Planus CRT television, 12 April 2017 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Loewe_Planus_CRT_TV,_1995,_front.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Loewe_Planus_CRT_TV%2C_1995%2C_front.jpg/960px-Loewe_Planus_CRT_TV%2C_1995%2C_front.jpg",
+        "rights": "CC BY-SA 4.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original edit with 2000",
+        "url": "https://en.wikipedia.org/w/index.php?diff=523765549&oldid=523204516"
+      },
+      {
+        "label": "Wikipedia, January 2023",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1132109135"
+      },
+      {
+        "label": "Showbiz Cheat Sheet",
+        "url": "https://www.cheatsheet.com/entertainment/dakota-fanning-says-pressure-go-child-star-adult-actor-make-crazy.html/"
+      },
+      {
+        "label": "Woodstock Arts on the center’s founding",
+        "url": "https://woodstockarts.org/christopher-brazelton-with-elm-street-cultural-arts-village/"
+      },
+      {
+        "label": "Citation added in August 2023",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1170533679&oldid=1169927164"
+      }
+    ]
+  },
+  "originals": {
+    "dakota.jpg": "36b11f50a54fe9d89d4ef71eeededa5187802b13a7f132144ced346b3f279e9f",
+    "tv.jpg": "92953c76b74ab3a23c660f662602a13c681a6f810e1389bff2a66d714526292d"
+  },
+  "outputs": {
+    "small": "cbf98861b8f759c54cf64bfd6ca5c5666faf1fdfb4e3d3de0924391bb2bc9069",
+    "card": "8542f94ae2b63001e96f20ff01670929ee9bcff5ca8273bdb496bf9e4f45a513",
+    "large": "354efb693699f022f1ed23748880c51865e7d42f53d0f5fba7a888fc9c54ec08"
+  }
+}

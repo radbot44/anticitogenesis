@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0054",
+  "copy": {
+    "authentic": true,
+    "alt": "A close-up of Funyuns beside The Daily Meal’s “George Bigner”. A proofreader’s caret inserts “Wade” from the obituary.",
+    "caption": "George Wade Bigner’s family obituary credits him with creating Funyuns. A week after it appeared, Wikipedia replaced another name with “George Bigner”. The Daily Meal used the same short form in 2016. The caret restores the middle name from the obituary. Dwight Burdette’s 2011 photograph is cropped and enlarged.",
+    "sources": [
+      {
+        "file": "rings.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Regular_Funyuns.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Regular_Funyuns.JPG/1280px-Regular_Funyuns.JPG",
+        "credit": "Dwight Burdette · Regular Funyuns · Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Bigner family obituary",
+        "url": "https://www.ejfieldingfh.com/obituaries/george-bigner/obituary"
+      },
+      {
+        "label": "Wikipedia name change",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=645668991"
+      },
+      {
+        "label": "The Daily Meal",
+        "url": "https://www.thedailymeal.com/eat/what-exactly-are-funyuns-anyway/"
+      },
+      {
+        "label": "Wikipedia adds its source",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=749196481"
+      }
+    ]
+  },
+  "originals": {
+    "rings.jpg": "89cef267e98b424e6b8fec848571a5b4d744b8a9af63e37efd4928bc27599af7"
+  },
+  "outputs": {
+    "small": "f92abf0f2324ba1b420d71a21a192498ce45d09c6834d41f241c0bdc26913c40",
+    "card": "0517a1dd4090a1192a129881f629bf0d21091aa763f171112f15849e2f3e5c51",
+    "large": "d70fe8237bfcae9a6749fa4f12c13de2606ac3773cc41a51c6063fb190331459"
+  }
+}

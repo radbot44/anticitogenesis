@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0037",
+  "copy": {
+    "authentic": true,
+    "alt": "Gottfried Knoche in a sepia portrait beside a drawing of Hacienda Buena Vista. A line connects his photograph with the credit “Doctor Knoche Blogspot.”",
+    "caption": "Historic Mysteries credits its lead photograph to “Doctor Knoche Blogspot.” The same blog appears in the earlier Wikipedia references and as the source of the Commons portrait. The link concerns the photograph’s provenance. The doctor’s story predates both accounts. Cropped portrait and tinted entrance drawing as reproduced by Historic Mysteries. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "portrait.webp",
+        "image": "https://www.historicmysteries.com/wp-content/uploads/2023/01/Gottfried-Knoche.jpg",
+        "page": "https://www.historicmysteries.com/history/gottfried-knoche/29942/",
+        "credit": "Unidentified photographer · Doctor Knoche Blogspot, via Historic Mysteries",
+        "rights": "Public domain per Historic Mysteries and Wikimedia Commons (19th-century portrait)",
+        "role": "evidence"
+      },
+      {
+        "file": "estate.webp",
+        "image": "https://www.historicmysteries.com/wp-content/uploads/2023/01/Hacienda.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HaciendaBuenaVista.jpg",
+        "credit": "Andres Norgaad · Hacienda Buena Vista, via Historic Mysteries and Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Earlier references on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1084498469"
+      },
+      {
+        "label": "Historic Mysteries photo credit",
+        "url": "https://www.historicmysteries.com/history/gottfried-knoche/29942/"
+      },
+      {
+        "label": "Portrait source on Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Gottfried_Knoche.jpg"
+      },
+      {
+        "label": "Return citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1211056656&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "portrait.webp": "51da10c3c4ffbd3892fd036a4bd53c3a1489f7030b0057b2041bafd93f461cf7",
+    "estate.webp": "2f6bc9ca084bf24c629e03d7f3a113d81d8605f73fa9c884c727cc37c4127742"
+  },
+  "outputs": {
+    "small": "21e9bed8d43674a8709e4d204537356820621068a46a4b1014a222ec8934751c",
+    "card": "d47a9794891b024910182d510d8f2c7253e8ce1672079c81319c2ab761d38f8f",
+    "large": "4f481e81c484f17a568f799feaaa589154daf9a3f163cf7eadce82ffa185afe2"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0001",
+  "copy": {
+    "authentic": true,
+    "alt": "Patrick “Rat” Poole with his guitar and in a smaller outdoor portrait. Below “vegan straight edge,” a red line calls attention to the question “by the mid-1980s?”",
+    "caption": "In 2005 Wikipedia credited Poole with coining “vegan straight edge” by the mid-1980s. He remembered reading the attribution on Wikipedia and later described asking Sean Muttaqi for confirmation. Neither interview dates the phrase. Both photographs come from DIY Conspiracy’s interview. The smaller print shows a younger Poole. The crops, tint and question are editorial.",
+    "sources": [
+      {
+        "file": "statement.jpg",
+        "page": "https://diyconspiracy.net/statement-tracing-the-roots-of-vegan-straight-edge/",
+        "image": "https://diyconspiracy.net/wp-content/uploads/2017/01/statement-rat.jpg",
+        "credit": "Patrick “Rat” Poole, as published by DIY Conspiracy in the Statement interview (2017). Photographer uncredited.",
+        "rights": "Permission pending for photograph and adaptation. No reuse license located.",
+        "role": "subject"
+      },
+      {
+        "file": "rat.jpg",
+        "page": "https://diyconspiracy.net/statement-tracing-the-roots-of-vegan-straight-edge/",
+        "image": "https://diyconspiracy.net/wp-content/uploads/2017/01/rat-1986-1987.jpg",
+        "credit": "Patrick “Rat” Poole, as published by DIY Conspiracy in the Statement interview (2017). Photographer uncredited.",
+        "rights": "Permission pending for photograph and adaptation. No reuse license located.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=26340845"
+      },
+      {
+        "label": "DIY Conspiracy · Poole on Wikipedia",
+        "url": "https://diyconspiracy.net/statement-tracing-the-roots-of-vegan-straight-edge/"
+      },
+      {
+        "label": "Old Man's Mettle",
+        "url": "https://oldmansmettle.com/2021/09/04/rat-of-the-apostles-statement-and-hardline-vegan-sxe-band-unborn-on-the-old-days-new-projects-going-from-one-extreme-to-another-and-bidding-farewell-to-england/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1050423384&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "statement.jpg": "e1cb1dafdedbe1fcda9c3b5d49cc9ef0fab490ea53e0c9edc0c69de29828f9ab",
+    "rat.jpg": "fd7cf78e880b31d858315c072490ffa0c7c9b0578a33cef16560ebf030b0abef"
+  },
+  "outputs": {
+    "small": "78d41659e92471e86db6afc18e2c22c9b5e20308f9699ccf305ef96b8916b01f",
+    "card": "4b7054e3aea344144a8b9af006e9efd1fa7231451d9d37f16aac5f7e25710dd8",
+    "large": "067e28834ddd90a731f5fc3dd2d9ed5c9f091b89647b18241fb220bbc6b7d7c8"
+  }
+}

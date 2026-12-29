@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0074",
+  "copy": {
+    "authentic": true,
+    "alt": "Susan Roces in a press photograph beside two clippings. Panay News reads “firstly settled” and Wikipedia “first settled”, with “ly” circled.",
+    "caption": "Panay News preserved “firstly settled” from an earlier version of Susan Roces’s family history. By the time the obituary became a footnote, Wikipedia had shortened it to “first settled.” The comparison concerns wording. The cropped and toned press photo of Roces dates to about 1966.",
+    "sources": [
+      {
+        "file": "roces.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Eddie_Gutierrez_and_Susan_Roces_%28c.1966%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Eddie_Gutierrez_and_Susan_Roces_%28c.1966%29.jpg",
+        "credit": "LVN Pictures press file · Photographer unidentified, circa 1966 · Wikimedia Commons",
+        "rights": "Public domain in the Philippines per Commons. US reuse pending review of publication and rights history.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Earlier Wikipedia wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1065657643"
+      },
+      {
+        "label": "Panay News",
+        "url": "https://www.panaynews.net/bacolodnon-movie-queen-susan-roces-passes-away/"
+      },
+      {
+        "label": "Wikipedia just before the citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1088985971"
+      },
+      {
+        "label": "Obituary added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1088988339"
+      }
+    ]
+  },
+  "originals": {
+    "roces.jpg": "43a0dd3f8d2944823ec740bcac67c4c8bc33febf35e0a88e83930b15c948c484"
+  },
+  "outputs": {
+    "small": "b4cbd1ae9a59df28b83d327bd18b931f0fe7eb4db52946fa5671c458ecdb12ef",
+    "card": "7f6b372fe37b18c518601dfedcc6ed8598587e3cd5488c91e9bef05893d891c7",
+    "large": "7aeccc59b91b280f1cdc1aa8c7b2bc7fad291617b36fe2faee39759bed5570ae"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0092",
+  "copy": {
+    "authentic": true,
+    "alt": "Muco sits in glassblower Komatsu’s arms. Beside their portrait, Akita is labeled as the place and Shiba mix as the dog’s breed.",
+    "caption": "Akita Keizai Shimbun’s 2011 photograph shows the real Muco with Komatsu in Akita. The report describes her as 柴犬の雑種, a Shiba mix. English Wikipedia and AnimeClick called the manga dog an Akita. Wikipedia changed the breed to Shiba Inu the day after the Italian citation appeared. Cropped and color adjusted.",
+    "sources": [
+      {
+        "file": "muco.jpg",
+        "image": "https://images.keizai.biz/akita_keizai/headline/1302146566_photo.jpg",
+        "page": "https://akita.keizai.biz/headline/1161/",
+        "credit": "Akita Keizai Shimbun (秋田経済新聞), 7 April 2011 · Photographer uncredited",
+        "rights": "Newspaper photograph. Editorial reuse and cropping permission pending",
+        "role": "evidence"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Local report and photo",
+        "url": "https://akita.keizai.biz/headline/1161/"
+      },
+      {
+        "label": "English stub",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=668862203"
+      },
+      {
+        "label": "AnimeClick",
+        "url": "https://www.animeclick.it/news/46851-lovely-muco-anime-per-il-fido-cane-akita-e-il-suo-padrone-vetraio"
+      },
+      {
+        "label": "Citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=687752244&oldid=687751723"
+      },
+      {
+        "label": "Breed correction",
+        "url": "https://en.wikipedia.org/w/index.php?diff=687854995&oldid=687797414"
+      }
+    ]
+  },
+  "originals": {
+    "muco.jpg": "12bad23de8039b1bd8802870c689827e2f5d1f62c208dd88071c892b1f15c185"
+  },
+  "outputs": {
+    "small": "e655493983a84cc16a16cd4b672bc14e672ea36c03a297ce132628e4798654d1",
+    "card": "e97174c7053d08c666cc55684771ec27dd143c9e7f51cadfbf3b5e28e8555234",
+    "large": "d1e589bed8ba369f0ff4987f728cd3f1bd9165b311dbfb0709dc328fc9a02702"
+  }
+}

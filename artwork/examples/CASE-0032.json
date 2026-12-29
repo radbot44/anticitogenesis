@@ -1,0 +1,33 @@
+{
+  "authentic": true,
+  "alt": "NSA headquarters and a white Furby beside the claim that the ban was later withdrawn.",
+  "caption": "The white Furby is from the very article Wikipedia cited. Photograph by Paul Harris/Getty Images, published by Grunge. The headquarters photo is from the NSA. The paper strip quotes Wikipedia’s 2015 edit.",
+  "sources": [
+    {
+      "file": "grunge3.jpg",
+      "page": "https://www.grunge.com/215007/the-real-reason-the-nsa-once-banned-furbies/",
+      "credit": "Paul Harris / Getty Images · Grunge",
+      "rights": "Copyright · pending review",
+      "image": "https://www.grunge.com/img/gallery/the-real-reason-the-nsa-once-banned-furbies/intro-1591295118.jpg",
+      "role": "subject"
+    },
+    {
+      "file": "nsa0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+      "credit": "Headquarters · National Security Agency",
+      "rights": "Public domain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+      "role": "context"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Wikipedia edit",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=660900796"
+    },
+    {
+      "label": "Grunge",
+      "url": "https://www.grunge.com/215007/the-real-reason-the-nsa-once-banned-furbies/"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0166",
+  "copy": {
+    "authentic": true,
+    "alt": "A yellow shoe and a boot step forward during the Hokey Pokey. Two labels pair the UK name Hokey Cokey with the US name Hokey Pokey.",
+    "caption": "Both names predate Wikipedia. Today I Found Out linked to Wikipedia in its references, then replaced BBC America as the source in the opening sentence. Daniel Hinton’s Navy photograph shows the dance in Fukuoka, Japan, in 2010. The crop isolates the steps. The UK and US labels refer to the names, not the dancers’ nationalities. Color adjusted and annotated.",
+    "sources": [
+      {
+        "file": "dance.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Navy_100317-N-0491H-295_Lt._Ryan_Bareng_plays_guitar_while_dancing_the_Hokey-Pokey.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/US_Navy_100317-N-0491H-295_Lt._Ryan_Bareng_plays_guitar_while_dancing_the_Hokey-Pokey.jpg",
+        "credit": "MC2 Daniel Hinton, U.S. Navy · 100317-N-0491H-295 · Wikimedia Commons",
+        "rights": "Public domain in the United States, U.S. Navy work",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The original Hokey Pokey stub",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1808339"
+      },
+      {
+        "label": "The regional names in 2014",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=589567828"
+      },
+      {
+        "label": "Before the 2025 citation change",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1312947743"
+      },
+      {
+        "label": "Today I Found Out",
+        "url": "https://www.todayifoundout.com/index.php/2014/01/hokey-pokey/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1315645235&oldid=1312947743"
+      }
+    ]
+  },
+  "originals": {
+    "dance.jpg": "0d3717960e839254eabc27270f2bc9715bb0d9ac5cd55a774ea2ef95a51b8fb8"
+  },
+  "outputs": {
+    "small": "514f8e5b77a7019a508e6749433aca8b62e250fc4cc1b7c1aceb53228a275835",
+    "card": "7d82fe6fe20dea739eda774ea91470ba5bee71aeae5ffb889739acd19178e4c5",
+    "large": "4e95ee66038744c0b618e0d218fdceab084c93e47416de0e04413bdfd4784c65"
+  }
+}

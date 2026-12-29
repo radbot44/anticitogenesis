@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0085",
+  "copy": {
+    "authentic": true,
+    "alt": "The stadium sign reads “THIS IS STANLEY.” Beneath it a question points to the name added on Wikipedia in 2010, Stanley Wotherington.",
+    "caption": "The painted sign names the club. A September 2010 Wikipedia edit named Stanley Wotherington as its 1968 founder. Who Ate All The Pies repeated the name, and the blog became a citation in 2011. The added question refers to that claim. Cropped March 2010 ground photo and collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "pitch.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Crown_Ground_sign-geograph-1761360.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Crown_Ground_sign-geograph-1761360.jpg/1280px-Crown_Ground_sign-geograph-1761360.jpg",
+        "credit": "robert wade / The Pitch, Accrington Stanley Football Club, Fraser Eagle Stadium, Livingstone Road, Accrington, Lancashire BB5 5BX / Geograph via Wikimedia Commons / CC BY-SA 2.0",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The founder named in 2010",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=382332314"
+      },
+      {
+        "label": "Who Ate All The Pies, entry eight",
+        "url": "https://web.archive.org/web/20160408195452/http://www.whoateallthepies.tv/lists/61864/top-10-football-stanleys.html?pid=11612"
+      },
+      {
+        "label": "The reference added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=438033486"
+      },
+      {
+        "label": "The name removed in 2017",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=794374914"
+      }
+    ]
+  },
+  "originals": {
+    "pitch.jpg": "40de7e1508a0252f5ef1f37e16b69acfd5f4de21ede64c65a457b3569a7570b6"
+  },
+  "outputs": {
+    "small": "63bf178d508916512eef312f4a6f3cc775937939a3e393b1796e75eda9b39dfb",
+    "card": "912a6844ccda29bc23de16ab39f0362ae9cbf5b956ca47cf890f06357d3f8652",
+    "large": "4785260c64c6edb855722ff2e0bc5c356f83b4dc5597b9022c81b3c14de9ea84"
+  }
+}

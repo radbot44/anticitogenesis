@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0123",
+  "copy": {
+    "authentic": true,
+    "alt": "Zak Starkey playing drums next to a tilted photograph of Highgate School. The words “until 1981” sit below a citation-needed tag.",
+    "caption": "A sentence about Sunny Heights and Tittenhurst Park ended with Highgate School “until 1981.” Rock and Roll Garage repeated that ending, then became the source that cleared Wikipedia’s request for a citation. Starkey playing with The Who in Philadelphia in 2008 and Highgate’s Chapel Quad in 2006 are later views. Both photographs are cropped. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "zak.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Zak_Starkey2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Zak_Starkey2.jpg",
+        "credit": "Kubacheck, Zak Starkey with The Who, 2008, earlier crop by Joe Vitale 5 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "file": "quad.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chapel_Quad%2C_Highgate_School%2C_London%2C_England_-_20060525.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Chapel_Quad%2C_Highgate_School%2C_London%2C_England_-_20060525.jpg",
+        "credit": "Lucho22, Chapel Quad, Highgate School, 2006 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=555701515"
+      },
+      {
+        "label": "Wikipedia · request for a citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=978276529"
+      },
+      {
+        "label": "Rock and Roll Garage",
+        "url": "https://rockandrollgarage.com/who-are-the-10-beatles-sons-and-daughters-that-look-exactly-like-them/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1147697979&oldid=1146088619"
+      }
+    ]
+  },
+  "originals": {
+    "zak.jpg": "39e8e05da77942ccc49b122ab5ef7e9f8877a1686088b41bba879badd30a4192",
+    "quad.jpg": "ea50499cff5d44af4b974d30a7a2de5509f9d0b9624cad2030bea0871dadc766"
+  },
+  "outputs": {
+    "small": "3ea0d5dd2559de944acaa4a9c07246d56072a737c28a24920635111b24c10365",
+    "card": "031762d6485b55705b9ad5da4086cbb3786db364f45785534eaf279c26644158",
+    "large": "f00f0a5cc25e63f961719c2be21c09133ad7403249dab9b5165093c4ad072c7e"
+  }
+}

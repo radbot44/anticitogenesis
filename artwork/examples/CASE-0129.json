@@ -1,0 +1,33 @@
+{
+  "authentic": true,
+  "alt": "Motoko Kusanagi and the Japanese manga cover beside the phrase used in a 2017 Wikipedia edit.",
+  "caption": "Motoko Kusanagi and the first volume cover come from the official comic gallery. The paper strips quote the Wikipedia edit, which added the unit number to an English rendering of the Japanese title. This cover prints “The Ghost in the Shell” in English. Art by Shirow Masamune, Kodansha.",
+  "sources": [
+    {
+      "file": "ghost7.jpg",
+      "page": "https://theghostintheshell.jp/en/series/original_comic",
+      "credit": "Volume 1 cover · Shirow Masamune / Kodansha",
+      "rights": "Copyright · pending review",
+      "image": "https://d1admssb6xldlj.cloudfront.net/images/series/kv/comics_1.jpg",
+      "role": "subject"
+    },
+    {
+      "file": "ghost10.jpg",
+      "page": "https://theghostintheshell.jp/en/series/original_comic",
+      "credit": "Motoko Kusanagi · Shirow Masamune / Kodansha",
+      "rights": "Copyright · pending review",
+      "image": "https://d1admssb6xldlj.cloudfront.net/images/series/original_comics/koukakukidoutai_kusanagi.jpg",
+      "role": "subject"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Wikipedia edit",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=777047445"
+    },
+    {
+      "label": "Comic Book Resources (CBR)",
+      "url": "https://www.cbr.com/ghost-in-the-shell-section-9-never-knew/"
+    }
+  ]
+}

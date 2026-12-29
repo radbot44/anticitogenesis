@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "caseId": "CASE-0057",
+  "copy": {
+    "authentic": true,
+    "alt": "Mary Tyler Moore and a Super Bowl IX action photograph flank two results. The Vikings win on the sitcom. The Steelers win the game.",
+    "caption": "The Mary Tyler Moore Show gave Minnesota the win the night before Pittsburgh won Super Bowl IX. Yardbarker retold that twist without giving the airdate that its citation was meant to support. A cropped CBS publicity portrait of Moore sits beside a tinted newspaper photo of Minnesota’s Fran Tarkenton reaching for a fumble during the real game.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Mary_Tyler_Moore_cast_1970.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mary_Tyler_Moore_cast_1970.jpg",
+        "file": "cast.jpg",
+        "credit": "CBS Television · The Mary Tyler Moore Show cast · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, published without notice. Other territories pending.",
+        "role": "subject"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Vikings_Pittsburgh_Super_Bowl_IX.PNG",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vikings_Pittsburgh_Super_Bowl_IX.PNG/960px-Vikings_Pittsburgh_Super_Bowl_IX.PNG",
+        "file": "game.png",
+        "credit": "Photographer uncredited · St. Petersburg Times, 13 January 1975 · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, published without notice. Other territories pending.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Super Bowl IX · earlier Wikipedia paragraph",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=84752844"
+      },
+      {
+        "label": "The Ted Baxter System · broadcast account",
+        "url": "https://www.t2buck.com/baxsys.htm"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=409213500&oldid=409020796"
+      },
+      {
+        "label": "Yardbarker",
+        "url": "https://www.yardbarker.com/nfl/articles/the_strangest_fact_or_story_from_every_super_bowl/s1__25590386"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1086950966&oldid=1086950828"
+      }
+    ]
+  },
+  "originals": {
+    "cast.jpg": "5e5c6c0aaf9c85a0ff9f3ec13787c68fe62a6977d24681c41fa3f5ffe4a57e12",
+    "game.png": "daa287b5d161dc43abe734752853405fa5e56e4b5ffb299e05e047074b94745d"
+  },
+  "outputs": {
+    "small": "a126e39efd5341cdc0bc84212fcd8c17d2e7dfc8ce54bbc3a676aae15246d5b3",
+    "card": "6bcbbf55159e4437cc8ee14ca403d1af2a6bc53bd4d5d87bfd27da9b85855c09",
+    "large": "d084fd9cf2a5514149481941de6f5ab6129fd59ecb68f1ef537d15799ca7f23d"
+  }
+}

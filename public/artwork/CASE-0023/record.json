@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0023",
+  "copy": {
+    "authentic": true,
+    "alt": "Two close views of golden crusts, melonpan on the left and a pineapple bun on the right, flank the question “Which crust flakes?”",
+    "caption": "Wikipedia described melonpan as resisting flaking and the Hong Kong pineapple bun as flaking easily. Tasting Table later contrasted a rigid crust with a crumbly one. These are tasting judgments. Two separate photographs have been cropped to show the crusts, color adjusted and labeled. Collage under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "bun.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Melonpan_on_the_plastic_bag.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Melonpan_on_the_plastic_bag.jpg",
+        "credit": "Kyu3a, Melonpan on the plastic bag · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "file": "pineapple.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Pineapple_buns.jpg",
+        "credit": "Party Lin, Pineapple buns · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=252487935"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1187933812"
+      },
+      {
+        "label": "Tasting Table",
+        "url": "https://www.tastingtable.com/1548403/japan-melonpan-vs-chinese-pineapple-bun/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381189406&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "bun.jpg": "945c05d3bb345588c07d211a275a182d73ef047a3c74e48369a8829021020345",
+    "pineapple.jpg": "6ac2f70b4aff887d991ffa3b224557455c734662ea197f3ae865125594d68a83"
+  },
+  "outputs": {
+    "small": "1e09c0fb16116acd0d1b7ac251a9cdfd005cac951b6201c6bd9d50b1f13a54de",
+    "card": "e6a7cef22032481e9235c4fb0d5d5c737c08f0a4cdbb924f0d46da2ba42973fa",
+    "large": "0b5c2f1f17d66756021163ad45c63fc493b49fdfee5c3888962f32a74a5a360c"
+  }
+}

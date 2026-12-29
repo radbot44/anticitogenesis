@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0009",
+  "copy": {
+    "authentic": true,
+    "alt": "An eight-mat floor plan overlaps a tatami room. An arrow connects “8 tatami mats” to “144 square feet” in the Hosono House story.",
+    "caption": "Japanese Wikipedia described the recording room in tatami mats. The English translation gave its area as 144 square feet, a figure Far Out later repeated. The cropped photograph and the eight-mat detail from Edward S. Morse’s figure 101 illustrate the unit. Neither depicts Hosono’s bedroom or establishes its dimensions.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Japanese_room_with_tatami_mats.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Japanese_room_with_tatami_mats.jpg",
+        "file": "room.jpg",
+        "credit": "Fg2 · Wikimedia Commons, 2003",
+        "rights": "Public domain, released by photographer",
+        "role": "context"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:JapanHomes101_ARRANGEMENT_OF_MATS_IN_DIFFERENT-SIZED_ROOMS.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/JapanHomes101_ARRANGEMENT_OF_MATS_IN_DIFFERENT-SIZED_ROOMS.jpg",
+        "file": "plan.jpg",
+        "credit": "Edward S. Morse · Japanese Homes and Their Surroundings, fig. 101 · Wikimedia Commons",
+        "rights": "Public domain, nineteenth-century illustration",
+        "role": "subject",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Japanese Wikipedia · 8畳",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=50484343"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=598133739"
+      },
+      {
+        "label": "Far Out Magazine",
+        "url": "https://faroutmagazine.co.uk/hosono-house-album-that-launched-a-lo-fi-revolution/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1362910862&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "room.jpg": "dbc1e6ec6135f3742d57e3f05aeae7e1fc026ec39fe2848256bddc7b0f84fc9b",
+    "plan.jpg": "f1032e8ad84665c1934532f072994effdf56ab7febead8a8c788b7eb2fb24dbb"
+  },
+  "outputs": {
+    "small": "07481e4e14fa1460f487adb21516d8e80873ef632ea0fd7cfed5ec14e3eae626",
+    "card": "3a8f6ba726a451a9d9e6994366208dc6649e7402105f99ad300089173e65ba15",
+    "large": "ac562d36c9cc87ee39e0a33a7c3033f633031513936c998dc777ce46a20de5eb"
+  }
+}

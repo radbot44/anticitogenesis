@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0028",
+  "copy": {
+    "authentic": true,
+    "alt": "A Japanese pipe with both metal ends circled above a route line. The word kane means both metal and money. The fare is paid only at the ends.",
+    "caption": "The metal bowl and mouthpiece of this kiseru illustrate a railway pun. Kane can mean metal or money. The fare dodger pays only at the ends of the trip. Tokyo Weekender described the resemblance but left out the double meaning. The crop, color adjustment and route diagram adapt Emory University’s photograph under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "antique.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kiseru_Smoking_Pipe,_Before_1894.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kiseru_Smoking_Pipe%2C_Before_1894.jpg",
+        "credit": "Emory University · Oxford College Archives, Kiseru Smoking Pipe, Before 1894 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=805203291"
+      },
+      {
+        "label": "Tokyo Weekender",
+        "url": "https://www.tokyoweekender.com/japan-life/news-and-opinion/japan-train-fare-scams-on-the-rise/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=952081646&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "antique.jpg": "c9da639faad9ef944108381c285b564353e115cff78099cd05250b8775adb8f3"
+  },
+  "outputs": {
+    "small": "32c2f0340eb884822be8e76e060c868c0c198e6bf2dc877245a04d765bd4c957",
+    "card": "ef219b066ee1b25286dabd7c4d4332005ab79bcc32e61cff844937effac7a332",
+    "large": "66985e583ee5f3ab4fdb3e4890550d7490c1bf1dfac96b4bf6f3b15e5546521f"
+  }
+}

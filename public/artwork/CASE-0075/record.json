@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0075",
+  "copy": {
+    "authentic": true,
+    "alt": "Jesse Eisenberg and Woody Harrelson flank two entries from Wikipedia’s Zombieland list. Number 34 reads “Clean socks” and 49 reads “Always have backup.”",
+    "caption": "Steve Rogers photographed Jesse Eisenberg and Woody Harrelson separately at the 2009 Zombieland premiere. Rules 34 and 49 appear together in Wikipedia’s list and in Screen Rant’s eight-item sequence. Wikipedia later cited the article to restore them. The labels quote the list, not dialogue from the film. Cropped, tinted and combined under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "jesse.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jesse_Eisenberg_2009.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Jesse_Eisenberg_2009.jpg",
+        "credit": "Steve Rogers · Jesse Eisenberg at Fantastic Fest, 2009 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "file": "woody.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Woody_Harrelson_2009.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Woody_Harrelson_2009.jpg",
+        "credit": "Steve Rogers · Woody Harrelson at Fantastic Fest, 2009 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Rule 34 added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=415866924&oldid=415339006"
+      },
+      {
+        "label": "Rule 49 added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=437260107"
+      },
+      {
+        "label": "The list before Screen Rant",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=852146213"
+      },
+      {
+        "label": "Screen Rant (Tamara Jude)",
+        "url": "https://web.archive.org/web/20200606203616/https://screenrant.com/zombieland-behind-scenes-details-making-trivia/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=960266964&oldid=960265675"
+      }
+    ]
+  },
+  "originals": {
+    "jesse.jpg": "14abe5e80afb82841c4c6f7f03bfc55c924d9d030d5b4d9a590bdf8e4d2d4b4e",
+    "woody.jpg": "fa4461ea5284f7b0247a0232cfbbc387a1687325a9d5e5026890c0596d4787fd"
+  },
+  "outputs": {
+    "small": "a354287e0c972e2164d312bf3e106741b1df15b8e62b6f38b49be653a906a973",
+    "card": "8b05d86afa38f9e1b3e0eebf23cbfef8ed1646125b568372b8ba5abbe93fba18",
+    "large": "34e40e97f6662e30d41701554d650778a6d4a1185ff9a0d641e99dac4356741c"
+  }
+}

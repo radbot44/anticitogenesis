@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0034",
+  "copy": {
+    "authentic": true,
+    "alt": "A Go-Tarts print ad and its enlarged package detail sit beside “2008?” The year appeared on Wikipedia in 2009 and on Mashed in 2024.",
+    "caption": "A Go-Tarts advertisement reproduced by Mashed, cropped twice to show the original layout and the package. Wikipedia gave 2008 as the last year for Go-Tarts in a 2009 edit. Mashed repeated the date in 2024. The ad shows the product but does not date its disappearance.",
+    "sources": [
+      {
+        "file": "ad.jpg",
+        "page": "https://www.mashed.com/1670724/discontinued-pop-tart-related-products-never-eat-again/",
+        "image": "https://www.mashed.com/img/gallery/discontinued-pop-tart-related-products-we-may-never-eat-again/pop-tarts-go-tarts-1727080064.jpg",
+        "credit": "Kellogg’s Go-Tarts print advertisement · image credited to SmallWorldSellers / eBay by Mashed",
+        "rights": "pending — rights in the advertisement and its reproduction require review",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Go-Tarts on sale, Taquitos.net, April 2006",
+        "url": "https://www.taquitos.net/snacks.php?snack_code=3207"
+      },
+      {
+        "label": "Wikipedia adds the end date, 2009",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=262241269&diff=prev"
+      },
+      {
+        "label": "Mashed, September 2024",
+        "url": "https://www.mashed.com/1670724/discontinued-pop-tart-related-products-never-eat-again/"
+      },
+      {
+        "label": "Wikipedia cites Mashed, 2026",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1369246842&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "ad.jpg": "b1f570144b6f161518bd198eae7181764a84d09f0428fc2801317cd01ff8d6f7"
+  },
+  "outputs": {
+    "small": "77fef595b9a0a4aee86592d21956dcc8fcc92e7a03c1f25951ca3f6fbfdbff64",
+    "card": "7db5ad0dcbf3e729702a2c3c1ce96e473045deaeea3fcacf0235ac8dc684e09a",
+    "large": "c1d1058af4334cc515683be07b7eb357f5ea025fa972a085118cabd846b4eb7f"
+  }
+}

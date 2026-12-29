@@ -1,4 +1,5 @@
 """Check the static output readers receive after Astro builds."""
+from hashlib import sha256
 from html import unescape
 import json
 from pathlib import Path
@@ -25,6 +26,16 @@ def check():
     catalog = json.loads((pages / "packs/catalog.min.json").read_text(encoding="utf8"))
     audit = documents["/packs/"]
     browser = documents["/cases/"]
+    # A local proof must never be packaged as part of the release.
+    def artwork_files(folder):
+        return {p.relative_to(folder) for p in (folder / "artwork").rglob("*") if p.is_file()}
+
+    released = artwork_files(ROOT / "public")
+    if artwork_files(pages) != released:
+        raise ValueError("Unexpected or missing artwork in release")
+    for name in released:
+        if sha256((pages / name).read_bytes()).digest() != sha256((ROOT / "public" / name).read_bytes()).digest():
+            raise ValueError(f"Changed artwork in release: {name}")
     if any('id="' + row["cito_id"] + '"' not in audit for row in catalog["entries"]):
         raise ValueError("Missing claim in audit log")
     if 'name="status"' not in browser or 'name="finding"' not in browser:
@@ -41,6 +52,19 @@ def check():
         html = documents["/cases/" + slug + "/"]
         if case["sha256_fingerprint"] not in html or case["red_team_audit"]["review_id"] not in html:
             raise ValueError(f"{key}: missing evidence record")
+        art = ROOT / "public/artwork" / key
+        if art.exists():
+            record = json.loads((art / "record.json").read_bytes())
+            for size, checksum in record["outputs"].items():
+                url = f"/artwork/{key}/{size}.webp?v={checksum[:12]}"
+                if url not in html or url not in browser or not (pages / "artwork" / key / f"{size}.webp").is_file():
+                    raise ValueError(f"{key}: missing reader artwork {size}")
+            links = [source["page"] for source in record["copy"]["sources"]]
+            links.extend(source["license"] for source in record["copy"]["sources"] if "license" in source)
+            links.extend(evidence["url"] for evidence in record["copy"]["evidence"])
+            decoded = unescape(html)
+            if any(link not in decoded for link in links):
+                raise ValueError(f"{key}: missing artwork credit, license or evidence")
         if key in aliases:
             old = "/cases/" + case["slug"] + "/"
             target = "/cases/" + slug + "/"

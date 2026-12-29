@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0090",
+  "copy": {
+    "authentic": true,
+    "alt": "Hands hold a red Etch A Sketch next to a quiz annotation asking whether it became the Kansas state toy in 1960.",
+    "caption": "The answer to question five in a Mercury News quiz matched Wikipedia’s Kansas entry, right down to 1960. The quiz supplied no law or resolution for the designation. That year also marks the toy’s U.S. debut. Kathy Knorr’s 2014 photo is cropped to the toy and hands. The collage is shared under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Etch_A_Sketch.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Etch_A_Sketch.jpg/960px-Etch_A_Sketch.jpg",
+        "file": "toy.jpg",
+        "credit": "Kathy Knorr · Etch A Sketch, 2014 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · Kansas row before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=416323019"
+      },
+      {
+        "label": "Wikipedia · row removal",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1307760288"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=206374554&oldid=195940721"
+      },
+      {
+        "label": "The Mercury News (Paul Paquet)",
+        "url": "https://web.archive.org/web/20170410050914/http://www.mercurynews.com/2011/03/04/trivia-bits-he-started-the-billionaire-mens-club-2/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=774626867&oldid=700864046"
+      }
+    ]
+  },
+  "originals": {
+    "toy.jpg": "883336d734ddd9bdadace0ba80d5e20a0cda28c46b1dfa2a06e75824cbc54180"
+  },
+  "outputs": {
+    "small": "4ca4d011035be84bd183dc5e036eedabd2a9d57f00171b4412ab799ed5ebc7d3",
+    "card": "62018153c725a1b2f7e598888e3ec68c17ac3d1fafeb0c06d624e1053d5409b8",
+    "large": "652b19e2d487f6451ea3f66adf5edbb835a617ccb0d1a8d034d6a03f469c4089"
+  }
+}

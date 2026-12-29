@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0013",
+  "copy": {
+    "authentic": true,
+    "alt": "A striped Piper plays beneath a handwritten inscription in a painted landscape. A quote from Betty’s Art reads “research from the internet”.",
+    "caption": "Betty’s Art introduced its account with “According to my research from the internet”. The words “children dressed in white” had appeared on Wikipedia in 2003. The blog became a footnote in 2025. The cropped sixteenth-century painting illustrates the legend. The passage describes Hans Dobbertin’s much later reconstruction of the lost window.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Pied_piper.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Pied_piper.jpg",
+        "file": "piper.jpg",
+        "credit": "Augustin von Moersperg, scan from Abe Kinya’s 1988 volume · Wikimedia Commons",
+        "rights": "Public domain · historical painting",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s 2003 description",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1368443&diff=prev"
+      },
+      {
+        "label": "Wording before the blog post",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1001659032"
+      },
+      {
+        "label": "Betty’s Art, February 2021",
+        "url": "https://www.guobetty.com/blog/2021/2/6/pied-piper-of-hamelin"
+      },
+      {
+        "label": "Working citation, April 2025",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1283856885&oldid=1283856848"
+      },
+      {
+        "label": "Replacement source",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391540060&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "piper.jpg": "0bdfc14c499ae131e0b02227acdc053f1dac7bf53e8b13d6495869f4467f80d5"
+  },
+  "outputs": {
+    "small": "bed79edeba0b72711a1e4c76c9cdc2153e5378d13ea9251adc267c0b9322aa21",
+    "card": "e535d519b86e1f4d9ac323662d9e1be7121fc1df0ea35484dd7f5fa49aa89de9",
+    "large": "2f1a76a25a6b4dbce58f8188d759897d9be609e260faa2dbf8d546be49b7c963"
+  }
+}

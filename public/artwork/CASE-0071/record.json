@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0071",
+  "copy": {
+    "authentic": true,
+    "alt": "Gex peers over his sunglasses beside a disputed sales figure for the series, “Over 15 million?”",
+    "caption": "Wikipedia claimed the Gex games had sold over 15 million copies. PlayStation Universe repeated the number, and Wikipedia cited it before removing the claim in 2024. Sales of the first game alone cannot establish the series total. The cropped artwork promotes the later Gex Trilogy release.",
+    "sources": [
+      {
+        "page": "https://store.playstation.com/en-us/concept/10014230/",
+        "file": "art.png",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1219/4e35e36da005d95ca1cce78aff5d1d37cf8c639220e2e8fb.png",
+        "credit": "Gex Trilogy · PlayStation Store, Clear River Games AB · © 2025 Square Enix, Ltd.",
+        "rights": "Copyrighted promotional artwork. Editorial reuse and adaptation pending.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · removal of sales figure",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1204385279&oldid=1200720456"
+      },
+      {
+        "label": "Gex Trilogy · copyright credit",
+        "url": "https://store.steampowered.com/app/3183970/GEX_Trilogy/"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=340227073&oldid=338733513"
+      },
+      {
+        "label": "PlayStation Universe (Michael Harradence)",
+        "url": "https://web.archive.org/web/20150923172633/http://www.psu.com/feature/12094/Inside-PlayStation-Network---Gex"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=682858267&oldid=675773853"
+      }
+    ]
+  },
+  "originals": {
+    "art.png": "a724509a0ff3d7aa4876d57bdeef682eadde34f78d9351a8bdca0352fe4b0485"
+  },
+  "outputs": {
+    "small": "877c86de1263165a75905264a21f066e5bf2b20e7f63a04047aef44b6a9eb27b",
+    "card": "2642089d7ac9e49acfeda46850af80943491a3ce34761e2926dfc195079c566a",
+    "large": "d5163024c71a7df4318dcab6127985bd32025fa3a9d1442f581d9dcd6e0446fc"
+  }
+}

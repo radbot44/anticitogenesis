@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0160",
+  "copy": {
+    "authentic": true,
+    "alt": "Marvin Benard wears a Giants jersey at FanFest. A scoreboard compares the three MLB teams in TVOvermind with one in the official record.",
+    "caption": "TVOvermind listed three major league clubs in a profile of Maurice Benard. His cousin Marvin’s Wikipedia page had three club headings, but MLB records put all 891 regular-season games with San Francisco. The crop isolates Marvin at Giants FanFest in 2018. The score graphic compares team counts. Collage licensed under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "fanfest.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:SF_Giants_FanFest_2018_-_Gorkys_Hernandez%2C_Marvin_Benard%2C_Tito_Fuentes_(40173740602).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/SF_Giants_FanFest_2018_-_Gorkys_Hernandez%2C_Marvin_Benard%2C_Tito_Fuentes_%2840173740602%29.jpg/1920px-SF_Giants_FanFest_2018_-_Gorkys_Hernandez%2C_Marvin_Benard%2C_Tito_Fuentes_%2840173740602%29.jpg",
+        "credit": "scorpiotiger · SF Giants FanFest 2018 · Flickr via Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Marvin Benard’s career headings",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=894532810"
+      },
+      {
+        "label": "TVOvermind profile of Maurice Benard",
+        "url": "https://www.tvovermind.com/fun-facts-about-general-hopsitals-emmy-winning-maurice-benard/"
+      },
+      {
+        "label": "MLB Baseball Savant, regular-season batting",
+        "url": "https://baseballsavant.mlb.com/savant-player/marvin-benard-110847"
+      },
+      {
+        "label": "Wikipedia cites the profile",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=903370926"
+      }
+    ]
+  },
+  "originals": {
+    "fanfest.jpg": "1443a697319bf7c1f23e3a8428af3dcf7e912f17843976b76b5fe4f3fc867acb"
+  },
+  "outputs": {
+    "small": "ef55478bd95efe7cc98acd0db6a09e0684b986fef9a110971ad82882cfc0e0d8",
+    "card": "f704f95b181cc995f2b869c1c514b89a60fc65055d839edbeb18b91dc7664705",
+    "large": "50cd60f667c11b75d48e16f04d00fc3da9091b5a0861e38cea7f9ddecbc1ea6a"
+  }
+}

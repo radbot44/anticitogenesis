@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0017",
+  "copy": {
+    "authentic": true,
+    "alt": "Lou Gramm at a microphone. A looping arrow carries a Las Vegas Sun reference from “Reunion” to “Mr. Moonlight.”",
+    "caption": "The Las Vegas Sun link followed a reunion story on Wikipedia. Grunge credited the paper for a different detail about the release of Mr. Moonlight. Wikipedia later cited Grunge for “One Dream,” a genuine soundtrack credit. David Spencer photographed Gramm with Foreigner in Portland, Maine, in 1979. Cropped, color adjusted and annotated under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "gramm.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lou_Gramm_1979_8x10.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lou_Gramm_1979_8x10.jpg",
+        "credit": "David Spencer (Misterweiss) · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "“One Dream” enters Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=666562930&diff=prev"
+      },
+      {
+        "label": "The surrounding 1990s paragraph",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=971548071"
+      },
+      {
+        "label": "Grunge",
+        "url": "https://www.grunge.com/235631/the-real-reason-singer-lou-gramm-quit-foreigner/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1004271662&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "gramm.jpg": "7e965d927fef49d91742f95b683bdd2b99566f416cacb6c7e828314293bcbd14"
+  },
+  "outputs": {
+    "small": "3932a86ea03ad340fd8086a9a6768b98bed12627af03a5fce84010190fbb62df",
+    "card": "23b095cd3ae67dde2d9a55ca3248cbcd5ffb9238274c71119ed6b32fb91fb400",
+    "large": "62c267151c51fa095c434e196d69376003e72ccde65b4a8890117b3601ff80bd"
+  }
+}

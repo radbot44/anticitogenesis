@@ -1,6 +1,7 @@
 ---
 import {render} from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Artwork from '../../components/Artwork.astro';
 import LineageLoop from '../../components/LineageLoop.astro';
 import NucleotideStrip from '../../components/NucleotideStrip.astro';
 import Evidence from '../../components/Evidence.astro';
@@ -55,6 +56,7 @@ const evidence=[...rows,...bridges];
         <a href="#finding">{humanizeVerdict(l.verdict)} ↓</a>
       </div>
       <Share story={s}/>
+      {s.art && <Artwork story={s}/>}
     </header>
 
     <section id="paper-trail" class="section">

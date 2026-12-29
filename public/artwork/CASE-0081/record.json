@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0081",
+  "copy": {
+    "authentic": true,
+    "alt": "A proofreader’s caret inserts “of” into “University Central Florida” above a night view of Millican Hall and the campus pond.",
+    "caption": "A biographical passage about Zuhair Nashed names the University of Central Florida twice. Wikipedia and a later GEM tribute both drop “of” the second time. The insertion above the line is editorial. Kelly Daacon photographed Millican Hall and the reflection pond in 2006. Crop and annotations under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "campus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:UCF_Campus_Pond.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/UCF_Campus_Pond.jpg",
+        "credit": "Kelly Daacon, Millican Hall and Reflection Pond at UCF · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=737623824"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1334536443"
+      },
+      {
+        "label": "GEM · Willi Freeden’s tribute",
+        "url": "https://link.springer.com/article/10.1007/s13137-026-00292-9"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1387356912&oldid=1334536443"
+      }
+    ]
+  },
+  "originals": {
+    "campus.jpg": "a784b318834878a72b36d254d677006bc5e474c8ef5c2dac43498c2c17fee25a"
+  },
+  "outputs": {
+    "small": "b00aff78bb81657f88389950adfe68a7573b4a0a75dc9774cda215be5304213a",
+    "card": "8b2a463a7e1db530eafbf1e24a76197261c6308b4deaedd4ade151c54ba9f924",
+    "large": "e68ae7f2b32125ce0c630291b3dc7e1087778ceb4676e565e850d65bbacc7eef"
+  }
+}

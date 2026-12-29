@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0168",
+  "copy": {
+    "authentic": true,
+    "alt": "Raised arms on Jean Droit’s Paris 1924 poster beside the Wikipedia phrase “fallen out of use”. A citation request in 2012 becomes a reference in 2017.",
+    "caption": "The 1924 poster shows the Olympic gesture decades before the debate over its decline. The 2012 revision still carried a July 2011 request for a source. Today I Found Out linked to the article. When the explanation returned to Wikipedia in 2017, it cited that feature. The poster is cropped to the raised arms and faces. The dates on blue refer to Wikipedia.",
+    "sources": [
+      {
+        "page": "https://olympic-museum-artefacts.zetcom.net/en/collection/item/140428/",
+        "image": "https://olympic-museum-artefacts.zetcom.net/multimedia/8/multimedia-88698.large.jpg",
+        "file": "other.jpg",
+        "credit": "Jean Droit, Hachard & Cie · Paris 1924 official poster, The Olympic Museum · Photo © 2017 IOC / Grégoire Peter",
+        "rights": "Rights pending for reproduction and cropping of the museum photograph and for use of the poster outside the US.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Olympic Museum poster record",
+        "url": "https://olympic-museum-artefacts.zetcom.net/en/collection/item/140428/"
+      },
+      {
+        "label": "The tagged sentence in August 2012",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=506178823"
+      },
+      {
+        "label": "Today I Found Out and its reference list",
+        "url": "https://www.todayifoundout.com/index.php/2012/08/the-official-olympic-salute-stopped-being-popularly-used-after-wwii-due-to-strongly-resembling-the-heil-hitler-salute/"
+      },
+      {
+        "label": "Sentence restored with a footnote",
+        "url": "https://en.wikipedia.org/w/index.php?diff=800670556&oldid=799342069"
+      }
+    ]
+  },
+  "originals": {
+    "other.jpg": "ae97b7a013fafab4be60b434b77fc94e8b0c275bc4c326e6528eb143d7e05090"
+  },
+  "outputs": {
+    "small": "c7454cc5a5b4be0a7cb24849681f95704c5d718965f348b277b500fcd7f6c658",
+    "card": "4c0afad11dcacfc95c58c9f88f77761c8c7213c420c084299d2e5964c38aaa3d",
+    "large": "df6c8a96d53704145288dd1a08def1905a2f36fbf6764b31e090ad9916c15048"
+  }
+}

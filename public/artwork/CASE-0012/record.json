@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "caseId": "CASE-0012",
+  "copy": {
+    "authentic": true,
+    "alt": "Tom Selleck beside a Santa Monica lifeguard tower. A Mental Floss excerpt reads “passed on the role” above the question “But why?”",
+    "caption": "Mental Floss reports that Selleck passed on Mitch Buchannon in Baywatch. Wikipedia supplied a motive about his image that the profile never gives. The cropped Academy Awards portrait and color-adjusted beach photograph are separate. The tower illustrates the setting. Neither photo shows a casting event. Collage under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "tower.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lifeguard_tower_at_Santa_Monica_Beach,_California.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lifeguard_tower_at_Santa_Monica_Beach%2C_California.jpg",
+        "credit": "Lorie Shaull · Santa Monica Beach, 7 January 2020 · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "role": "context"
+      },
+      {
+        "file": "selleck.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tom_Selleck_1988_-_2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tom_Selleck_1988_-_2.jpg",
+        "credit": "Photo courtesy of Alan Light · Academy Awards, 29 March 1989 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s proposed motive",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=413057025"
+      },
+      {
+        "label": "Mental Floss",
+        "url": "https://www.mentalfloss.com/entertainment/tv/tom-selleck-facts"
+      },
+      {
+        "label": "Where the footnote landed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1059971842"
+      }
+    ]
+  },
+  "originals": {
+    "tower.jpg": "e314d27e94eb6e321da25210d5da346fd1209d2d85c49d9aefd3f0a3a3382981",
+    "selleck.jpg": "387088e985f664ca54fc49a6b78f4268514d8ba32831c60620f08cfe48899fad"
+  },
+  "outputs": {
+    "small": "cfc9b60c2b1620bd0a3f07b71842506a69e4f4133462b9dea0dc3f8679688bbe",
+    "card": "546d36f7a1de16272e0306ad081c9d93d6c438e4b3c60f9ec053160193a39720",
+    "large": "787b58e3bc1563982b2d9809b7d96fd8f4f1741cf1c09b2331880ec8074e65cb"
+  }
+}

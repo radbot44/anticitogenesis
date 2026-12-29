@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0053",
+  "copy": {
+    "authentic": true,
+    "alt": "Customers line up at McDonald’s in Moscow. A Monopoly game piece sits between two dates, a disputed 1987 launch in Russia and the restaurant’s 1990 opening.",
+    "caption": "The Daily Meal put Russia on the 1987 launch list. Moscow’s first McDonald’s opened in 1990. The photograph shows the queue in 1991. The cut-out Park Lane token comes from the UK promotion of 2014. Both photos are cropped and color adjusted. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "moscow.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:CCCP_1991_(4377719733).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/CCCP_1991_%284377719733%29.jpg",
+        "credit": "fdecomite · CCCP 1991, Moscow · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "file": "pieces.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mcdgamepieces.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mcdgamepieces.jpg",
+        "credit": "Dvmedis · UK McDonald’s Monopoly game pieces, 2014 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Companion article with “since 1987”",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=614127980"
+      },
+      {
+        "label": "The Daily Meal",
+        "url": "https://www.thedailymeal.com/6-things-you-didnt-know-about-mcdonalds-monopoly/"
+      },
+      {
+        "label": "First Moscow restaurant, HISTORY",
+        "url": "https://www.history.com/this-day-in-history/january-31/first-mcdonalds-opens-in-soviet-union"
+      },
+      {
+        "label": "Wikipedia citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=854902260"
+      }
+    ]
+  },
+  "originals": {
+    "moscow.jpg": "1e55ea1ef4e8d6832dd12c9bf249ac8cb1c36626e3d7b1a82505a00bf89ca1ac",
+    "pieces.jpg": "8fa72d988b22d4e5472608906bc46caa6e7d51e1a48bd0628831fe98eac76088"
+  },
+  "outputs": {
+    "small": "23a602b2905461363b26be1adb2216f110e26c6f2bf9bea056f25b374d4a6fcc",
+    "card": "8d2e5f0f82489209ca9047399dd28dcb1d36a5d0cfbda94c48311c756122d7ba",
+    "large": "666b44ad13ea6ce21fb41bd926b50f38a8159a16b29159b339d0591a4724d014"
+  }
+}

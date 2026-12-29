@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0093",
+  "copy": {
+    "authentic": true,
+    "alt": "A portrait of engineer James C. Floyd with a model jet beside a ten-day interval from the July 7, 2025 Wikipedia edit to the July 17 Aerospace America notice.",
+    "caption": "The July 7 Wikipedia edit and the July 17 Aerospace America notice both give a death date and say it went unreported at the time. The interval shown compares the two publications. The underlying date of death remains unconfirmed. Cropped, toned photograph of Floyd with an Avro Jetliner model from the magazine’s notice.",
+    "sources": [
+      {
+        "file": "floyd.jpg",
+        "image": "https://aerospaceamerica.aiaa.org/wp-content/uploads/2025/07/Jfloyd1951-copy.jpg",
+        "page": "https://aerospaceamerica.aiaa.org/aiaa-fellow-floyd-died-in-2017/",
+        "credit": "Aerospace America · American Institute of Aeronautics and Astronautics · James C. Floyd with Jetliner model, photographer uncredited",
+        "rights": "Archive photograph reproduced by AIAA. Original rights holder and reproduction permission pending",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original Wikipedia edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1299348898"
+      },
+      {
+        "label": "Aerospace America notice",
+        "url": "https://aerospaceamerica.aiaa.org/aiaa-fellow-floyd-died-in-2017/"
+      },
+      {
+        "label": "Date restored with citation",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1327337377&oldid=1327336416"
+      },
+      {
+        "label": "Citation and date removed",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1386440968&oldid=1386429293"
+      }
+    ]
+  },
+  "originals": {
+    "floyd.jpg": "04e7f84f024f2740f5e8ef1995eecd15afe2cc52e3c9a25833ea7ad71ce6b967"
+  },
+  "outputs": {
+    "small": "93a7ff2d761e0b86390c2875d993e3fb90e3065d66577d7d0270d20bc3c6a4ea",
+    "card": "fff7aed5b402bba87812b1e2804c80837241675205b370f3872fb7555122f376",
+    "large": "2d9b52f18389e2bd6b2f29d5c64b8ecc4ab73c270a3935829530971b06fef44b"
+  }
+}

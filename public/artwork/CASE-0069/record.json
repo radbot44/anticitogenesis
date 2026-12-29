@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0069",
+  "copy": {
+    "authentic": true,
+    "alt": "Roger Corman beside the red carpet at Cannes. A small change from “at Cannes” to “by Cannes?” shifts the question from venue to presenter.",
+    "caption": "A TCM essay dated 2007 places a 1998 award at Cannes. Wikipedia and Variety name the festival as presenter. The awarding body remains uncertain. The labels condense the two accounts. The cropped 1978 portrait and 2001 red carpet view come from different occasions. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "portrait.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Filmmaker_Roger_Corman%2C_portrait%2C_1978_%28cropped%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Filmmaker_Roger_Corman%2C_portrait%2C_1978_%28cropped%29.jpg",
+        "credit": "Marianna Diamos, Los Angeles Times Photographic Collection, UCLA Library · Roger Corman, 3 February 1978, cropped · Wikimedia Commons",
+        "rights": "CC BY 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "file": "cannes.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannes.Redcarpet.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Cannes.Redcarpet.jpg",
+        "credit": "Rita Molnár, Red Carpet in Cannes, 2001 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Turner Classic Movies · essay dated 2007",
+        "url": "https://www.tcm.com/articles/185014/in-the-know-fast-and-the-furious-trivia"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=426697461"
+      },
+      {
+        "label": "Variety (Richard Natale & Tim Gray)",
+        "url": "https://web.archive.org/web/20240512020254/https://variety.com/2024/film/news/roger-corman-dead-producer-independent-b-movie-1235999591/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1223891607&oldid=1223890943"
+      }
+    ]
+  },
+  "originals": {
+    "portrait.jpg": "b49e54a7c94d54af2733dd7e1179e3a3204574cb76cd1c5f26ad9d591cac6735",
+    "cannes.jpg": "299d2a58d0d93fb3df62b3132bb535928750d25f0b86c5b2288b719ed8597db3"
+  },
+  "outputs": {
+    "small": "85a7b1fa2eeb4ef97e43c79de2e37a6590c19af426b7e608eddb833caff76e76",
+    "card": "297e51bc3aa88dfa7260a05617b73f57bee7131defd1f041279acccc27529b67",
+    "large": "d8cfc6d4fbc9400490a559078a9feb16e2813c17c6c9eb20880764a0eab4223a"
+  }
+}

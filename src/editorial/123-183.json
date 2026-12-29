@@ -52,7 +52,8 @@
   },
   "CASE-0129": {
     "headline": "How a manga title became the name of a police unit",
-    "teaser": "“Mobile Armored Riot Police” appeared on the cover of Ghost in the Shell. Wikipedia gave the phrase to Section 9. A comics article repeated the new name, then became the source for it.",
+    "explanation": "The original audit below describes “Mobile Armored Riot Police” as a cover subtitle. The official gallery’s first volume shows only “The Ghost in the Shell” in English. The evidence for the longer agency name comes from the Wikipedia edit.",
+    "teaser": "“Mobile Armored Riot Police” is one translation of the Japanese title of Ghost in the Shell. Wikipedia gave the phrase to Section 9. A comics article repeated the new name, then became the source for it.",
     "subject": "Culture",
     "pattern": "Translation"
   },

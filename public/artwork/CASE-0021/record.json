@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0021",
+  "copy": {
+    "authentic": true,
+    "alt": "Andy Fletcher at his keyboard. A strip reading “tiebreaker” sits above an 81-second interval between a source request and a Far Out citation.",
+    "caption": "Andy Fletcher performing with Depeche Mode in Bilbao in 2009, cropped and brightened. Wikipedia used “tiebreaker” in 2013. Far Out repeated the term in its obituary without naming a speaker. On 27 May 2022, the request for a source lasted just 81 seconds, from 12:43:29 to 12:44:50 UTC.",
+    "sources": [
+      {
+        "file": "keys.jpg",
+        "credit": "Alberto Cabello, Bilbao BBK Live, 9 July 2009 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Andrew_Fletcher_Bilbao_BBK_Live_2009_I.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Andrew_Fletcher_Bilbao_BBK_Live_2009_I.jpg/960px-Andrew_Fletcher_Bilbao_BBK_Live_2009_I.jpg",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia adds “tiebreaker”",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=563369565&diff=prev"
+      },
+      {
+        "label": "Far Out obituary",
+        "url": "https://faroutmagazine.co.uk/depeche-mode-andy-died-aged-60-cause/"
+      },
+      {
+        "label": "Source requested, 12:43:29 UTC",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1090108126"
+      },
+      {
+        "label": "Obituary cited, 12:44:50 UTC",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1090108259&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "keys.jpg": "e6c9cb2bf2718358c4335c1a1b62909ca21d6ea05fb735029d014edab0c7e527"
+  },
+  "outputs": {
+    "small": "cd950674badbdce5171190232e115f6f9e787e7dddbc5f8ba0c160dd33b5b398",
+    "card": "baef347e7fcbd20fee9ff06160320920b122b758cf1e731039b2150b04e83206",
+    "large": "ed84a8f1e77bc00c61052e93f3cb5da032da28e7e9a12e28b11e4dbc1e1055f6"
+  }
+}

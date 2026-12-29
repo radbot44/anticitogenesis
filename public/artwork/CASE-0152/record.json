@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0152",
+  "copy": {
+    "authentic": true,
+    "alt": "Art Scholl waves from his airshow plane above an excerpt from Listverse’s eighth entry, “Top Gun Wikipedia”. A red loop points to the Wikipedia link.",
+    "caption": "The word “Wikipedia” beside Top Gun in item eight of Listverse linked straight to Art Scholl’s biography. That biography cited the list in 2015. The cropped 1984 airshow photo shows Scholl in his Super Chipmunk N13Y. He flew a different aircraft, a Pitts S-2, on the film shoot. The link is retypeset. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Art_Scholl_1984_airshow.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Art_Scholl_1984_airshow.jpg/1280px-Art_Scholl_1984_airshow.jpg",
+        "file": "scholl.jpg",
+        "credit": "Wca42 · Art Scholl at a California airshow, 1984 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Biography before Listverse",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=171418400"
+      },
+      {
+        "label": "Listverse, entry eight",
+        "url": "https://listverse.com/2007/12/07/top-10-tragic-movie-set-deaths/"
+      },
+      {
+        "label": "The link destination",
+        "url": "https://en.wikipedia.org/wiki/Art_Scholl"
+      },
+      {
+        "label": "The return citation",
+        "url": "https://en.wikipedia.org/w/index.php?diff=641524240&oldid=641460113"
+      }
+    ]
+  },
+  "originals": {
+    "scholl.jpg": "6e3612474c7aceaa9ecae7aa098554346dbc95c757ea813daf324949a34d2218"
+  },
+  "outputs": {
+    "small": "ce8a831c0ea23284c1ca10d95de5385a32255b2046047f24b642ba411fe68b90",
+    "card": "9ba0693350cb7f1f6f01f2d5b0b35c42d65af75f3be3322015eee2efa58be5b8",
+    "large": "e732a863a975ce844d457540e2437212f65179fe69db94864e4614f4f0020d59"
+  }
+}

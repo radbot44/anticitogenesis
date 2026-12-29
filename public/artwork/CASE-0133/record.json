@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0133",
+  "copy": {
+    "authentic": true,
+    "alt": "The six Pythons in costume. Two clippings compare Wikipedia’s “self-contained comedy team” with Far Out’s “self-contained team of comics.”",
+    "caption": "Wikipedia called Monty Python a “self-contained comedy team.” Far Out rearranged the phrase while making a similar argument about creative control. In 2023 the article became a footnote for that argument. The tinted crop shows the troupe in Tunisia in a publicity photo identified as 1978 on Commons.",
+    "sources": [
+      {
+        "file": "group.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:All_six_members_of_Monty_Python_in_1978.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/All_six_members_of_Monty_Python_in_1978.jpg/1280px-All_six_members_of_Monty_Python_in_1978.jpg",
+        "credit": "Monty Python publicity photo, Monastir, Tunisia · distributed by Arista Records · Wikimedia Commons, HistoricImages cvp46220",
+        "rights": "US public domain per Commons (PD-US-1978-89). Other territories pending review of publication and term.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Early description of the team",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=82774057"
+      },
+      {
+        "label": "Wikipedia in April 2021",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1016532923"
+      },
+      {
+        "label": "Far Out on George Harrison and Monty Python",
+        "url": "https://web.archive.org/web/20250728181953/https://faroutmagazine.co.uk/george-harrison-love-affair-with-monty-python/"
+      },
+      {
+        "label": "Footnote for the argument",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1187114342"
+      }
+    ]
+  },
+  "originals": {
+    "group.jpg": "3e9573d33a345ca484c23c01d45b77122f6df1dc1b5df37fece33a6aafe0d172"
+  },
+  "outputs": {
+    "small": "37d1f3316550e9119249a5c9e0cb7dcc43c9b18607d4fc42ca96f3a0a7d7c0dc",
+    "card": "e2d263d2ec5ab635c6dd11e8c3eca366b9b9078ea39295f49a8657afa3949b27",
+    "large": "8e80c266136aa97e3c563626fb5ef3d79664a90d87a576a819c252dd884f32f2"
+  }
+}

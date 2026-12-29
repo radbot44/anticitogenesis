@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0041",
+  "copy": {
+    "authentic": true,
+    "alt": "June Foray’s portrait beside a close-up of record grooves. “Karen’s voice” leads to a question about the 1969 premiere of Frosty the Snowman.",
+    "caption": "June Foray recorded Karen’s lines for Frosty the Snowman. A soundtrack can preserve a performance without establishing which voice viewers heard at the 1969 premiere. Mental Floss placed a change in the 1970 airing. Foray’s portrait is from a later studio visit. The cropped and tinted grooves are a detail of an unrelated LP. Collage under CC BY 2.0.",
+    "sources": [
+      {
+        "file": "june.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:June_Foray_(4971507788_21f4124982_n)_(cropped).jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/June_Foray_%284971507788_21f4124982_n%29_%28cropped%29.jpg/500px-June_Foray_%284971507788_21f4124982_n%29_%28cropped%29.jpg",
+        "credit": "Alan Light · June Foray visiting Chuck Jones’s studio, 1978 · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      },
+      {
+        "file": "grooves.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/12in-LP-Vinyl-Record-Macro-Grooves.jpg/960px-12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+        "credit": "Evan-Amos · 12in LP Vinyl Record Macro Grooves, 2016 · Wikimedia Commons",
+        "rights": "Public domain, released by the photographer",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia describes a later change, 2009",
+        "url": "https://en.wikipedia.org/w/index.php?diff=319609039&oldid=317975124"
+      },
+      {
+        "label": "The outstanding request for a citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=816290076"
+      },
+      {
+        "label": "Mental Floss, item 5",
+        "url": "https://www.mentalfloss.com/holidays/christmas/8-jolly-happy-facts-about-frosty-snowman"
+      },
+      {
+        "label": "The new footnote, 2018",
+        "url": "https://en.wikipedia.org/w/index.php?diff=858906515&oldid=858905912"
+      }
+    ]
+  },
+  "originals": {
+    "june.jpg": "eb9633460f6663bc16dcf673451ea9443e99e83d85e24940096ee695df756473",
+    "grooves.jpg": "0525ddc8ded27651255bf5788e3dee210c4bbcf28803fb1eab1e09c855151a91"
+  },
+  "outputs": {
+    "small": "138a5a2564161724e9932234fcf2d62ac066ee2940ef7f9f0e7fefc539ef0204",
+    "card": "d8edfca585e49094ed535fa1b6fe1a97bd2980c58feb23063f241fa8b698f9a2",
+    "large": "5816d4970fe59cc5b93f20d1e182ceaac5e40b9e0f27878cfe1acc5d79641eed"
+  }
+}

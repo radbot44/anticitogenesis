@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0002",
+  "copy": {
+    "authentic": true,
+    "alt": "Jezzine district is circled on a map of Lebanon beside a view of Jezzine town. The spelling “Kfar Ahoni” links Wikipedia in 2020 and The961 in 2021.",
+    "caption": "The961 had already given the sibling translation for Kfar Hounah. The telling detail is “Kfar Ahoni,” a spelling shared by the 2020 Wikipedia entry and the later travel feature. The map highlights the district. The cropped, color-adjusted photograph shows the town of Jezzine, elsewhere in that district. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "hills.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Jezzine.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/View_of_Jezzine.jpg",
+        "credit": "Vonwerden, View of Jezzine, 2007 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "map.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Lebanon_districts_Jezzine.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Lebanon_districts_Jezzine.png",
+        "credit": "Hanhil, Lebanon districts Jezzine, 2008 · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The961 · earlier Syriac gloss",
+        "url": "https://the961.com/en-lb/syriac-names-of-lebanese-cities"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=961886597"
+      },
+      {
+        "label": "The961",
+        "url": "https://www.the961.com/reasons-for-roadtrip-to-kfarhouna-lebanon/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1237568073&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "hills.jpg": "4d122a19bd794678b8da2c8fb6a33356b958ff2d95477195b5664571260424a0",
+    "map.png": "c35530f2ba06cf8d4660b692345938e55581f10ee6ea65bef9d94b4305b63330"
+  },
+  "outputs": {
+    "small": "aca1d92946c37478ab6cf2f56fd19539ae4114edcd46ce74fdab24e1bb79396c",
+    "card": "fa307557add3c07ae3d13d8945778e6a313109ff5e44a0692583723b3e06f4cb",
+    "large": "eb288ce83747b4d01b802914f2352bca99d7858eff828ae09a93bac7aac636d2"
+  }
+}

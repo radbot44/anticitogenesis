@@ -4,10 +4,14 @@ import { getCollection } from 'astro:content';
 import catalog from '../../public/packs/catalog.min.json';
 
 import snapshot from '../../public/observations.json';
+import {publishedArt} from './artwork.mjs';
 import {groupInvestigations} from './investigations.mjs';
 import { editorial, sourceDomain } from './editorial.mjs';
 import { observation } from './observations.mjs';
 
+// Only the separate local proof build supplies inspected proposals.
+declare const __ARTWORK_PROOFS__: Record<string, ReturnType<typeof publishedArt>>;
+const proofs = typeof __ARTWORK_PROOFS__ === 'undefined' ? {} : __ARTWORK_PROOFS__;
 const copy = editorial(process.cwd());
 
 export function publication(entry: any) {
@@ -27,6 +31,7 @@ export async function getHomeCases() {
     return {
       entry,
       ...publication(entry),
+      art: publishedArt(process.cwd(), ledger.case_id) ?? proofs[ledger.case_id],
       edited: Boolean(row),
       explanation: row?.explanation,
       collections: row?.collections ?? [],

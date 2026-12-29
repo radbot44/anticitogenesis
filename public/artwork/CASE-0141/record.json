@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0141",
+  "copy": {
+    "authentic": true,
+    "alt": "A framed concert photo shows Jarrad Morrice on guitar with Airbourne on 27 August 2022. The date sits between April’s Wikipedia edit and November’s rock feature.",
+    "caption": "Wikipedia named Jarrad Morrice in April. A photograph dated 27 August shows him playing with Airbourne before Classic Rock History published its account in November. The concert establishes an appearance, leaving the exact handover date open. The collage repeats a tinted guitar detail from the photo and is licensed under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:JarradMorrice.png",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/JarradMorrice.png/330px-JarradMorrice.png",
+        "file": "morrice.png",
+        "credit": "Maks215 · Jarrad Morrice playing with Airbourne, 27 August 2022 · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "evidence",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "April lineup edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1085037533&oldid=1082654591"
+      },
+      {
+        "label": "Concert photograph and date",
+        "url": "https://commons.wikimedia.org/wiki/File:JarradMorrice.png"
+      },
+      {
+        "label": "November profile by Millie Zeiler",
+        "url": "https://www.classicrockhistory.com/top-10-airbourne-songs/"
+      },
+      {
+        "label": "July 2023 citation",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1166082353&oldid=1166029613"
+      }
+    ]
+  },
+  "originals": {
+    "morrice.png": "c47b2b4bd0c0b2d7c565853262f9f7a5321f053ef2265d4baa475aa63db75123"
+  },
+  "outputs": {
+    "small": "b7b3911899baac77d3ebce6754a58669bcdf489d5d501400ffc6a37c5729a1db",
+    "card": "f33f5aefdbeace28c2a11a76039c1a5d1c794b4a6effcff44550863029f68a79",
+    "large": "649b308464f88952fa094d04b201b6fa5488f0312f72a6e68f5d1f47701a686a"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0100",
+  "copy": {
+    "authentic": true,
+    "alt": "Devendra Banhart and Joanna Newsom in separate concerts. Wikipedia lists Banhart, Newsom, Vetiver. American Songwriter switches the first two names and keeps Vetiver last.",
+    "caption": "Both accounts of New Weird America trace the term from David Keenan to Greil Marcus, then pick the same three acts. The lists shorten the names but preserve each order. The cropped photos show Devendra Banhart in Dallas in 2017 and Joanna Newsom in Gateshead in 2007. Vetiver appears only in the lists. Collage licensed under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "banhart.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Devendra.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Devendra.jpg/960px-Devendra.jpg",
+        "credit": "Cal Quinn · Devendra Banhart, Granada Theater · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "file": "newsom.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Joanna_Newsom_at_The_Sage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Joanna_Newsom_at_The_Sage.jpg/1280px-Joanna_Newsom_at_The_Sage.jpg",
+        "credit": "Conor Lawless · JoannaNewsom, The Sage · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The three acts on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1036314570"
+      },
+      {
+        "label": "Wikipedia before the explainer",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1225088215"
+      },
+      {
+        "label": "American Songwriter",
+        "url": "https://americansongwriter.com/microgenres-101-the-pioneers-of-freak-folk-and-new-weird-america/"
+      },
+      {
+        "label": "Citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1333598929"
+      }
+    ]
+  },
+  "originals": {
+    "banhart.jpg": "57d6f9547eb4d83bc68c9f32f6e78500a1a97238a18c580a037c1e1a8253ec90",
+    "newsom.jpg": "079204769b57e449c073c6e5c1eae0a8b73e9c9b3f7d36d50f14f1f69f11e67e"
+  },
+  "outputs": {
+    "small": "0312c5d3a584e87b8d7f8fb5263cade79f4f78bcb2e0f963e63c024acc3747ae",
+    "card": "3d82328e3ded4a61259608ef088638e1af91f4533131c2369eee1c0c1707c843",
+    "large": "efbf75e926a88329a7f61bfafc9b433b978f3003ed8adb50832e281e8416108a"
+  }
+}

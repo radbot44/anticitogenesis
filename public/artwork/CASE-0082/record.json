@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0082",
+  "copy": {
+    "authentic": true,
+    "alt": "Three library RFID tags overlap a note quoting “recent surveys” and asking which surveys found no staff cuts.",
+    "caption": "Which surveys found no North American library that cut staff because it adopted RFID? Wikipedia and an October 2013 Shanlax paper used the same phrase. Neither named the surveys. The photograph of library tags, uploaded in 2006, is rotated and tinted for this collage.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:RFID_Tags.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/RFID_Tags.jpg/960px-RFID_Tags.jpg",
+        "file": "subject.jpg",
+        "credit": "Grika · Types of RFID tags used in libraries · Wikimedia Commons",
+        "rights": "CC BY 2.5",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · initial survey claim",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=107340493"
+      },
+      {
+        "label": "Wikipedia · revised wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=574822532"
+      },
+      {
+        "label": "Shanlax · October 2013",
+        "url": "https://www.researchgate.net/publication/259854363_Implementation_of_RFID_Technology_In_Library_-_Book_Exhausting_and_Retrieval_For_Readers"
+      },
+      {
+        "label": "Wikipedia · journal citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1014801359"
+      },
+      {
+        "label": "Wikipedia · reference removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1365471431"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "4d748d347fe4b7a9e84f154a6d4d343445fd60d2a791031598b568ddbb5cbe10"
+  },
+  "outputs": {
+    "small": "f63e8c3b4827fd388efc82ccaeca3ac3b0a73292710024867e3ca058a52ed242",
+    "card": "bc03732321c70f7282c95c3c776e40787425c816645c0f631030f604c16cd4e3",
+    "large": "7300700f0db1d0c022ac9fa7f0a1d93123fd17b5b02cfcf74eac7d2277fa95ba"
+  }
+}

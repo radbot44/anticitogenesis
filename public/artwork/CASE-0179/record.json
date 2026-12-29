@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0179",
+  "copy": {
+    "authentic": true,
+    "alt": "An angled photo of a red Routemaster beside matching excerpts from Wikipedia and Vintage Everyday. Each says “road or rail track.”",
+    "caption": "In 2007 the definition ended at “road.” By 2022 Wikipedia had added “or rail track.” Vintage Everyday repeated the longer wording in 2023 and became a Wikipedia reference in 2025. The photograph shows a parked museum bus at Amersham. The tilt comes from the layout, with no test or angle measurement depicted.",
+    "sources": [
+      {
+        "file": "rm1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Routemaster_RM1_A.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Routemaster_RM1_A.jpg/1280px-Routemaster_RM1_A.jpg",
+        "credit": "Oxyman · London Transport Museum’s preserved Routemaster prototype RM1 at Amersham Heritage Open Day, 14 September 2008 · Wikimedia Commons",
+        "rights": "CC BY 2.5",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original definition",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=176980272"
+      },
+      {
+        "label": "The longer wording in 2022",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1094295023"
+      },
+      {
+        "label": "Vintage Everyday’s 2023 feature",
+        "url": "https://www.vintag.es/2023/06/double-decker-tilt-test.html"
+      },
+      {
+        "label": "The 2025 citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1323954005"
+      }
+    ]
+  },
+  "originals": {
+    "rm1.jpg": "806e6bee1cff645fe672a3c275f8a2e7b10b1f0e7c03342ca16a2f040cd1c198"
+  },
+  "outputs": {
+    "small": "e12892567f07f29d38de617864b4a4697b3a41378ad6f5098bc395f74e56ef8f",
+    "card": "eeb712294fe52e470770d57d351deb007a2102b8ec5f7629dee8b382de46c95b",
+    "large": "1661284a7ada72a3c45f37af2691413c9bc530b2b0cfd241d336652414705717"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0163",
+  "copy": {
+    "authentic": true,
+    "alt": "A blank VHS cassette with two editorial excerpts about CZW. Wikipedia says “trying to join CZW” and WhatCulture says “make links with CZW.”",
+    "caption": "Both accounts of Ring of Honor’s founding describe an approach to Combat Zone Wrestling. RF Video already had a tape-distribution relationship with CZW. The cropped photograph shows a blank TDK cassette from 2016 as an example of the format. The two excerpts are editorial annotations.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:VHS-Video-Tape-Top-Flat.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/VHS-Video-Tape-Top-Flat.jpg/1280px-VHS-Video-Tape-Top-Flat.jpg",
+        "file": "tape.jpg",
+        "credit": "Evan-Amos · VHS-Video-Tape-Top-Flat, 21 November 2016 · Wikimedia Commons",
+        "rights": "Public domain dedication by the photographer",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Earlier wording without CZW",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=142366535"
+      },
+      {
+        "label": "CZW clause added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=537991019"
+      },
+      {
+        "label": "WhatCulture, page 3",
+        "url": "https://web.archive.org/web/20250812132448/https://whatculture.com/wwe/10-things-you-didnt-know-about-ring-of-honor?page=3"
+      },
+      {
+        "label": "Reference moved to the sentence",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1055580419&oldid=1055430025"
+      }
+    ]
+  },
+  "originals": {
+    "tape.jpg": "372908976db2105827baad1ba3aa308d7353ca38c028d3922419c56500422908"
+  },
+  "outputs": {
+    "small": "f46b8d55128843fe0334614362164797327708ec7f567dd072a44f2375002f3b",
+    "card": "2741188ea3fc103068e9ed2643b7e1c469825148ccc92afa0e2c8cd1dc759d41",
+    "large": "81c035883408aa069450e7c942dfcdc306abb606f9e3725b0139614cd70b0e6c"
+  }
+}

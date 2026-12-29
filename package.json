@@ -6,6 +6,9 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
+    "art": "node scripts/artwork/cli.mjs",
+    "art:desk": "node scripts/artwork/desk.mjs",
+    "art:preview": "astro build --config scripts/artwork/preview.config.mjs",
     "editorial:report": "node scripts/editorial-report.mjs",
     "dataset": "node scripts/dataset.mjs",
     "test:browser": "node scripts/check-browser.mjs",

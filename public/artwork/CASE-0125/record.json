@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0125",
+  "copy": {
+    "authentic": true,
+    "alt": "Andrew Carnegie Whitfield’s portrait and a Taylor Cub with a source credit from Historic Mysteries.",
+    "caption": "Whitfield’s portrait is from the Charley Project. The San Diego Air & Space Museum photograph shows a different Taylor Cub, NC-19240, from a Miles Blaine negative. The clipping quotes the source list at Historic Mysteries.",
+    "sources": [
+      {
+        "file": "cub20.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:01_00095440_SDASM_Aircraft_Image_-_Taylor_Cub_J-2_(copy),_NC-19240,_Grande_Vista,_San_Diego_Flying_Club_-684_original_negative_Miles_Blaine_(53959084385).jpg",
+        "credit": "Miles Blaine · San Diego Air & Space Museum Archives",
+        "rights": "No known restrictions · pending review",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/01_00095440_SDASM_Aircraft_Image_-_Taylor_Cub_J-2_%28copy%29%2C_NC-19240%2C_Grande_Vista%2C_San_Diego_Flying_Club_-684_original_negative_Miles_Blaine_%2853959084385%29.jpg",
+        "role": "context"
+      },
+      {
+        "file": "plane7.jpg",
+        "page": "https://charleyproject.org/case/andrew-carnegie-whitfield",
+        "credit": "Whitfield portrait · The Charley Project",
+        "rights": "Copyright · pending review",
+        "image": "https://charleyproject.org/wp-content/uploads/2017/10/whitfield_andrew7.jpg",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=88743455"
+      },
+      {
+        "label": "Historic Mysteries",
+        "url": "https://www.historicmysteries.com/aerial-disappearances/"
+      }
+    ]
+  },
+  "originals": {
+    "cub20.jpg": "4f117f1647cf1d0b58f64531fec8433f9e33e3a553f812319ea20ba1d0fcdd05",
+    "plane7.jpg": "4858483274578185ca0609672490d53e2cd79aed1cf2e68cedafab2236cbf1f7"
+  },
+  "outputs": {
+    "small": "53d30e2dae0e30fdd9dccf15910271deabbdcc900649482307380bdcc6c19d25",
+    "card": "de1b9630515b508f50d90f2657383e837ba6abc535f918370ab61d0e8508b7c6",
+    "large": "e84d3884a0e92c9841e478d1c491b393270e97459cc3755da7f2640a2b2d8ce1"
+  }
+}

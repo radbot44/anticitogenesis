@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0144",
+  "copy": {
+    "authentic": true,
+    "alt": "A 1979 band photograph of X alongside two 1993 Modern Rock chart positions, 15 for Country at War and 26 for New Life.",
+    "caption": "Billboard printed these positions in June and August 1993, fifteen years before Wikipedia paired the songs. The numbers alone leave ClassicRockHistory’s source open. George Rose’s 1979 photograph shows an earlier X lineup. The image is cropped and toned.",
+    "sources": [
+      {
+        "file": "x.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:X1979LA.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/X1979LA.jpg",
+        "credit": "George Rose, Los Angeles Times · X, 28 October 1979 · UCLA Library via Wikimedia Commons",
+        "rights": "CC BY 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Billboard, 26 June 1993, printed page 82",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1993/BB-1993-06-26.pdf#page=78"
+      },
+      {
+        "label": "Billboard, 21 August 1993, printed page 72",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1993/BB-1993-08-21.pdf#page=112"
+      },
+      {
+        "label": "Wikipedia pairs the songs",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=251908076"
+      },
+      {
+        "label": "ClassicRockHistory.com",
+        "url": "https://www.classicrockhistory.com/top-10-x-songs-musical-group/"
+      },
+      {
+        "label": "Citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1374701874"
+      }
+    ]
+  },
+  "originals": {
+    "x.jpg": "bc7849ffe96cd3c18da105d6afe8e9a5f51ed0a96cbb10e3282dd2fea5d2d3a6"
+  },
+  "outputs": {
+    "small": "c240e8d5d8868423537986de29d76135d2aa2841039776ebe0221645af980028",
+    "card": "b938f15ad005f924152fdb2b65dc2e239edf7edbc8e696d2778dc1dad37de0fe",
+    "large": "5e56d6088d3e88ba44828e5692d02d44a9e6fd012511f24fbb99ed24efd1e4e1"
+  }
+}

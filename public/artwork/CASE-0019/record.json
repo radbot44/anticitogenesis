@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0019",
+  "copy": {
+    "authentic": true,
+    "alt": "Jack White at a microphone beside two worm gear saw credits. The record sleeve names Muldoon and Wikipedia’s 2013 edit names White.",
+    "caption": "The Upholsterers’ 2000 single credits Brian Muldoon with the worm gear saw. A 2013 Wikipedia edit assigned it to Jack White. This crop shows White performing with the White Stripes in Tokyo in 2000. Cropped and contrast-adjusted collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "live.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:White_Stripes_bw_at_Shinjuku_Jam_in_Tokyo_2000.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/White_Stripes_bw_at_Shinjuku_Jam_in_Tokyo_2000.jpg/960px-White_Stripes_bw_at_Shinjuku_Jam_in_Tokyo_2000.jpg",
+        "credit": "Masao Nakagami · The White Stripes, Shinjuku Jam, Tokyo, 28 October 2000 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Detroit Institute of Arts · 2000 single, 2009.68",
+        "url": "https://dia.org/collection/upholsterers-makers-high-grade-suites/100325"
+      },
+      {
+        "label": "Earlier allocation of the saw",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=525100700"
+      },
+      {
+        "label": "The 2013 edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=534421656"
+      },
+      {
+        "label": "Far Out’s account",
+        "url": "https://faroutmagazine.co.uk/revisit-jack-white-pre-fame-band/"
+      },
+      {
+        "label": "Credit restored",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391578065"
+      }
+    ]
+  },
+  "originals": {
+    "live.jpg": "ee84803b7c10eeefde45195469dfc2e42937b03e2be3f9152d19e925e99d4a21"
+  },
+  "outputs": {
+    "small": "040678f1aa589477098610a7af55401f39ed9b098e4c046d2f375d07d480e6ea",
+    "card": "b6b5e02426c7710071bbf2e288cfce1c2982bd8d8c262bcc0fd5b434eaf13d89",
+    "large": "5203e0c88d5cf090eedd54f1d490f6d3ee60a71d512abf67c1db9f04e05f84c1"
+  }
+}

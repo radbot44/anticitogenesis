@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0180",
+  "copy": {
+    "authentic": true,
+    "alt": "A nesting ostrich holds her head high above the grass. Beside her, Wikipedia’s “mound of earth” becomes “mound of dirt” in Today I Found Out.",
+    "caption": "Both accounts invoke heat haze to explain how a prone ostrich might look from a distance. The blog changed “earth” to “dirt” and listed Wikipedia among its references. Joachim Huber photographed a female on her nest in the Serengeti. Her neck is upright, so this picture illustrates the species only. Cropped, color-adjusted photograph and collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "bird.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-Serengeti%2C_Tanzania_-female_on_nest-8.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Struthio_camelus_-Serengeti%2C_Tanzania_-female_on_nest-8.jpg",
+        "credit": "Joachim Huber, Serengeti, Tanzania, 26 February 2007 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=41043748"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=378351607"
+      },
+      {
+        "label": "Today I Found Out",
+        "url": "https://www.todayifoundout.com/index.php/2010/08/ostriches-dont-hide-their-heads-in-the-sand/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=521769482&oldid=521225282"
+      }
+    ]
+  },
+  "originals": {
+    "bird.jpg": "c126ffa37877b0e9013f811521a451fc944a096637b73f3eb8044d4981fe9880"
+  },
+  "outputs": {
+    "small": "3768fab7b8adb4dbe271be17f65389c5ac1850f5a3b57ffafc3416931b9c0b12",
+    "card": "5d72481598a30d176b824bdcdeb2ba36c95a4a174154f54fd56f49e45dfcf1d6",
+    "large": "ad51e214645c10c1c17b75381c11efbf89a021b5897b4a69a9bdf76078f6794b"
+  }
+}

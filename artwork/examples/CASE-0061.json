@@ -1,0 +1,26 @@
+{
+  "authentic": true,
+  "alt": "A photograph of a Cheez-It on a drafting grid showing the disputed dimensions.",
+  "caption": "HorsePunchKid photographed this Cheez-It in 2005. The photo has been cropped and color adjusted. The annotation compares the published dimensions. It is not a measurement of the photograph. This card image is shared under CC BY-SA 3.0.",
+  "sources": [
+    {
+      "file": "cracker20.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:DSCF3525_cheezit_macro_sm.jpg",
+      "credit": "HorsePunchKid · Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/DSCF3525_cheezit_macro_sm.jpg",
+      "role": "subject",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Wikipedia edit",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=15706914"
+    },
+    {
+      "label": "Mashed",
+      "url": "https://www.mashed.com/155875/the-untold-truth-of-cheez-it-crackers/"
+    }
+  ]
+}

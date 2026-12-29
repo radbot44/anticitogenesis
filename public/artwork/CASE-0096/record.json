@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0096",
+  "copy": {
+    "authentic": true,
+    "alt": "A historic view of Creditanstalt in Vienna above the words “major propaganda opportunity.” An October 2022 snapshot lacks the phrase. A February 2023 snapshot includes it.",
+    "caption": "The Rothschild Archive’s account of Nazi propaganda following the bank crisis shares these words with Wikipedia. The guide’s October 4, 2022 snapshot lacks the passage. It appears in the February 2, 2023 snapshot. The publication day and the source of the wording remain uncertain. This cropped and tinted view of Creditanstalt dates from around 1900, before the crisis.",
+    "sources": [
+      {
+        "file": "amhof.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Creditanstalt_(Am_Hof_6,_Vienna),_ca._1900_(2).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Creditanstalt_%28Am_Hof_6%2C_Vienna%29%2C_ca._1900_%282%29.jpg",
+        "credit": "C. Ledermann jun. · Creditanstalt, Am Hof 6, Vienna, circa 1900 · Wikimedia Commons",
+        "rights": "CC0 1.0",
+        "role": "context",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The March 2014 wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=600114890&oldid=599200850"
+      },
+      {
+        "label": "The December 2014 phrase",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=639599508"
+      },
+      {
+        "label": "October 2022 snapshot",
+        "url": "https://web.archive.org/web/20221004024152/https://guide-to-the-archive.rothschildarchive.org/the-vienna-banking-house/depts/the-creditanstalt"
+      },
+      {
+        "label": "February 2023 snapshot",
+        "url": "https://web.archive.org/web/20230202134334/https://guide-to-the-archive.rothschildarchive.org/the-vienna-banking-house/depts/the-creditanstalt"
+      },
+      {
+        "label": "The Rothschild Archive",
+        "url": "https://web.archive.org/web/20230311210105/https://guide-to-the-archive.rothschildarchive.org/the-vienna-banking-house/depts/the-creditanstalt"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1144108193&oldid=1137216423"
+      }
+    ]
+  },
+  "originals": {
+    "amhof.jpg": "de688f542c720ae08666599e0786af574901c1b16af22a5f5df2e76b3fa9b964"
+  },
+  "outputs": {
+    "small": "20170259c91b531c6467b70b2b49968caa08023b28247a5498e7d5b4a9319192",
+    "card": "686596c2d7492beea8649e18722b61898b0353d1450c9c5c31ed78ef747c5e44",
+    "large": "7e6094dd9b3ffbfb2f791bfa53ebaf0769f86267ebace5c50fa1d67ad4f13164"
+  }
+}

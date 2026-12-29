@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0047",
+  "copy": {
+    "authentic": true,
+    "alt": "The First Doctor and Susan flank two versions of an unmade Doctor Who story. Wikipedia says “android impostors” and Den of Geek says “android imposters.”",
+    "caption": "Doctor Who’s official portraits identify the First Doctor and Susan, the two supposed doubles in accounts of Robert Holmes’s unmade The Six Doctors. Wikipedia and Den of Geek use the same phrase with one vowel changed. These are cropped character portraits for context. Neither depicts the unfilmed scene.",
+    "sources": [
+      {
+        "file": "first.jpg",
+        "image": "https://cms.doctorwho.tv//sites/default/files/2022-03/First%20-%20446x666.png?imwidth=400",
+        "page": "https://www.doctorwho.tv/stories/the-five-doctors",
+        "credit": "BBC Studios · DoctorWho.tv, First Doctor character portrait",
+        "rights": "BBC character portrait. Permission for editorial adaptation pending",
+        "role": "subject"
+      },
+      {
+        "file": "susan.jpg",
+        "image": "https://cms.doctorwho.tv//sites/default/files/2022-03/Susan%20-%20446x666.jpg?imwidth=400",
+        "page": "https://www.doctorwho.tv/stories/the-five-doctors",
+        "credit": "BBC Studios · DoctorWho.tv, Susan character portrait",
+        "rights": "BBC character portrait. Permission for editorial adaptation pending",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The Five Doctors on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=434954992"
+      },
+      {
+        "label": "Den of Geek’s account",
+        "url": "https://www.denofgeek.com/tv/doctor-who-episodes-and-spin-offs-that-never-happened-2/"
+      },
+      {
+        "label": "Both citations added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=716650033&oldid=709545061"
+      }
+    ]
+  },
+  "originals": {
+    "first.jpg": "70f50683ad1a8b2a05ba9a0ac6c61945a647d86636771c38da0e1a23a76ac879",
+    "susan.jpg": "ed0794bee9a4a5a57714745debc43eccb050fc41435459251f83b9c3eca8fc15"
+  },
+  "outputs": {
+    "small": "c84e9bfd41a28248da30c112f8389b267b2ac6f3965742bfd11218bfc209a3c8",
+    "card": "39292e85099b917a7fb39928d17f6cbdc4c57c1a2857f78bb942fe0d69dec018",
+    "large": "777ec13347081014617efd089213d2b8879899d23b1cc20fe229c40cfde4cb29"
+  }
+}

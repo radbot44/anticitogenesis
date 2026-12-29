@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0010",
+  "copy": {
+    "authentic": true,
+    "alt": "Old and New Bond Street signs above two accounts of Sir Thomas Bond’s dates. Far Out’s “15th-century” sits opposite his lifespan, circa 1620–1685.",
+    "caption": "The two London signs share a namesake, Sir Thomas Bond, 1st Baronet. Far Out placed the landowner in the 15th century while explaining the Bond family motto. His dates put him in the 17th. Both signs are crops of a single 2017 photograph, with the left half tinted.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Old_Bond_Street,_New_Bond_Street_%2834559097416%29.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Old_Bond_Street%2C_New_Bond_Street_%2834559097416%29.jpg/1280px-Old_Bond_Street%2C_New_Bond_Street_%2834559097416%29.jpg",
+        "file": "street.jpg",
+        "credit": "Dun.can · Old Bond Street, New Bond Street · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · biography before Far Out",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1056555206"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=495108085&diff=prev"
+      },
+      {
+        "label": "Far Out Magazine",
+        "url": "https://faroutmagazine.co.uk/how-james-bond-film-the-world-is-not-enough-got-its-name/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1170195162&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "street.jpg": "80924d899399a777b4be668706b59cf68e88fcd8f4a186e4119608a8b199301a"
+  },
+  "outputs": {
+    "small": "6fc43bbc6a3da546d1756a2094807537ccdf6e7dd89b41a397b456eb37fbec8b",
+    "card": "b44bedb5d258db5f66c0e00293ca99e01f0156c774ca6c84caa3900135bb5d98",
+    "large": "167ae6508d4f49ec30e406d59da42046c1ee36d25d8952e23655bb011e89176d"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0154",
+  "copy": {
+    "authentic": true,
+    "alt": "The Zambot 3 robot beside a smaller view of the Japanese poster. Two added labels compare Sunrise’s “Viar” with Wikipedia and Game Rant’s “Beal”.",
+    "caption": "Sunrise’s English synopsis calls the home planet Viar. Wikipedia’s 2005 plot and Game Rant’s 2022 account both use Beal. The spelling alone cannot settle the origin of the translation. The close-up and tilted poster come from the same Sunrise visual for the 1977 series. All English labels are editorial.",
+    "sources": [
+      {
+        "file": "poster.jpg",
+        "page": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=18",
+        "image": "https://img.sunrise-inc.co.jp/images/datacard/18_main.jpg",
+        "credit": "© SUNRISE (catalog) · © 創通エージェンシー・日本サンライズ (poster) · Super Machine Zambot 3, poster visual · Sunrise international catalog, title 18",
+        "rights": "Copyrighted poster. Permission for reproduction and adaptation pending.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Sunrise English synopsis",
+        "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=18"
+      },
+      {
+        "label": "Wikipedia plot added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=24039462"
+      },
+      {
+        "label": "Unsourced plot in 2022",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1107010115"
+      },
+      {
+        "label": "Game Rant",
+        "url": "https://gamerant.com/forgotten-awesome-1970s-anime/"
+      },
+      {
+        "label": "2023 citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1147832678"
+      }
+    ]
+  },
+  "originals": {
+    "poster.jpg": "816543b232e51982614752f7423234798e0d558cae0f162770eb36a1be636895"
+  },
+  "outputs": {
+    "small": "9439ca032afee3903c5c5ca4d658c0b5648d64009fdf9864a8e79852ac214408",
+    "card": "b9d047fb1a5224dae15458cfa873851a01a99f370a705cf69d13cf64065d0d78",
+    "large": "9f0bcd7d810e93979a42737eadebf9bd3fc3c9d5411940d99d5f9ec59b281093"
+  }
+}

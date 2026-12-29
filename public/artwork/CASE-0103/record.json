@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0103",
+  "copy": {
+    "authentic": true,
+    "alt": "A portrait of radio DJ Alan Freed surrounded by enlarged record grooves. An arrow links Wikipedia’s “numerous DJs” to the program director in its payola explanation.",
+    "caption": "Wikipedia argued that a label could persuade one program director instead of approaching numerous DJs. Far Out paraphrased the argument. A Wikipedia editor then replaced the citation request with a link to Far Out. James Kriegsmann’s 1950s portrait of DJ Alan Freed supplies period context. The words are Wikipedia’s. The portrait and LP grooves are cropped and tinted.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Alan_Freed_disk_jockey.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Alan_Freed_disk_jockey.jpg/500px-Alan_Freed_disk_jockey.jpg",
+        "file": "freed.jpg",
+        "credit": "James Kriegsmann, New York · Alan Freed publicity portrait · Wikimedia Commons",
+        "rights": "Public domain in the US per Wikimedia Commons, PD-pre-1978",
+        "role": "context"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/12in-LP-Vinyl-Record-Macro-Grooves.jpg/1280px-12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+        "file": "grooves.jpg",
+        "credit": "Evan-Amos · Macro photograph of LP grooves, 2016 · Wikimedia Commons",
+        "rights": "Public domain dedication by the photographer",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Tagged Wikipedia paragraph",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1105622749"
+      },
+      {
+        "label": "Far Out Magazine",
+        "url": "https://faroutmagazine.co.uk/payola-dark-practice-bribing-radio/"
+      },
+      {
+        "label": "Citation replaces the request",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1159111438&oldid=1159110449"
+      }
+    ]
+  },
+  "originals": {
+    "freed.jpg": "dc5f913c33f2c6e5c89793515671f3a66ae09f05facf12e95fbbff7b78e6812e",
+    "grooves.jpg": "d92c942596109d334c727b4cfce955354471d1c82724b420ba214fd02aa8cc16"
+  },
+  "outputs": {
+    "small": "771c05270bb911eda8055e4067b56face168575e304ad1572b9755cf2bb0214c",
+    "card": "7cb5c408867eefdb5e092890770c5784b29e655b30cbe2bdf14e03a37d7621d3",
+    "large": "0c1ff9068216fb5e57ec9fa8f6fedb956cec889641145200166102438a7ab155"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0067",
+  "copy": {
+    "authentic": true,
+    "alt": "A signed leather football overlaps a Commodore 64. A play diagram points to “1985” and asks “First nationwide?”",
+    "caption": "Wikipedia and RotoWire both place Grandstand’s claimed nationwide first in 1985, immediately before a 1987 magazine milestone. RotoWire supplies no launch record or Q-Link detail. The cut-out 1932 Michigan team football and tinted Commodore 64 illustrate the sport and home computing. Neither establishes the launch.",
+    "sources": [
+      {
+        "file": "computer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Commodore-64-Computer-FL.jpg",
+        "credit": "Evan-Amos · Commodore 64, Vanamo Media · Wikimedia Commons",
+        "rights": "Public domain by photographer’s dedication",
+        "role": "context"
+      },
+      {
+        "file": "football.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Football_signed_by_Gerald_R._Ford.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Football_signed_by_Gerald_R._Ford.jpg",
+        "credit": "Courtesy of the Gerald R. Ford Presidential Museum · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, federal government work",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Grandstand edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=798055310"
+      },
+      {
+        "label": "Before RotoWire",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1307133132"
+      },
+      {
+        "label": "RotoWire",
+        "url": "https://www.rotowire.com/football/article/when-did-fantasy-football-start-95446"
+      },
+      {
+        "label": "RotoWire added after “online”",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1377574973"
+      }
+    ]
+  },
+  "originals": {
+    "computer.jpg": "e1447d615f0ee15e8e17703da94a5ad34eec1fd6aba2cb2cc678dd4fcad49a0a",
+    "football.jpg": "cbfaeff95c14bec75cb2022864017921d765f30d4192fe9c5522ecac523287c4"
+  },
+  "outputs": {
+    "small": "658dd66bf78d6c3ea062d1d32b2a7cf73be7f3f683b1218a0111583a0e966c5e",
+    "card": "c96e07c5f0042ff7f5fbaac3412a47a78775d69bb8adfe3991e97fcc79e08613",
+    "large": "78f5612d0db95fd3528e4c8c4506b1a7e70e28b0031eb7aff8c67067de033267"
+  }
+}

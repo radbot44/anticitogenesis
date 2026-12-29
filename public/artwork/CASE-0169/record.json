@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0169",
+  "copy": {
+    "authentic": true,
+    "alt": "New Order onstage beside the proposed title “E for England.” A red cross runs behind the question “FA veto?”",
+    "caption": "NME attributes the title veto to the Football Association. Keith Allen’s quoted recollection names other parties. A later account describes an FA objection to the chorus. The formal title veto remains an open question. The NME footnote moved when two sentences merged in 2022. Julio Enriquez photographed New Order in 2012, long after the World Cup single. Cropped and annotated.",
+    "sources": [
+      {
+        "file": "stage.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:New_order_2012_2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/New_order_2012_2.jpg",
+        "credit": "Julio Enriquez, New Order performing in 2012 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=56900364"
+      },
+      {
+        "label": "NME · 25th anniversary retrospective",
+        "url": "https://www.nme.com/blogs/nme-blogs/world-in-motion-25-years-on-10-geeky-facts-about-the-new-order-football-classic-7523"
+      },
+      {
+        "label": "Wikipedia · draft lyrics citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=683822397"
+      },
+      {
+        "label": "Wikipedia · before the merge",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1124812302"
+      },
+      {
+        "label": "Wikipedia · sentence merge",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1125171548&oldid=1124812302"
+      },
+      {
+        "label": "FourFourTwo · Keith Allen on the chorus",
+        "url": "https://www.fourfourtwo.com/features/the-fa-will-never-accept-that-hidden-innuendo-and-anarchy-behind-englands-1990-world-cup-smash-world-in-motion"
+      }
+    ]
+  },
+  "originals": {
+    "stage.jpg": "7773d35fdd9f7bff5f386600157993a59f6125cdb50efb73e1cc890d6e59c358"
+  },
+  "outputs": {
+    "small": "671717eb90df5252a81552f088598c383def768651f77b314d0e565e8cec8bc9",
+    "card": "b42b3ed4eb40e70deb8f64526f383e4abfb47a9ebb3e3dee542a48e75a624ac2",
+    "large": "14fc3c1f227437469c9e8405f71a6433aa79ca7752bb9ee43c26ff4028631583"
+  }
+}

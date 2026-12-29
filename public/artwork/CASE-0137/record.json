@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0137",
+  "copy": {
+    "authentic": true,
+    "alt": "A spotted juvenile black racer curls around a finger. “Crickets and moths” is crossed out and replaced with “insects and other small invertebrates”.",
+    "caption": "Wikipedia’s 2006 diet description named crickets and moths. The 2022 edit replaced those examples with a broader group and cited A-Z Animals. That source leaves open how often juveniles eat either prey and whether the insects are soft-bodied. The crop shows a juvenile black racer in a National Park Service photograph. The strikeout marks a change in wording.",
+    "sources": [
+      {
+        "file": "racer.jpg",
+        "page": "https://www.nps.gov/media/photo/gallery-item.htm?gid=38AB2180-1DD8-B71C-075147461D67198E&id=38cfaa46-1dd8-b71c-070b-84749b646f26",
+        "image": "https://www.nps.gov/npgallery/GetAsset/38cfaa46-1dd8-b71c-070b-84749b646f26",
+        "credit": "U.S. National Park Service · Congaree National Park · Black Racer (juvenile)",
+        "rights": "Public domain · NPGallery asset record, full rights granted",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original prey examples",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=50925275"
+      },
+      {
+        "label": "Wording before the edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1081990234"
+      },
+      {
+        "label": "A-Z Animals",
+        "url": "https://a-z-animals.com/animals/eastern-racer/"
+      },
+      {
+        "label": "July 2022 change",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1100780263&oldid=1081990234"
+      },
+      {
+        "label": "Fitch’s field study",
+        "url": "https://www.gutenberg.org/files/42676/42676-h/42676-h.htm"
+      }
+    ]
+  },
+  "originals": {
+    "racer.jpg": "2565d07c980eae31e264ccf563cbc21801282479aa993b4384b37a0cd81dc621"
+  },
+  "outputs": {
+    "small": "837741788174bec8696908efd1bf269f25c32ac4557e522f995f512b069c4fe2",
+    "card": "3165ce3bc4ba6d10a8a57f5fb1e0e4bb19d106a136eed19db4dddb3585ba29f5",
+    "large": "d6dc630aad5efe78c99c5ebf879c35b80ac95233b12bb3c16287975681eccc13"
+  }
+}

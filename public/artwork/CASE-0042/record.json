@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0042",
+  "copy": {
+    "authentic": true,
+    "alt": "Rows of tents across Mina and a close roadside view. A coral insertion mark adds “More than” to Wikipedia’s “100,000” six minutes later.",
+    "caption": "On June 2, 2012, Wikipedia’s estimate of 100,000 air-conditioned tents gained the words “More than” in six minutes. Amusing Planet later used both the qualifier and the figure. The 2007 panorama and 2009 Hajj street scene show different views of Mina. Neither establishes a count. Photographs cropped, toned and annotated. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "valley.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mina_Overview.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mina_Overview.JPG",
+        "credit": "Mubeen Rahman · Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "file": "tents.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mina's_tents_-_Flickr_-_Al_Jazeera_English.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Mina%27s_tents_-_Flickr_-_Al_Jazeera_English.jpg",
+        "credit": "Omar Chatriwala of Al Jazeera English · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "First count on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?diff=495597904&oldid=495596701"
+      },
+      {
+        "label": "Six minutes later",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=495598599"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2014/08/mina-city-of-tents.html"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=971737007&oldid=968610324"
+      }
+    ]
+  },
+  "originals": {
+    "valley.jpg": "ef17d730f80190475f7ee5d5baa4cfdd3aab2751e99f169a1846b56afb09449e",
+    "tents.jpg": "60427ebcece439ebbe6c2452e042f1c7cde5fc617c699674d0cdf96ade5cb920"
+  },
+  "outputs": {
+    "small": "c791876d0b6cc3420b867c9009bffb730327ea65508a645e74a18d52cc8888eb",
+    "card": "e64399d7da4164ad0ae1c4d268d703e449e9c8d580392345ab5dfbf1c7cd12c2",
+    "large": "0970113adc3e5ebc67634bd43776074710a50c720c28603d096b4ee61dc8004b"
+  }
+}

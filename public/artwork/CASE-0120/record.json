@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "caseId": "CASE-0120",
+  "copy": {
+    "authentic": true,
+    "alt": "Bill Clinton’s portrait and a studio microphone accompany two lists of Karl Wiedergott’s celebrity voices. Wikipedia names Travolta and Clinton. TheThings names Clinton.",
+    "caption": "Both accounts credit Karl Wiedergott with work on more than 200 Simpsons episodes. Wikipedia names John Travolta and Bill Clinton as impressions. TheThings mentions only Clinton. The cropped White House portrait shows the president. The tinted Neumann U87 illustrates voice work, with no connection to the sessions implied. This collage is shared under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/1280px-Bill_Clinton.jpg",
+        "file": "subject.jpg",
+        "credit": "Bob McNeely · The White House, Bill Clinton, 1993 · Wikimedia Commons",
+        "rights": "Public domain in the United States, federal government work",
+        "role": "subject"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Neumann_U87.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Neumann_U87.jpg",
+        "file": "mic.jpg",
+        "credit": "PJ · Neumann U87, January 2006 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · celebrity names added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=208928224&oldid=208882566"
+      },
+      {
+        "label": "Wikipedia · names before the profile",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=937745401"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=202234680&oldid=201984634"
+      },
+      {
+        "label": "TheThings",
+        "url": "https://www.thethings.com/major-simpsons-voice-actors-ranked-net-worth/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=949045127&oldid=937745401"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "7adc3413780a488410544ce369e57f3f426278bd33ee0681da879bfb409dd037",
+    "mic.jpg": "18261c384b3ee6dbdb27e86ea2f99824c12ec45b3dd9eb3de1acfafb1a51c9e9"
+  },
+  "outputs": {
+    "small": "22fcfef3ddcb66bfde18e5d835b31d8a8bc56c697388ad112c65d65415b38358",
+    "card": "43b8ec695976e8437470e725a2e9c0610097a6c9a93ca27ea704b6d66d44c99a",
+    "large": "4a599a8f5ea58fa29829081887dfad2c1102dddf2fd3a5a2ccd835d62510b642"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "authentic": true,
+  "alt": "Paul McCartney singing beside the Driving Rain sleeve, with the 2018 access date and 2026 citation date.",
+  "caption": "McCartney’s archive pairs this photograph with the 2001 Nobel Peace Prize concert. The album sleeve is from his official discography. The date labels compare the 2026 edit on Driving Rain with the access date it shares with the 2018 footnote on Hidden track.",
+  "sources": [
+    {
+      "file": "paul426.jpg",
+      "page": "https://www.paulmccartney.com/timeline/2000",
+      "credit": "Nobel Peace Prize concert · Paul McCartney archive",
+      "rights": "Copyright · pending review",
+      "image": "https://eu-west-2.graphassets.com/A4WEZhR8eReCuFZel5SMSz/resize=width:3840/auto_image/compress=metadata:true/yzZEiYi8Q4xw4ZVYsxqq",
+      "role": "subject"
+    },
+    {
+      "file": "paul1.jpg",
+      "page": "https://www.paulmccartney.com/discography/albums/driving-rain",
+      "credit": "Driving Rain · Paul McCartney discography",
+      "rights": "Copyright · pending review",
+      "image": "https://eu-west-2.graphassets.com/A4WEZhR8eReCuFZel5SMSz/resize=width:3840/auto_image/compress=metadata:true/lnwLItcmRKaHWJdu7saD",
+      "role": "subject"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Hidden track · 2018",
+      "url": "https://en.wikipedia.org/w/index.php?diff=874512795&oldid=874156851"
+    },
+    {
+      "label": "Driving Rain · 2026",
+      "url": "https://en.wikipedia.org/w/index.php?diff=1335206137&oldid=1332950613"
+    }
+  ]
+}

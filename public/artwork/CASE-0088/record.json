@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0088",
+  "copy": {
+    "authentic": true,
+    "alt": "Bill Fagerbakke looks toward Juilliard’s facade. Beside him a question about praise links two names, Shylock and Torvald.",
+    "caption": "A Wikipedia edit and an Idaho column paired Shylock and Torvald with the unusual name “Juilliard School of Performing Arts”. A review confirming the praise remains elusive. Gage Skidmore photographed Fagerbakke at San Diego Comic-Con in 2024. Paul Masck photographed the Juilliard building in 2009. These separately cropped photos place the actor beside the school for comparison. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "bill.jpg",
+        "credit": "Gage Skidmore, Bill Fagerbakke, San Diego Comic-Con, 25 July 2024 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Bill_Fagerbakke_by_Gage_Skidmore.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bill_Fagerbakke_by_Gage_Skidmore.jpg/500px-Bill_Fagerbakke_by_Gage_Skidmore.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "school.jpg",
+        "credit": "Paul Masck, Juilliard School and Alice Tully Hall, 23 February 2009 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Juilliard_School_-_Alice_Tully_Hall.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Juilliard_School_-_Alice_Tully_Hall.jpg/960px-Juilliard_School_-_Alice_Tully_Hall.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original Wikipedia wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=199273985&oldid=192498314"
+      },
+      {
+        "label": "Revised school name",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=277750535"
+      },
+      {
+        "label": "Steve Crump in The Times-News, archived",
+        "url": "https://web.archive.org/web/20180123220605/http://magicvalley.com/news/local/article_77dc5ce6-783d-5532-baf1-b09328b232db.html"
+      },
+      {
+        "label": "Column cited on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?diff=293941660&oldid=293410564"
+      },
+      {
+        "label": "Sentence removed in 2020",
+        "url": "https://en.wikipedia.org/w/index.php?diff=992292318&oldid=991078110"
+      }
+    ]
+  },
+  "originals": {
+    "bill.jpg": "63ac810c632ac4551fe493fbd9fbf52ea66503c2b9a33b2279c15a97a9d396bb",
+    "school.jpg": "741f91a9b397000f0e6197a90d1323497fe6c51ee41e6a6beee6af57d5861747"
+  },
+  "outputs": {
+    "small": "61be8c7f5799d4613ca7511b2773f44636c35ed7b32e560aaefb5d8545bc1677",
+    "card": "ecdc48262d4e0a62a8cc4076513399dd717ae521eacece5d0ccd58f92dce74d0",
+    "large": "d8ba9bed0d48a493147cfd60f9efc8a03710ce7284aa766c0dbe8d6d19876bea"
+  }
+}

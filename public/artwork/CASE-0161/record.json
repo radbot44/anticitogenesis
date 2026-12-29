@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "caseId": "CASE-0161",
+  "copy": {
+    "authentic": true,
+    "alt": "Billy Corgan and James Iha in separate portraits flank a July 9, 1988 date and the phrase “Polish bar” above Chicago 21.",
+    "caption": "Both Wikipedia and NME described Chicago 21 as a “Polish bar” and paired the July 9 debut with Corgan, Iha and a drum machine. The portraits come from later years. Graham Racher photographed Corgan in 1992 and Tiffany Bauer photographed Iha in 1995. Both photos are cropped and tinted. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Billy_Corgan_in_1992.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Billy_Corgan_in_1992.jpg/500px-Billy_Corgan_in_1992.jpg",
+        "file": "billy.jpg",
+        "credit": "Graham Racher · Billy Corgan, February 1992 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:James_Iha.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/James_Iha.jpg",
+        "file": "james.jpg",
+        "credit": "Tiffany Bauer · James Iha, 1995 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · year corrected from 1998 to 1988",
+        "url": "https://en.wikipedia.org/w/index.php?diff=75338412&oldid=75309221"
+      },
+      {
+        "label": "Wikipedia · date and venue before NME",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=826647336"
+      },
+      {
+        "label": "Nadig Newspapers · concert venue",
+        "url": "https://nadignewspapers.com/effort-afoot-to-preserve-facade-from-site-of-first-smashing-pumpkins-concert/"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=75292536&oldid=75289048"
+      },
+      {
+        "label": "NME",
+        "url": "https://www.nme.com/blogs/nme-blogs/smashing-pumpkins-facts-2246473"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=892550546&oldid=892331689"
+      }
+    ]
+  },
+  "originals": {
+    "billy.jpg": "ee2b2cbb5ee83b99a7ec6a977c889170c6859f8a48e248ee038d8652c4a6d6c5",
+    "james.jpg": "6336ef185b2e94c3c2845c268747e36b506ece6c650e9d3c91713c79c4273735"
+  },
+  "outputs": {
+    "small": "99254af08f91fe18c38a2acdeaf4fefd2a9d79de51f33405cae4b177dde96c58",
+    "card": "124b2db78bd2bf05e18d9ca2c3cbcede75d5fd86de372ee052078c2301f146b6",
+    "large": "3b0eed2b4cc17953d7f90aab258a47e75eae23425bfca1148ff8bf60848eb250"
+  }
+}

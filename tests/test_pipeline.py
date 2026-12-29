@@ -176,6 +176,29 @@ class Outbox(unittest.TestCase):
             ingest_citopack(self.bundle, self.root)
         self.assertEqual(len(list((self.root / "public/ledgers").glob("*.json"))), 1)
 
+    def test_optional_visual_leads_share_the_assignment_and_replay_boundary(self):
+        lead = dict(clue="Two names", candidates=[dict(
+            page="https://example.org/map", credit="Public archive", rights="Unknown",
+            relevance="The village name", description="A village map")])
+
+        def send(payload):
+            self.pack(self.item)
+            with zipfile.ZipFile(self.bundle, "a") as z:
+                z.writestr("visuals/kfar-hounah.json", json.dumps(payload))
+            return ingest_citopack(self.bundle, self.root)
+
+        for bad in (dict(lead, case_id="CASE-0002"), dict(lead, candidates=[]),
+                    dict(lead, candidates=[dict(lead["candidates"][0], page="file:///private")])):
+            with self.assertRaises(ValueError):
+                send(bad)
+            self.assertFalse(list((self.root / "public/ledgers").glob("*.json")))
+        self.assertEqual(send(lead), 1)
+        self.assertEqual(send(lead), 0)
+        with self.assertRaisesRegex(ValueError, "Conflicting visual replay"):
+            send(dict(lead, clue="Overwrite"))
+        self.assertEqual(json.loads((self.root / "src/visuals/CASE-0001.json").read_bytes()), lead)
+        self.assertFalse((self.root / "public/artwork").exists())
+
     def test_editorial_assignment_and_isolation(self):
         copy = dict(headline="Two village names", teaser="One source supports two readings.",
                     subject="Places", pattern="Translation", suggestFeature=True,

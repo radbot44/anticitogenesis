@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "caseId": "CASE-0030",
+  "copy": {
+    "authentic": true,
+    "alt": "A Temptations publicity photo and the Hitsville U.S.A. sign frame two counts for the naming story. Wikipedia lists four people and American Songwriter names two.",
+    "caption": "Otis and Paul Williams appear on the right of this early Motown publicity photo. Wikipedia names both alongside Billy Mitchell and Mickey Stevenson. American Songwriter repeats the two job titles but leaves the Williamses out of that sentence. Cropped and toned group portrait with a blue-tinted detail of the Hitsville façade photographed in 2005.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:The_Temptations_(early_1960s_original_lineup).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Temptations_%28early_1960s_original_lineup%29.jpg",
+        "file": "band.jpg",
+        "credit": "Motown, 1963 Motown Revue program · Photographer unidentified · Wikimedia Commons",
+        "rights": "Public domain in the US per Wikimedia Commons (copyright not renewed)",
+        "role": "subject"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Hitsville_U.S.A._(2005-10-08_13.02.05_by_Global_Reactions).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hitsville_U.S.A._%282005-10-08_13.02.05_by_Global_Reactions%29.jpg",
+        "file": "motown.jpg",
+        "credit": "Global Reactions · Hitsville, U.S.A., 8 October 2005 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s four names",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1159545945"
+      },
+      {
+        "label": "American Songwriter",
+        "url": "https://americansongwriter.com/behind-the-iconic-band-name-the-temptations/"
+      },
+      {
+        "label": "Citation added on June 17",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1160627237&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "band.jpg": "9168824ecfc5c113f7d16accb670578730778105df4d56cdad295f3d72a1edc0",
+    "motown.jpg": "6f711c97a20aea3051370dcd28dcade0cfb1d1a310bd52048f8b91b7d4d0e881"
+  },
+  "outputs": {
+    "small": "7f5561640a9114804b54b824c881b05234f141e5e0f276ef110c6bed949ee802",
+    "card": "e794d6180ac018e16f122758b8a89feb9c93bd8bc28bc2cccade522dc3c2c7d5",
+    "large": "e5ec8c3e5ba74adc517a88b2ed6e8c6a22728e06e68aa442eae29cd6038c9711"
+  }
+}

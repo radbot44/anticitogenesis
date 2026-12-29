@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0106",
+  "copy": {
+    "authentic": true,
+    "alt": "An engraved portrait of Christian Febiger overlaps a map of Philadelphia. The phrase “Commonwealth of Philadelphia” has the city name circled.",
+    "caption": "Christian Febiger served as treasurer of Pennsylvania. A 2007 Wikipedia biography and the family site fibiger.net both call it the “Commonwealth of Philadelphia” in the body text. Danish Americans later cited the family site for a different passage. The engraving and a 1777 city plan are cropped and tinted. The quotation is an editorial overlay.",
+    "sources": [
+      {
+        "file": "febiger.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hans_Christian_Febiger.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hans_Christian_Febiger.jpg/500px-Hans_Christian_Febiger.jpg",
+        "credit": "Henry Bryan Hall · Christian Febiger · Library of Congress, cph.3a49042, via Wikimedia Commons",
+        "rights": "Public domain, nineteenth-century engraving",
+        "role": "subject"
+      },
+      {
+        "file": "plan.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:A_plan_of_the_city_and_environs_of_Philadelphia,_LOC_gm71005415.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/A_plan_of_the_city_and_environs_of_Philadelphia%2C_LOC_gm71005415.jpg/1280px-A_plan_of_the_city_and_environs_of_Philadelphia%2C_LOC_gm71005415.jpg",
+        "credit": "Nicholas Scull, George Heap and William Faden · A plan of the city and environs of Philadelphia (1777) · Library of Congress, gm71005415, via Wikimedia Commons",
+        "rights": "Public domain, eighteenth-century map",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The lead in Christian Febiger",
+        "url": "https://en.wikipedia.org/w/index.php?diff=147273865&oldid=147269455"
+      },
+      {
+        "label": "The city name in the body text",
+        "url": "https://en.wikipedia.org/w/index.php?diff=147281528&oldid=147277480"
+      },
+      {
+        "label": "Archived fibiger.net biography crediting Wikipedia",
+        "url": "https://web.archive.org/web/20080515063906/http://www.fibiger.net/e-christianfebiger.html"
+      },
+      {
+        "label": "Danish Americans cites the family site",
+        "url": "https://en.wikipedia.org/w/index.php?diff=409248351&oldid=409247972"
+      }
+    ]
+  },
+  "originals": {
+    "febiger.jpg": "45757cd3df696259f6d84aa785504bd5a7d3d1f5a1335c24e67eb1e259c3420b",
+    "plan.jpg": "f25f8986821ea1729446c70d038ad810e290fd84a8a996294fb72abf007be3d7"
+  },
+  "outputs": {
+    "small": "35bedf96d351cd196c10d53a8e27861ed0d4343c078c30d50d433ad5a11ba7e1",
+    "card": "20667e68bfd247af9f51de4b5923676cc417171aaa7c9e63ed767c0beefc23ed",
+    "large": "d2b6d596e59dfe4a587ca0197b5da9578d57f6f86fcf87104158e7293a460ab4"
+  }
+}

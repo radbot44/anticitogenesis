@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0066",
+  "copy": {
+    "authentic": true,
+    "alt": "A JR West train rounds a bend. A drawn route links Kizu to Kyōbashi, where the footnote sits. “Research City Line” appears separately above.",
+    "caption": "Wikipedia and Japan Rail Atlas both gloss Gakkentoshi Line as “Research City Line.” The atlas citation sits at Kyōbashi, an endpoint. It leaves the translation without a demonstrated return citation. The 207 series local is shown in a cropped photograph. The schematic and footnote label are editorial additions.",
+    "sources": [
+      {
+        "file": "train.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:JRW_series207_Gakken.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/JRW_series207_Gakken.jpg",
+        "credit": "w0746203-1, JR West 207 series · Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=228000953"
+      },
+      {
+        "label": "Japan Rail Atlas · archived page",
+        "url": "https://web.archive.org/web/20261031175656/https://japanrailatlas.com/lines/gakkentoshi-line"
+      },
+      {
+        "label": "Wikipedia · where the footnote landed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383040902"
+      }
+    ]
+  },
+  "originals": {
+    "train.jpg": "1e873672cc15356a477dc237074530d99940ea0523836f671635a4ae3b38802e"
+  },
+  "outputs": {
+    "small": "742e15f4eb5c37a3ff14d46d3e0dd85c8e471dfd85753042a9b7b7d402bf5866",
+    "card": "247c086be5654ece033cc84a82dc98ecdf00c85910ec9f9e279c88db0c3c22a5",
+    "large": "295989a9c655862d154a9a85040797b95c091495b8da33f5096301b9d1a69965"
+  }
+}

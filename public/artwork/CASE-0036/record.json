@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0036",
+  "copy": {
+    "authentic": true,
+    "alt": "A leafy street in Carver and the brick façade of Langston Terrace meet at an angled seam. A Mental Floss clipping asks whether the neighborhoods were “too small”.",
+    "caption": "Mental Floss described two neighborhoods as “too small” to be named separately. The local history points to two housing developments. The split pairs a view in Carver at 19th and M Streets NE with Langston Terrace Dwellings. The left view provides neighborhood context only. Both photos are cropped and toned. The question mark is editorial.",
+    "sources": [
+      {
+        "file": "nineteenth.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carver_neighborhood_Washington_DC.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Carver_neighborhood_Washington_DC.jpg",
+        "credit": "Eric T Gunther · Carver, 19th and M Streets NE, 2018 · Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "role": "context"
+      },
+      {
+        "file": "langston.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Langston_Terrace_DC_1.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Langston_Terrace_DC_1.JPG",
+        "credit": "Smallbones · Langston Terrace Dwellings, 2012 · Wikimedia Commons",
+        "rights": "CC0 1.0",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s two neighborhoods",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=47263504"
+      },
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=773960133"
+      },
+      {
+        "label": "Mental Floss",
+        "url": "https://www.mentalfloss.com/article/501905/how-8-washington-dc-neighborhoods-got-their-names"
+      },
+      {
+        "label": "The sole footnote in November 2025",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321642911"
+      }
+    ]
+  },
+  "originals": {
+    "nineteenth.jpg": "0e4e69dd847282fe623f7fbd21ae3579e4dd03e40a14325d81d1cd3aa7c2de4e",
+    "langston.jpg": "5ec1bcc2251e6e9d1f5c8e7ae38dab3dcca8b86326a5432636eae326559d9d79"
+  },
+  "outputs": {
+    "small": "b06e5426c8c1d8fc7520c617da89ebcd79a104ea288fa9abbc0c99d8ef38a722",
+    "card": "0bf488ab7ab8271485add9478cf0b9737525b6a3f763b0cd339d1f323b250a00",
+    "large": "59e5960142f489bb493478ea124001aabf2057a6b6d96d9e8912bb5f3558b1a0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0173",
+  "copy": {
+    "authentic": true,
+    "alt": "A close-up of a cat’s eyes above a dictionary clipping. A ring marks GOUND, the word printed on page 412 of Halliwell’s 1852 volume.",
+    "caption": "“Gound” was in print well before Wikipedia. Today I Found Out used the word and linked to Wikipedia’s Rheum entry, which later cited the post. The 1852 dictionary clipping is evidence for the word. The cropped cat photograph illustrates eye discharge. Contrast adjusted and annotation added.",
+    "sources": [
+      {
+        "file": "eye.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cat_eyes_rheum_001.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cat_eyes_rheum_001.jpg",
+        "credit": "sprungli · Cat eyes rheum 001, 15 August 2008 · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "file": "book.jpg",
+        "page": "https://archive.org/details/dictionaryofarch01hall/page/n423/mode/1up",
+        "image": "https://archive.org/download/dictionaryofarch01hall/dictionaryofarch01hall/page/n423.jpg",
+        "credit": "James Orchard Halliwell · A Dictionary of Archaic and Provincial Words, vol. I (Brixton Hill, 1852), p. 412 · University of California Libraries, Internet Archive",
+        "rights": "Public domain, 1852 print edition",
+        "role": "evidence"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Gound, volume I, printed page 412",
+        "url": "https://archive.org/details/dictionaryofarch01hall/page/n423/mode/1up"
+      },
+      {
+        "label": "Wikipedia before the post",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=412118831"
+      },
+      {
+        "label": "Today I Found Out",
+        "url": "https://www.todayifoundout.com/index.php/2011/02/what-the-sleep-in-your-eyes-is/"
+      },
+      {
+        "label": "Return citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=496169146"
+      }
+    ]
+  },
+  "originals": {
+    "eye.jpg": "3a5b7d8de84e4498047e4cdb32df96fdbb7de85820daff18d678b5ff7a8c27e6",
+    "book.jpg": "eeed36193519bc9702b7f7ed0fae0062013be4e01b45e2a8c40c8fa1a2e8f1df"
+  },
+  "outputs": {
+    "small": "767e69db59389836f3abf2382e1440d2e9f402f71d2f2602112eeea35fe7e5e6",
+    "card": "1175f1100beb95274d164ce85f00f4c0155af2d9ff238a480ac1dfd3c2ed5f9d",
+    "large": "43bf72c216fcad61c3989e9430557bae6b0ae8767031ef2a783f0d13072f342d"
+  }
+}

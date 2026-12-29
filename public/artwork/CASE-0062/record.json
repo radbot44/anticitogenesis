@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0062",
+  "copy": {
+    "authentic": true,
+    "alt": "Ringo Starr in a circular inset beside Peter Frampton playing guitar. A Wikipedia credit for “drums, percussion” carries a question mark.",
+    "caption": "Wikipedia gave Ringo Starr two instruments on Peter Frampton’s I’m in You. A readers’ poll named Starr among the guests without specifying what he played. There is no established return citation. The cropped, toned photographs show a 2006 concert and the set of Lisztomania, years apart from the album sessions. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "frampton.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:PeterFrampton06.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/PeterFrampton06.jpg",
+        "credit": "Carl Lender · Peter Frampton, Gulfstream Park, 2006 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "role": "subject"
+      },
+      {
+        "file": "starr.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Beatle_RINGO_Starr_%26_Director_Ken_RUSSELL_%281975%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Beatle_RINGO_Starr_%26_Director_Ken_RUSSELL_%281975%29.jpg",
+        "credit": "Rossano (Bud Care) · Ringo Starr on the set of Lisztomania, 1974–75 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia personnel list",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=162318251"
+      },
+      {
+        "label": "The expanded guest list",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=216483330"
+      },
+      {
+        "label": "Ultimate Classic Rock",
+        "url": "https://ultimateclassicrock.com/peter-frampton-readers-poll/"
+      },
+      {
+        "label": "Credit removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1076625474"
+      }
+    ]
+  },
+  "originals": {
+    "frampton.jpg": "e9768535d44c3237a74ce0e5ccb2079b9c4909e46d0640df4397cb89f7859d87",
+    "starr.jpg": "186f895761b625d6be16058159c78af7da7266805eaa52421bf50ba39d574f02"
+  },
+  "outputs": {
+    "small": "879d70b68ff96751b8572d45e35fe2bfe8b5dc0179b7d6c84b221d30fda3d12e",
+    "card": "5406575e662101cd0159cfdd0eef1fcae92f8c07222f5aa17905ee504d09cc3e",
+    "large": "85c16b60fb93e8a56aa640340d30e00e79e48c2b59de9b3bfa5c074daa034402"
+  }
+}

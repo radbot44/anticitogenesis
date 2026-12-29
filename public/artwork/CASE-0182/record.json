@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0182",
+  "copy": {
+    "authentic": true,
+    "alt": "Aerial photograph of the moated Château de Farcheville. A hanging price tag reads “$57 million” and questions the words “by creditors”.",
+    "caption": "The $57 million asking price appears in 2009 reporting that names Edra Blixseth as the seller. Wikipedia added “by creditors” in 2011. Messy Nessy Chic repeated the phrase, then became the reference for it. The tag is an editorial annotation on a cropped, color-adjusted 2011 photograph. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "farcheville.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chateau_de_Farcheville.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Chateau_de_Farcheville.jpg",
+        "credit": "Crisbly · Château de Farcheville, 23 April 2011 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Chuck Marunde, April 2009 sale report",
+        "url": "https://www.sequim-real-estate-blog.com/castle-for-sale-chateau-de-farcheville/"
+      },
+      {
+        "label": "Listing on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=296433154"
+      },
+      {
+        "label": "Creditor wording added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=426326618"
+      },
+      {
+        "label": "Messy Nessy Chic",
+        "url": "https://www.messynessychic.com/2016/01/26/10-french-chateaux-for-sale-just-in-case-you-win-the-lottery/"
+      },
+      {
+        "label": "List cited in 2018",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=846596658"
+      }
+    ]
+  },
+  "originals": {
+    "farcheville.jpg": "0496cebb4bb6b193c09196fa1b346352b87b1b2a67ca29afa330c74186dacdf7"
+  },
+  "outputs": {
+    "small": "efa22414d084ae42c1dce0d3be1c054df7887004bb4e0ab1eba43f750d47f1f7",
+    "card": "c085a30e9151246e6ab76c30e76eb429a823a0197ecd34ef953e43de1ca786c5",
+    "large": "f664eea56ab2e168a2b17c92611aa2c3ea9ca93db0b5fe1e9403b98798279629"
+  }
+}

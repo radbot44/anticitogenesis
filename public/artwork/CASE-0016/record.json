@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0016",
+  "copy": {
+    "authentic": true,
+    "alt": "Hohenzollern Castle split between blue and autumn colors, with 1846 for the rebuilding agreement and 1850 for the cornerstone.",
+    "caption": "Wikipedia and All That’s Interesting both give 1846 as the start of rebuilding. The agreement dates to 1846, while the ceremonial cornerstone followed in 1850. The castle’s own history starts its reconstruction account from 1850. The two halves are crops of the same 2016 photograph, one tinted blue. This collage is shared under the Free Art License.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Burg_Hohenzollern_10-2016.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Burg_Hohenzollern_10-2016.jpg/1280px-Burg_Hohenzollern_10-2016.jpg",
+        "file": "subject.jpg",
+        "credit": "A.Savin, Wikipedia · Burg Hohenzollern, October 2016",
+        "rights": "Free Art License",
+        "role": "subject",
+        "license": "https://artlibre.org/licence/lal/en/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · flagged wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1002103047"
+      },
+      {
+        "label": "Kiel dissertation · agreement and foundation stone",
+        "url": "https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/dissertation_derivate_00002021/d2021.pdf#page=129"
+      },
+      {
+        "label": "Hohenzollern Castle · reconstruction history",
+        "url": "https://burg-hohenzollern.com/en/about-the-castle/castle-history"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=669027278&diff=prev"
+      },
+      {
+        "label": "All That's Interesting",
+        "url": "https://allthatsinteresting.com/hohenzollern-castle"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1103220362&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "2449333a24cdbc65afc8dbb9137b0b447ade911baf7f4235199994965af2c46b"
+  },
+  "outputs": {
+    "small": "ec7e4f6302cbb7ef585ca34155b9056a43be3bc0846f541b431140a50e5f7e39",
+    "card": "1d9072496d3c409f78adf9d640594ad0bd5b676a9cb927b1cd017d0ec1cf9b0b",
+    "large": "42ee30da8452da9f468e039e075145494c5333a15df28189452f5c99bef30e7a"
+  }
+}

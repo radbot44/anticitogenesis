@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0153",
+  "copy": {
+    "authentic": true,
+    "alt": "Sasha Velour in yellow against blue curtains. A red mark picks out the missing space between “Night Rooms” in the portfolio and “Nightrooms” in Wikipedia and TVOvermind.",
+    "caption": "Time Out used “Night Rooms” in February 2016. Velour’s archived portfolio uses the same two words. Wikipedia and TVOvermind ran them together in 2017. The earlier listing alone does not establish a March date or the Black Box Gallery venue. This cropped portrait shows Velour at RuPaul’s DragCon in 2018.",
+    "sources": [
+      {
+        "file": "sasha.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sasha_Velour_at_Dragcon_by_dvsross.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sasha_Velour_at_Dragcon_by_dvsross.jpg/500px-Sasha_Velour_at_Dragcon_by_dvsross.jpg",
+        "credit": "dvsross · Sasha Velour at DragCon, May 11, 2018 · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Time Out New York, February 19, 2016",
+        "url": "https://www.timeout.com/newyork/lgbt/night-rooms"
+      },
+      {
+        "label": "Velour’s portfolio, captured June 10, 2017",
+        "url": "https://web.archive.org/web/20170610115417/http://sashavelour.com/about/"
+      },
+      {
+        "label": "The one-word spelling, June 24, 2017",
+        "url": "https://en.wikipedia.org/w/index.php?diff=787265240&oldid=787264896"
+      },
+      {
+        "label": "TVOvermind, July 20, 2017",
+        "url": "https://www.tvovermind.com/five-things-didnt-know-sasha-velour/"
+      },
+      {
+        "label": "Wikipedia cites the profile in 2021",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1014555382&oldid=1014541960"
+      }
+    ]
+  },
+  "originals": {
+    "sasha.jpg": "55da5908467148d8f6ebb14aed12e69b1c5af305045f26194d1270f108061c81"
+  },
+  "outputs": {
+    "small": "c8b1ac38ca8095abd950216cafebc4de51dfab3424c43cd7fe6ba567f66fd1cb",
+    "card": "90f1c82875189c5fe4be7c253f7e090e254a878823c9457508d7e76a04f1d679",
+    "large": "092f1cacf3617769a9b3e7ef0c620a0e58cb93d3126f80c288d4ff8fbf54124b"
+  }
+}

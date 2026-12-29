@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "caseId": "CASE-0078",
+  "copy": {
+    "authentic": true,
+    "alt": "Lady Gaga performs “Just Dance” beside a tilted Wii Remote. Annotations ask if Game 1 took its title from the song and mark it as playable in Game 5.",
+    "caption": "Lady Gaga performs “Just Dance” in Newcastle in 2010. Her song appears in Just Dance 2014, the fifth main game. Wikipedia and iMore paired that fact with a claim about how the first game got its name. The performance crop and cut-out Wii Remote illustrate the two titles.",
+    "sources": [
+      {
+        "file": "gaga.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg",
+        "credit": "John Robert Charlton · “Just Dance” at the Monster Ball, Newcastle, 4 March 2010 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      },
+      {
+        "file": "remote.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wii_Remote_Image.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Wii_Remote_Image.jpg",
+        "credit": "Greyson Orlando · Wii Remote · Wikimedia Commons",
+        "rights": "Public domain by photographer’s dedication",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "First game’s title claim",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=479764369"
+      },
+      {
+        "label": "The two clauses together",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=856619471"
+      },
+      {
+        "label": "iMore (Christine Chan)",
+        "url": "https://web.archive.org/web/20181019212250/https://www.imore.com/everything-you-need-know-about-just-dance-2019-nintendo-switch"
+      },
+      {
+        "label": "iMore citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=882379477"
+      },
+      {
+        "label": "Removal",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1076095078"
+      }
+    ]
+  },
+  "originals": {
+    "gaga.jpg": "3bbe57028a64aeff9c0a60c919fb90a3b963edcbda5bc6947375090ed1edc750",
+    "remote.jpg": "11ab40733d6fef2e20c25623df98a84e6f64860c35c551110940e8a412bb5390"
+  },
+  "outputs": {
+    "small": "3b4f435a56d7391ee75de7c8609d609cd1caf9bc63b54468777e348694252173",
+    "card": "4941f749e930dd9f649f2583fe2a2e5676b6343b714da6f1c8a682bfdd6002ae",
+    "large": "536bbbc77890443dafa6396427c5d634201370346b8af0405fd5edcc73db05fc"
+  }
+}

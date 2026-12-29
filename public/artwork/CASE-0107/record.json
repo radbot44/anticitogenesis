@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0107",
+  "copy": {
+    "authentic": true,
+    "alt": "A black-and-white publicity photo of the Ronettes and an old red Folger’s coffee tin flank the shared words “The best part of”. Under the words are “Breakin’ Up” and “waking up”.",
+    "caption": "The Ronettes’ 1964 title and the Folgers slogan share four opening words. Wikipedia suggested an influence. Classic Rock History said the song played in an ad. The 1966 publicity photo and the earlier, undated Golden Gate coffee ad are cropped for context. Neither documents that campaign.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:The_Ronettes.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Ronettes.JPG",
+        "file": "band.jpg",
+        "credit": "James Kriegsmann, New York · General Artists Corporation · Wikimedia Commons",
+        "rights": "US public domain per Commons (publication without notice). Rights outside the US pending.",
+        "role": "subject"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Folger's_Golden_Gate_ad.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Folger%27s_Golden_Gate_ad.jpg/1280px-Folger%27s_Golden_Gate_ad.jpg",
+        "file": "coffee.jpg",
+        "credit": "J. A. Folger Co. · California Historical Society via Wikimedia Commons",
+        "rights": "Commons lists US public domain by nonrenewal. Publication year unspecified, rights confirmation pending.",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s influence claim",
+        "url": "https://en.wikipedia.org/w/index.php?diff=424035740&oldid=390994383"
+      },
+      {
+        "label": "Classic Rock History, archived ranking",
+        "url": "https://web.archive.org/web/20210117021927/https://www.classicrockhistory.com/top-10-ronettes-songs/"
+      },
+      {
+        "label": "Footnote attached in 2021",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1018918125&oldid=1015707415"
+      }
+    ]
+  },
+  "originals": {
+    "band.jpg": "15ff1e3c7951b15220a1e8350f1968e7f13d7e836b753d214f37d8bc9b00cd99",
+    "coffee.jpg": "0e3d080a1d13571cb58de0ceb6b525c4a1c3024e51abc5c00c0a3dbd094d73da"
+  },
+  "outputs": {
+    "small": "9e9d19b57762e69b716193f61d965d950b1f4fc7e51ba4f58ad649c76d57cd4d",
+    "card": "f79fb6fe347039a24200e613dcca2f6e12a0cdfe0398b05871dc2dc08ac5533a",
+    "large": "9e580b01e8b78fb868cf8cc19564d423540a84aa89238a69b20519e48ac762d9"
+  }
+}

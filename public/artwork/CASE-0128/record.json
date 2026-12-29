@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0128",
+  "copy": {
+    "authentic": true,
+    "alt": "Mick Jagger and David Bowie in separate concert photos flank four dots. The annotation gives the four-second delay reported by Billboard before Live Aid.",
+    "caption": "Billboard reported a four-second signal delay on July 6, 1985, in its account of a proposed Live Aid duet between Jagger in Philadelphia and Bowie in London. The pictures come from different concerts, Jagger in Rotterdam in 1982 and Bowie at the Nürburgring in 1987. Both are cropped. The four dots represent seconds. Collage under CC BY-SA 2.0 Germany.",
+    "sources": [
+      {
+        "file": "jagger.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mick_Jagger_(1982).jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mick_Jagger_%281982%29.jpg/1280px-Mick_Jagger_%281982%29.jpg",
+        "credit": "Marcel Antonisse / Anefo · Nationaal Archief, Netherlands · Mick Jagger, June 2, 1982 · Wikimedia Commons",
+        "rights": "CC0 1.0",
+        "role": "context",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "bowie.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:David_Bowie_(1987).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/David_Bowie_%281987%29.jpg",
+        "credit": "Elmar J. Lordemann (Jo Atmon) · David Bowie, June 7, 1987 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0 Germany",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/de/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Billboard, July 6, 1985, printed page 84",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1985/BB-1985-07-06.pdf#page=80"
+      },
+      {
+        "label": "Wikipedia describes the proposal, 2004",
+        "url": "https://en.wikipedia.org/w/index.php?diff=2840224&oldid=2840209"
+      },
+      {
+        "label": "Both cities specified, 2008",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=238431290"
+      },
+      {
+        "label": "Far Out, June 2020",
+        "url": "https://faroutmagazine.co.uk/david-bowie-heroes-live-aid/"
+      },
+      {
+        "label": "The footnote on the duet, 2021",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1033562118&oldid=1033561373"
+      }
+    ]
+  },
+  "originals": {
+    "jagger.jpg": "bb68fe1a8f9e58cb98012a9b7f12f1cda611a1d1803c0fd400ab08d9e95b2009",
+    "bowie.jpg": "c35dbe92d712ce84600a1d7d0bbc7415387686177d08e80629ab43357c7c4fbe"
+  },
+  "outputs": {
+    "small": "d6640c7b8ffaa3a786f54b764d1a1cf6e814ee1a5f761079c527508450f4358d",
+    "card": "bebf0a2e49397b4ed95341d3f922b9cc2b2be75960d2b93c01321ee537ae9ac0",
+    "large": "f09d46dc38ac9e3eaf4aec324529d017000828289dc3bb645c97adf4f6942413"
+  }
+}

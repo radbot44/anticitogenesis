@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 CODE = Path(__file__).resolve().parent
-PARTS = ("public/packs", "public/ledgers", "src/content/cases", "src/editorial")
+PARTS = ("public/packs", "public/ledgers", "src/content/cases", "src/editorial", "src/visuals")
 SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 UNSIGNED = "0" * 64
 
@@ -34,7 +34,7 @@ def unpack(filename):
             name = info.filename
             if info.is_dir():
                 continue
-            if name in files or not re.fullmatch(rf"entries\.json|cases/{SLUG}\.md|editorial/{SLUG}\.json|ledgers/{SLUG}\.json", name):
+            if name in files or not re.fullmatch(rf"entries\.json|cases/{SLUG}\.md|visuals/{SLUG}\.json|editorial/{SLUG}\.json|ledgers/{SLUG}\.json", name):
                 raise ValueError("Duplicate or unexpected bundle member: " + name)
             raw = bundle.read(info).decode("utf-8-sig").replace("\r\n", "\n")
             files[name] = json.loads(raw, object_pairs_hook=unique) if name.endswith(".json") else raw
@@ -82,7 +82,7 @@ def save(path, obj):
 
 
 def stage(root, items, files, allow_historical):
-    packs, ledgers, cases, editorial = (root / folder for folder in PARTS)
+    packs, ledgers, cases, editorial, visuals = (root / folder for folder in PARTS)
     published = {}
     for filename in editorial.glob("*.json"):
         published.update(load(filename))
@@ -126,6 +126,10 @@ def stage(root, items, files, allow_historical):
         if copy_path in files and not isinstance(files[copy_path], dict):
             raise ValueError("Expected an editorial object for " + slug)
         copy = files.pop(copy_path, None)
+        visual_path = f"visuals/{slug}.json"
+        if visual_path in files and not isinstance(files[visual_path], dict):
+            raise ValueError("Expected a visual sourcing object for " + slug)
+        leads = files.pop(visual_path, None)
         if copy is not None and "mergedInto" in copy:
             raise ValueError("Merges require a reviewed repository change")
         if not isinstance(data["timeline"], dict) or "cito_id" in data:
@@ -135,6 +139,9 @@ def stage(root, items, files, allow_historical):
         lp, mp = ledgers / (slug + ".json"), cases / (slug + ".md")
         if old:
             saved = load(lp)
+            existing_leads = visuals / (saved["case_id"] + ".json")
+            if leads is not None and (not existing_leads.exists() or load(existing_leads) != leads):
+                raise ValueError("Conflicting visual replay: " + slug)
             if copy is not None and published.get(saved["case_id"]) != copy:
                 raise ValueError("Conflicting editorial replay: " + slug)
             if (comparable(saved) != comparable(data) or
@@ -157,6 +164,11 @@ def stage(root, items, files, allow_historical):
             if target.exists() or case_id in published:
                 raise ValueError("Occupied editorial slot: " + case_id)
             save(target, {case_id: copy})
+        if leads is not None:
+            target = visuals / (case_id + ".json")
+            if target.exists():
+                raise ValueError("Occupied visual slot: " + case_id)
+            save(target, leads)
         save(lp, data)
         mp.write_bytes(markdown(prose, case_id, cid).encode())
     if files:
@@ -197,7 +209,7 @@ def ingest_citopack(zip_path, repo_dir, allow_historical=False):
     with tempfile.TemporaryDirectory(dir=scratch) as tmp:
         staged = Path(tmp)
         for directory in PARTS:
-            if directory == "src/editorial" and not (root / directory).exists():
+            if directory in ("src/editorial", "src/visuals") and not (root / directory).exists():
                 (staged / directory).mkdir(parents=True)
             else:
                 shutil.copytree(root / directory, staged / directory)

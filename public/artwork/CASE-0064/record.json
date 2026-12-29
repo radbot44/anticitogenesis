@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0064",
+  "copy": {
+    "authentic": true,
+    "alt": "Jonathan Davis singing into a microphone beside a record labeled Follow the Leader. A paper strip asks whether worldwide sales topped 14 million.",
+    "caption": "Wikipedia and Louder both put worldwide sales of Follow the Leader above 14 million. The US award covers one market, and the investigation found no citation carrying Louder’s figure back to Wikipedia. Roger Woolman photographed Korn’s Jonathan Davis performing in 2002. The photo is cropped and paired with an illustrated record.",
+    "sources": [
+      {
+        "file": "davis.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Davis_(55209606).jpeg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Jonathan_Davis_%2855209606%29.jpeg",
+        "credit": "Roger Woolman, Jonathan Davis, 2002 · 500px via Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=439709121"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=743131236"
+      },
+      {
+        "label": "Louder · The A–Z of Korn",
+        "url": "https://www.loudersound.com/features/the-a-z-of-korn"
+      }
+    ]
+  },
+  "originals": {
+    "davis.jpg": "b67cfb6748e6e022afcf5457f903302da79371e4f5a3d20ce871a9ccb0cf2d0d"
+  },
+  "outputs": {
+    "small": "06e5b5ab2f330622cf2178724b5fdddec3259a73ac978981b06d9c337af282e0",
+    "card": "de73778be773f1d851b0a0cd06da3ec4ebeae6305e97e8afb140ae6d03a16eae",
+    "large": "8888817729387cd868e2141aacd73e58cf2306d17adaee5520cc3ea8830f84cf"
+  }
+}

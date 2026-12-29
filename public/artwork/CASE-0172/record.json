@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "caseId": "CASE-0172",
+  "copy": {
+    "authentic": true,
+    "alt": "An illustrated A Woman’s Face poster beside a lobby card. Clippings compare Wikipedia’s “was later included” with “later was included” in Vintage Everyday.",
+    "caption": "A 2018 Wikipedia edit read “was later included.” By January 2025 the words had traded places. Vintage Everyday repeated “later was included” in its account of the Rolling Stones sleeve. The cropped 1941 MGM poster and lobby card illustrate the film. Neither is presented as the particular image used on the album.",
+    "sources": [
+      {
+        "file": "poster.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:PosterAWomansFace.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/PosterAWomansFace.jpg",
+        "credit": "MGM · A Woman’s Face, 1941 US poster, printed by Tooker Lith Co., New York · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, published without a copyright notice",
+        "role": "subject"
+      },
+      {
+        "file": "lobby.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:A_Woman%27s_Face_lobby_card.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_Woman%27s_Face_lobby_card.jpg",
+        "credit": "MGM · A Woman’s Face, 1941 US lobby card · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, published without a copyright notice",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "2018 wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=869861597"
+      },
+      {
+        "label": "Reordered words on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1271383811"
+      },
+      {
+        "label": "Vintage Everyday",
+        "url": "https://www.vintag.es/2025/05/a-womans-face.html"
+      },
+      {
+        "label": "Citation in Marketing",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1371914267"
+      },
+      {
+        "label": "MoMA’s album cover record",
+        "url": "https://www.moma.org/collection/works/185436"
+      }
+    ]
+  },
+  "originals": {
+    "poster.jpg": "c33c59140e4cf2a70a3cce0400a5dca110b627db5e13a40621685ef34b161c58",
+    "lobby.jpg": "ff002f1c8c706557c975782ee0f55cd8c599f95ee624c86577e8d0aa2d5f8478"
+  },
+  "outputs": {
+    "small": "ef62636bd6b131a44c1701419a6832267d8e7b4d4f0f97b4fdb4fdc4ec1cfbaa",
+    "card": "c738c2c7485648187687df4edaa19be38de0b64ab21f3ce62c3108016482335f",
+    "large": "d795cbd38d2ae72826bf62dc3cc5bf923aa3c9b23086094c4fc158fd5e341557"
+  }
+}

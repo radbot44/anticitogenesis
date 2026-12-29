@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0097",
+  "copy": {
+    "authentic": true,
+    "alt": "A close portrait of Sandra Bullock beside a German excerpt from Die Welt’s 2008 credit. “Wikipedia” is circled in red.",
+    "caption": "At the foot of its Sandra Bullock profile, Die Welt credited the free encyclopedia Wikipedia. In 2016 the profile became a reference for the three cities in the English account of her childhood. The German credit is typeset here alongside a cropped portrait of Bullock at the 2009 premiere of The Proposal. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:SandraBullockMay09.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/SandraBullockMay09.jpg",
+        "file": "sandra.jpg",
+        "credit": "Angela George · Sandra Bullock at the premiere of The Proposal · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "German Wikipedia, 27 April 2008",
+        "url": "https://de.wikipedia.org/w/index.php?oldid=45357631"
+      },
+      {
+        "label": "Die Welt, 30 April 2008",
+        "url": "https://www.welt.de/vermischtes/article1952673/SANDRA-BULLOCK.html"
+      },
+      {
+        "label": "Archived profile",
+        "url": "https://web.archive.org/web/20161220115218/https://www.welt.de/vermischtes/article1952673/SANDRA-BULLOCK.html"
+      },
+      {
+        "label": "English Wikipedia cites Die Welt",
+        "url": "https://en.wikipedia.org/w/index.php?diff=753497292&oldid=753187745"
+      }
+    ]
+  },
+  "originals": {
+    "sandra.jpg": "e7890e9904ad3cc349663cad0a5a8c76f1d62cb4afee9ab5ad8be4516d4585c8"
+  },
+  "outputs": {
+    "small": "2aed72ed306f53f68067c2029b5eb3c7cfb42a0d5e2e3e2b912165bf65df9468",
+    "card": "ebb5eb0c42e4729d2c423aebc08f2ab4a019011874ceefdc12a2fe50e3ff0bdb",
+    "large": "19edb32aaf21da47aa211b61b34d521fae506ca6ca49f1523f4db16aef333842"
+  }
+}

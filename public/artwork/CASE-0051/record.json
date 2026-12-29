@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0051",
+  "copy": {
+    "authentic": true,
+    "alt": "Ronnie James Dio at a microphone. January 1 and May 26 flank a question mark above the album date given by Ultimate Classic Rock, January 1986.",
+    "caption": "When Wikipedia added Ultimate Classic Rock as a source, the Hear ’n Aid release date read May 26, 1986. A later edit restored January 1. The article gives only January for the LP. Adam Bielawski photographed Dio with Heaven and Hell in Chicago in 2009, years after the charity recording. Cropped concert photograph and collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "singer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ronnie-James-Dio_Heaven-N-Hell_2009-06-11_Chicago_Photoby_Adam-Bielawski.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ronnie-James-Dio_Heaven-N-Hell_2009-06-11_Chicago_Photoby_Adam-Bielawski.jpg",
+        "credit": "Photobra | Adam Bielawski, Ronnie James Dio, Chicago, 11 June 2009 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=174089612"
+      },
+      {
+        "label": "Ultimate Classic Rock",
+        "url": "https://ultimateclassicrock.com/hear-n-aid-stars/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1237172519&oldid=1237029429"
+      },
+      {
+        "label": "Wikipedia · January 1 returns",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378886442"
+      }
+    ]
+  },
+  "originals": {
+    "singer.jpg": "765c1179ba841b6e31a9afa6d320e752969f5f3372858a9307b78aef534e1c6b"
+  },
+  "outputs": {
+    "small": "6d9f30f47423cf3948087fd032360086714b81a565e40066d7cadfa9d5def975",
+    "card": "55757bb4fc912de6c4e34eb77fe38a0266fd77d363e09f72d05dcbbb3fab33e8",
+    "large": "cd135c7eed5f1f526f43c3b566fd68a25c6bc12f9be1de5d13460ffeff0c639d"
+  }
+}

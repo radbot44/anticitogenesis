@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "caseId": "CASE-0177",
+  "copy": {
+    "authentic": true,
+    "alt": "Montego Bay is marked on a map of Jamaica beside a historical view of the bay. In the 2013 Wikipedia wording “Montego Bay in the Bahamas”, the Bahamas is struck through.",
+    "caption": "The 2013 Monokini edit placed Montego Bay in the Bahamas. Messy Nessy Chic repeated the combination, and Wikipedia cited it in 2021. A detail from a World Factbook map of Jamaica locates the city. James Hakewill’s earlier view from Reading Hill illustrates the bay. Both images are cropped. Neither establishes where the swimsuit shoot took place.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Jm-map.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Jm-map.png",
+        "file": "atlas.png",
+        "credit": "US Central Intelligence Agency · The World Factbook, map of Jamaica · Wikimedia Commons",
+        "rights": "Public domain · US federal government map",
+        "role": "evidence"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Hakewill,_A_Picturesque_Tour_of_the_Island_of_Jamaica,_Plate_18.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Hakewill%2C_A_Picturesque_Tour_of_the_Island_of_Jamaica%2C_Plate_18.jpg/1280px-Hakewill%2C_A_Picturesque_Tour_of_the_Island_of_Jamaica%2C_Plate_18.jpg",
+        "file": "view.jpg",
+        "credit": "James Hakewill · Montego Bay, from Reading Hill, plate 18 of A Picturesque Tour of the Island of Jamaica · Internet Archive via Wikimedia Commons",
+        "rights": "Public domain · nineteenth-century illustration",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Jamaica, World Factbook map",
+        "url": "https://commons.wikimedia.org/wiki/File:Jm-map.png"
+      },
+      {
+        "label": "Earlier account",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=531893796"
+      },
+      {
+        "label": "Two locations combined",
+        "url": "https://en.wikipedia.org/w/index.php?diff=533098005&oldid=531893796"
+      },
+      {
+        "label": "Messy Nessy Chic, March 2014",
+        "url": "https://www.messynessychic.com/2014/03/05/the-first-monokini-trying-to-make-the-topless-swimsuit-happen-in-1964/"
+      },
+      {
+        "label": "Return citation",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1042501137&oldid=1040182209"
+      }
+    ]
+  },
+  "originals": {
+    "atlas.png": "51f1d6392eeedcb936ab803771a46b9ba87ead3b00c41e90aff1fea9d47ab2cb",
+    "view.jpg": "ec9c2e9e1d6c556271d8bbea6c13382ef5c2f296af3c0403b93b6e0f88cc1ca8"
+  },
+  "outputs": {
+    "small": "0300495ac091941b0bc8de9d0819fd592bba9b4020bd34776742765731cbf124",
+    "card": "4eda77d272c966acb8c11c795786b60b56522173f3e49796703dcc6e3dac666d",
+    "large": "1d0cac0be1211085edb3d1bc1499f94bead98b3831fdfd5ce5d92c3b78bbfb34"
+  }
+}

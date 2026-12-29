@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0150",
+  "copy": {
+    "authentic": true,
+    "alt": "Two views of the bridge over Biel Water at different tides. Below, Wikipedia’s June 15, 2010 length changes from 4.5 m to 4.5 km. The extra k is red.",
+    "caption": "Biel Water’s length changed on Wikipedia at 22:46 UTC on June 15, 2010. The later footnote explained why the bridge seems to float at high tide. The labels compare two descriptions of the river. Neither photograph supplies a measurement. Left, M J Richardson in 2008. Right, Lynne Kirton in 2006. Cropped and color-adjusted views, collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "low2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bridge_at_Belhaven_-_geograph.org.uk_-_711344.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bridge_at_Belhaven_-_geograph.org.uk_-_711344.jpg",
+        "credit": "M J Richardson / Bridge at Belhaven / Geograph, 2008 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "file": "bridge.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bridge_to_nowhere,_Belhaven_Bay_-_geograph.org.uk_-_219872.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bridge_to_nowhere%2C_Belhaven_Bay_-_geograph.org.uk_-_219872.jpg",
+        "credit": "Lynne Kirton / Bridge to nowhere, Belhaven Bay / Geograph, 2006 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=368184603"
+      },
+      {
+        "label": "Wikipedia · change to kilometres",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=368266103"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=589073878"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2015/04/the-submerged-bridge-over-biel-water-in.html"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=840004415&oldid=667811989"
+      }
+    ]
+  },
+  "originals": {
+    "low2.jpg": "ab8218ebd3bb8e26d1d798a5897fc03cf3c604211d27dab26492596de1232bdb",
+    "bridge.jpg": "4a346c2df268568aa64f9ce4562fb7bde4d28959cf1552b7e190fb84fbdfa642"
+  },
+  "outputs": {
+    "small": "f6330df5cf3f8e34289411ca4a2b1bc458606684e807031c626f61dabc7ff27b",
+    "card": "520c4b392fc3e263977a5188d483d69f199c3a97428bc0016e0eb638d78bf8b3",
+    "large": "f2e35d99d2226d1e14e865339967bd13d0131482a5a42a0c045cf98a69e19564"
+  }
+}

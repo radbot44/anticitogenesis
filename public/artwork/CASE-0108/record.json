@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0108",
+  "copy": {
+    "authentic": true,
+    "alt": "Beside the original World of Coca-Cola in Atlanta, Wikipedia’s restored opening year of 1990 points to the 1991 date in its Amusing Planet footnote.",
+    "caption": "The original World of Coca-Cola, seen from Underground Atlanta in 2006. Wikipedia had restored the correct 1990 opening year when it added an Amusing Planet footnote that gave 1991. The blog also repeated the earlier sixteen-year duration. Cropped and color adjusted, with dates added for comparison.",
+    "sources": [
+      {
+        "file": "museum.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:World_of_Coca_Cola_(Underground_Atlanta,_original_location)_(155551282).jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/World_of_Coca_Cola_%28Underground_Atlanta%2C_original_location%29_%28155551282%29.jpg/960px-World_of_Coca_Cola_%28Underground_Atlanta%2C_original_location%29_%28155551282%29.jpg",
+        "credit": "David from Washington, DC · World of Coca Cola (Underground Atlanta, original location), May 29, 2006 · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The Coca-Cola Company timeline",
+        "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/about-us/history/coca-cola-a-short-history-125-years-booklet.pdf#page=21"
+      },
+      {
+        "label": "Wikipedia changes the year",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=339201647"
+      },
+      {
+        "label": "Wikipedia changes the duration",
+        "url": "https://en.wikipedia.org/w/index.php?diff=341573561&oldid=340639191"
+      },
+      {
+        "label": "Amusing Planet, August 2012",
+        "url": "https://www.amusingplanet.com/2012/08/the-world-of-coca-cola-museum-in-atlanta.html"
+      },
+      {
+        "label": "The footnote moves to the corrected date",
+        "url": "https://en.wikipedia.org/w/index.php?diff=764180472&oldid=764176994"
+      }
+    ]
+  },
+  "originals": {
+    "museum.jpg": "20ce7020efdb3376f655587d4aa83ef289a47f7284196439eb1dc398f9d12b71"
+  },
+  "outputs": {
+    "small": "bde54223ac04c0d1177f2f748837d3843777bc7c62458fea45c8e43d31235078",
+    "card": "8c5f036352585093265c2221c1178eef0beaa45c8c2ac70fedc40bf630760620",
+    "large": "e123dad06a017c83be43b9ef469e41585bf6ce6e2340a67831f0bc7e1fa00d3f"
+  }
+}

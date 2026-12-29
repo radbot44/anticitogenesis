@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0045",
+  "copy": {
+    "authentic": true,
+    "alt": "A girl in a red bow and a cereal box cut from the same 1910 Kellogg’s ad sit against golden corn flakes. A strip quotes “more palatable” from Wikipedia and Mental Floss.",
+    "caption": "A 2007 Wikipedia edit changed “make their taste more generally acceptable” to “make them more palatable”. Mental Floss used the latter phrase in 2012. The sugar dispute predates both. The girl and box are separate crops of the same July 1910 Life advertisement, set against a 2016 photograph of unbranded corn flakes. The strips quote later accounts.",
+    "sources": [
+      {
+        "file": "flakes.jpg",
+        "credit": "sferrario1968, Pixabay 1915632, December 2016 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Photo_cornflakes.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Photo_cornflakes.jpg/960px-Photo_cornflakes.jpg",
+        "rights": "CC0 1.0",
+        "role": "context",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "poster.jpg",
+        "credit": "Kellogg’s Toasted Corn Flakes advertisement, Life, 21 July 1910, artist unidentified · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:AdvertisementKelloggsToastedCornFlakesMotherGuess1910.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/AdvertisementKelloggsToastedCornFlakesMotherGuess1910.jpg",
+        "rights": "Public domain in the US, published in 1910",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Earlier Wikipedia wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=15493508"
+      },
+      {
+        "label": "Wikipedia copyedit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=160952636&oldid=160951574"
+      },
+      {
+        "label": "Mental Floss",
+        "url": "https://www.mentalfloss.com/food/corn-flakes-were-invented-part-anti-masturbation-crusade"
+      },
+      {
+        "label": "Citation added in 2023",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1162741684&oldid=1157035048"
+      }
+    ]
+  },
+  "originals": {
+    "flakes.jpg": "b7b85f95c2bbc45bcd8359af58018f0fb6f3a0f0957ba19999d88e67b37c9d12",
+    "poster.jpg": "b6bbcdd2aecf879a7093fa4992e3b0de552a562146cde9e2f525f0a2bd53d63d"
+  },
+  "outputs": {
+    "small": "7060b55dbdcf9997453b1d773192f19736ed6ebd5257903a8c9f8854c064a6dd",
+    "card": "b84812e2c28edd8ed49b7ddd878ae3a48b1aea73cd7bbf23156fcef9cb4a087b",
+    "large": "5bc2e824499eb5f69aea52caec26d9a242ea6348e611d9073e8926b4c5c43dfe"
+  }
+}

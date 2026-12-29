@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0101",
+  "copy": {
+    "authentic": true,
+    "alt": "Carlton the Bear in a Maple Leafs jersey beside two numbers for Toronto’s 2000 NHL All-Star Game. Wikipedia says 50th and Sportskeeda says 69th.",
+    "caption": "The NHL identifies Toronto’s 2000 All-Star Game as the 50th and its 2024 game as the 68th. Sportskeeda’s archived profile pairs 2000 with the 69th. The capture leaves Carlton’s role at the summit open. This cropped photograph shows Carlton throwing a ceremonial pitch at a Blue Jays game in 2013.",
+    "sources": [
+      {
+        "file": "pitch.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rays_at_Blue_Jays_(8759947863).jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rays_at_Blue_Jays_%288759947863%29.jpg/1920px-Rays_at_Blue_Jays_%288759947863%29.jpg",
+        "credit": "James G · Rays at Blue Jays, May 20, 2013 · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0 photograph. Editorial review pending for the featured mascot design and team marks.",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The 50th game in Wikipedia, 2008",
+        "url": "https://en.wikipedia.org/w/index.php?diff=203184932&oldid=203182681"
+      },
+      {
+        "label": "Wikipedia cites Sportskeeda, June 15, 2024",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1229276966&oldid=1227212663"
+      },
+      {
+        "label": "Sportskeeda capture six seconds later",
+        "url": "https://web.archive.org/web/20240615220721/https://www.sportskeeda.com/us/nhl/mascot-carlton-the-bear"
+      },
+      {
+        "label": "NHL statistics on the 50th game in 2000",
+        "url": "https://media.nhl.com/site/vasset/public/attachments/2024/02/17569/NHLStatsPack-2024NHLAll-StarGame_FINAL.pdf#page=6"
+      },
+      {
+        "label": "NHL identifies the 2024 game as the 68th",
+        "url": "https://www.nhl.com/news/nhl-all-star-game-in-toronto-through-the-decades"
+      }
+    ]
+  },
+  "originals": {
+    "pitch.jpg": "5bad7d7a9bacdc17e21fd96c73866e8f6388a8035c08de2cf24da922f1971165"
+  },
+  "outputs": {
+    "small": "3ae21868937dd3f69d78d3eabcd799b768360de5fa1b8deb8b97c55491ede218",
+    "card": "44d9aab3f40231a2a470c73513c559ef58552dccbfd91635289626ebc1b44876",
+    "large": "060cbd8cc6bafb011bc6bfb9e777fe0736cc9141d224ee5029725052f4d3ab24"
+  }
+}

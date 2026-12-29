@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0175",
+  "copy": {
+    "authentic": true,
+    "alt": "Paul McCartney singing beside the Driving Rain sleeve, with the 2018 access date and 2026 citation date.",
+    "caption": "McCartney’s archive pairs this photograph with the 2001 Nobel Peace Prize concert. The album sleeve is from his official discography. The date labels compare the 2026 edit on Driving Rain with the access date it shares with the 2018 footnote on Hidden track.",
+    "sources": [
+      {
+        "file": "paul426.jpg",
+        "page": "https://www.paulmccartney.com/timeline/2000",
+        "credit": "Nobel Peace Prize concert · Paul McCartney archive",
+        "rights": "Copyright · pending review",
+        "image": "https://eu-west-2.graphassets.com/A4WEZhR8eReCuFZel5SMSz/resize=width:3840/auto_image/compress=metadata:true/yzZEiYi8Q4xw4ZVYsxqq",
+        "role": "subject"
+      },
+      {
+        "file": "paul1.jpg",
+        "page": "https://www.paulmccartney.com/discography/albums/driving-rain",
+        "credit": "Driving Rain · Paul McCartney discography",
+        "rights": "Copyright · pending review",
+        "image": "https://eu-west-2.graphassets.com/A4WEZhR8eReCuFZel5SMSz/resize=width:3840/auto_image/compress=metadata:true/lnwLItcmRKaHWJdu7saD",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Hidden track · 2018",
+        "url": "https://en.wikipedia.org/w/index.php?diff=874512795&oldid=874156851"
+      },
+      {
+        "label": "Driving Rain · 2026",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1335206137&oldid=1332950613"
+      }
+    ]
+  },
+  "originals": {
+    "paul426.jpg": "fcd74dee1303c352d1779f32bb4c611a5e5f3a199d90f95d7ad00b6d2e127fbb",
+    "paul1.jpg": "408153f3f079766a8d01a267563dea9664bd7e7adace494a923d951c6dd296c2"
+  },
+  "outputs": {
+    "small": "65b4e8d42ca414d75729ff81ab9c16d765eb4a399acbd38a25bf1248c686306c",
+    "card": "3821dd97db681aa6fc382be9643933b25977edca599081daf7be1953e59f601a",
+    "large": "88a8dd30bc8540c53384aed82bafbfdb16ea8bffb8e8f694779123a3f5dd46ea"
+  }
+}

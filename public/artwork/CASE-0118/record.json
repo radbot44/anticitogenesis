@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0118",
+  "copy": {
+    "authentic": true,
+    "alt": "Pete Townshend raises an arm and Reni lifts his drumsticks in separate concert photos. An NME clipping reads “rehearsed with The Who” with the verb underlined.",
+    "caption": "Accounts of an October 1984 benefit put Reni onstage with Pete Townshend. NME’s 2009 gallery called it a rehearsal with The Who. These separately cropped concert views show Townshend in 1976, tinted red, and Reni in 2012. Neither shows the benefit. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "townshend.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pete_Townshend_Windmill-%28jha%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pete_Townshend_Windmill-%28jha%29.jpg",
+        "credit": "Center of the Universe · Pete Townshend, Toronto, October 1976 · Tone and noise adjustments by -jha- · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "role": "subject"
+      },
+      {
+        "file": "reni.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Reni_The_Stone_Roses_Fuji_Rock_Festival_2012.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Reni_The_Stone_Roses_Fuji_Rock_Festival_2012.jpg",
+        "credit": "mari (birdies-perch) · Reni at Fuji Rock Festival, July 2012 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The first comparison with Keith Moon",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=34572628"
+      },
+      {
+        "label": "Wikipedia adds the “Pictures of Lily” account",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=110427945"
+      },
+      {
+        "label": "Before the NME slideshow",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=270626446"
+      },
+      {
+        "label": "NME",
+        "url": "https://web.archive.org/web/20090527024959/http://www.nme.com:80/photos/25-things-you-didn-t-know-about-the-stone-roses/124337/5/1"
+      },
+      {
+        "label": "NME slide cited",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=331487804"
+      }
+    ]
+  },
+  "originals": {
+    "townshend.jpg": "c9fba87d9dffd51083c44a0320897071ef81abf76b24ac9418b0782787fd126c",
+    "reni.jpg": "b80abae2305ee9a2f1038db39d5b87487732d54d67a20026f9c860701417d934"
+  },
+  "outputs": {
+    "small": "fb3a1c49b543ec189c4db58324b3e7686f1f6734bf0a5a9d99e9d7b5923f0a5c",
+    "card": "08b6d2d6f2f96ae36a342317c51fca7006de837ae1dabb6ea520304dc15c683c",
+    "large": "42aa1bd0f05539dc167f86dfe5d5a5944f1d1583873c0fe4087d45f89765874e"
+  }
+}

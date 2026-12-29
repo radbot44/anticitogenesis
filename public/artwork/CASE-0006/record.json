@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0006",
+  "copy": {
+    "authentic": true,
+    "alt": "The Malleus Maleficarum title page beside two dates for the book. Wikipedia gives 1486 and Historic Mysteries gives 1450.",
+    "caption": "Wikipedia dates the Malleus Maleficarum to 1486. Historic Mysteries places both the writing of the book and the start of the witch-cult idea in 1450. The title detail comes from a later Cologne edition of 1520 at the University of Sydney. The rotated scan illustrates the work. The dates beside it are editorial annotations.",
+    "sources": [
+      {
+        "file": "malleus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Malleus_maleficarum%2C_K%C3%B6ln_1520%2C_Titelseite.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum%2C_K%C3%B6ln_1520%2C_Titelseite.jpg",
+        "credit": "University of Sydney Library, Cologne edition (1520), detail adjusted by Saibo · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=251749735"
+      },
+      {
+        "label": "Historic Mysteries",
+        "url": "https://www.historicmysteries.com/history/witch-cult-hypothesis/24415/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1265491731&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "malleus.jpg": "0702088e6aaf82c85a76599f0090548192c652cb52fc362293699ca7cba6a9d5"
+  },
+  "outputs": {
+    "small": "cd01697a546ca12c61ff25315f742318fe3880c8f443a1d1dbd8d73db86583a8",
+    "card": "e45c31698609d2e7a1bbf8fa4d13f3bf553b49fd50461088a10dc858d138ab9a",
+    "large": "c6cc2261ee82ba0a513a26bc663fd6bed914e85881ec429fc7919504af7d08b3"
+  }
+}

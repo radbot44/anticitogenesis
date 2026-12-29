@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0052",
+  "copy": {
+    "authentic": true,
+    "alt": "Black Potts Ait on the Thames and interlacing streams in Denali flank the question “Numerous aits = braided channel?”",
+    "caption": "Black Potts Ait on the Thames sits beside a braided river in Denali, Alaska. Counting islands alone cannot establish a braided channel. Wikipedia and WorldAtlas both used “numerous aits” in their definitions after describing how sediment moves downstream. Motmit photographed the island in 2008 and Nic McPhee the river in 2006. Cropped, color adjusted and annotated under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "islet.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/BlackPottsAit01.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:BlackPottsAit01.JPG",
+        "credit": "Motmit · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "denali.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Braided_river,_Denali_NP.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Braided_river%2C_Denali_NP.jpg",
+        "credit": "Nic McPhee · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The five-sentence expansion",
+        "url": "https://en.wikipedia.org/w/index.php?diff=56112217&oldid=45773053"
+      },
+      {
+        "label": "Wording before WorldAtlas",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=876245528"
+      },
+      {
+        "label": "WorldAtlas",
+        "url": "https://www.worldatlas.com/articles/what-is-an-ait-ait-defintion.html"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=954018474&oldid=946429060"
+      }
+    ]
+  },
+  "originals": {
+    "islet.jpg": "4519ca36fac60c4806ef155507e2bb24c2a7b668f66f3b397e349a31ce59d79b",
+    "denali.jpg": "2a74ced6faaf59b61e5fbca43c1ff31b4d5b6974c326910d613db8b6bfb11b52"
+  },
+  "outputs": {
+    "small": "160d1edb17e0b84210bd0e5c453388f75bd50966ae22c99aba9bb0e8e10856db",
+    "card": "f206d8fbba85526843043b4189da760a2c20cb416db8796db3491341387039b8",
+    "large": "cbc0a083e36b831eb51e36fff65b0404e51846dbbf97099cae90c0b72f417982"
+  }
+}

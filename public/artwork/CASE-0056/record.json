@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0056",
+  "copy": {
+    "authentic": true,
+    "alt": "Frazer Hines holds a microphone. In two excerpts, “I was the only flop” becomes “called it the only flop” on Wikipedia.",
+    "caption": "Hines joked about himself in a BBC interview. Wikipedia applied the joke to his single, and WhatCulture repeated that phrasing. The excerpts compare the BBC interview released on The Ice Warriors DVD with the edited Wikipedia paragraph. David Johnson’s cropped, contrast-adjusted photo shows Hines at a 2014 panel.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Frazer_Hines.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Frazer_Hines.jpg/960px-Frazer_Hines.jpg",
+        "file": "subject.jpg",
+        "credit": "David Johnson, Sheffield · Frazer Hines, 30 August 2014 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · edited phrasing",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=429117770"
+      },
+      {
+        "label": "WhatCulture · single entry",
+        "url": "https://whatculture.com/tv/5-best-worst-doctor-who-songs-of-all-time?page=3"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=417469045&oldid=415866013"
+      },
+      {
+        "label": "WhatCulture",
+        "url": "https://whatculture.com/tv/5-best-worst-doctor-who-songs-of-all-time"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=943166904&oldid=943166784"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "ad6b659831cbd458ac9fc3bd3a583f1f37853991b2c2ee6e5496c38465445a58"
+  },
+  "outputs": {
+    "small": "29c897c12c4f7b7dfb0b2f75dab2d511fbbf7f6203db09897bc3400cefa02a84",
+    "card": "5a369cacdd8da8e310f98a04822807069d33e40a5c97a2c77aae8acd1b77f312",
+    "large": "6a7638e230fcaa889a1582ad16135bd9802d43541f940fe709d37effea4657b6"
+  }
+}

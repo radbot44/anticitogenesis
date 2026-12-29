@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0024",
+  "copy": {
+    "authentic": true,
+    "alt": "A green-tinted 1911 Esperanto congress postcard and the 1933 encyclopedia title page frame the Wikipedia warning “Needs offline (literature) citation to prevent citogenesis.”",
+    "caption": "The 2021 warning on Esperanto in Fascist Italy disappeared in 2024 when an editor cited both TheCollector and a tourism paper. Neither explained the phonology claim. The tinted Antwerp congress postcard from 1911 and cropped 1933 title page of Enciklopedio de Esperanto, volume I, illustrate the movement and its print literature. Neither shows an Italian tourism pamphlet or the entry cited in the audit.",
+    "sources": [
+      {
+        "file": "congress.jpg",
+        "credit": "Unidentified postcard maker, Antwerp Esperanto congress, August 1911 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:1911_Anvers_Congr%C3%A8s_Esperanto.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/1911_Anvers_Congr%C3%A8s_Esperanto.jpg",
+        "rights": "Public domain, 1911 postcard as identified on Commons",
+        "role": "context"
+      },
+      {
+        "file": "volume.jpg",
+        "credit": "L. Kökény and V. Bleier, editors, Literatura Mondo, Budapest, 1933 · KUL digital library · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Enciklopedio_de_Esperanto,_1933.pdf",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Enciklopedio_de_Esperanto%2C_1933.pdf/page1-500px-Enciklopedio_de_Esperanto%2C_1933.pdf.jpg",
+        "rights": "Public domain title page per Commons, Enciklopedio de Esperanto, vol. I",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia warning before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1193502654"
+      },
+      {
+        "label": "TheCollector",
+        "url": "https://www.thecollector.com/esperanto-history/"
+      },
+      {
+        "label": "Two sources replace the warning",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1220093927&diff=prev"
+      },
+      {
+        "label": "February 2026 revision",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1337261032"
+      }
+    ]
+  },
+  "originals": {
+    "congress.jpg": "0bf22a38f2ee866da4e0f94fbee25bc489a5e531660c8f82c6b8f9b037be2c6d",
+    "volume.jpg": "7b8193255fc9baafe110c97ca0a95e41033e439ff3c2a6105709f09a24fa0d36"
+  },
+  "outputs": {
+    "small": "e6b1ebaf05fc9de1ef34bb2b7a2865b3fa60015440275f77087bc6a5418175f1",
+    "card": "27a0c553d3e559187d868e1bc00a06d484c3eb41c6532e163427ca5987135aa0",
+    "large": "0255560fe12c1734208305c48690737ad594c7c6b9953616704eb1c33af0bfd2"
+  }
+}

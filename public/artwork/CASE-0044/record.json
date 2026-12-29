@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0044",
+  "copy": {
+    "authentic": true,
+    "alt": "Separate portraits of Winona Ryder and Jennifer Connelly flank a question about the “too young” wording shared by Wikipedia and Collider.",
+    "caption": "Wikipedia paired Winona Ryder and Jennifer Connelly in 2009. The 2010 rewrite attributed “too young” to Garry Marshall. Collider repeated that explanation in 2019. Neither the auditions nor Marshall’s reasoning is established by the pairing. These are separate Toronto International Film Festival portraits from 2010, cropped and color adjusted for this CC BY-SA 2.0 collage.",
+    "sources": [
+      {
+        "file": "ryder.jpg",
+        "credit": "Josh Jensen, Winona Ryder at the Black Swan premiere, 13 September 2010 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Winona_Ryder_%40_Toronto_International_Film_Festival_2010.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Winona_Ryder_%40_Toronto_International_Film_Festival_2010.jpg/500px-Winona_Ryder_%40_Toronto_International_Film_Festival_2010.jpg",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "file": "connelly.jpg",
+        "credit": "Karon Liu, Jennifer Connelly, 16 September 2010 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Connelly_2010_TIFF.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jennifer_Connelly_2010_TIFF.jpg/500px-Jennifer_Connelly_2010_TIFF.jpg",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Early list of names",
+        "url": "https://en.wikipedia.org/w/index.php?diff=299131015&oldid=299111341"
+      },
+      {
+        "label": "Wikipedia adds Marshall’s reasoning",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=343687310"
+      },
+      {
+        "label": "Collider gallery, archived",
+        "url": "https://web.archive.org/web/20191018060939/https://collider.com/galleries/pretty-woman-behind-the-scenes-facts/"
+      },
+      {
+        "label": "Collider cited for Ryder",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1149662861&oldid=1149658440"
+      }
+    ]
+  },
+  "originals": {
+    "ryder.jpg": "0ecef153b98d3cc769419368c5dadd3b2388be31d3fe94ac30470a5b89f127b6",
+    "connelly.jpg": "42b925702c23ce6cd4cafc3af4fe199e2693230b774896e38b76be10997c77f9"
+  },
+  "outputs": {
+    "small": "a1ff02280e4cd04b203e6d63afe8ae50fbb0caaba7276b052a4dfb78ab88fa60",
+    "card": "b7c0ca972f448a119348a1bc4b7f83c629270c5015a15685768071820060ef5f",
+    "large": "36e46afc5d33997369f90abacbbca204c086dd3782cb0b3898b8c2284216f17b"
+  }
+}

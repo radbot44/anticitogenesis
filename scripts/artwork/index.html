@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Artwork review · Anticitogenesis</title><link rel="stylesheet" href="/desk.css"><script src="/desk.js" defer></script></head>
+<body><header><div class="wrap bar"><strong><b>A</b>nti<b>c</b>ito<b>g</b>enesis</strong><nav><a href="#review">Review</a><a href="#prompts">Team prompts</a></nav></div></header>
+<main class="wrap">
+<p class="kicker">Local edition &nbsp; / &nbsp; Artwork</p>
+<div class="bar"><h1>Thumbnail review</h1><button id="refresh">Refresh ↻</button></div>
+<div id="health" role="status"></div>
+<section id="review">
+<div class="stats"></div>
+<div class="filters"><input type="search" aria-label="Search investigations" placeholder="Search titles, subjects or case IDs…">
+<select aria-label="Team" id="team"><option value="">All teams</option><option value="assigned">Assigned teams</option><option>Pilot</option><option>New</option></select>
+<select aria-label="Progress" id="status"><option value="">All stages</option><option>Open</option><option>Working</option><option>Review</option><option>Finished</option><option>Integrated</option><option>Held</option><option>Issue</option><option>Rights pending</option><option>With images</option></select></div>
+<div id="results" class="bar"></div>
+<div class="grid" id="gallery"></div></section>
+<section id="prompts" hidden><p>Open one Astra chat per team in the same Anticitogenesis checkout. Copy a prompt, send it, then mark it sent. Sent marks stay in this browser. Progress comes from the case files.</p><div id="assignments"></div></section>
+</main><dialog><button class="close" aria-label="Close">×</button><div id="body"></div>
+<div class="bar actions"><button id="previous">← Previous</button><button id="next">Next →</button></div></dialog>
+</body></html>

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0031",
+  "copy": {
+    "authentic": true,
+    "alt": "The yellow carton mascot in a 1987 Italian Nesquik ad beside two names used on Wikipedia, “Mr. Nesquick” in the heading and “Mr. Quickness” in the text.",
+    "caption": "The Italian ad shows the animated box. Wikipedia’s heading and text disagreed for years. In 2021 an editor cited Mashed and changed both to Mr. Nesquik. The enlarged, contrast-adjusted still identifies the character. The two spellings come from the article.",
+    "sources": [
+      {
+        "file": "charleston.jpg",
+        "image": "https://www.spot80.tv/wp-content/uploads/2025/06/cd2ee7b6879646fdb0a0c9fe3e1a10d2.jpg",
+        "page": "https://www.spot80.tv/spot/nestle-nesquik-con-mr-nesquik-sogg-charleston/",
+        "credit": "Nestlé · Italian Mr. Nesquik Charleston commercial (1987) · still from the Spot 80 archive",
+        "rights": "pending — confirm permission for the commercial still and mascot artwork",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Spot 80’s 1987 commercial",
+        "url": "https://www.spot80.tv/spot/nestle-nesquik-con-mr-nesquik-sogg-charleston/"
+      },
+      {
+        "label": "Heading and text in 2020",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=972991093"
+      },
+      {
+        "label": "Mashed’s mascot list",
+        "url": "https://www.mashed.com/242285/the-untold-truth-of-nesquik/"
+      },
+      {
+        "label": "Both names repaired",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1013789156"
+      }
+    ]
+  },
+  "originals": {
+    "charleston.jpg": "49f038244987f9439b56b3ccd00c80cdd210f5d974c0a4364b90755544312283"
+  },
+  "outputs": {
+    "small": "7d53ceb6ba18a8db20e7ff9384609fb756d39fb61a203fd1b2662bd8f48b9260",
+    "card": "6a14c50127c4dce307e79d70134a57b450a4dca10b472ca5cabe0ac47e965411",
+    "large": "27c1a611ab693c49ae117197e3f569956b448aebf058294f525bf407e8e0329a"
+  }
+}

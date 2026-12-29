@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0109",
+  "copy": {
+    "authentic": true,
+    "alt": "A café terrace beside the NL and B pavement markers in Baarle. The words “change their tables” hover over a curved arrow crossing the border toward Belgium.",
+    "caption": "By 2012 Wikipedia’s closing-time anecdote said diners could “change their tables to the Belgian side”. Amusing Planet repeated the phrase and listed Wikipedia among its sources. The café in Jérôme’s September 2001 photograph gives geographic context only. The restaurant and the rule in the story remain unidentified. Cropped and brightened with an illustrative arrow. Collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "cafe.jpg",
+        "credit": "Jérôme, Café à Baarle-Nassau, September 2001 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg/960px-Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original anecdote, 2004",
+        "url": "https://en.wikipedia.org/w/index.php?diff=5346306&oldid=5221548"
+      },
+      {
+        "label": "Revised wording, 2012",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=514046594"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2012/11/the-curious-case-of-baarle-nassau-and.html"
+      },
+      {
+        "label": "Citation added, 2013",
+        "url": "https://en.wikipedia.org/w/index.php?diff=532943910&oldid=532786434"
+      }
+    ]
+  },
+  "originals": {
+    "cafe.jpg": "765263ec2eaf0a8a2f7b0b56aad61a41e4c38a4f854618b349bca0d1d407ef93"
+  },
+  "outputs": {
+    "small": "60ba2e159b4d4c422499f957b5196d0fa32c06a8bb68c0b21fc0b2473373794c",
+    "card": "745d1af46442fe344bbee826a79eaf2c95916fe348c989b6772cdf02b3ca00c5",
+    "large": "5d90dd8ec16775c3433168f964c716e9e3695356bf87f07654f615406703022d"
+  }
+}

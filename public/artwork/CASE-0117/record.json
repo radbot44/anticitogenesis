@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0117",
+  "copy": {
+    "authentic": true,
+    "alt": "Sonny Moore sings beside a shiny CD-R. Wikipedia’s “about 30 per show” is paired with a note that NME gave no count.",
+    "caption": "Wikipedia put the supply of Sonny Moore’s tour demos at about 30 per show. NME described blue envelopes and individual drawings but gave no quantity. Flickr dates the performance photo to 2007, while the Commons caption and date field disagree. The brightened crop illustrates Moore performing without identifying a particular show. The separate scan shows an ordinary CD-R, not one of Moore’s demos.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Sonny_moore_2008.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sonny_moore_2008.jpg/960px-Sonny_moore_2008.jpg",
+        "file": "subject.jpg",
+        "credit": "Beyond The Barricade Photography · Sonny Moore performing · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Compact_Disc.png",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Compact_Disc.png/960px-Compact_Disc.png",
+        "file": "disc.png",
+        "credit": "liamz2r · Verbatim CD-R scan, 2023 · Wikimedia Commons",
+        "rights": "Public domain, released by the creator",
+        "role": "context",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · wording before NME",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=477741959"
+      },
+      {
+        "label": "Photographer’s listing · approximate date",
+        "url": "https://www.flickr.com/photos/beyondthebarricadephotography/2896239685/"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=228688288&oldid=228120763"
+      },
+      {
+        "label": "NME",
+        "url": "https://www.nme.com/blogs/nme-blogs/30-things-you-should-know-about-skrillex-777916"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=819209670&oldid=819004090"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "a7d3531b6a58d6f93fbf553609af8fec507212d6fcdf6f420f767e61a936bfa1",
+    "disc.png": "2119bf2fa7ba8793c7a289b873e5eb4662f00d8ba020a3f7608bfdd2e0aebdc8"
+  },
+  "outputs": {
+    "small": "62802d7fbeade28709fecdce0af20f75829317c482a0c2ae59ae0dda6cf73c0a",
+    "card": "f8efc2ae712534304045816a0cdb708b589b92d6274d6df1910d19a08c0fc4d6",
+    "large": "b84a6d82fe68e372dae37d50666b261e987259057505cb7e0f7984f0ad9a7ce7"
+  }
+}

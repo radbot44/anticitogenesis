@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0039",
+  "copy": {
+    "authentic": true,
+    "alt": "Harrison Ford in a filmstrip frame. Beside the title Deep Rising, an arrow leads from IMDb Trivia to Collider under the question “Budget cut?”",
+    "caption": "A story linked Ford’s reported decision to pass on Deep Rising with a budget cut. In 2022 a Wikipedia edit replaced the IMDb Trivia citation with Collider and Eighties Kids. The change of source leaves the connection unconfirmed. Gage Skidmore’s 2015 San Diego Comic-Con portrait is a later photograph, cropped and tinted for this CC BY-SA 3.0 collage.",
+    "sources": [
+      {
+        "file": "ford.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_by_Gage_Skidmore.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Harrison_Ford_by_Gage_Skidmore.jpg",
+        "credit": "Gage Skidmore · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=471195758"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=988894789"
+      },
+      {
+        "label": "Collider",
+        "url": "https://collider.com/why-deep-rising-movie-is-good/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1114727781&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "ford.jpg": "8254163157c92f058be0d782e203a83d559bd5303a973ef4b5e18bca81e65efc"
+  },
+  "outputs": {
+    "small": "578d224bd079e38b9366e280bd9b146ad12e9d1bb7f26ebb3fd28d96f9a548fd",
+    "card": "1624940e6b613b28782d9f28aca330ae677cc60c7692445aabbf1cb3fe3a370b",
+    "large": "f9aed2441b2c90b2e939287acce42ba2cb332419855a9f0b65cf450637e76bce"
+  }
+}

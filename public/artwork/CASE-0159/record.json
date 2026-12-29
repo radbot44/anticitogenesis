@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0159",
+  "copy": {
+    "authentic": true,
+    "alt": "The cover of Meet the Tiger sits beside three dates in 2010. Today I Found Out published on May 21, Wikipedia cited it on December 18, and the article reappeared on December 30.",
+    "caption": "The 18 December footnote pointed to the 21 May version of Today I Found Out. The reissue on 30 December explains the date puzzle. Whether the full actress-and-bishop expression appeared in the 1928 novel remains open. The jacket image comes from Project Gutenberg’s edition, whose text follows a 1952 reprint with corrections. The dates are editorial annotations.",
+    "sources": [
+      {
+        "file": "cover.jpg",
+        "page": "https://www.gutenberg.org/files/72869/72869-h/72869-h.htm",
+        "image": "https://www.gutenberg.org/files/72869/72869-h/images/cover.jpg",
+        "credit": "Cover signed Abbey · Leslie Charteris, Meet the Tiger · Project Gutenberg ebook 72869, prepared by Brian Raiter",
+        "rights": "Project Gutenberg lists the ebook as public domain in the US · separate jacket edition and reuse rights pending",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The 1928 attribution",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=90475722"
+      },
+      {
+        "label": "Original May article, archived",
+        "url": "https://web.archive.org/web/20101225004629/http://www.todayifoundout.com//index.php//2010//05//the-british-equivalent-of-thats-what-she-said//"
+      },
+      {
+        "label": "Wikipedia cites the May URL",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=402969779"
+      },
+      {
+        "label": "December reissue",
+        "url": "https://www.todayifoundout.com/index.php/2010/12/the-british-equivalent-of-thats-what-she-said/"
+      },
+      {
+        "label": "Meet the Tiger, transcriber’s note",
+        "url": "https://www.gutenberg.org/files/72869/72869-h/72869-h.htm#transcriber"
+      }
+    ]
+  },
+  "originals": {
+    "cover.jpg": "6bd36baafd56e16476469209cb4df88d0fc031103bf5b7e89e821151cdc6c375"
+  },
+  "outputs": {
+    "small": "4637943217ba62b75e408173a53a67de5e5aa0665063208340cc24dc7754f7aa",
+    "card": "7e415d027a2e8325b802857f0f99a26f9f2a76960224e7242a9289d9f10bfe41",
+    "large": "ae136cb91872f0a3913a0eb8467d2b1444ebe67e5ed1d8c5a56663ae96794142"
+  }
+}

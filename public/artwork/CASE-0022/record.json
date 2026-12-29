@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0022",
+  "copy": {
+    "authentic": true,
+    "alt": "John Mellencamp sings into a microphone beside a record-shaped graphic. A question mark follows Wikipedia’s 2008 figure of 12,000 copies.",
+    "caption": "How many copies did Chestnut Street Incident sell? Wikipedia gave 12,000 in 2008. Ultimate Classic Rock repeated that figure in 2016, and Wikipedia cited the article in 2024. The investigation found no independent tally. The cropped photo shows Mellencamp at Walter Reed in 2007. The disc is a graphic annotation.",
+    "sources": [
+      {
+        "file": "singer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:JohnMellencampWalterReedCenter.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/JohnMellencampWalterReedCenter.jpg",
+        "credit": "Fred W. Baker III · U.S. Department of Defense via Wikimedia Commons",
+        "rights": "Public domain in the US · federal government photograph",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia adds the figure",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=181674311"
+      },
+      {
+        "label": "Ultimate Classic Rock, archived October 2016",
+        "url": "https://web.archive.org/web/20161004165510/http://ultimateclassicrock.com/john-cougar-john-mellencamp-name-change/"
+      },
+      {
+        "label": "Wikipedia cites the retrospective",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1255574781"
+      }
+    ]
+  },
+  "originals": {
+    "singer.jpg": "91a94e22e3a0add59b88dbcbe88afec1c66a945fee3d4b8de1de6292f2ca123c"
+  },
+  "outputs": {
+    "small": "a545f644d341737033a82bf0bcb5769f75a32d0fb6d353e3dcd6db0a1bb1a36f",
+    "card": "e23a434d752c930396379078bdf14a4b7be8c6e9f858dedfaf4a7c8765e1e350",
+    "large": "1a4f248906ebf8f763c89b11d7325071c03c59d685ae3762803469ddf7dba9a8"
+  }
+}

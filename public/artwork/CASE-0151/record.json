@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0151",
+  "copy": {
+    "authentic": true,
+    "alt": "Andrew Clemens’s sand bottle and a close view of its eagle and flag beside Amusing Planet’s wording “career blossomed at the age of 13.”",
+    "caption": "An Iowa account links thirteen to a decision about schooling. Wikipedia described a career that “blossomed” during summer vacations. Amusing Planet put the age into that sentence in 2014. The 1879 bottle, shown whole and in detail, illustrates Clemens’s technique. It cannot date his start.",
+    "sources": [
+      {
+        "file": "sand.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sand_Bottle_-_Andrew_Clemens%2C_1879.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sand_Bottle_-_Andrew_Clemens%2C_1879.jpg/960px-Sand_Bottle_-_Andrew_Clemens%2C_1879.jpg",
+        "credit": "Andrew Clemens, Sand Bottle, 1879 · C. Wesley and Shelley Cowan collection · photograph by Libby Rosof, 2008, via Flickr and Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The Palimpsest, May 1945, pp. 134–135",
+        "url": "https://pubs.lib.uiowa.edu/palimpsest/article/id/22077/download/pdf/"
+      },
+      {
+        "label": "Wikipedia in 2007",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=150563781"
+      },
+      {
+        "label": "Wording before the feature",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=621694382"
+      },
+      {
+        "label": "Amusing Planet, 2014",
+        "url": "https://www.amusingplanet.com/2014/10/layered-sand-art-by-andrew-clemens.html"
+      },
+      {
+        "label": "The 2024 citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1224937875"
+      }
+    ]
+  },
+  "originals": {
+    "sand.jpg": "836794ec75d06f4000642a8fc47d1ae9cef972cac877375c659f358dd9b32017"
+  },
+  "outputs": {
+    "small": "7a6adef7b1014a434c2e68181ce33c6812b6ab356417e81c1cea931b95132d7c",
+    "card": "887c5002c4eb5415fd32c05c4d8bcd5dd4d16be1165354667c9cdf8fdbdbbed3",
+    "large": "c622c5780e16b45b24d3b1f7d69515babceb983f594b37d651bad5a230692e52"
+  }
+}

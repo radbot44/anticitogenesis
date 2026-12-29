@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0111",
+  "copy": {
+    "authentic": true,
+    "alt": "Two figures face a ball carved into a wooden cathedral seat. A dashed cut after “c.1350.” separates the words “Wikimedia Commons” from the caption quoted on Wikipedia.",
+    "caption": "Dominic Strange photographed the Gloucester Cathedral misericord in 2012. History Collection reproduced the photograph with a caption that ended “c.1350. Wikimedia Commons”. The 2021 Wikipedia quotation stopped after the date. The credit traces the photograph. The caption cannot establish how early the carving is among images of football. Cropped and annotated under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "ball.jpg",
+        "credit": "© Dominic Strange · www.misericords.co.uk, Gloucester Cathedral, 2012 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Youths_playing_ball_Gloucester_Cathedral.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Youths_playing_ball_Gloucester_Cathedral.jpg/960px-Youths_playing_ball_Gloucester_Cathedral.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "evidence",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Earlier priority claim",
+        "url": "https://en.wikipedia.org/w/index.php?diff=108044725&oldid=107799363"
+      },
+      {
+        "label": "History Collection caption",
+        "url": "https://historycollection.com/40-unusual-laws-in-history/18/"
+      },
+      {
+        "label": "Quoted in the Wikipedia footnote",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1032605316&oldid=1024566290"
+      },
+      {
+        "label": "Passage and citation removed",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1392994632&oldid=1391415824"
+      }
+    ]
+  },
+  "originals": {
+    "ball.jpg": "f1bf4fb2307e06235aac047bbe0aeeea6832a84c405004d524a746a6ddb872a0"
+  },
+  "outputs": {
+    "small": "8145904a4f36f48151f31123ddeef0f3f95123ccabb61b2a561c69961c8824ef",
+    "card": "b5bae38eb57b1a08c883fb0565322bcf3d37213dd747f0e79487556f5a1671eb",
+    "large": "d81b3614033253e915b30a20efbc8b7456d6f1fa9da33129e9580c8258f6138f"
+  }
+}

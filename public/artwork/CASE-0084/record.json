@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0084",
+  "copy": {
+    "authentic": true,
+    "alt": "Yan Diomande in orange beside a dotted path from “Yulee Hornets?” to DME Academy. The question mark flags an unconfirmed step.",
+    "caption": "Wikipedia and FOX Sports both put the Yulee Hornets before DME Academy. Available rosters leave the Yulee link unconfirmed. The dashed path illustrates that account. Bryan Berlin photographed Diomande representing Côte d’Ivoire against Ecuador on 14 June 2026, years after the school period. Cropped and annotated under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "diomande.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-111.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-111.jpg",
+        "credit": "Bryan Berlin / WikiPortraits · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1300488514"
+      },
+      {
+        "label": "FOX Sports · player profile",
+        "url": "https://www.foxsports.com/articles/soccer/yan-diomande-red-bulls-best-prospect-since-erling-haaland-being-developed-by-jurgen-klopp-ahead-of-liverpool-man-city-transfer-battle"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1361874831&oldid=1361874504"
+      },
+      {
+        "label": "Wikipedia · removal",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1362193327"
+      }
+    ]
+  },
+  "originals": {
+    "diomande.jpg": "1b1eb5a7bb952772c3289ff8836a80e0a30b77a9f8fffc0441a4bed05daee51e"
+  },
+  "outputs": {
+    "small": "9a32584b8f15ea499dacc11114e6dc7c64ca210608c2e175a1ad641f80e7a691",
+    "card": "e20ac8ed77d46c8eccfac0b4e826e2c9aa39f3ffcbc4d8e5a6ee92d4059477db",
+    "large": "46896612b0d8a4000bc1d7f9454d4acdec9394993712d1436235ad5ae55fd36c"
+  }
+}

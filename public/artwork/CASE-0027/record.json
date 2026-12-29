@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0027",
+  "copy": {
+    "authentic": true,
+    "alt": "A 1923 portrait of Daisuke Nanba beside two spellings in one Tokyo Weekender paragraph. Coral marks show “Nanba” changing to “Nambu”.",
+    "caption": "Tokyo Weekender called him “Daisuke Nanba” and then “Nambu” in the same paragraph in 2021. The paragraph combines wording from Wikipedia’s Toranomon incident entry and Nanba’s biography. The incident entry cited it in 2022. Its original 2006 stub used a third spelling, “Namba”. Portrait from December 1923, cropped and toned.",
+    "sources": [
+      {
+        "file": "nanba.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Daisuke_Namba.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Daisuke_Namba.JPG",
+        "credit": "Unknown photographer · Mainichi Newspapers, Showa History, vol. 4 · scanned and edited by Abasaa, Wikimedia Commons",
+        "rights": "Public domain in Japan and the US per Wikimedia Commons",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The 2006 stub",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=81012933"
+      },
+      {
+        "label": "Daisuke Nanba biography",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=952982643"
+      },
+      {
+        "label": "Toranomon incident before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1013423207"
+      },
+      {
+        "label": "Tokyo Weekender",
+        "url": "https://www.tokyoweekender.com/art_and_culture/history/assassination-plots-japan/"
+      },
+      {
+        "label": "Return citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1123586720"
+      }
+    ]
+  },
+  "originals": {
+    "nanba.jpg": "7f281f37c79f74f286ae30b1f4f4a0719da3f06795bbe2d44f52e2ad96b2032f"
+  },
+  "outputs": {
+    "small": "b47987a196ea46c3024b6d1f2099d28c17ccc15e411fbbd41e3ba702f2c1154a",
+    "card": "e25b567ebdae1a436c4ace29f0eb0526981c9692784240127f5fd960370eded7",
+    "large": "65ebb37c46f1a42ce4d2061f1de65551f02db0241d0572abb7e363e809fe22e5"
+  }
+}

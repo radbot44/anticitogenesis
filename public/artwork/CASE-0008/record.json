@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0008",
+  "copy": {
+    "authentic": true,
+    "alt": "Hermann von Teschenberg in a gown and in a suit. The 2019 photo credit points to Wikipedia. An arrow leads to a question about the Committee magazine.",
+    "caption": "Two crops of the portrait pair in Messy Nessy Chic, warmed and rearranged. The 2019 caption links to Teschenberg’s Wikipedia biography. In 2024 that biography cited the feature for the claim that he posed for the Committee magazine. The caption never names a magazine.",
+    "sources": [
+      {
+        "file": "feature.png",
+        "page": "https://www.messynessychic.com/2019/05/28/meet-the-winners-of-drag-race-100-years-ago/",
+        "image": "https://www.messynessychic.com/wp-content/uploads/2019/05/Screenshot-2019-05-28-at-19.03.26.png",
+        "credit": "Hermann von Teschenberg portraits, photographers unidentified · paired by Messy Nessy Chic in Francky Knapp’s 2019 feature, credited there to Wikipedia",
+        "rights": "pending — confirm provenance, first publication and reuse of both photographs and the feature’s pairing",
+        "role": "evidence"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The magazine claim in 2013",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=533776806"
+      },
+      {
+        "label": "Messy Nessy Chic portrait credit",
+        "url": "https://www.messynessychic.com/2019/05/28/meet-the-winners-of-drag-race-100-years-ago/"
+      },
+      {
+        "label": "The citation added in 2024",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1221930079"
+      }
+    ]
+  },
+  "originals": {
+    "feature.png": "56586ed31659c071413d2c5768cd3143b6c152cdca29047a7d0014a0b91362df"
+  },
+  "outputs": {
+    "small": "94112c8d251fc7661f2f2b57a9a4af0238ac889753b7bb26aef73de0c6dfa403",
+    "card": "7fe74fb8ba8431c05eea9509af26402fc13639088371e4c71e69d2a444e21663",
+    "large": "45337177a77fa74bc549592ae0b25aa4f0d2497a8658d7de8aba0580017de4dc"
+  }
+}

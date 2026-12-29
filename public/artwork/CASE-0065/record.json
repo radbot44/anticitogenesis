@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0065",
+  "copy": {
+    "authentic": true,
+    "alt": "Sidney “Omen” Brown in a hat and glasses beside a 2010 Wikipedia date change. Under August 1976, an arrow points from 26 to 21.",
+    "caption": "An October 2010 edit changed the day on Wikipedia from August 26 to August 21. AllHipHop’s obituary used the revised date. Neither entry establishes Brown’s birthday. The cropped portrait comes from Pitchfork, which gave only the year of birth.",
+    "sources": [
+      {
+        "file": "brown.jpg",
+        "page": "https://pitchfork.com/news/drake-beyonce-and-lil-wayne-producer-omen-dies-at-49/",
+        "image": "https://media.pitchfork.com/photos/68ca2d3849f451c95998553a/16:9/w_1280,c_limit/Sidney-Omen-Brown.jpeg",
+        "credit": "Johnny Nunez / WireImage · Sidney “Omen” Brown, August 2015 · published by Pitchfork",
+        "rights": "pending — obtain clearance for the WireImage photograph",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Initial article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=365693029"
+      },
+      {
+        "label": "Five-day change",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=392331149"
+      },
+      {
+        "label": "AllHipHop obituary",
+        "url": "https://allhiphop.com/news/sidney-omen-brown-grammy-winning-producer-for-beyonce-drake-lil-wayne-dead-at-49/"
+      },
+      {
+        "label": "Citation with warning",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1311767903"
+      },
+      {
+        "label": "Pitchfork obituary",
+        "url": "https://pitchfork.com/news/drake-beyonce-and-lil-wayne-producer-omen-dies-at-49/"
+      }
+    ]
+  },
+  "originals": {
+    "brown.jpg": "444c2a37757d5135b8a8104c4e83f66032a4bd9e4e11c3bb62ff46af0fa6e0c9"
+  },
+  "outputs": {
+    "small": "9d13d2bc2b3f7472db45637b81cd4a21722acd56b583b2ec83b3e0c8030edd36",
+    "card": "7453bad5e81b36808f03d1ade6a5b6e23b3d45b66e69d2bffa8b7140cc79f608",
+    "large": "59d74575d7b7b771e44750ad396c8aabec6027df84f7e0cab5de04b21448fd0b"
+  }
+}

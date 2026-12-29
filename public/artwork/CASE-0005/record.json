@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0005",
+  "copy": {
+    "authentic": true,
+    "alt": "Tim Burton in dark glasses beside two verbs about directing Stay Tuned. Den of Geek said “invited” and Wikipedia said “left”.",
+    "caption": "Harald Krichel photographed Tim Burton in Venice in 2024, decades after Stay Tuned. Den of Geek describes an invitation. Wikipedia went further, saying Burton left to direct Batman Returns. The retrospective never establishes that he took the job. Portrait cropped and toned. Collage under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "burton.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tim_Burton-63605.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Tim_Burton-63605.jpg",
+        "credit": "Harald Krichel · Wikimedia Commons, Tim Burton at the 81st Venice International Film Festival (2024)",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia before the retrospective",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=826634064"
+      },
+      {
+        "label": "Den of Geek",
+        "url": "https://www.denofgeek.com/movies/looking-back-at-stay-tuned/"
+      },
+      {
+        "label": "July 2018 footnote",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=850936394"
+      }
+    ]
+  },
+  "originals": {
+    "burton.jpg": "2ec1dc01e5fed80357ffdffad70d6370fe5e77d69a54925be0810383c3ae5ca4"
+  },
+  "outputs": {
+    "small": "60660760965a9ed99d3669731b2bb80a2c7fd1067720ea711ca7e72727303efc",
+    "card": "825ae8d98fed4931b210f60143ad60b4cd0a06d592de2dda87e4d53a89b4f069",
+    "large": "2252a1bdc947ce8bee873ab1b09b27385642061b84dd562c4f3e6fd239e399ee"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0055",
+  "copy": {
+    "authentic": true,
+    "alt": "On a county map of northern England, a mint oval locates Northumberland. A coral oval marks Lancashire, the county named in Historic Mysteries.",
+    "caption": "Hannah Tailford was born in Heddon-on-the-Wall, Northumberland. Wikipedia described her family as “northwest” in 2010, then corrected the county before Historic Mysteries named Lancashire in 2015. In 2018 the article came back as a citation for a separate forensic detail. The circles on this tinted crop of George Carrington Gray’s 1824 map mark counties, not a journey.",
+    "sources": [
+      {
+        "file": "atlas.jpg",
+        "credit": "George Carrington Gray, Gray’s Book of Roads, 1824 · Google Books scan · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Gray1824.englandwales.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Gray1824.englandwales.jpg",
+        "rights": "Public domain, 1824 map",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "“northwest” in the 2010 edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=344222839&oldid=343159370"
+      },
+      {
+        "label": "Northumberland in the revised text",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=659637879"
+      },
+      {
+        "label": "Historic Mysteries",
+        "url": "https://www.historicmysteries.com/major-crimes/jack-the-stripper/1228/"
+      },
+      {
+        "label": "Return citation for a separate detail",
+        "url": "https://en.wikipedia.org/w/index.php?diff=835157051&oldid=835155787"
+      }
+    ]
+  },
+  "originals": {
+    "atlas.jpg": "d59be4f24405bd736704d6d50abe8cd59c4c0c3f6ece85d701158cf9e92f2f5c"
+  },
+  "outputs": {
+    "small": "acce32ed443d5ff3629c7715259bb66c052de6e8d47cee683aa74e8600cd3904",
+    "card": "604f8a4fb0d28cb914350dbe668acfed223922c2c9b0a11b6fe8b1b95530e6d5",
+    "large": "4fea7881b246bcd70a91e870a045082f88ad45bd1e6a9a56c0ba631df04f2fcb"
+  }
+}

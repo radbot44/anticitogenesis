@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0114",
+  "copy": {
+    "authentic": true,
+    "alt": "A single spotted summer flounder below the question “30 million?” A citation request accompanies the proposed worldwide count.",
+    "caption": "Robert Aguilar’s photograph shows one summer flounder from Maryland’s Manokin River. In 2008 a Wikipedia editor proposed a worldwide count of 30 million flounder and asked for a citation in the same edit. A-Z Animals repeated the number without identifying a survey. The collage crops, rotates and tints the photograph. The question mark is editorial.",
+    "sources": [
+      {
+        "file": "fish.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Paralichthys_dentatus_(S0225)_(12593682393).jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Paralichthys_dentatus_%28S0225%29_%2812593682393%29.jpg/1280px-Paralichthys_dentatus_%28S0225%29_%2812593682393%29.jpg",
+        "credit": "Robert Aguilar · Smithsonian Environmental Research Center · Paralichthys dentatus (S0225) · Flickr via Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The figure and request for a source, January 2008",
+        "url": "https://en.wikipedia.org/w/index.php?diff=181623657&oldid=180702365"
+      },
+      {
+        "label": "The tagged text in 2019",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=919040787"
+      },
+      {
+        "label": "A-Z Animals fact sheet",
+        "url": "https://a-z-animals.com/animals/flounder/"
+      },
+      {
+        "label": "The footnote replaces the tag in 2021",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1029887549&oldid=1003244920"
+      }
+    ]
+  },
+  "originals": {
+    "fish.jpg": "adbef168066ad8ee4da7d08ce8073ce4bf0ade36124bd190a83a0f8e76b3c73e"
+  },
+  "outputs": {
+    "small": "229accbf85c71b9e9ff744bae3e1fc172ca81f3bdc8c435d687abd8c561503ba",
+    "card": "7efac24bfaa544cf737c3e84dd1e48c8c6832b7aa866e6136cf5089570f30a1c",
+    "large": "055f030b4ad84d52d99ebce6514ec486df303922014904d17a11cb61cd713647"
+  }
+}

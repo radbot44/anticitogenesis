@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0181",
+  "copy": {
+    "authentic": true,
+    "alt": "Armoured vehicles enter Copehill Down on a military exercise. The letters P, R and B stand out in Amusing Planet’s phrase “Private Reenactment Battles”.",
+    "caption": "Wikipedia in 2010 and Amusing Planet in 2014 capitalized all three words. By the time Wikipedia cited the feature in 2019, the wording had changed to lower case. This cropped Ministry of Defence photo shows Exercise Lion Strike at Copehill Down in July 2014. It documents military training and leaves the question of private reenactments open.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Major's_Battle_Exercise._MOD_45157683.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Major%27s_Battle_Exercise._MOD_45157683.jpg/1280px-Major%27s_Battle_Exercise._MOD_45157683.jpg",
+        "file": "village.jpg",
+        "credit": "Photo: Cpl Si Longworth RLC (Phot)/MOD · Crown copyright 2014 · Defence Imagery 45157683 via Wikimedia Commons",
+        "rights": "Open Government Licence v1.0 · contains public sector information licensed under the Open Government Licence v1.0",
+        "role": "context",
+        "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Capital letters in 2010",
+        "url": "https://en.wikipedia.org/w/index.php?diff=403047097&oldid=397515742"
+      },
+      {
+        "label": "Before the feature",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=537780638"
+      },
+      {
+        "label": "Amusing Planet, February 2014",
+        "url": "https://www.amusingplanet.com/2014/02/the-mock-village-of-copehill-down.html"
+      },
+      {
+        "label": "Citation in July 2019",
+        "url": "https://en.wikipedia.org/w/index.php?diff=908519463&oldid=770747527"
+      }
+    ]
+  },
+  "originals": {
+    "village.jpg": "840aebad3bb3e9a50d989518b099f8f85632636d3d35db437cd5ae31227cf6c0"
+  },
+  "outputs": {
+    "small": "21da937b5458828d4f3288a904eea375a1230b3db64b95a202334adb4b9ef924",
+    "card": "58b8e79af24f7a68c943a20f0d3c808bb5d96ed045b34a76744915282d06b256",
+    "large": "d6d88d0f95f71b78969a13b4a0ba8c87b5434249d00b9ce1829db97ba715ce6a"
+  }
+}

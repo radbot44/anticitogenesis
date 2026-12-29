@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0060",
+  "copy": {
+    "authentic": true,
+    "alt": "Seira Ryū’s portrait meets a large iridescent disc. The text reads “CBR kept ‘kkryu’ but left out the CD.”",
+    "caption": "English Wikipedia kept Seira Ryū’s alias “kkryu” and mentioned a drama CD, but dropped the Japanese entry’s citation. CBR kept the alias and omitted the CD. The English entry then cited CBR. The cropped agency portrait appears with a cropped, illustrative disc photo by Sarahginny. The disc is unrelated to the 2004 recording.",
+    "sources": [
+      {
+        "file": "seira.jpg",
+        "page": "https://www.aoni.co.jp/search/ryu-seira.html",
+        "image": "https://www.aoni.co.jp/search/items/ryu-seira.jpg",
+        "credit": "Aoni Production · Seira Ryū artist profile · photographer unlisted",
+        "rights": "Agency portrait · reuse permission pending",
+        "role": "subject"
+      },
+      {
+        "file": "disc.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Compactdisc.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Compactdisc.jpg/960px-Compactdisc.jpg",
+        "credit": "Sarahginny · Compactdisc.jpg · Wikimedia Commons",
+        "rights": "Public domain dedication by photographer",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Japanese biography with the CD reference",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=69175815"
+      },
+      {
+        "label": "English translation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=859672003"
+      },
+      {
+        "label": "CBR profile",
+        "url": "https://www.cbr.com/anime-characters-non-japanese-voice-actors/"
+      },
+      {
+        "label": "CBR citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1052428539"
+      }
+    ]
+  },
+  "originals": {
+    "seira.jpg": "1ab5f57429096f787fff335fdcb9a9010740c69f859b8d982387df9a30edf5cc",
+    "disc.jpg": "f68bf32758662f32ee5c5dd2d79b86706f3eb995efa06d6303f97e67ffcbdf68"
+  },
+  "outputs": {
+    "small": "b198a9a437f5d424590c4b7caa4cee9b6d37077bbf7d3dc782994eeed8e2d081",
+    "card": "e491189903afe812068aff03508a5cf821afddd9b0e9d995318289d37e85c5f5",
+    "large": "c75aae9633c0e2dd5b2e77b8ef019d3b4af275b8007f701d2568eec8983e4ae3"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0138",
+  "copy": {
+    "authentic": true,
+    "alt": "A scarlet kingsnake on leaves and an eastern coral snake on pavement. An arrow links the coral snake page to a footnote on the kingsnake page.",
+    "caption": "A-Z Animals lists Wikipedia’s eastern coral snake page as a source. Its scarlet kingsnake profile later became a reference on Wikipedia’s kingsnake page, where the sentence also discusses overlap in the snakes’ ranges. Cropped, contrast-adjusted photos from Georgia and Everglades National Park, shown at different scales.",
+    "sources": [
+      {
+        "file": "georgia.jpg",
+        "page": "https://www.flickr.com/photos/2ndpeter/32391807822/",
+        "image": "https://live.staticflickr.com/65535/32391807822_763d7d44a7_b.jpg",
+        "credit": "Peter Paplanus · Scarlet King Snake (Lampropeltis elapsoides), Wayne County, Georgia, 2017 · Flickr",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "file": "glades.jpg",
+        "page": "https://www.flickr.com/photos/evergladesnps/9257805708/",
+        "image": "https://live.staticflickr.com/2879/9257805708_18c469312e_b.jpg",
+        "credit": "Everglades National Park · Coral Snake on the main park road at night · National Park Service, Flickr",
+        "rights": "Public domain, US National Park Service photograph",
+        "role": "subject",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s kingsnake wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1065777092"
+      },
+      {
+        "label": "A-Z Animals and its source list",
+        "url": "https://web.archive.org/web/20220205165114/https://a-z-animals.com/animals/scarlet-kingsnake/"
+      },
+      {
+        "label": "Coral snake article it cites",
+        "url": "https://en.wikipedia.org/wiki/Micrurus_fulvius"
+      },
+      {
+        "label": "Footnote added to the kingsnake page",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1159542222&oldid=1159539828"
+      },
+      {
+        "label": "NPS photo species identification",
+        "url": "https://commons.wikimedia.org/wiki/File:Coral_Snake,_NPSPhoto_(9257805708).jpg"
+      }
+    ]
+  },
+  "originals": {
+    "georgia.jpg": "a065dfbf0a4a915ebb51d8cefc20562a279db4c5587d26bb52f446841db1823a",
+    "glades.jpg": "70277df0134732fc9f10e394548fb11221c2b2ef7bed6cbb2696dd5863d59f07"
+  },
+  "outputs": {
+    "small": "22b084ef0b9cb86322f445dd37b9fff483917e901e5477233680835518d886c0",
+    "card": "9bd1f77b19a599fa96a6c3020b4fe6f3ffa2439c3818efaf0b12f5c55341930c",
+    "large": "d489c685bb48d3b1ac90b8655d3fe678c987971c5651d23f6f0ca3bc7cd5eea9"
+  }
+}

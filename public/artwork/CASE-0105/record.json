@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0105",
+  "copy": {
+    "authentic": true,
+    "alt": "Five Thunderbirds over mountains. A Wings Over Kansas label sits above the credit “From Wikipedia, the free encyclopedia.”",
+    "caption": "Wings Over Kansas identified Wikipedia as the source of its Thunderbirds feature. In 2009 a different Wikipedia page cited that feature for the 1981 crash at Hill Air Force Base. This Air Force photograph shows T-38s flying in formation around 1980. It does not show the crash. Cropped with the credit typeset separately.",
+    "sources": [
+      {
+        "file": "formation.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:USAF_Thunderbirds_-_T-38s_1980.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/USAF_Thunderbirds_-_T-38s_1980.jpg/1280px-USAF_Thunderbirds_-_T-38s_1980.jpg",
+        "credit": "United States Air Force · Thunderbirds in T-38 Talons, circa 1980 · Wikimedia Commons",
+        "rights": "US public domain, official US Air Force photograph",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original Thunderbirds account",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=57801756"
+      },
+      {
+        "label": "Wording before the mirror",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=86112907"
+      },
+      {
+        "label": "Wings Over Kansas, archived November 2006",
+        "url": "https://web.archive.org/web/20061114104936/https://wingsoverkansas.com/features/article.asp?id=662"
+      },
+      {
+        "label": "Wings Over Kansas · visible Wikipedia credit",
+        "url": "https://wingsoverkansas.com/features/a662/"
+      },
+      {
+        "label": "Return on the air show list",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=318813585"
+      }
+    ]
+  },
+  "originals": {
+    "formation.jpg": "2dff579a7860399e5b4cfe982237e21a1f2283df071341013e65e45e313dc92c"
+  },
+  "outputs": {
+    "small": "4ebf995504afbe97526636562c32f8514deacbfdf7f37bdacad40a08ad0bb284",
+    "card": "163e61fd6a069b983c987c121cfadc4729758203b46e130b3bddc4a01ae15031",
+    "large": "9f17b5cf9ad3b3b3e8e6aacd85dba871824085cbbc086c10a5601caeb101458c"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0080",
+  "copy": {
+    "authentic": true,
+    "alt": "Mel Brooks throws up a hand above the name Melvin Kaminsky. A proofreading mark inserts “James” between the names and labels the change Wikipedia 2012.",
+    "caption": "Wikipedia’s infobox gained “James” in September 2012. The Independent used the longer name in 2015, and Wikipedia cited that profile to restore it in 2022. The edit history alone cannot settle Brooks’s legal name. Cropped and toned publicity still from High Anxiety.",
+    "sources": [
+      {
+        "file": "still.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mel_Brooks_High_Anxiety_still.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mel_Brooks_High_Anxiety_still.jpg/960px-Mel_Brooks_High_Anxiety_still.jpg",
+        "credit": "20th Century Fox · Mel Brooks in High Anxiety, 1977 · publicity still via Wikimedia Commons",
+        "rights": "Public domain in the US per Wikimedia Commons, publication without notice in 1977",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Before the insertion",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=513962739"
+      },
+      {
+        "label": "September 2012 infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=514240193"
+      },
+      {
+        "label": "The Independent profile",
+        "url": "https://www.the-independent.com/arts-entertainment/theatre-dance/mel-brooks-the-comic-genius-and-risktaking-director-on-how-retirement-is-not-an-option-and-faking-happiness-woody-allen-a6759956.html"
+      },
+      {
+        "label": "The name restored",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1112996378"
+      }
+    ]
+  },
+  "originals": {
+    "still.jpg": "73be781887f4df2bd41d20f603a5832bd4b19e6edbf666e2ee464621de81ef1d"
+  },
+  "outputs": {
+    "small": "637d3e146da3f4d121ba8eb7eb53848a7e05d06e12561d3d9cc391f0f0d0340d",
+    "card": "1d372d7c914ebfb4538e1fe556a3e728b8763811e7dd82ecec09354ae7a21f70",
+    "large": "b810bf528f7f1cec7468b5c8d4886ad5e32be5282d500c680ccfd7096b72fbed"
+  }
+}

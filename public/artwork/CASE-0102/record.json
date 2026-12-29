@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0102",
+  "copy": {
+    "authentic": true,
+    "alt": "A portrait of Sameera Moussa beside two occurrences of “cultural solace,” one from Wikipedia and one from POC Squared.",
+    "caption": "Both accounts describe a planned memorial as a “cultural solace.” POC Squared lists Wikipedia as reference 1. When Wikipedia cited the profile, the footnote went on the introduction to Moussa’s awards. Neither reference explains the phrase. Cropped and tinted portrait.",
+    "sources": [
+      {
+        "file": "portrait.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%85%D9%8A%D8%B1%D8%A9_%D9%85%D9%88%D8%B3%D9%89.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D8%B3%D9%85%D9%8A%D8%B1%D8%A9_%D9%85%D9%88%D8%B3%D9%89.jpg/500px-%D8%B3%D9%85%D9%8A%D8%B1%D8%A9_%D9%85%D9%88%D8%B3%D9%89.jpg",
+        "credit": "Sameera Moussa · بوابة الفجر (Al Fajr), per Wikimedia Commons, via Al Kawthar TV · photographer unlisted",
+        "rights": "pending — marked PD-Egypt on Commons. Verify original publication and photographic rights before release.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s list before the profile",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=847070332"
+      },
+      {
+        "label": "POC Squared profile and sources",
+        "url": "https://poc2.co.uk/2018/10/09/dr-sameera-moussa-nuclear-medicine/"
+      },
+      {
+        "label": "Footnote beside the awards introduction",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=904013370"
+      }
+    ]
+  },
+  "originals": {
+    "portrait.jpg": "86a87ddd0557f2a047ef92a228b38e313624bee49bad8713776f2b18f9590fb4"
+  },
+  "outputs": {
+    "small": "062a4bac7ca3e229894b29d9f13544545ad909b821027207d0868d9848681e92",
+    "card": "ed55e70574fd89c67d80404a14105f884fc4d5ed7a734d58757f0ea7af1131d0",
+    "large": "536ba04612190157dcffc0a70c0e7be8113cfc862e5965080cffa125bbca92fd"
+  }
+}

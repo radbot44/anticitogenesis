@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0026",
+  "copy": {
+    "authentic": true,
+    "alt": "The Jaquet-Droz Writer holds a quill beside the spelling “Charles Babage”. A coral proofreader’s mark inserts the missing b.",
+    "caption": "A missing b connects Julie S. Porter’s page, archived in 2000, to Wikipedia’s first Pierre Jaquet-Droz entry in 2004. Both also give the figure of 40 cams. The correction is editorial. Rama’s photograph of the Writer in Neuchâtel was cropped and color adjusted. Collage under CC BY-SA 2.0 France.",
+    "sources": [
+      {
+        "file": "mechanism.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Automates-Jaquet-Droz-p1030493.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Automates-Jaquet-Droz-p1030493.jpg",
+        "credit": "Rama · Automates-Jaquet-Droz-p1030493, Musée d’art et d’histoire de Neuchâtel, 2005 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0 France",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/fr/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Porter’s page, archived in 2000",
+        "url": "https://web.archive.org/web/20001008191436/http://www.delectra.com:80/jporter/jspMDA.html"
+      },
+      {
+        "label": "First Wikipedia version",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=2203027"
+      },
+      {
+        "label": "Wikipedia before the magazine article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=822484007"
+      },
+      {
+        "label": "Messy Nessy Chic",
+        "url": "https://www.messynessychic.com/2018/02/21/the-boy-robot-of-1774/"
+      }
+    ]
+  },
+  "originals": {
+    "mechanism.jpg": "0c749feedd524bf983c2335956bcc1d75f96a0050d978869f09ca4ac619c2567"
+  },
+  "outputs": {
+    "small": "25ee22802c8e42d5d17ddefe07e02ee2d10ac811a55de5ac5f11166d850bf237",
+    "card": "6ea45c5fcf81f1dc35633e832b29ee1c7935ca526483517b7529b8170340ad3d",
+    "large": "2c3b203ceab04d1cc685a53eaaa7d0bf36d0c0f6d644583f049bda3dcd324152"
+  }
+}

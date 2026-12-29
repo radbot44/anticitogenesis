@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0158",
+  "copy": {
+    "authentic": true,
+    "alt": "A gold Philco television sits beside Neatorama’s words “The first modern-styled infomercial.” A red oval singles out “modern-styled.”",
+    "caption": "Neatorama called XETV’s real-estate program the first “modern-styled infomercial.” Wikipedia cited it for a broader North American first. The qualifier leaves room for earlier sales broadcasts. Wendy Kaveney’s photograph shows a 1958 Philco Predicta from The Children’s Museum of Indianapolis. It illustrates the medium and predates the program. Cropped photograph and collage under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "screen.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Childrens_Museum_of_Indianapolis_-_Philco_Predicta_television.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/The_Childrens_Museum_of_Indianapolis_-_Philco_Predicta_television.jpg",
+        "credit": "Wendy Kaveney / The Children’s Museum of Indianapolis · Philco Predicta television, accession 95.19.1 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=181642524"
+      },
+      {
+        "label": "Wikipedia · related infomercial entry",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=181644905"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=486307529"
+      },
+      {
+        "label": "Neatorama",
+        "url": "https://www.neatorama.com/2012/04/10/order-now-the-short-history-of-paid-programing/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=512973857&oldid=512967573"
+      },
+      {
+        "label": "Olmsted Historical Society · earlier sales programs",
+        "url": "https://www.olmstedtownshipohio.gov/DocumentCenter/View/900/Olmsted-200-Issue-040-PDF"
+      }
+    ]
+  },
+  "originals": {
+    "screen.jpg": "47b685cc54bea9d0522af0852b8e3f8b55cff1cc8e6468f5004f9bf2a4f84379"
+  },
+  "outputs": {
+    "small": "c6c965a718885751dff2611c20f6163c18b697b228203e5e0e4fd906d66448d7",
+    "card": "4c3967f65a6e9bce3c7deff160ee08a8d1ff8413195ffbc6de61440b965fbbf8",
+    "large": "fd45e0666fbed00189a992558eeeb22c70431e78e64f828bbbf62116cd6f283c"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0077",
+  "copy": {
+    "authentic": true,
+    "alt": "Buford’s population sign beside a magnified crop of the brown sign above it reading “EST 1866.” The annotation asks “Fort or town?”",
+    "caption": "The sign reads “EST 1866” despite a different year in its Commons description. Fort John Buford near Laramie dates to 1866. That year dropped out of the town’s Wikipedia entry before TIME used it in 2011. This much later sign cannot establish either the founding date or TIME’s source. Two crops with adjusted contrast, shared under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "buford.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Buford%2C_Wyoming_Town_Pop_and_Elevation_Sign_with_%22Records%22.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Buford%2C_Wyoming_Town_Pop_and_Elevation_Sign_with_%22Records%22.jpg/1280px-Buford%2C_Wyoming_Town_Pop_and_Elevation_Sign_with_%22Records%22.jpg",
+        "credit": "Zanygenius · Buford, Wyoming Town Pop and Elevation Sign with “Records”, April 2020 · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia pairs the town and fort",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=132113417"
+      },
+      {
+        "label": "Before TIME’s article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=440392044"
+      },
+      {
+        "label": "TIME NewsFeed, archived",
+        "url": "https://web.archive.org/web/20110722151029id_/http://newsfeed.time.com:80/2011/07/20/meet-the-only-resident-of-americas-smallest-town/"
+      },
+      {
+        "label": "TIME cited on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=485841697"
+      }
+    ]
+  },
+  "originals": {
+    "buford.jpg": "2a34ae5d9db6ddf49fc6f73587424410b50c4ae57bac5bb35a16db6ea65c7efb"
+  },
+  "outputs": {
+    "small": "f6881cd5211bb9a0a1541e7ccd9552f8fd4be269bac37bb012fd7c0ad347750d",
+    "card": "fdb4c8c65fa63f1fd37f877c8d51fcd812ff3e6183cfef5c32bd85b53ae49684",
+    "large": "241fedd173e94887770098453aec48ea18e1244c99c97091a3675c2d0631d969"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0135",
+  "copy": {
+    "authentic": true,
+    "alt": "Whoopi Goldberg at a Comic Relief rehearsal. Two Wikipedia edits a month apart turn “In 1986” into “As the 1980s concluded.”",
+    "caption": "HBO’s first Comic Relief benefit aired in March 1986. A November 2006 Wikipedia edit began “In 1986.” The next month, a rewrite substituted “As the 1980s concluded.” Showbiz Cheat Sheet used a similar time frame in 2019. Daniel Langer photographed Goldberg at a 2006 Comic Relief dress rehearsal in Las Vegas. Cropped and color adjusted. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "whoopi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Whoopi_Goldberg_-_Comic_Relief_2006_-_Daniel_Langer.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Whoopi_Goldberg_-_Comic_Relief_2006_-_Daniel_Langer.jpg",
+        "credit": "Daniel Langer · © Daniel Langer and Comic Relief, Inc. · Flickr via Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The Washington Post covers plans for the 1986 benefit",
+        "url": "https://www.washingtonpost.com/archive/lifestyle/1986/03/13/what-a-relief-send-in-the-clownscrystal-goldberg-and-williams-in-town-to-promote-a-cause/5700f124-19e6-4262-9a3f-b816a96d896b/"
+      },
+      {
+        "label": "Wikipedia, November 19, 2006",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=88727304"
+      },
+      {
+        "label": "Wikipedia, December 11, 2006",
+        "url": "https://en.wikipedia.org/w/index.php?diff=93649207&oldid=93648569"
+      },
+      {
+        "label": "Showbiz Cheat Sheet, April 2019",
+        "url": "https://www.cheatsheet.com/entertainment/how-old-is-whoopi-goldberg-and-when-was-her-first-major-movie-role.html/"
+      },
+      {
+        "label": "Wikipedia cites the profile",
+        "url": "https://en.wikipedia.org/w/index.php?diff=897029807&oldid=894978139"
+      }
+    ]
+  },
+  "originals": {
+    "whoopi.jpg": "31276fd44432a92a71bc41fec3da4dad456ea0981510b9badd78c77886f226d5"
+  },
+  "outputs": {
+    "small": "33d13baae0635f79ccd633e2b8c2b6da0204024dcf574af4296ef2d3861d697d",
+    "card": "a0388c68ed57c91d40d9174b4e211882f3e0bbd6b1388c96a4e9a3ce50439961",
+    "large": "4a6166039f46506d61d57762b75bcf75191735de62408d8bc0c3e2d26feb89ad"
+  }
+}

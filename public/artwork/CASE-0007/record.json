@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0007",
+  "copy": {
+    "authentic": true,
+    "alt": "Two 1919 advertisements, for The Homesteader and The Green Eyed Monster, frame the repeated estimate “as many as 1,100 theaters.”",
+    "caption": "The New Center Theatre advertised Oscar Micheaux’s The Homesteader in 1919. The neighboring poster promotes another race film from that year. The enlarged words come from Wikipedia and Messy Nessy Chic. They describe an estimate for the genre at its peak. Neither of these cropped advertisements establishes the number of theaters.",
+    "sources": [
+      {
+        "file": "film.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Homesteader_1919_newspaperad.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_Homesteader_1919_newspaperad.jpg",
+        "credit": "Micheaux Book & Film Company, The Homesteader newspaper ad, 1 March 1919 · Library of Congress · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "subject"
+      },
+      {
+        "file": "monster.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Green_Eyed_Monster_1919.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Green_Eyed_Monster_1919.JPG",
+        "credit": "Norman Film Company, The Green Eyed Monster poster, 1919 · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=42939159"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=881267629"
+      },
+      {
+        "label": "Messy Nessy Chic",
+        "url": "https://www.messynessychic.com/2019/02/06/race-movies-and-the-black-owned-studios-that-thrived-next-to-hollywood/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1000747262&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "film.jpg": "accb7e3868831d076331ebfaab05990ecdee0a7ec4bbf47722a7404c4e619c86",
+    "monster.jpg": "bb5ef6c10b8c95ab21f3dad38660fbda2210fa96564188544dc79ee771a8f434"
+  },
+  "outputs": {
+    "small": "c91d50ab69aba443c05ee2837e8ee1969fb2b970e73b8f9a8de9a43dcb7287ca",
+    "card": "07606df8538ed32c93cb756c1ef014ae661d6e635d51b46f37d9ff3f4f2d3988",
+    "large": "4ed9936f32491c65eb3d72162a50c21ee542413a20bcb1db7243f0947f1cdffd"
+  }
+}

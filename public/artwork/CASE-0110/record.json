@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0110",
+  "copy": {
+    "authentic": true,
+    "alt": "A turf-roofed wooden farmhouse in Kirkjubøur. A coral loop marks “of” in the shared wording “wooden house of the world”.",
+    "caption": "Wikipedia’s 2005 entry on Kirkjubøur called King’s Farm the oldest still inhabited wooden house “of the world”. The Vintage News repeated the phrase in its 2016 headline. Wikipedia cited it in 2017. The wording is the clue. The photograph cannot establish a world record. Cropped from Vincent van Zeijst’s 2010 village view. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "farm.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Faroe_Islands%2C_Streymoy%2C_Kirkjub%C3%B8ur_(4).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Faroe_Islands%2C_Streymoy%2C_Kirkjub%C3%B8ur_%284%29.jpg/1280px-Faroe_Islands%2C_Streymoy%2C_Kirkjub%C3%B8ur_%284%29.jpg",
+        "credit": "Vincent van Zeijst · Faroe Islands, Streymoy, Kirkjubøur (4) · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original landmark entry",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=21424118"
+      },
+      {
+        "label": "The Vintage News headline, archived",
+        "url": "https://web.archive.org/web/20260520155038/https://www.thevintagenews.com/2016/01/19/46557/"
+      },
+      {
+        "label": "Footnote added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=811116915"
+      }
+    ]
+  },
+  "originals": {
+    "farm.jpg": "ed0d1351f430484e1649a9cff8f7c8416b9ca75eda6460c074ebf166570b35dc"
+  },
+  "outputs": {
+    "small": "e6b608869bf632ffbc177ccbe842055c257af51ae6e06a7290c9c991c3f6797a",
+    "card": "22fe9615eaacb79410a8f0df8e0bc61ada5c5a237fcbafc4c02055d795dd360b",
+    "large": "4ee768534a9b66ca26f4a5e4caed31a0f5a2cced1e44963a71ac02acdc23c535"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0018",
+  "copy": {
+    "authentic": true,
+    "alt": "Elvis Costello on guitar beside two versions of the SNL contest name. Wikipedia says “Anybody Can Host” and The A.V. Club says “Anyone Can Host.”",
+    "caption": "Two introductions to Miskel Spillman, host of the 1977 Saturday Night Live episode, differ by a few letters. In 2020 Wikipedia cited the A.V. Club recap. Jean-Luc Ourlin photographed Elvis Costello at Massey Hall in Toronto in 1978, after the broadcast. Cropped and annotated under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "costello.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Elvis_Costello_1978.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Elvis_Costello_1978.jpg",
+        "credit": "Jean-Luc Ourlin, Elvis Costello at Massey Hall · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=566177329"
+      },
+      {
+        "label": "The A.V. Club",
+        "url": "https://www.avclub.com/with-radio-radio-an-angry-young-man-turned-snl-on-i-1798240595"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=956568171&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "costello.jpg": "ded692cded73b2ad51316c0c56f599ae48f1037363d86cce69bbef5b693a5d68"
+  },
+  "outputs": {
+    "small": "16e92532623c1a3a0fef52364f8af46e6a53066ff5c1dc02e244d9d3c273497e",
+    "card": "a11d4529b73c8941d45bbbaa4a994975e816435039d58b418e74ffe7a02c3384",
+    "large": "3b7bb0ea05b41b2419740aacfaf47b87616eeb36d08dc28d01100130f7a77297"
+  }
+}

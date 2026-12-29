@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0174",
+  "copy": {
+    "authentic": true,
+    "alt": "Mr. Burns and Alexander Graham Bell at their telephones with “ahoy-hoy” and “ahoy” side by side.",
+    "caption": "These two greetings appeared in neighboring sentences in the same Wikipedia revision. The labels reproduce those words. The TV frame and the photograph illustrate the comparison.",
+    "sources": [
+      {
+        "file": "bell.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Telephone_in_Newyork.jpg",
+        "credit": "Alexander Graham Bell, 1892 · Wikimedia Commons",
+        "rights": "Public domain",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Alexander_Graham_Telephone_in_Newyork.jpg",
+        "role": "subject"
+      },
+      {
+        "file": "burns.jpg",
+        "page": "https://frinkiac.com/caption/S07E17/909617",
+        "credit": "The Simpsons · Homer the Smithers · Fox",
+        "rights": "Copyright · pending review",
+        "image": "https://frinkiac.com/img/S07E17/909617.jpg",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "2011 revision",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=451065144"
+      }
+    ]
+  },
+  "originals": {
+    "bell.jpg": "8f787f9e4bab9fe4ed0a84c341d69aa0b9d343ac63580220a5a8d1feeb8a45dc",
+    "burns.jpg": "7433c3cc5c5deba901546b5c0bf90f007d350cd796f890e4e7b2a0ec30033f24"
+  },
+  "outputs": {
+    "small": "c1311e4c55b95631138ddba1ce2d96da20825352b3dad1fda3f805fd10cc700f",
+    "card": "8857a1fe22802b0be2d0b3988bd596dad9a4f38255ead9adbd593c94a750eba2",
+    "large": "61faf09d2763c144eba3dfa2c69e024cfdd1e6202e5cfa966e1e553626071cd5"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0038",
+  "copy": {
+    "authentic": true,
+    "alt": "A close crop of Mōri Motonari’s portrait beside the English epithet “Beggar Prince” and the question “By whom?”",
+    "caption": "“Beggar Prince” appeared on English Wikipedia in 2017 and in a Tokyo Weekender headline in 2025. When a reader asked who had used the nickname, the magazine became the reference. Two details of a Mōri Museum portrait frame the question. The English lettering is editorial. The inscription is shown for context.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Mori_Motonari.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mori_Motonari.jpg",
+        "file": "mori.jpg",
+        "credit": "Unidentified artist, portrait of Mōri Motonari · Mōri Museum via Wikimedia Commons",
+        "rights": "Public domain · historical portrait",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Nickname in the English infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=794660916&diff=prev"
+      },
+      {
+        "label": "English lead before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1296595877"
+      },
+      {
+        "label": "Tokyo Weekender headline",
+        "url": "https://www.tokyoweekender.com/art_and_culture/history/mori-motonari-japans-beggar-prince/"
+      },
+      {
+        "label": "Attribution query",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376918050"
+      },
+      {
+        "label": "Source added as the query was removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386454123&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "mori.jpg": "d26308efbb358b3adcd9d9b176dfea66176257982f89dd8698b107d5df1eb084"
+  },
+  "outputs": {
+    "small": "3778260a2780e66655056f0856befbc399724bb29e4454e1d903a788ca55135d",
+    "card": "dacfd793898660d4a3ac73bc93b58ac6f85a55fd70c1e968c11b29337a17b5fe",
+    "large": "fd9334ed5f8b985f72722fae61852f30e352d75efe3c44a5eacfe1d627135162"
+  }
+}

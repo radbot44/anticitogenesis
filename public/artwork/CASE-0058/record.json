@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0058",
+  "copy": {
+    "authentic": true,
+    "alt": "Mary-Ellis Bunim’s portrait alongside a 2004 timeline. She died in January and season 13 of Road Rules premiered in June.",
+    "caption": "A season fits between the two events Looper paired. Mary-Ellis Bunim died in January 2004. Road Rules aired X-Treme that summer, before its long break. The dates leave the reason for the hiatus open. The Television Academy portrait is cropped, tinted and tilted.",
+    "sources": [
+      {
+        "file": "bunim.jpg",
+        "page": "https://www.televisionacademy.com/bios/mary-ellis-bunim",
+        "image": "https://www.televisionacademy.com/files/assets_r/containers/assets/Archives/Mary-Ellis-Bunim-bio-450x600.jpg/d21769fd095d961d8db123df690b78f8/Mary-Ellis-Bunim-bio-450x600.jpg",
+        "credit": "Television Academy · Mary-Ellis Bunim biography portrait, photographer and sitting date unlisted",
+        "rights": "Copyright and reuse permission pending",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Los Angeles Times obituary",
+        "url": "https://www.latimes.com/archives/la-xpm-2004-jan-31-me-bunim31-story.html"
+      },
+      {
+        "label": "Season 13 premiere announcement",
+        "url": "https://realitytvworld.com/news/mtv-thirteenth-road-rules-season-goes-x-treme-beginning-june-7-2608.php"
+      },
+      {
+        "label": "Wikipedia’s combined account",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=103693678"
+      },
+      {
+        "label": "Looper",
+        "url": "https://www.looper.com/15787/untold-truth-road-rules/"
+      },
+      {
+        "label": "Return citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=908022877"
+      }
+    ]
+  },
+  "originals": {
+    "bunim.jpg": "810b03039fa9ac3dcf2e3e865dbd6c19a6d43e0e1551a4275ec22daf52cb46d7"
+  },
+  "outputs": {
+    "small": "2b3b489517a07e727509c33f44f92fda55db9eda0185abfd75a01522d52523a0",
+    "card": "65685ed42786942870730498a3274141f1554aab99bb24762a91579ff135fb3f",
+    "large": "efe24614a586aa64019f6b2edd97a223c61f4ad9c388ad44910df9d32c92c1eb"
+  }
+}

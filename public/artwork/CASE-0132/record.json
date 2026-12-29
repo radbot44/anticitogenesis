@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0132",
+  "copy": {
+    "authentic": true,
+    "alt": "A circular photograph of the Everly Brothers performing sits over a close-up of vinyl grooves. “Flopped” leads to “dropped”, two verbs shared by Wikipedia and Grunge.",
+    "caption": "The Everly Brothers made one single for Columbia. Wikipedia and Grunge both move from “flopped” to “dropped” before Chet Atkins introduces the duo to Wesley Rose. The Grunge citation replaced a source request 51 days after publication. Eric Koch’s 1965 performance photograph is cropped in a circle over a tinted detail of an unrelated 12-inch LP. Neither image depicts the Columbia session or its single.",
+    "sources": [
+      {
+        "file": "tour.jpg",
+        "credit": "Eric Koch for Anefo, Nationaal Archief, Grand Gala du Disque, 2 October 1965 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Everly_Brothers_1965.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Everly_Brothers_1965.jpg/960px-Everly_Brothers_1965.jpg",
+        "rights": "CC0 1.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "grooves.jpg",
+        "credit": "Evan-Amos, 12-inch LP grooves, 12 November 2016 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/12in-LP-Vinyl-Record-Macro-Grooves.jpg/960px-12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+        "rights": "Public domain, released by the photographer",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s Columbia passage",
+        "url": "https://en.wikipedia.org/w/index.php?diff=698123108&oldid=698122699"
+      },
+      {
+        "label": "Tagged text in July 2021",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1031881452"
+      },
+      {
+        "label": "Grunge",
+        "url": "https://www.grunge.com/468223/the-untold-truth-of-the-everly-brothers/"
+      },
+      {
+        "label": "The citation 51 days later",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1043750602&oldid=1043607950"
+      }
+    ]
+  },
+  "originals": {
+    "tour.jpg": "0b64d59633390bede815129eccf8f8ca26e77501f351a0efbf617eb733e3a2c4",
+    "grooves.jpg": "0525ddc8ded27651255bf5788e3dee210c4bbcf28803fb1eab1e09c855151a91"
+  },
+  "outputs": {
+    "small": "f521dd7081086d68299e27a5c21b86cb00cf62ed8ec120d041d0112bfe5a052b",
+    "card": "43d65ec92989c8ce3f914f2a6fece903b415fc1b3a003f6c2862c9acdb201f3e",
+    "large": "d343d3fce49f4a2a67a1bdccc4aa90e1d288575ae28b127f2cf7641b56b93807"
+  }
+}

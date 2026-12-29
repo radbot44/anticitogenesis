@@ -1,6 +1,7 @@
 ---
 import {humanizeVerdict} from '../utils/sequencing';
 import {statusLabels} from '../utils/observations.mjs';
+import Artwork from './Artwork.astro';
 import LineageLoop from './LineageLoop.astro';
 const {story:s,filterable=false}=Astro.props;
 const {ledger:l,wikiStatus:state}=s;
@@ -12,9 +13,15 @@ const fields=filterable?{
   'data-removed':s.t3?.timestamp,'data-id':l.case_id,
 }: {};
 ---
-<article class="story" {...fields}>
+<article class:list={['story',{illustrated:s.art}]} {...fields}>
+  <div class="cover">
+    {s.art ? <Artwork story={s} compact/> :
+      <div class="timeline">
+        <strong>{l.wikipedia_article}</strong>
+        <LineageLoop story={s} mini/>
+      </div>}
+  </div>
   <div class="row"><span class="eyebrow">{s.subject}</span><span class="mono">{s.records.map(r=>r.caseId).join(' · ')}</span></div>
-  <LineageLoop story={s} mini/>
   <div class="publisher">{s.publisher}</div>
   <h3><a href={s.href}>{s.title}</a></h3>
   <p>{s.summary}</p>
@@ -25,14 +32,20 @@ const fields=filterable?{
   </footer>
 </article>
 <style>
- .story{position:relative;padding:22px 24px 18px;display:flex;flex-direction:column;background:linear-gradient(150deg,#142131,#0e1824 70%);border:1px solid var(--line);border-radius:13px;min-width:0;transition:border-color .2s}
+ .story{position:relative;padding:0 24px 18px;display:flex;flex-direction:column;background:linear-gradient(150deg,#142131,#0e1824 70%);border:1px solid var(--line);border-radius:13px;min-width:0;transition:border-color .2s}
+ .cover{aspect-ratio:2;margin:0 -24px 19px;container-type:inline-size}
+ .timeline{height:100%;display:grid;align-content:center;gap:4cqw;padding-inline:5%;border-radius:12px 12px 0 0;background:radial-gradient(ellipse at 50% 110%,#1c4254,transparent 85%),#0a1421;box-shadow:inset 0 -1px var(--line)}
+ .timeline strong{font:510 6cqw/1.1 var(--serif);text-align:center;text-wrap:balance;overflow-wrap:anywhere}
+ .row{gap:.25rem .7rem}
+ .illustrated .cover{position:relative;z-index:1}
+ .illustrated .row{padding-right:29px}
  .story:hover,.story:focus-within{border-color:var(--mint)}
  .mono{color:var(--muted);font-size:.75rem}
  h3{font-size:clamp(1.55rem,2vw,1.84rem);line-height:1.12;margin-top:10px}
  h3 a{color:var(--text);text-decoration:none}
  h3 a:after{content:'';position:absolute;inset:0}
  p{color:#bfcbdb;line-height:1.5;font-size:.97rem;margin:12px 0 22px}
- .publisher{color:var(--blue);font-size:.83rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:16px}
+ .publisher{color:var(--blue);font-size:.83rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:10px}
  footer{margin-top:auto;padding-top:13px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;font-size:.84rem}
  .status{grid-row:2}
  footer span:last-child{color:var(--mint);grid-area:1/2/3;align-self:center;font-size:1.4rem}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0142",
+  "copy": {
+    "authentic": true,
+    "alt": "A camera on the set of Feu Rouge beside a comparison of Rita Hayek’s acting studies. Wikipedia and the film press kit say 2011. TVOvermind gives no year.",
+    "caption": "When did Rita Hayek study at Stella Adler? Wikipedia gives 2011. TVOvermind, the cited profile, names the school without a year. Page 6 of the press kit for The Insult gives 2011, though the origin of its wording is unclear. The cropped photograph shows Hayek on the set of Feu Rouge, separate from the classes and The Insult. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "hayek.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rita_Hayek.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rita_Hayek.jpg/330px-Rita_Hayek.jpg",
+        "credit": "Journalism unlimited · Rita Hayek on the set of Feu Rouge · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Dated sentence on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=415269053"
+      },
+      {
+        "label": "TVOvermind profile",
+        "url": "https://tvovermind.com/five-things-didnt-know-rita-hayek/"
+      },
+      {
+        "label": "Footnote attached",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=855463040"
+      },
+      {
+        "label": "The Insult, press kit p. 6",
+        "url": "https://www.cineart.be/fr/download/file/id/4022#page=6"
+      }
+    ]
+  },
+  "originals": {
+    "hayek.jpg": "0db1658355be618798dffd6d96c455d50e224effe653177f5349141bb349061b"
+  },
+  "outputs": {
+    "small": "80ed78be31483163ef1b48bcd4fe0d9f9632daf332e0fc381feda0d869aafe16",
+    "card": "1cc28c39ae0f3fcb6ff09c38608c5b2ed38ec30b9d615d992c4499298b8315cd",
+    "large": "d21aec33f103e3f1bb6534720f17a93213f7df7975e7521faa5446dcbc9c4939"
+  }
+}

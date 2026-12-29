@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0073",
+  "copy": {
+    "authentic": true,
+    "alt": "A portrait of Robbie Coltrane looks toward the words “businessman” and “entrepreneur” beside the names Thomas W. Howie and Forbes Howie.",
+    "caption": "Wikipedia described both Howies as businessmen. OtakuKart substituted “entrepreneur” twice, keeping the names and the family relationships in the same order. The wording alone cannot verify the genealogy. The cropped and contrast-adjusted 2007 portrait and this collage are shared under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Robbiecoltrane_%28cropped%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Robbiecoltrane_%28cropped%29.jpg",
+        "file": "subject.jpg",
+        "credit": "clogdancer · Robbie Coltrane, 9 April 2007 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · both Howies before the profile",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1046888391"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=90658723&oldid=90658277"
+      },
+      {
+        "label": "OtakuKart (Om Prakash Kaushal)",
+        "url": "https://web.archive.org/web/20211021190012/https://otakukart.com/how-tall-is-hagrid-in-the-harry-potter-movies/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1116086297&oldid=1116085240"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "ac84d0811f0d79566b81b5bc2462b75067947537fa44c5658c49911a55743ac8"
+  },
+  "outputs": {
+    "small": "ffa3e8e6adefa5b0637cb5955f3fdb992a5e63693e45b2ceee5bd3e737e7aae0",
+    "card": "08b867933a4248d4c12ea0caf7c9f9be6558eabe1120e73c27576b17c3eea76a",
+    "large": "5796825089cad880df9190c3081547ce22840e98c23d1eb9a21635a1d63f0eb6"
+  }
+}

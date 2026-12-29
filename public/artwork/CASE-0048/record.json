@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "caseId": "CASE-0048",
+  "copy": {
+    "authentic": true,
+    "alt": "Jerry Seinfeld smiles beside a row of Junior Mints. Under “You guessed right!” a question asks whether the speaker was the comic or the husband.",
+    "caption": "Who spoke to the woman who suggested Dolores? The DVD account identifies the warm-up comic. The line shown here comes from Showbiz Cheat Sheet, which follows Wikipedia in assigning it to the woman’s husband. The cropped, color-adjusted photos show Jerry Seinfeld at the 1992 Emmys and Junior Mints photographed in 2010. Both illustrate the episode.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Junior-Mints-Candy.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Junior-Mints-Candy.jpg/1280px-Junior-Mints-Candy.jpg",
+        "file": "mints.jpg",
+        "credit": "Evan-Amos · Junior Mints, 2010 · Wikimedia Commons",
+        "rights": "Public domain · released by photographer",
+        "role": "context"
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Jerry_Seinfeld_1992.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Jerry_Seinfeld_1992.jpg/330px-Jerry_Seinfeld_1992.jpg",
+        "file": "jerry.jpg",
+        "credit": "Photo by Alan Light · Jerry Seinfeld at the 44th Emmy Awards · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s production anecdote",
+        "url": "https://en.wikipedia.org/w/index.php?diff=519808018&oldid=511895713"
+      },
+      {
+        "label": "WikiSein entry for Dolores",
+        "url": "https://seinfeld.fandom.com/wiki/Dolores"
+      },
+      {
+        "label": "Showbiz Cheat Sheet, October 2020",
+        "url": "https://www.cheatsheet.com/news/seinfeld-writers-renamed-jerrys-girlfriend-dolores-when-audience-member-suggested-it-during-the-junior-mint.html/"
+      },
+      {
+        "label": "The two citations",
+        "url": "https://en.wikipedia.org/w/index.php?diff=998441888&oldid=996202376"
+      }
+    ]
+  },
+  "originals": {
+    "mints.jpg": "e185432174c17b6febca3d8e3837aa04e1168d1c76823684471c87674f119356",
+    "jerry.jpg": "3b004322dc849c115541fb439f4fa92f7860881474119d24fc000ad56f2c1b39"
+  },
+  "outputs": {
+    "small": "52d3732caa06f85d6aca53892f3e463488ff1ddf3d922c710999ef2b8fcd51f4",
+    "card": "5357cb5a3ce3940996cddb25c9d2fca460c63a3d136386a57678ece042caef57",
+    "large": "49abaf215ca44b1dfcf4e928cf615293237f07e9045bad0a5f87277fc4fb7e9e"
+  }
+}

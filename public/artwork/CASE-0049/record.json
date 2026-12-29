@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0049",
+  "copy": {
+    "authentic": true,
+    "alt": "Blue Öyster Cult above two spellings used by Far Out. A red circle marks the space where the last period drops out of “E.T.I.”.",
+    "caption": "Far Out spells the song title both ways. The period after I disappears in the passage about the Stranglers, matching Wikipedia’s 2015 spelling. The two excerpts below the band are editorial typesetting. Cropped and tinted Columbia Records publicity photograph from 1977.",
+    "sources": [
+      {
+        "file": "band.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Blue_Oyster_Cult_1977_publicity_photo.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Blue_Oyster_Cult_1977_publicity_photo.jpg",
+        "credit": "Eric Meola for Columbia Records · Blue Öyster Cult publicity photograph (1977) · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, published without notice in 1977",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Original three periods",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=183007754"
+      },
+      {
+        "label": "2015 punctuation change",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=641565144"
+      },
+      {
+        "label": "Far Out Magazine",
+        "url": "https://faroutmagazine.co.uk/blue-oyster-cult-men-in-black-concept/"
+      },
+      {
+        "label": "2025 citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1330180953"
+      }
+    ]
+  },
+  "originals": {
+    "band.jpg": "4bc53e0c876fc3c610d786ea1a2b880a252803d09360ac10d7b1d373d031b0a1"
+  },
+  "outputs": {
+    "small": "6c870f3a0457b7a2fd20df19a943236fcd4c660077af58691803cd4d1e891330",
+    "card": "76ab5b62be2ed87386d85b627f4091fdc02dcf9fc9f2b7ab15ca30c5df5411a0",
+    "large": "706bb422040416cce4ee6e915eab0721869595981b65a3f14669c70dd21940d3"
+  }
+}

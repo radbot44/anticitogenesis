@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "caseId": "CASE-0089",
+  "copy": {
+    "authentic": true,
+    "alt": "A jagged divide separates a painting of Satyajit Ray from a photograph of Stan Lee. A yellow strip asks “Met in New York?”",
+    "caption": "Did Satyajit Ray meet Stan Lee in New York to discuss an Indian Spider-Man? A second Wikipedia edit added the meeting to a claim that already named Ray. Hindustan Times retold the story. Wikipedia later removed it. The cropped portraits come from different sources, Rishiraj Sahoo’s 1997 painting of Ray and Gage Skidmore’s 2010 Comic-Con photograph of Lee. Collage licensed under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "ray.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:SatyajitRay.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/SatyajitRay.jpg/500px-SatyajitRay.jpg",
+        "credit": "Rishiraj Sahoo · SatyajitRay, 1997, edited 2009 · crop by Tholme via Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "lee.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Stan_Lee_by_Gage_Skidmore.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Stan_Lee_by_Gage_Skidmore.jpg/960px-Stan_Lee_by_Gage_Skidmore.jpg",
+        "credit": "Gage Skidmore · Stan Lee, San Diego Comic-Con 2010 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "First edit names Ray",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=709014832"
+      },
+      {
+        "label": "Second edit adds the meeting",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=709015007"
+      },
+      {
+        "label": "Hindustan Times tribute",
+        "url": "https://www.hindustantimes.com/more-lifestyle/the-stan-lee-legacy-a-tribute-to-the-marvel-man/story-MYmCJtJzGnIeUJOP3TYgwO.html"
+      },
+      {
+        "label": "Tribute cited",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=937098693"
+      },
+      {
+        "label": "Claim removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1166902128"
+      }
+    ]
+  },
+  "originals": {
+    "ray.jpg": "22ea612c06be60e02760e31d3463fead6ff90d5214a59d16733002b3281966a6",
+    "lee.jpg": "defd739352ad4568e443e4a8abb5001c5c36bb323e7b93c531d21f34bf319e51"
+  },
+  "outputs": {
+    "small": "0f649d95b733c4fd02c711ed28999117b7eef460a8e4d30ea2c103edb7aebe0e",
+    "card": "f85036e66c047b64b72c518395df2e8922d5a012a57c49d6b9c9302ec696e04a",
+    "large": "ad0aceb7ba180cb829fbbea88c106b8e8564b89c569787aee670f27afe914a2c"
+  }
+}

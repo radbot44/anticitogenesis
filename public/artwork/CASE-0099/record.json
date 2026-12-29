@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0099",
+  "copy": {
+    "authentic": true,
+    "alt": "Two torches frame a stone monument in a Rick and Morty background. Wikipedia and Factinate share the phrase “background art for the show is done in Adobe Photoshop”.",
+    "caption": "Wikipedia and Factinate share this wording about background art. Sixty-two days after the trivia article appeared, Wikipedia cited it in place of a request for a source. David Lynch’s cropped season seven background illustrates the work. It cannot establish the tools used in 2015.",
+    "sources": [
+      {
+        "file": "art1.webp",
+        "page": "https://redbrushforest.com/portfolio/ram",
+        "image": "https://images.squarespace-cdn.com/content/v1/67fedd65e44f9918ff69e840/268c2d94-a612-48ed-a408-2453e936b018/ram02.jpg",
+        "credit": "David Lynch · Red Brush Forest, Rick and Morty, season 7 · Lead Layout & Background Paint Artist, Ink and Colour · Adult Swim",
+        "rights": "Copyrighted production artwork. Reuse permission pending.",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia adds Photoshop",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=680845071"
+      },
+      {
+        "label": "Tagged paragraph",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=781489809"
+      },
+      {
+        "label": "Factinate",
+        "url": "https://www.factinate.com/shareable/36-rickdiculous-rick-morty-fact-3/"
+      },
+      {
+        "label": "Factinate citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=794475168"
+      }
+    ]
+  },
+  "originals": {
+    "art1.webp": "946053011ba5250af21dc910772079732b0a0af41714c066fbe0a3f45d4092e6"
+  },
+  "outputs": {
+    "small": "ec0a2cee9db289da6595f41494431a73ab9adff42243337f7705a7398954b6d4",
+    "card": "809a73f7ad972b89cdd6da8d1e0e29bafe90c50e40ca589c6512d0cd4e1ab288",
+    "large": "d86656519c1eedda20a642ec1abefe48ab1ff7ea2aceb5b86375efc648174502"
+  }
+}

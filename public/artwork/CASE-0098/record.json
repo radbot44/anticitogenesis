@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0098",
+  "copy": {
+    "authentic": true,
+    "alt": "A bright muzzle flash from a modern railgun test. A circled 2 points to Wikipedia in an annotation about the EE 340 report’s references.",
+    "caption": "Muad Al Khaldi’s EE 340 report lists Wikipedia’s Railgun article as its second reference. Wikipedia later cited the report on Joachim Hänsler’s wartime proposal. A 2011 capture preserves the paper, but its first posting date remains unknown. The cropped and color adjusted Navy photograph shows a January 2008 test in Virginia. The reference label is an editorial summary.",
+    "sources": [
+      {
+        "file": "test.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Railgun_usnavy_2008.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Railgun_usnavy_2008.jpg",
+        "credit": "U.S. Navy · Naval Surface Warfare Center, Dahlgren, 080131-N-0000X-001 · Wikimedia Commons",
+        "rights": "Public domain in the United States, U.S. Navy work",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Hänsler passage on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?diff=245674192&oldid=245181289"
+      },
+      {
+        "label": "December 2008 article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=257322800"
+      },
+      {
+        "label": "University copy of the course report",
+        "url": "https://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf"
+      },
+      {
+        "label": "Muad Al Khaldi (King Fahd University of Petroleum and Minerals)",
+        "url": "https://web.archive.org/web/20110912131039id_/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=677368244&oldid=677352917"
+      }
+    ]
+  },
+  "originals": {
+    "test.jpg": "3dd98130ad54833101e82bfb30a0730c8687e2eda96d24ab4893251641513b4f"
+  },
+  "outputs": {
+    "small": "d85523532882d3932cffd9064220899e52d5301c7aee0c24ecca324fdcc884ed",
+    "card": "ac55721a749228945dec67c8dc26e11b0831e838a524a60ea826baa2b753c092",
+    "large": "388f784487477c19a353e37df930f076989c0d2e0397943a42906b2837a63f27"
+  }
+}

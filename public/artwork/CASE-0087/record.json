@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0087",
+  "copy": {
+    "authentic": true,
+    "alt": "Phil LaMarr at a microphone. Wikipedia’s “At” and ComicBook’s “following” sit beside the same event, AwesomeCon 2016.",
+    "caption": "Gage Skidmore photographed LaMarr at Phoenix Comicon in 2012, four years before AwesomeCon. Wikipedia described a reply at AwesomeCon. ComicBook said he could comment following the appearance. What he said on the panel remains open. Photo cropped and color adjusted. Collage under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "phil.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Phil_LaMarr_(7271403772)_(2).jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Phil_LaMarr_%287271403772%29_%282%29.jpg/1280px-Phil_LaMarr_%287271403772%29_%282%29.jpg",
+        "credit": "Gage Skidmore · Phil LaMarr, Phoenix Comicon, May 25, 2012 · Flickr via Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The original wording, June 2016",
+        "url": "https://en.wikipedia.org/w/index.php?diff=725580476&oldid=725571759"
+      },
+      {
+        "label": "ComicBook on the Samurai Jack premiere",
+        "url": "https://comicbook.com/anime/news/new-samurai-jack-season-premiere-date-revealed/"
+      },
+      {
+        "label": "The citation added, January 24, 2017",
+        "url": "https://en.wikipedia.org/w/index.php?diff=761714227&oldid=761635257"
+      },
+      {
+        "label": "Passage removed the same day",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=761798828"
+      }
+    ]
+  },
+  "originals": {
+    "phil.jpg": "7b3188eb1fb1c4b47f58e8fd8dede5a7baf2292bf483eb4cf48c2347b9371407"
+  },
+  "outputs": {
+    "small": "cf255bccaf679c1bd92b00c45794df9a93716621ed4fa8bd77f1c02bf95e800d",
+    "card": "69035f107c4ef2f6a156638f4a012d74f8981cbed88bd0a7f91befe098f18637",
+    "large": "aac4abdc9027777bb905f140915c42103bf55f1af8e85462d5227d4bb18c7312"
+  }
+}

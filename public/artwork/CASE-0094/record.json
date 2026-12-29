@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0094",
+  "copy": {
+    "authentic": true,
+    "alt": "An engraving of Hrólf Kraki leaping over fire with his sword raised. Opposite clippings compare Wikipedia’s “spirits” with Theresa Bane’s “souls”.",
+    "caption": "In the story of Skofnung, Wikipedia places the “spirits” of twelve bodyguards in the sword. A transcription of Bane’s encyclopedia says “souls.” The path between the texts remains uncertain. Henneberg’s cropped, tinted engraving shows Hrólf Kraki leaping over fire. It illustrates the king, without identifying this blade or what it contained.",
+    "sources": [
+      {
+        "file": "kraki.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rolf_krake_by_Frolich.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Rolf_krake_by_Frolich.jpg",
+        "credit": "H. C. Henneberg after Lorenz Frølich · Hrólf Kraki leaping over fire, 1854–56 · National Gallery of Denmark, KKS8513h, via Wikimedia Commons",
+        "rights": "Public domain artwork and faithful reproduction per Commons",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s first description",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=58206298"
+      },
+      {
+        "label": "Pendergrass, a possible intermediary",
+        "url": "https://books.google.com/books?id=3twNCgAAQBAJ&pg=PA64"
+      },
+      {
+        "label": "Theresa Bane (McFarland & Company, ISBN 978-1-4766-7688-3)",
+        "url": "https://books.google.com/books?vid=ISBN9781476676883"
+      },
+      {
+        "label": "Bane entry in transcription",
+        "url": "https://www.scribd.com/document/703410946/Theresa-Bane-Encyclopedia-of-Mythological-Objects"
+      },
+      {
+        "label": "Bane cited on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1293796835"
+      }
+    ]
+  },
+  "originals": {
+    "kraki.jpg": "40f59a22e84b15781bccda85cfbc2b870ce77bb109e99536a141daa320830b9d"
+  },
+  "outputs": {
+    "small": "53e89a47c161354713b24bc970c2e85adc24bf79bd9098689893d2b9b4f3e295",
+    "card": "fef03dcf17fbccb5253f2f14faefbf0c4a9bf52a7747cda75f7ea6564566a5d7",
+    "large": "c7323544a6832837bcc9fdb42ee79c5ffa4d5562be9e098d695c0ca42380ad54"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "caseId": "CASE-0130",
+  "copy": {
+    "authentic": true,
+    "alt": "A 1995 map shows Chechnya. A separate comic-style label asks whether the fictional Vorozheika lies to the northeast. An arrow shows the direction without marking a border.",
+    "caption": "Marvel’s Eternals gives Druig a position in fictional Vorozheika. The direction “northeast of Chechnya” appears on two Wikipedia pages and in CBR. The 1995 map shows the real region only. The question and arrow are editorial additions to a cropped, color adjusted map. They indicate the disputed direction without assigning coordinates to the fictional country.",
+    "sources": [
+      {
+        "file": "map.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chechnya_and_Ingushetia,_Russian_Federation_LOC_98687841.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chechnya_and_Ingushetia%2C_Russian_Federation_LOC_98687841.jpg",
+        "credit": "U.S. Department of State, Office of the Geographer · Library of Congress, 98687841 · Wikimedia Commons",
+        "rights": "Public domain in the United States, U.S. government map",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Vorozheika on the Marvel geography page",
+        "url": "https://en.wikipedia.org/w/index.php?diff=80306146&oldid=77834659"
+      },
+      {
+        "label": "The earlier Druig description",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=69689405"
+      },
+      {
+        "label": "Druig just before CBR",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=912325356"
+      },
+      {
+        "label": "Library of Congress map record",
+        "url": "https://www.loc.gov/item/98687841/"
+      },
+      {
+        "label": "Comic Book Resources (CBR)",
+        "url": "https://www.cbr.com/eternals-villain-druig-explained/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1201835082&oldid=1201793461"
+      }
+    ]
+  },
+  "originals": {
+    "map.jpg": "ca0f112ff5374073efa4d77c95b0b918b6eace8daa70c7998b661432cc18d2af"
+  },
+  "outputs": {
+    "small": "5d6f4264f9ecfb5a3d3e31f0861ba0f3b68bf56477eea589aea463c1e0e858d6",
+    "card": "08644aba0defe9fb5650a33d7bc66e41fafdfac13b739928a44f020f44e3e16e",
+    "large": "47f2afea398427b04decc7e6b107f96124f2384f20984833e2e8456557c7ea0c"
+  }
+}

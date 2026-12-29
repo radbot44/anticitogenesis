@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0171",
+  "copy": {
+    "authentic": true,
+    "alt": "The number 165 above the Palo Alto entrance. Beside it, a 2011 source and the 2017 Yummly sale appear on separate lines six years apart.",
+    "caption": "Today I Found Out cited Wikipedia in 2011. Wikipedia then cited the article in 2014 for a list of tenants at 165 University Avenue. Yummly was already on the list in 2011. Its sale to Whirlpool came in 2017 and later appeared ahead of the old footnote. The entrance photograph dates from 2026. Crop and annotations under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "door.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_165_University_Avenue_in_Palo_Alto%2C_CA.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Entrance_to_165_University_Avenue_in_Palo_Alto%2C_CA.jpg",
+        "credit": "BrokenSegue, Entrance to 165 University Avenue in Palo Alto, CA · Wikimedia Commons",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · March 2011 roster",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=419194589"
+      },
+      {
+        "label": "Today I Found Out",
+        "url": "https://www.todayifoundout.com/index.php/2011/05/the-luckiest-building-in-silicon-valley/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=636280848&oldid=615437330"
+      },
+      {
+        "label": "Wikipedia · expanded tenant list",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383599524"
+      },
+      {
+        "label": "Whirlpool · 2017 annual report, Yummly acquisition",
+        "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/pdf/Whirlpool_2017_AR.pdf#page=13"
+      }
+    ]
+  },
+  "originals": {
+    "door.jpg": "f64fb603567ec4254998377db630e02e41b6bf7a125b500a514d18a255ec3007"
+  },
+  "outputs": {
+    "small": "396a66617cbcd41726e709b1ffa19cd77be2d244add96b6d180f46677d0c7d88",
+    "card": "c2102850782aecfc863fb984587b80d023659e5ee28923b1eb4deaeef621ba4b",
+    "large": "011d2cad7a8eacad268bd924ed5eb0ad0073b95ca7954b79f7bf6c8dae1822f0"
+  }
+}

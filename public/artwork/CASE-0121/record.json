@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0121",
+  "copy": {
+    "authentic": true,
+    "alt": "An IL-series Cylon with red eyes and a sparkling collar. Wikipedia describes “glittering robes” and Game Rant calls them “regal robes”.",
+    "caption": "The illustration comes from Game Rant’s own IL-series explainer. The two labels compare descriptions of the clothing in Wikipedia and Game Rant. The older paragraph also contrasted the Cylons’ voices with Centurion voices. The still is cropped and the annotations are added.",
+    "sources": [
+      {
+        "file": "il-series.jpg",
+        "page": "https://gamerant.com/battlestar-galactica-il-series-explained/",
+        "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/10/battlestar-galactica-original-il-series-cylon.jpg",
+        "credit": "Battlestar Galactica (original series, 1978) · IL-series image published by Game Rant in “Battlestar Galactica: The IL-Series, Explained”",
+        "rights": "pending — copyrighted television still. Confirm rights holder and editorial reuse terms before publication.",
+        "role": "evidence"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "First mention of glittering robes",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=8827868"
+      },
+      {
+        "label": "Description before the explainer",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1180291499"
+      },
+      {
+        "label": "Game Rant",
+        "url": "https://gamerant.com/battlestar-galactica-il-series-explained/"
+      },
+      {
+        "label": "2024 rewrite",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1223727066"
+      }
+    ]
+  },
+  "originals": {
+    "il-series.jpg": "6a2c664c3ae8ae8b5bb4f94c30481b753624c10bac8edb4592458e2e0ae2c760"
+  },
+  "outputs": {
+    "small": "021f42df14842eefe89e61c08b2a40d7794cc8a773e653acfa50f962631b8121",
+    "card": "a2504978ec5c963f74df86a64050f02f87324ccd761f372b39e60c8714d4f989",
+    "large": "a92d45cb088bff21ce661dac4fbdf6077af8b1344f8521defbcc75f6f82787c6"
+  }
+}

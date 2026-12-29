@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "caseId": "CASE-0122",
+  "copy": {
+    "authentic": true,
+    "alt": "Tom Hamilton onstage beside a cutout of a Fender headstock. A guitar lesson at 12 and the switch to bass at 14 are paired.",
+    "caption": "Aerosmith’s 2020 announcement and Rock and Roll Garage’s 2021 article both follow Wikipedia’s sequence of a lesson at twelve and a local band vacancy at fourteen. The route between accounts remains uncertain. Jean-Luc’s Toronto performance photo is captioned 1975. The headstock is from a separate 2014 photograph of Hamilton’s 1951 Fender, not identified as his first bass. Cropped, tinted and combined under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "tom.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aerosmith_Tom_Hamilton.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Aerosmith_Tom_Hamilton.jpg",
+        "credit": "Jean-Luc · Tom Hamilton with Aerosmith, Maple Leaf Gardens, Toronto · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "file": "bass.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aerosmith,_Tom_Hamilton's_1951_Fender_Precision_Bass_-_Rock_and_Roll_Hall_of_Fame_(2014-07-12_16.04.53_by_Zurich_99).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Aerosmith%2C_Tom_Hamilton%27s_1951_Fender_Precision_Bass_-_Rock_and_Roll_Hall_of_Fame_%282014-07-12_16.04.53_by_Zurich_99%29.jpg",
+        "credit": "Zurich_99 · Tom Hamilton’s 1951 Fender Precision Bass, Rock & Roll Hall of Fame, 2014 · Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Hamilton switches at fourteen",
+        "url": "https://en.wikipedia.org/w/index.php?diff=96357876&oldid=96357241"
+      },
+      {
+        "label": "A local vacancy enters the story",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=224288547"
+      },
+      {
+        "label": "The band’s 2020 announcement",
+        "url": "https://www.aerosmith.com/news/tom-hamilton-rock--n--roll-fantasy-camp-masterclass"
+      },
+      {
+        "label": "The two sentences on Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1017688044"
+      },
+      {
+        "label": "Rock and Roll Garage",
+        "url": "https://rockandrollgarage.com/aerosmiths-tom-hamilton-and-his-3-favorite-bass-players-of-all-time/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1176370844&oldid=1173255005"
+      }
+    ]
+  },
+  "originals": {
+    "tom.jpg": "802233654dcdc708d812341e40680c21c9cb1faa3957ebb4d24f513c8cacd820",
+    "bass.jpg": "a2a1c31f577e290d818569c88b4a69eb8e337b150c1df33fe99224f074537cfb"
+  },
+  "outputs": {
+    "small": "565dd2d4dabdf42464aea21f0e29891bf7615b51a42848b5f4b9a5ba2047b9d3",
+    "card": "87e0cf35e0863d9da3a57db6e834e37a315d6886678106aa8b362bea05b938f9",
+    "large": "74e4fc2bc9448f87a030b3c8b464c75ee09ec9051d902c8463d9cb490bde226a"
+  }
+}

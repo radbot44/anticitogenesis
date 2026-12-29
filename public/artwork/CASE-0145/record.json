@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0145",
+  "copy": {
+    "authentic": true,
+    "alt": "Avan Jogia in a 2019 interview beside two descriptions of his role as Danny Araujo. Wikipedia says “came to prominence” and TVOvermind says “became a prominent figure.”",
+    "caption": "Both introductions connect Jogia’s role as Danny Araujo in 2006 with his rise to prominence. Wikipedia later cited TVOvermind for that debut. The portrait is a cropped frame from a March 2019 Valder Beebe Show interview about Now Apocalypse, separate from the 2006 television film.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Avan_Jogia_March_2019,_crop_2.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Avan_Jogia_March_2019%2C_crop_2.png",
+        "file": "avan.png",
+        "credit": "Valder Beebe Show · STARZ Network Now Apocalypse, 19 March 2019, 1m 22s · Cropped frame via Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia lead in July 2017",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=790329277"
+      },
+      {
+        "label": "TVOvermind profile",
+        "url": "https://tvovermind.com/five-things-didnt-know-avan-jogia/"
+      },
+      {
+        "label": "Debut citation in 2019",
+        "url": "https://en.wikipedia.org/w/index.php?diff=917313067&oldid=915846766"
+      }
+    ]
+  },
+  "originals": {
+    "avan.png": "9b065179c40d07b75f83d7b11beb44717daa44f8db2e0d25752a51e50ab7c2da"
+  },
+  "outputs": {
+    "small": "2e77686f472e1d44ce26c5d62b38f709245acb3bbe641aee4db239b986b8ffe7",
+    "card": "5c4849e90dfbc224b2ffe8b49a77e81256d95eb9528d96555ef732adbbbad1ab",
+    "large": "1090e6dcd85deb6676fb6966c0c99b0e7945879adddcbfd17cc94a8e30e16156"
+  }
+}

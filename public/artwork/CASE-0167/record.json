@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "caseId": "CASE-0167",
+  "copy": {
+    "authentic": true,
+    "alt": "A historic view of the Eiffel Tower overlaps Victor Lustig’s identification sheet. Under “Today I Found Out” the source credit “Victor Lustig – Wikipedia” is underlined.",
+    "caption": "The 2015 account of André Poisson’s motives lists “Victor Lustig – Wikipedia” in its references. Wikipedia cited that account in 2018. The added strips quote the reference, separate from the documents. The cropped and tinted Paris view dates to about 1909. The 1931 identification sheet shows Lustig in a different case. Neither image records the alleged 1925 sale.",
+    "sources": [
+      {
+        "file": "tower.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_park%2C_Paris%2C_France_LCCN93506953.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Eiffel_Tower_and_park%2C_Paris%2C_France_LCCN93506953.jpg/1280px-Eiffel_Tower_and_park%2C_Paris%2C_France_LCCN93506953.jpg",
+        "credit": "Photographer unlisted · Eiffel Tower and park, Paris, France · Library of Congress, 93506953, via Wikimedia Commons",
+        "rights": "Public domain in the US per Wikimedia Commons, published before 1931",
+        "role": "context"
+      },
+      {
+        "file": "lustig.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Victor_Lustig_DOJ_BOI_(FBI)_identification%2C_1931.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Victor_Lustig_DOJ_BOI_%28FBI%29_identification%2C_1931.jpg/330px-Victor_Lustig_DOJ_BOI_%28FBI%29_identification%2C_1931.jpg",
+        "credit": "U.S. Department of Justice, Bureau of Investigation · identification record, 25 June 1931 · via Wikimedia Commons",
+        "rights": "Public domain in the US · federal government work",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Early description of Poisson",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=110450"
+      },
+      {
+        "label": "The paragraph before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=635665925"
+      },
+      {
+        "label": "Today I Found Out, Expand for References",
+        "url": "https://www.todayifoundout.com/index.php/2015/01/man-sold-eiffel-tower-twice/"
+      },
+      {
+        "label": "Return citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=839273212"
+      }
+    ]
+  },
+  "originals": {
+    "tower.jpg": "7e504ebc826c5edb52d2bc409debbfb2fe9dd3428df8171316a26851e02518ee",
+    "lustig.jpg": "13860cb5d0090d252780f038e72af26315021dcc4855e0898689ee69da7e6b2e"
+  },
+  "outputs": {
+    "small": "21573e5496b96230cb03722aad4f94ca63346d68510274384722c24c2d1029c1",
+    "card": "a838904678d327f742ab0ef2b27c99fd244db26a8ca56536746029edaf180ae4",
+    "large": "dbfbd70469221055a927ae1ec6ef8d1282f8e10170cc587ce1f0e2f6956c5bb3"
+  }
+}

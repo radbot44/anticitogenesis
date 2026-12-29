@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0046",
+  "copy": {
+    "authentic": true,
+    "alt": "Blue and red Little Wizards characters flank two credits, Chuck Menville and “Check Menville”. A coral mark singles out the changed vowel.",
+    "caption": "The Little Wizards illustration comes from item 7 in CBR’s 2017 roundup. Wikipedia’s lead names Chuck Menville. The production section picked up “Check Menville” from CBR in February 2018. The two credits are editorial labels added over the image.",
+    "sources": [
+      {
+        "file": "wizards.jpg",
+        "page": "https://www.cbr.com/15-cartoons-you-didnt-know-marvel-produced/",
+        "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2017/05/Marvel-Productions-Little-Wizards.jpg",
+        "credit": "Little Wizards · Marvel Productions / New World Pictures · image published by CBR, item 7",
+        "rights": "Copyrighted television artwork · permission and editorial reuse review pending",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "CBR, item 7",
+        "url": "https://www.cbr.com/15-cartoons-you-didnt-know-marvel-produced/"
+      },
+      {
+        "label": "Production credit added",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=826056684"
+      },
+      {
+        "label": "Wikipedia after the citation edits",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=826068113"
+      }
+    ]
+  },
+  "originals": {
+    "wizards.jpg": "02cbf222a1c8a78cf0e64e4b6d2dd9aca5583dfc68f7e0625ce1011d0cad1c5a"
+  },
+  "outputs": {
+    "small": "5ac79721dc2c34fed3c25162c6da6ce1bf4a9166769652f2d53395af1e04213f",
+    "card": "f28aa54f971097f32f0c0713d3edfadc6c7b543a20adc33ef521c98460c7d350",
+    "large": "d3721297c387a3b5e05a13454eb107f5f15c58e22f461105fb7ae77cf04fa9fc"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0083",
+  "copy": {
+    "authentic": true,
+    "alt": "Tini in a silver dress beside the name “Alejandra.” A timeline puts Globo’s EGO archive in 2017 and the English Wikipedia edit in 2018.",
+    "caption": "A frame from MIL STUDIO’s making-of video for “Si tú te vas” shows Tini in 2017. Globo’s EGO profile already included “Alejandra” in a July 2017 capture. That predates the English Wikipedia edit but leaves her legal name and Billboard’s source open. Cropped and color adjusted. The dates refer to the archive and edit.",
+    "sources": [
+      {
+        "file": "tini.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Martina_Stoessel_2017.png",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Martina_Stoessel_2017.png/500px-Martina_Stoessel_2017.png",
+        "credit": "MIL STUDIO · Making Of, “Si tú te vas” (2017) · Vimeo via Wikimedia Commons",
+        "rights": "CC BY 3.0",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Globo’s EGO profile archived July 3, 2017",
+        "url": "https://web.archive.org/web/20170703011018/http://ego.globo.com/famosos/tudo-sobre/martina-stoessel.html"
+      },
+      {
+        "label": "English Wikipedia edit, June 2018",
+        "url": "https://en.wikipedia.org/w/index.php?diff=846596943&oldid=846596784"
+      },
+      {
+        "label": "Billboard, August 2019",
+        "url": "https://web.archive.org/web/20190807014530/https://www.billboard.com/articles/columns/latin/8526412/tini-things-to-know-argentine-singer"
+      },
+      {
+        "label": "Wikipedia cites Billboard",
+        "url": "https://en.wikipedia.org/w/index.php?diff=930053512&oldid=930053298"
+      }
+    ]
+  },
+  "originals": {
+    "tini.png": "ac6edd7fe34acb57bbe1fdb118463119eb6b8d372c19d2ca803c89c2abf662eb"
+  },
+  "outputs": {
+    "small": "5035e8df1e16448d825bb618ba0c4be2b4f28d575e3677cddc52cc49ceca7254",
+    "card": "047a1cc71bd8c9dd3daea4dac82a89be81a86d76561efee151f50ea96b0bb69a",
+    "large": "aa7be8704950d543e1b70b190828d5781c88ec41f4f926e20fe750f83a13e674"
+  }
+}

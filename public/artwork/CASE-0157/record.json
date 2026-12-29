@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0157",
+  "copy": {
+    "authentic": true,
+    "alt": "A satellite map locates Lake Karachai at Mayak. The block count shifts from “almost 10,000” on Wikipedia to “over 10,000” in Unbelievable Facts.",
+    "caption": "Wikipedia put the number of hollow concrete blocks at “almost 10,000”. Unbelievable Facts credited Wikipedia but said “over 10,000”. A second Wikipedia article cited the story for the decision to fill the lake. The cropped map, labelled “Lake Karachai” and published in 2010, locates the site. It cannot show the later state of the lake or verify a count.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_map_of_Mayak.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Satellite_image_map_of_Mayak.jpg/1280px-Satellite_image_map_of_Mayak.jpg",
+        "file": "mayak.jpg",
+        "credit": "NASA World Wind, Landsat Global Mosaic · color correction, boundaries and labels by Jan Rieke · Wikimedia Commons",
+        "rights": "Public domain · NASA layer and map released by Jan Rieke",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Lake Karachay, August 2016",
+        "url": "https://en.wikipedia.org/w/index.php?diff=735443820&oldid=723209731"
+      },
+      {
+        "label": "Unbelievable Facts, November 2016",
+        "url": "https://www.unbelievable-facts.com/2016/11/lake-karachay.html"
+      },
+      {
+        "label": "Pollution of Lake Karachay, June 2019",
+        "url": "https://en.wikipedia.org/w/index.php?diff=902918553&oldid=902358316"
+      }
+    ]
+  },
+  "originals": {
+    "mayak.jpg": "4b37b466a16d26aabc7d051c5f1494bae5c7e3c41ae55b5b3784b658708b8bd6"
+  },
+  "outputs": {
+    "small": "41a8bb950a023424fc3d40e688df97af49d2630ae3790b04ae0574d63b82c88a",
+    "card": "d8dbfee77b0cf0663166131bbd5166b14cf2c91df669c4a96bab0880c4dcb2f1",
+    "large": "06f8598ab8eba80ef7e191c6cb33588fb62540f00ce1f326a6bef880edda275b"
+  }
+}

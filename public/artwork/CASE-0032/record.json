@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0032",
+  "copy": {
+    "authentic": true,
+    "alt": "NSA headquarters and a white Furby beside the claim that the ban was later withdrawn.",
+    "caption": "The white Furby is from the very article Wikipedia cited. Photograph by Paul Harris/Getty Images, published by Grunge. The headquarters photo is from the NSA. The paper strip quotes Wikipedia’s 2015 edit.",
+    "sources": [
+      {
+        "file": "grunge3.jpg",
+        "page": "https://www.grunge.com/215007/the-real-reason-the-nsa-once-banned-furbies/",
+        "credit": "Paul Harris / Getty Images · Grunge",
+        "rights": "Copyright · pending review",
+        "image": "https://www.grunge.com/img/gallery/the-real-reason-the-nsa-once-banned-furbies/intro-1591295118.jpg",
+        "role": "subject"
+      },
+      {
+        "file": "nsa0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+        "credit": "Headquarters · National Security Agency",
+        "rights": "Public domain",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=660900796"
+      },
+      {
+        "label": "Grunge",
+        "url": "https://www.grunge.com/215007/the-real-reason-the-nsa-once-banned-furbies/"
+      }
+    ]
+  },
+  "originals": {
+    "grunge3.jpg": "503a56b7b6410588694c55bb3d684195d26dc13eb24fe084b86f173ed1559e9f",
+    "nsa0.jpg": "42be9fb2c11ccf15dec52293315c9bc56c32a689c9915d0c58b2d6bca1c2da1b"
+  },
+  "outputs": {
+    "small": "d1fe19f8e0bfc5e7c59941db0c3f8c2003c5f1c140b935c42369f4416686cc47",
+    "card": "59f8f021bd27ac7eb69dca33491b09089942cab979388ff21e876d335a4c7716",
+    "large": "39439e739e6e5878e3b426a6058b495092688679832cfe297d5ace4439efb6d3"
+  }
+}

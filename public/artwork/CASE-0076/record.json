@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0076",
+  "copy": {
+    "authentic": true,
+    "alt": "An Australian derestriction sign beside the question “Unlimited?” and a note about reported speeds over 120 km/h at the 85th percentile.",
+    "caption": "The black slash prompted a belief that no limit applied, according to Wikipedia and WhichCar. Both paired that belief with a claim about 85th-percentile speeds above 120 km/h. The number describes reported driving speeds, not a posted limit. Bidgee’s 2013 photograph of Kapooka Road is cropped and contrast-adjusted. Collage under CC BY-SA 3.0 Australia.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Derestricted_speed_limit_sign_(R4-2)_located_on_Kapooka_Road.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Derestricted_speed_limit_sign_%28R4-2%29_located_on_Kapooka_Road.jpg/960px-Derestricted_speed_limit_sign_%28R4-2%29_located_on_Kapooka_Road.jpg",
+        "file": "subject.jpg",
+        "credit": "Bidgee · Derestricted speed limit sign (R4-2) on Kapooka Road · Wikimedia Commons",
+        "rights": "Creative Commons Attribution-ShareAlike 3.0 Australia",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/au/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=268184669&oldid=259280597"
+      },
+      {
+        "label": "WhichCar (Australia)",
+        "url": "https://www.whichcar.com.au/features/a-brief-history-of-open-speed-limits-in-australia"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=998754156&oldid=998672917"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "a11d092dbc3f1dcbd27c5626324df13b2c28f61feeeb86e4b56df0155571dea6"
+  },
+  "outputs": {
+    "small": "d62b6dd88a93f01e9cbeee094c4acd1a3867e9acc2f1cc3e61e4e0b0cfbc60fb",
+    "card": "acb7e82d169b3e42706609fdc806f52491cf067d88351828ce74cf6e2886b4b1",
+    "large": "44d448dd1a98e1e89d8f3ec86d2a696d7dcdcb8ca856dea6403631016a187664"
+  }
+}

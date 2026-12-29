@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0086",
+  "copy": {
+    "authentic": true,
+    "alt": "A red editing stroke crosses out “Charles Haymond” above an IBM keyboard. An arrow points to Backspace. The caption strip reads “Mavis Beacon” and “Wikipedia credit”.",
+    "caption": "Wikipedia credited “Charles Haymond” as the original programmer of Mavis Beacon Teaches Typing. Codex Gamicus repeated the credit, and Wikipedia cited it before removing the name in 2022. A cropped photograph of a 1987-model IBM keyboard illustrates the deletion. The type and marks are editorial additions.",
+    "sources": [
+      {
+        "file": "space.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Blake_Patterson_IBM_Model_M_Keyboard_space_saver_1.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Blake_Patterson_IBM_Model_M_Keyboard_space_saver_1.jpg",
+        "credit": "Blake Patterson (blakespot) · IBM Model M Space Saver, 1987 model, photographed in 2013 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Programmer credit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=311385507"
+      },
+      {
+        "label": "Wording repeated in Codex Gamicus",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=375697995"
+      },
+      {
+        "label": "Codex Gamicus (Gamepedia)",
+        "url": "https://web.archive.org/web/20191031044559/https://gamicus.gamepedia.com/Mavis_Beacon_Teaches_Typing"
+      },
+      {
+        "label": "The mirror becomes a citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=923850319"
+      },
+      {
+        "label": "Name removed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1069389769"
+      }
+    ]
+  },
+  "originals": {
+    "space.jpg": "3f1d573fcaa6ac49556d55ec2917d465cce8bdb0f606c8ecbb468cfcaee6f3b9"
+  },
+  "outputs": {
+    "small": "ffd329c2fdef00799f8196316b1bf9563d5367eedf3f3126e7d3a30fc160fc4b",
+    "card": "0cafdaf9cd6eee96dada94b6d9e76dc2f744088cdfed2d4d9c738398b4f3cf0f",
+    "large": "f1003053ebf3a54751132b4f749affecd6e9a935d11e4926f85ee778869c2239"
+  }
+}

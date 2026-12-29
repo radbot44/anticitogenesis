@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0170",
+  "copy": {
+    "authentic": true,
+    "alt": "Portraits of Miguel José Viana and Manoel Pereira da Cruz beside an August 1966 timeline. A boy made a report on the 20th and police arrived on the 21st.",
+    "caption": "Miguel José Viana, left, and Manoel Pereira da Cruz in a cropped, toned portrait pair. Wikipedia puts the kite flyer’s discovery on August 20. Today I Found Out describes a boy reporting a smell that day and opens with the authorities finding the men on August 21. It never mentions a kite. The dates refer to the report and the police visit.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Manoel_Pereira_da_Cruz_e_Miguel_Jos%C3%A9_Viana.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Manoel_Pereira_da_Cruz_e_Miguel_Jos%C3%A9_Viana.jpg",
+        "file": "men.jpg",
+        "credit": "Brazilian government, circa 1966 · Miguel José Viana and Manoel Pereira da Cruz · Wikimedia Commons",
+        "rights": "Commons marks the portraits public domain in Brazil. US reuse status pending",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s account in 2017",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=788835372"
+      },
+      {
+        "label": "Today I Found Out",
+        "url": "https://www.todayifoundout.com/index.php/2017/08/curious-case-lead-mask-deaths/"
+      },
+      {
+        "label": "Citation attached to both passages",
+        "url": "https://en.wikipedia.org/w/index.php?diff=900170682&oldid=900170570"
+      }
+    ]
+  },
+  "originals": {
+    "men.jpg": "747789a9d9a4af50cceaa8adfb3bc0f4bddb15c4a0777e4063169328d5b39562"
+  },
+  "outputs": {
+    "small": "8efcfd4043f2cf9de7a1cf66e39b1f49462419d4242733c3a0d540dfa22c07cd",
+    "card": "0c487a005e01062ce2ef417e7443c94d8d480379d961f127e82dbaa62ca81db8",
+    "large": "65d79c08832995e4f938acb20d2b14991b26d5bc6d44c89851d67531aef203d8"
+  }
+}

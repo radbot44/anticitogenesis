@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "caseId": "CASE-0029",
+  "copy": {
+    "authentic": true,
+    "alt": "A 1946 portrait of Walt Disney beside Mickey at the wheel in Steamboat Willie. The words “it is speculated” are underlined in Wikipedia’s 2005 wording.",
+    "caption": "Wikipedia hedged its 2005 suggestion that smoking affected Walt Disney’s voice. Grunge later cited Behind The Voice Actors, and Wikipedia cited Grunge. Earlier commentary on Disney’s falsetto leaves the reason for the handoff open. The cropped, toned 1946 portrait and 1928 Steamboat Willie frame identify performer and character. Neither shows the handoff.",
+    "sources": [
+      {
+        "file": "disney.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Walt_Disney_1946.JPG",
+        "credit": "Boy Scouts of America, 1946 publicity photograph · Wikimedia Commons",
+        "rights": "U.S. public domain per Commons (published without a copyright notice)",
+        "role": "subject"
+      },
+      {
+        "file": "willie.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_as_he_appears_in_Steamboat_Willie_(1928).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mickey_Mouse_as_he_appears_in_Steamboat_Willie_%281928%29.jpg",
+        "credit": "Walt Disney and Ub Iwerks, directors, Steamboat Willie (1928) · Walt Disney Studio · Wikimedia Commons",
+        "rights": "U.S. public domain per Commons (1928 film). Trademark and international reuse review pending.",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The hedged parenthetical",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=23246143&diff=prev"
+      },
+      {
+        "label": "The 2012 voice-actors passage",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=509331102"
+      },
+      {
+        "label": "Earlier DVD review",
+        "url": "https://animatedviews.com/2004/walt-disney-treasures-mickey-mouse-in-living-color-volume-two/"
+      },
+      {
+        "label": "Grunge",
+        "url": "https://www.grunge.com/597082/why-walt-disney-stopped-being-the-voice-of-mickey-mouse/"
+      },
+      {
+        "label": "Wikipedia citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1071240975&diff=prev"
+      }
+    ]
+  },
+  "originals": {
+    "disney.jpg": "649959e67e8bc936ea0f516ae03cbb882abf9dcc6ef992b20e250cfe905497d4",
+    "willie.jpg": "a75e1b3ec37a61c05505e86f1138037e9fc91f2c55fd6b3f9abfde31c55155c7"
+  },
+  "outputs": {
+    "small": "1b86318d15f01c3a617169ec7cff878b76c416f2f647b53e55b604e806dc5149",
+    "card": "e3ec79cfe47c85da9dd1a3847561d0278f9c6a31a01beefa2c45b8a20c371309",
+    "large": "9fc8e308f59b2262d92c96209f4756dd1392706cdcc32a79d75eaf79bdb1eb67"
+  }
+}

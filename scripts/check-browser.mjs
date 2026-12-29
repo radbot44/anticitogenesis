@@ -27,7 +27,7 @@ try {
       await p.locator('.menu-toggle').tap();
       assert.ok(await p.locator('nav a[href="/changes/"]').isVisible());
       await p.keyboard.press('Escape');
-      assert.ok(await p.locator('nav').isHidden());
+      assert.ok(await p.locator('#main-nav').isHidden());
     }
     const total=await p.locator('.slides article').count();
     const heights=new Set(), urls=new Set();

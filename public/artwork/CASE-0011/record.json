@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0011",
+  "copy": {
+    "authentic": true,
+    "alt": "Fouad Chehab beside the words “no winners and no losers,” attributed on the card to Wikipedia in 2005 and The961 in 2019.",
+    "caption": "The words appear inside a longer sentence in 2004. In 2005 Wikipedia presented a full declaration by Chehab on taking office. The961 repeated it in 2019 without a transcript. The cropped, tinted 1961 portrait postdates the inauguration.",
+    "sources": [
+      {
+        "file": "chehab.png",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Fouad_Chehab.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/General_Fouad_Chehab.png",
+        "credit": "Keystone France · Fouad Chehab, 2 May 1961 · Wikimedia Commons",
+        "rights": "pending — Commons cites Lebanese public domain. Confirm first publication and US status.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s earlier wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=2408791"
+      },
+      {
+        "label": "Direct declaration in 2005",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=14228780"
+      },
+      {
+        "label": "The961 profile",
+        "url": "https://www.the961.com/fouad-chehab-remains-an-immortal-symbol-of-lebanese-pride/"
+      },
+      {
+        "label": "The reference in 2025",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1308086015"
+      }
+    ]
+  },
+  "originals": {
+    "chehab.png": "5f51d6f87af61614a929bf031c3edcecc76fc9ad69c8f2e5ed03fe0511e04716"
+  },
+  "outputs": {
+    "small": "764c105d2a62e7a8732878ef6322712926c840d99ad19a1daef62875c8600464",
+    "card": "f4e76e207da7f3a31213bf12efdb837da813864d1f47f2e443fea519391ee361",
+    "large": "e063d68abb84853a6960dae05f5dff67f8f8c7dae7cdafc42f5e7e2eb2035bb1"
+  }
+}

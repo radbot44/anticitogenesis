@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0139",
+  "copy": {
+    "authentic": true,
+    "alt": "Exposé at the 1990 Grammy Awards. Two clippings contrast Wikipedia’s “vocal cords” with ClassicRockHistory’s “vocals chords”.",
+    "caption": "Alan Light photographed Exposé at the 1990 Grammy Awards. The added labels compare wording in the 2005 account of Gioia Bruno’s departure with a 2021 song countdown. In 2025 Wikipedia placed the citation at the sentence naming Kelly Moneymaker as her replacement. Its reach across the paragraph is unclear. Photograph cropped.",
+    "sources": [
+      {
+        "file": "grammys.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Expose_1990_Grammys.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Expose_1990_Grammys.jpg/500px-Expose_1990_Grammys.jpg",
+        "credit": "Photo by Alan Light · Exposé at the 1990 Grammy Awards · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia paragraph in 2005",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=9274143"
+      },
+      {
+        "label": "The uncited paragraph in 2021",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1014590895"
+      },
+      {
+        "label": "ClassicRockHistory, Top 10 Exposé Songs",
+        "url": "https://www.classicrockhistory.com/top-10-expose-songs/"
+      },
+      {
+        "label": "Where the citation landed",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1269569546"
+      }
+    ]
+  },
+  "originals": {
+    "grammys.jpg": "ae039996d4592b84d2736b416186626f5b00245db34227037b9c6c8231c211c0"
+  },
+  "outputs": {
+    "small": "5a4fb7aafe51d8534e64ae0b79cfb44ef7cf943a548f9ed5338e04a99f450a9f",
+    "card": "d92ee402a2fa3ae07261fc5c1a1ee4ce79eb95edf00566f490a88475c6fed09c",
+    "large": "8939014bfd609716334cf24c7166084cff719c7a958461aab868dc04569d75e8"
+  }
+}

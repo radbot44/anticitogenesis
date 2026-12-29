@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "caseId": "CASE-0164",
+  "copy": {
+    "authentic": true,
+    "alt": "The November 1925 Oakland telephone directory beside an enlarged column of consecutive Acme listings. A note asks why so many businesses chose Acme.",
+    "caption": "These Acmes appear together in the alphabetical white pages of the November 1925 Oakland-area directory. The listings show where the names fell, while the reason for choosing them remains open. Today I Found Out linked to Wikipedia in its references and later became a citation for the Yellow Pages explanation. Two tinted crops from the same microfilm frame.",
+    "sources": [
+      {
+        "file": "directory.jpg",
+        "page": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec02782/usteledirec02782.pdf#page=16",
+        "credit": "The Pacific Telephone and Telegraph Company · Oakland, Alameda, Berkeley and San Leandro telephone directory, November 1925 · Library of Congress, U.S. Telephone Directory Collection, frame 16",
+        "rights": "Public domain in the US (1925 publication), Library of Congress microfilm scan",
+        "role": "evidence"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s explanation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=545519830"
+      },
+      {
+        "label": "Today I Found Out and its references",
+        "url": "https://www.todayifoundout.com/index.php/2013/03/the-origin-of-the-looney-tunes-acme-name/"
+      },
+      {
+        "label": "Initial citation",
+        "url": "https://en.wikipedia.org/w/index.php?diff=979567159&oldid=967855889"
+      },
+      {
+        "label": "Footnote moved in 2026",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1371624522"
+      },
+      {
+        "label": "Microfilm section title",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec02782/usteledirec02782.pdf#page=9"
+      }
+    ]
+  },
+  "originals": {
+    "directory.jpg": "0415455f8f919b8b67b3b2674d53c45a18caf466f7ab1673062f75f307f563ea"
+  },
+  "outputs": {
+    "small": "fd84cc419dc735df76168fab7e9fa5f8dc0c14eee528d654f357ce1a76cc2b7b",
+    "card": "a02e8e525b2f67e029dc975d40eaca82cb9613b3f775296883231f15dc6b1589",
+    "large": "14587add3ab68628109f0051b8b55c617d8e1620418f69a345a0a08f69b742fa"
+  }
+}

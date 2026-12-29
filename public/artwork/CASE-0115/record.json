@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0115",
+  "copy": {
+    "authentic": true,
+    "alt": "Phil Chen plays bass beside an enlarged number 3. “MTV video” identifies the number and “A first for Phil Chen?” questions the claim attached to that slot.",
+    "caption": "Rod Stewart’s “She Won’t Dance with Me” was third in MTV’s opening lineup. Wikipedia described Phil Chen as the first nonwhite musician to appear on the channel, and Flavorwire repeated the claim. The running order alone cannot establish it. This cropped, brightened photo shows Chen at Bilbao BBK Live in 2008, years after MTV’s launch.",
+    "sources": [
+      {
+        "file": "live.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Phil_Chen_(Riders_on_the_storm)_-_4935198456.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Phil_Chen_%28Riders_on_the_storm%29_-_4935198456.jpg",
+        "credit": "Alberto Cabello, Phil Chen with Riders on the Storm, Bilbao BBK Live, 6 July 2008 · Wikimedia Commons",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=502677608"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=671662411"
+      },
+      {
+        "label": "Flavorwire",
+        "url": "https://www.flavorwire.com/530855/25-things-you-didnt-know-about-mtvs-first-broadcast"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1079569801&oldid=1073889428"
+      }
+    ]
+  },
+  "originals": {
+    "live.jpg": "a6edc8d90c859498f9e0dbc4d0ac54f872758c87a44bc9bad0eb78a0bf11a16a"
+  },
+  "outputs": {
+    "small": "d46e3701aa77cf308d2efa472eedfa8aa72a05445e27c17d47af910b5290f778",
+    "card": "bf371d74649953eed1a5d287a5a97465e02ed427bcd81f122139931bfe6b462d",
+    "large": "0d3158de75f9defa77f3724882a8c41a885e3cf0d85d5f7d71f7400e50cd7841"
+  }
+}

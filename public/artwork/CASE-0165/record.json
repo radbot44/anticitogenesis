@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0165",
+  "copy": {
+    "authentic": true,
+    "alt": "Six cutouts of the same early television illustrate six Wikipedia links in Today I Found Out’s explainer on broadcast syndication.",
+    "caption": "Today I Found Out’s references link six Wikipedia articles, including Broadcast syndication. Wikipedia later cited the explainer for its opening definition. One museum photograph of an RCA 630-TS is cut out and repeated six times with color tints, once per link. This collage is shared under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:RCA_630-TS_Television.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RCA_630-TS_Television.jpg/1280px-RCA_630-TS_Television.jpg",
+        "file": "subject.jpg",
+        "credit": "Fletcher6 · RCA 630-TS Television, photographed in 2012 · Wikimedia Commons",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · opening definition before the explainer",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=660564863"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?diff=6881700&oldid=6436884"
+      },
+      {
+        "label": "Today I Found Out",
+        "url": "https://www.todayifoundout.com/index.php/2015/05/broadcast-syndication/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1238869228&oldid=1237603776"
+      }
+    ]
+  },
+  "originals": {
+    "subject.jpg": "b6bd14a3e16176173a1879f6eabf49645bcd11da2e7662dcaff53b8f0793651e"
+  },
+  "outputs": {
+    "small": "6a7d262d721ca0588228352a22c01831d996b551511836d98bec1e6e7e9bc034",
+    "card": "ca6ab2f3799accfd10e97a19ef8181c7c1f876bb963dbf550f5cbea85c4e33b0",
+    "large": "cbaf688074a03661e111ce60f087df6b005c832cd31d2e7ae768a512981489a6"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0131",
+  "copy": {
+    "authentic": true,
+    "alt": "A black-and-white stage portrait of Rodney Dangerfield in a rounded frame. The Sledge Hammer! caption asks “HBO wanted Dangerfield?”",
+    "caption": "A 2006 Wikipedia passage described a proposed rewrite of Sledge Hammer! for Rodney Dangerfield. Mental Floss repeated that casting story in 2018. Its article later replaced a citation request on Leonard Stern’s recommendation to HBO. The TV frame is an editorial device. Its picture is a cropped 1972 press photograph of Dangerfield performing onstage, well before the series.",
+    "sources": [
+      {
+        "file": "rodney.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rodney_Dangerfield_1972-1.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rodney_Dangerfield_1972-1.jpg",
+        "credit": "1972 press photograph, photographer unknown. Cropped by Light show, tonal adjustments and cleanup by WikiPedant · Wikimedia Commons",
+        "rights": "pending — Commons marks this US press photo public domain in the US for lack of notice. Confirm reuse outside the US.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=44453533"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=823768908"
+      },
+      {
+        "label": "Mental Floss",
+        "url": "https://www.mentalfloss.com/article/86343/11-bulletproof-facts-about-sledge-hammer"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1133908090&oldid=1133906826"
+      }
+    ]
+  },
+  "originals": {
+    "rodney.jpg": "129b934ccdc928f48a4b4df47ad84c9f4bb5bca8faf51d49f68b0231beda7b62"
+  },
+  "outputs": {
+    "small": "7ed950b3afbab850eca7cf9c116abfad70c6ddb42561e1225ed53f72a542d37e",
+    "card": "56a1fbcfef8fa79f25e972b4daca2e4b9cf9e64c1ff6365b01398c6659755891",
+    "large": "2a4cf93673d737cd5a4ae1848ea1151da603a0644926a8392d68eabafd1c2da9"
+  }
+}

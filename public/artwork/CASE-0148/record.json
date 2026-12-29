@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0148",
+  "copy": {
+    "authentic": true,
+    "alt": "On the Selarón steps in Rio, Wikipedia’s “neighbours” loses its circled u in Amusing Planet’s “neighbors”.",
+    "caption": "The spelling changes between Wikipedia in 2008 and Amusing Planet in 2016. Blue, green and yellow stay in the same order. The tiled steps document Selarón’s palette. His neighbors’ reaction would need a witness. Cropped photograph with added labels. Photograph and adaptation under CC BY-SA 4.0.",
+    "sources": [
+      {
+        "file": "steps.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Selaron_Stairs,_Rio_de_Janeiro,_Brasil.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Selaron_Stairs%2C_Rio_de_Janeiro%2C_Brasil.jpg",
+        "credit": "Marshallhenrie · Selaron Stairs, Rio de Janeiro, Brasil, 11 June 2008 · Wikimedia Commons · tilework by Jorge Selarón",
+        "rights": "CC BY-SA 4.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia in 2008",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=227487112"
+      },
+      {
+        "label": "Text in May 2016",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=719586287"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2016/06/the-selaron-steps-of-rio-de-janeiro.html"
+      },
+      {
+        "label": "2026 citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1368888447"
+      }
+    ]
+  },
+  "originals": {
+    "steps.jpg": "f8de8b434557f535d3849597471ed8aff20e6b0fb683f77077f6ca6a8dcbb610"
+  },
+  "outputs": {
+    "small": "52f57983e8de472ce2cc1730de314847182152c561c442b980db379bb86e1d8e",
+    "card": "d4dd89519699c062a0335b038f770d4e88f91af60b98edd7a2363af5133f5633",
+    "large": "983a8315c413d2c7155297bb36b6f094b8227073bff5307ca07c12736f5178e3"
+  }
+}

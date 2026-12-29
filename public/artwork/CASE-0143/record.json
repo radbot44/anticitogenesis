@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0143",
+  "copy": {
+    "authentic": true,
+    "alt": "Alfred Jarry’s spiral-bellied Père Ubu beside the word “pataphor.” The names Pablo Lopez and Paul Avion are linked by “aka.”",
+    "caption": "The definition of “pataphor” traveled with an alias. The Wikipedia passage and Listverse both name Pablo Lopez and Paul Avion. Lopez had already introduced the idea in print. The figure is Père Ubu, a character drawn by Alfred Jarry, whose ’pataphysics inspired the term. Jarry’s 1896 woodcut is cropped, tinted and tilted here.",
+    "sources": [
+      {
+        "file": "ubu.png",
+        "page": "https://commons.wikimedia.org/wiki/File:V%C3%A9ritable_portrait_de_Monsieur_Ubu.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/V%C3%A9ritable_portrait_de_Monsieur_Ubu.png",
+        "credit": "Alfred Jarry, Véritable portrait de Monsieur Ubu, 1896 · Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "context",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "P. A. Lopez · 1991 publication archive",
+        "url": "https://www.pataphor.com/archive/closet-pataphysics-ellipsis.html"
+      },
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=147269893"
+      },
+      {
+        "label": "Listverse",
+        "url": "https://listverse.com/2013/03/21/10-supremely-nerdy-language-tidbits/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=657060507&oldid=655594971"
+      }
+    ]
+  },
+  "originals": {
+    "ubu.png": "5eea6d0fd70cca294e6f4058b7242511ba8700e6040ad0ba06edb86c014eb4d2"
+  },
+  "outputs": {
+    "small": "05950c1ffa490d6d48941586d7064c931b91d71d2ad3c4310a81d19438484e4c",
+    "card": "84b383a159642e78950ecf7b2f6ea2e4b25abcfbd277c41190d16205ff4863b8",
+    "large": "5108a33274017c125a798f9ce3dfc79e12395aca2f378f686c9dd7736f0b206f"
+  }
+}

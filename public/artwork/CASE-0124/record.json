@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0124",
+  "copy": {
+    "authentic": true,
+    "alt": "Liam and Noel Gallagher performing under blue lights. Two angled strips repeat the release date of “Supersonic,” 11 April 1994.",
+    "caption": "Rock and Roll Garage printed the release date in consecutive sentences. On Wikipedia those sentences appeared in different sections. In 2022 the article became a reference for a chart comparison. The cropped 2005 concert photo illustrates Oasis. Collage shared under CC BY-SA 2.0.",
+    "sources": [
+      {
+        "file": "live.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Oasis_Liam_and_Noel.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Oasis_Liam_and_Noel.jpg/960px-Oasis_Liam_and_Noel.jpg",
+        "credit": "Will Fresch · oasis.gallagher.bros.002, Liam and Noel Gallagher performing in 2005 · Flickr via Wikimedia Commons",
+        "rights": "CC BY-SA 2.0",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia before the feature",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=877589774"
+      },
+      {
+        "label": "Rock and Roll Garage’s Lars Ulrich story",
+        "url": "https://rockandrollgarage.com/lars-ulrich-reveals-which-song-makes-all-his-friends-get-excited/"
+      },
+      {
+        "label": "First chart citation",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1092331866"
+      }
+    ]
+  },
+  "originals": {
+    "live.jpg": "2ad3243d80b9657a3f6d807d1d192a704e6aecb7df4aac067fe6ded843d71690"
+  },
+  "outputs": {
+    "small": "8e4bfb57d3d01ae919972891b9eb07de6ea12a08c134fc7ebbd595958a27ce48",
+    "card": "0c85bc02da127f2a1dda20f867bb67c7dea4086a4e0c1b638788af04d78ac70a",
+    "large": "a681631210da05c93993844c3f77c0544300d67f7d2e53203a012da8c293cf00"
+  }
+}

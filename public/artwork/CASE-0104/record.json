@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0104",
+  "copy": {
+    "authentic": true,
+    "alt": "A line of handlers and dogs at a Soviet training school. An enlarged detail picks out one dog beside the shared phrase “tracking mines and people.”",
+    "caption": "“Tracking mines and people” appears in both English lists of duties ascribed to 1924. History of Yesterday rearranged some items and split the transport duties. The 1931 photograph shows a Soviet military dog school in Moscow Oblast. The tinted crop and enlarged detail come from the same photograph.",
+    "sources": [
+      {
+        "file": "school.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dogtrainingschool.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dogtrainingschool.jpg",
+        "credit": "Photographer unknown, Soviet military dog training school, Moscow Oblast, 1931. Grayscale version by Materialscientist · Wikimedia Commons",
+        "rights": "pending — Commons marks the photograph public domain in Russia. US status and original publication details need review.",
+        "role": "context"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=310498137"
+      },
+      {
+        "label": "Wikipedia · before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=948556956"
+      },
+      {
+        "label": "History of Yesterday · The Soviet Anti-Tank Dog",
+        "url": "https://historyofyesterday.com/the-soviet-anti-tank-dog/"
+      },
+      {
+        "label": "Wikipedia · citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1074868519&oldid=1053359867"
+      }
+    ]
+  },
+  "originals": {
+    "school.jpg": "d3c915b6da2bf2834287dd31a0038d209e1cf0bddf78713e7c5920660ec3959b"
+  },
+  "outputs": {
+    "small": "6fa8fa6f1be1a5c65df33178fb6333afb71e438ebdda1d73b3e2bdf3596f13eb",
+    "card": "889dfe30866ac2bf851aa9bf21274ceba0fc7ede31467b4c78d12c9297f93119",
+    "large": "1cd559341c8eda817873919221767ab1368b808841102d41d435def26710d0de"
+  }
+}

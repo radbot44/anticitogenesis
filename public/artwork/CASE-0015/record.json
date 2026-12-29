@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0015",
+  "copy": {
+    "authentic": true,
+    "alt": "Hibari Misora in a bow and white gloves. Under Wikipedia and Tokyo Weekender, two matching strips display the same YouTube ID, d_Ns_B23LT0.",
+    "caption": "The only video linked in Wikipedia’s entry on “Kawa no Nagare no Yō ni” also turns up in Tokyo Weekender’s profile of Hibari Misora. The mint labels repeat the video ID. The cropped 1957 portrait predates the 1989 single.",
+    "sources": [
+      {
+        "file": "misora.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Misora-Hibari-4.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Misora-Hibari-4.png",
+        "credit": "国際情報社 · Movie Pictorial (映画情報), April 1957 · Wikimedia Commons",
+        "rights": "Public domain in Japan and the United States per Commons (PD-Japan-oldphoto)",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s external links",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1028097900"
+      },
+      {
+        "label": "Tokyo Weekender",
+        "url": "https://www.tokyoweekender.com/art_and_culture/spotlight-hibari-misora/"
+      },
+      {
+        "label": "Wikipedia adds the profile",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1186643078"
+      }
+    ]
+  },
+  "originals": {
+    "misora.png": "7bb160c8a2964ce358ca5cf0c3cb2dcb9c73afe085784b7594aca985b8f4a45e"
+  },
+  "outputs": {
+    "small": "b3399602f93ddfc9bd879342e4d1ec091b1eec627303137273922ddb525388d0",
+    "card": "f354e13b32af26b243ce1456df50987ac2ec40874a726b5691137c3c43e9dd10",
+    "large": "fa004f6057414556635658ca87830986b9afb283209f95982e7e1a71cc171df7"
+  }
+}

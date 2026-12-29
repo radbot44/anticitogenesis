@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "caseId": "CASE-0134",
+  "copy": {
+    "authentic": true,
+    "alt": "An 1886 photograph of Ella Harper beside two Wikipedia edit times, 00:57:18 and 00:58:48 UTC. The citations arrived 90 seconds apart.",
+    "caption": "On 7 July 2026, Wikipedia added All That’s Interesting and then Historic Mysteries to the same sentence about Ella Harper. Ninety seconds separate the two edits. The tinted portrait is a detail of Harper’s 1886 circus card. The timestamps refer to the citations.",
+    "sources": [
+      {
+        "file": "harper.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ella_Harper_(The_Camel_Girl).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ella_Harper_%28The_Camel_Girl%29.jpg",
+        "credit": "Photographer unidentified · Ella Harper, 1886 Nickel Plate Circus pitch card · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons, published in 1886",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Opening paragraph in 2010",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=358079821"
+      },
+      {
+        "label": "All That's Interesting",
+        "url": "https://allthatsinteresting.com/today-in-history/december-19"
+      },
+      {
+        "label": "Historic Mysteries",
+        "url": "https://www.historicmysteries.com/history/camel-girl/21649/"
+      },
+      {
+        "label": "First citation at 00:57:18 UTC",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1362925279"
+      },
+      {
+        "label": "Second citation at 00:58:48 UTC",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1362925497"
+      }
+    ]
+  },
+  "originals": {
+    "harper.jpg": "2186806a18b9159cb82f7080044bef47891d9dd261ba5d308861604fa54f75a3"
+  },
+  "outputs": {
+    "small": "a7c3008f110af6f99e55a61bbcc9661b60bd8822de3b797f48eeec53a69246ae",
+    "card": "f52ee3387b840c90c33a469bfc75c89cbcc9fcbdb87654499f15c3e2ad06e39c",
+    "large": "83f39d994820f51ae0964b67f98ea93c94e49548b5a73b7a6a43ea138feb6ce1"
+  }
+}

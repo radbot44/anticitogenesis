@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "caseId": "CASE-0140",
+  "copy": {
+    "authentic": true,
+    "alt": "Pat Mastelotto at the drums beside the dates for Mr. Mister’s Pull. Recorded in 1989–1990, released in 2010.",
+    "caption": "Pat Mastelotto at a 2008 performance, photographed between the recording and release of Mr. Mister’s Pull. His Wikipedia biography paired the dates in 2012. ClassicRockHistory repeated the pairing in 2024 and became the citation. The cropped concert photograph shows a later performance, separate from the album sessions.",
+    "sources": [
+      {
+        "file": "drummer.jpg",
+        "page": "https://www.flickr.com/photos/jbozanowski/2941840100/",
+        "image": "https://live.staticflickr.com/3165/2941840100_60a701918c_b.jpg",
+        "credit": "Kuba Bożanowski · Pat Mastelotto, 12 October 2008 · Flickr",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "2012 career edit",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=474130331"
+      },
+      {
+        "label": "Biography before the guide",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1227724296"
+      },
+      {
+        "label": "ClassicRockHistory",
+        "url": "https://www.classicrockhistory.com/complete-list-of-mr-mister-albums-and-songs"
+      },
+      {
+        "label": "Citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1259690770&oldid=1259689123"
+      }
+    ]
+  },
+  "originals": {
+    "drummer.jpg": "9d39964cbbc424f75c3999ed4dea51b771b29d13dc2ed0973b1596e770f7c820"
+  },
+  "outputs": {
+    "small": "8121116bdf1b0e4e1d69e060e863549380a56b641cd423d3ce6225c4cdd5c839",
+    "card": "798a4bdc9cc0529d832ee33eb62eedcc4499460541f863eb84385413cd3ba2b1",
+    "large": "4ce6dbcb5ce9a5d0ef626d46ad0f6eef251dd531b0b1615d1fe680d9a9700525"
+  }
+}

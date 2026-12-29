@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0070",
+  "copy": {
+    "authentic": true,
+    "alt": "A strip of text with missing characters lies over a tray of metal type. Two arrows loop between Figma and Wikipedia beneath the words “fallback fonts.”",
+    "caption": "Figma linked “fallback fonts” to Wikipedia. Wikipedia then cited the essay, which explains a font’s place in a sequence without specifying Unicode coverage. The enlarged missing-character example is independent of both pages. The color-tinted, cropped photograph shows metal type as a visual analogy.",
+    "sources": [
+      {
+        "file": "tofu.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Missing_Font_Tofu.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Missing_Font_Tofu.png",
+        "credit": "Runabhattacharjee, Missing Font Tofu, 2013 · Wikimedia Commons",
+        "rights": "CC0 1.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "type.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Metal_movable_type.jpg",
+        "credit": "Willi Heidelbach, Metal movable type · Wikimedia Commons",
+        "rights": "CC BY 2.5",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia · first wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=231522029"
+      },
+      {
+        "label": "Figma Blog (Marcin Wichary)",
+        "url": "https://www.figma.com/blog/when-fonts-fall/"
+      },
+      {
+        "label": "Figma · archived before Wikipedia linked back",
+        "url": "https://web.archive.org/web/20210128031412/https://www.figma.com/blog/when-fonts-fall/"
+      },
+      {
+        "label": "Wikipedia · citation added",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1004939835&oldid=967770038"
+      }
+    ]
+  },
+  "originals": {
+    "tofu.png": "ddd25ffd4b6e222a779c94333a0fa5c52091fe2b0c14f30b2bf3dab2277a972c",
+    "type.jpg": "642a45aa3b00aa75e5f980bde7e724ed2d21deaae25893c98cf5dcedfde5bacf"
+  },
+  "outputs": {
+    "small": "d3e900e0208e06aa4b1eef3af7ebb559676a5c01aace46edd182a92f51fe14af",
+    "card": "7e632bb9810c58d18e5508daceeb625043129816fb9b90c4a43ade6a357282b5",
+    "large": "3f507d7fbeb1017f3370e59adab9baa1ab864e72ae854ed20ae1eaf90b5e6eeb"
+  }
+}

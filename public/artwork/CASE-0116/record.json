@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "caseId": "CASE-0116",
+  "copy": {
+    "authentic": true,
+    "alt": "A joey peers from a pouch beside a red-necked wallaby. Two slips compare the Dharug spellings walabi and waliba, with the final three letters highlighted.",
+    "caption": "Both Wikipedia and A-Z Animals start with the Dharug forms walabi and waliba, then move through “brush-kangaroo”, joeys and the names for adult males and females. The spellings have earlier dictionary support. Their place in that sequence is the clue. Separate red-necked wallaby photographs by Benjamint444, cropped and combined under CC BY-SA 3.0.",
+    "sources": [
+      {
+        "file": "joey.jpg",
+        "credit": "Benjamint444, red-necked wallaby joey in the pouch · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Wallaby_joey_face_in_pouch.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Wallaby_joey_face_in_pouch.jpg/960px-Wallaby_joey_face_in_pouch.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "wallaby.jpg",
+        "credit": "Benjamint444, young female red-necked wallaby, south-east Australia, 2007 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Red_necked_wallaby444.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Red_necked_wallaby444.jpg/500px-Red_necked_wallaby444.jpg",
+        "rights": "CC BY-SA 3.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia etymology edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=608692029&oldid=607542352"
+      },
+      {
+        "label": "Sequence before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=968414084"
+      },
+      {
+        "label": "A-Z Animals",
+        "url": "https://a-z-animals.com/animals/wallaby/"
+      },
+      {
+        "label": "Citation placed beside the tag",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1167197134&oldid=1163897645"
+      }
+    ]
+  },
+  "originals": {
+    "joey.jpg": "f8d8b8e49504df9aaa631c845c597f721632b9372bac0fa8f9ef52eb79ef5c0f",
+    "wallaby.jpg": "56b21c5449aeaf39f700a9d0ccf4d5242e0e58d63a48b56e05117ba5fb1f0602"
+  },
+  "outputs": {
+    "small": "a3348bf6ba54c847afa22b57811b76f1a063dc5212d7c7d54bbbd184125841b4",
+    "card": "40784e35616d88d1e40bf2d00f5e34c52ec1e10370387aba7c59a4b13209ad75",
+    "large": "412b9384af62dc96f51b00f2d857d0672d9f6fbfe7f2597b4870c223b71fce1e"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "caseId": "CASE-0112",
+  "copy": {
+    "authentic": true,
+    "alt": "Boy George in a hat beside two descriptions of his time as Lieutenant Lush. Wikipedia’s “problematic” becomes “difficult” on Smooth Radio.",
+    "caption": "Boy George’s stint with Bow Wow Wow was described as “problematic” on Wikipedia and “difficult” by Smooth Radio. Eight days later the profile became a footnote. This tinted crop is from a later Culture Club publicity photograph, circa 1983–84. It shows George after his Lieutenant Lush appearances.",
+    "sources": [
+      {
+        "file": "club.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Culture_Club_(1984_HBO_publicity_photo).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Culture_Club_%281984_HBO_publicity_photo%29.jpg",
+        "credit": "HBO, distributed by Epic Records · Culture Club publicity photograph, circa 1983–84 · Wikimedia Commons",
+        "rights": "Public domain in the US per Commons (publication without notice, no timely registration found)",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Wikipedia’s early wording",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=608436615"
+      },
+      {
+        "label": "Tagged biography",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=846037493"
+      },
+      {
+        "label": "Smooth Radio",
+        "url": "https://web.archive.org/web/20180619204331/http://www.smoothradio.com/features/boy-george-facts-net-worth-age-real-name-songs/"
+      },
+      {
+        "label": "Citation eight days later",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=847791637"
+      }
+    ]
+  },
+  "originals": {
+    "club.jpg": "4eb166acd6eecfe88c7d867a857df58fc10bdc5658ad0b5166dd473674c79e0a"
+  },
+  "outputs": {
+    "small": "64e4dececccc19a8fceeae3ea96972160fb54941db09a177948ac54770931152",
+    "card": "25bc2e095f94b42c1e00cd52d747415a30b7299649d6a1aa34c9c8109f081a31",
+    "large": "9c618c12ec0327b547c65bdaa4f9fccf5b09bf56b7284409707baf031dcbe30a"
+  }
+}

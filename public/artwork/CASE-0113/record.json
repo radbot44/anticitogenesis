@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0113",
+  "copy": {
+    "authentic": true,
+    "alt": "Marcos Baghdatis swings at a tennis ball. A panel lists his two 2010 wins over a world No. 1, Federer in March and Nadal in August, and asks “Only player?”",
+    "caption": "Baghdatis beat top-ranked Federer at Indian Wells and top-ranked Nadal in Cincinnati in 2010. Wikipedia and EssentiallySports went further with “only player”, a claim that calls for comparing both men’s losses while ranked first. Michele Sandberg photographed Baghdatis at Delray Beach in 2009. The cropped action shot illustrates his style of play.",
+    "sources": [
+      {
+        "file": "cyprus.jpg",
+        "credit": "Michele Sandberg, Marcos Baghdatis at Delray Beach, 26 February 2009 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Baghdatis_2009_Delray_1.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Baghdatis_2009_Delray_1.jpg/960px-Baghdatis_2009_Delray_1.jpg",
+        "rights": "CC BY 2.0",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Indian Wells match report, The Daily Star",
+        "url": "https://www.thedailystar.net/news-detail-130567"
+      },
+      {
+        "label": "Cincinnati match report, Tennis.com",
+        "url": "https://www.tennis.com/news/articles/baghdatis-tops-nadal-fish-beats-murray-in-cincy"
+      },
+      {
+        "label": "Original Wikipedia claim",
+        "url": "https://en.wikipedia.org/w/index.php?diff=449513517&oldid=449261485"
+      },
+      {
+        "label": "EssentiallySports, archived",
+        "url": "https://web.archive.org/web/20190331203013/https://www.essentiallysports.com/a-tribute-to-marcos-baghdatis-the-forgotten-legend/"
+      },
+      {
+        "label": "Citation replaces warning",
+        "url": "https://en.wikipedia.org/w/index.php?diff=956312002&oldid=955623840"
+      }
+    ]
+  },
+  "originals": {
+    "cyprus.jpg": "e4b663693e484c9a4e18802bf0868ba630623e4888efc4714dbcd5fda086f910"
+  },
+  "outputs": {
+    "small": "62d5b03c0d693e75af581d5194aa728b0f19e943c11099233e87f2d4adb4c461",
+    "card": "d4fceef73d81afb7111baa457b430e6435beca86cf382286766555212284267b",
+    "large": "76a7fd2f8d9e8cad4364484aa068d6e76bb597628645028812cea6e161e5fe34"
+  }
+}
