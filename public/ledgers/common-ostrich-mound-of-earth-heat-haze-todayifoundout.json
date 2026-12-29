@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0180",
+  "slug": "common-ostrich-mound-of-earth-heat-haze-todayifoundout",
+  "wikipedia_article": "Common ostrich",
+  "pageid": 22544,
+  "cohort": "Wave 31 \u2014 Vector A: Same-Article Backlink ('en.wikipedia.org/wiki/Ostrich') Echoing Unsourced 'Mound of Earth' + 'Heat Haze' Camouflage Description",
+  "claim_text": "When lying down and hiding from predators, the birds lay their heads and necks flat on the ground, making them appear like a mound of earth from a distance, aided by the heat haze in their hot, dry habitat.",
+  "core_anchor": "mound of earth from a distance",
+  "timeline": {
+    "t0_origin": {
+      "revid": 41043748,
+      "parentid": 40946467,
+      "timestamp": "2006-02-24T18:11:37Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=41043748&oldid=40946467",
+      "edit_comment": "/* Behavior */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "When lying down and hiding from predators, the birds are known to lay their head and neck flat on the ground, making them appear as a mound of earth from a distance. This even works for the males, as they hold wings and tail low, the \"flickering\" of the hot, dry air that often occurs in their habitat aiding to make them appear as a nondescript dark lump."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 378351607,
+      "timestamp": "2010-08-11T12:21:03Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "When lying down and hiding from predators, the birds lay their heads and necks flat on the ground, making them appear as a mound of earth from a distance. This even works for the males, as they hold their wings and tail low so that the heat haze of the hot, dry air that often occurs in their habitat aids in making them appear as a nondescript dark lump."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2010-08-12",
+      "verified_true_pub_date_iso": "2010-08-12",
+      "url": "https://www.todayifoundout.com/index.php/2010/08/ostriches-dont-hide-their-heads-in-the-sand/",
+      "title": "Ostriches Don't Hide Their Heads in the Sand",
+      "publisher_or_work": "Today I Found Out",
+      "verbatim_echo_quote": "Given that they tend to live in very hot savannas in Africa, the heat haze, combined with how low they are to the ground, will make them appear just a mound of dirt in the distance to many predators.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 521769482,
+      "timestamp": "2012-11-07T02:48:26Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=521769482&oldid=521225282",
+      "edit_comment": "/* Social and seasonal behaviour */",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 4.46,
+    "launder_delay_days_t1_to_t2": 818,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W31-04",
+    "auditor_role": "Wave 31 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-29T07:25:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1990-01-01",
+    "prior_art_citations": [
+      "General ornithological accounts of ostrich prone neck-flattening anti-predator posture (e.g., National Geographic and Hope B. Werness, The Continuum Encyclopedia of Animal Symbolism in Art, Continuum, 2006, p. 300, co-cited at HEAD without Wikipedia's 2006 'mound of earth' + 'heat haze' composite wording)."
+    ],
+    "summary": "Raw HTML and revision bisection confirmed an explicit same-article circular loop on Common ostrich (formerly Ostrich). On February 24, 2006 (revid 41043748, parent 40946467), an editor expanded an unsourced sentence on ostriches laying their heads and necks flat by adding ', making them appear as a mound of earth from a distance... the \"flickering\" of the hot, dry air that often occurs in their habitat aiding to make them appear as a nondescript dark lump.' By August 11, 2010 (T1-1d, revid 378351607\u201423 hours before T1), copyedits had substituted the exact phrase 'heat haze of the hot, dry air' alongside 'mound of earth from a distance', still completely unsourced. The very next day, August 12, 2010 (published_time 2010-08-12T11:15:58+00:00), Daven Hiskey published 'Ostriches Don't Hide Their Heads in the Sand' on Today I Found Out, mirroring the exact 'heat haze' + 'mound of dirt in the distance' pairing (plus 45 mph / 30 mph speeds and forward kicks) and explicitly linking en.wikipedia.org/wiki/Ostrich inside 'Expand for References'. On November 7, 2012 (revid 521769482), an editor attached Hiskey's post to the prone-hiding passage, where <ref name=Hiskey/> remains wired directly onto the 'mound of earth from a distance, aided by the heat haze' sentence at HEAD (oldid=1393190008)."
+  },
+  "sha256_fingerprint": "0d45452627f5c9a88e64b2a5262f16c741def1b030122f8eeeb8524e5b034df2"
+}

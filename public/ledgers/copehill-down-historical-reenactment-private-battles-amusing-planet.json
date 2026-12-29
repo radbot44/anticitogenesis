@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0181",
+  "slug": "copehill-down-historical-reenactment-private-battles-amusing-planet",
+  "wikipedia_article": "Copehill Down",
+  "pageid": 7932625,
+  "cohort": "Wave 32 \u2014 Vector A: Idiosyncratic Title-Case Clause ('Historical Reenactment ... Private Reenactment Battles') Echoed With Explicit 'Sources: Wikipedia' Backlink on Amusing Planet",
+  "claim_text": "Non-combat access to the FIBUA village is restricted, but has been used for airsoft wargaming and by historical reenactment societies, which take part in private reenactments of battles.",
+  "core_anchor": "Private Reenactment Battles",
+  "timeline": {
+    "t0_origin": {
+      "revid": 403047097,
+      "parentid": 397515742,
+      "timestamp": "2010-12-18T18:14:16Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=403047097&oldid=397515742",
+      "edit_comment": "Just added \"and [[Historical Reenactment]] societys, which take part in Private Reenactment Battles\" due to there being ww2 reenactments at the area. Hope you don't mind.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Non combat access to Copehill Down is generally restricted, however the facility has been used for regular [[airsoft]] [[wargaming]] by certain British airsoft event organizers and [[Historical Reenactment]] societys, which take part in Private Reenactment Battles."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 537780638,
+      "timestamp": "2013-02-11T23:08:22Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Non combat access to Copehill Down is generally restricted, however the facility has been used for regular [[airsoft]] [[wargaming]] by certain British airsoft event organizers and [[Historical Reenactment]] societies, which take part in Private Reenactment Battles."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-02-12",
+      "verified_true_pub_date_iso": "2014-02-12",
+      "url": "https://www.amusingplanet.com/2014/02/the-mock-village-of-copehill-down.html",
+      "title": "The Mock Village of Copehill Down",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "Access to Copehill Down is generally restricted, however the facility has been used for regular airsoft wargaming by certain British airsoft event organizers and Historical Reenactment societies, which take part in Private Reenactment Battles. [Footer HTML: <p>Sources: <a href='https://en.wikipedia.org/wiki/Copehill_Down'>Wikipedia</a>, Google Sightseeing</p>]",
+      "lexical_echo_level": "EXACT"
+    },
+    "t2_launder_attachment": {
+      "revid": 908519463,
+      "timestamp": "2019-07-30T07:26:28Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=908519463&oldid=770747527",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false
+    },
+    "lag_years_t0_to_t1": 3.15,
+    "launder_delay_days_t1_to_t2": 1994,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W32-01",
+    "auditor_role": "Wave 32 Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-29T11:30:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Exhaustive pre-2010-12-18 archival and web sweeps confirmed an external link on Wikipedia (added May 25, 2008, revid 214854239) to Stirling Airsoft's Operation: Tempest at Copehill Down, but found zero pre-T0 independent published attestation for historical reenactment societies holding 'Private Reenactment Battles' at the restricted MoD FIBUA facility."
+    ],
+    "summary": "Adversarial revision inspection confirmed a closed circular loop anchored by two independent forensic watermarks. On December 18, 2010 (revid 403047097, parent 397515742), an editor appended 'and [[Historical Reenactment]] societys, which take part in Private Reenactment Battles' to an unsourced sentence on Copehill Down (edit comment: 'due to there being ww2 reenactments at the area. Hope you don't mind.'). After a spelling fix from 'societys' to 'societies', the pre-T1 snapshot (revid 537780638, 2013-02-11) retained the exact non-standard title-casing 'Historical Reenactment societies, which take part in Private Reenactment Battles.' On February 12, 2014 (datePublished 2014-02-12T13:13:00+05:30; Wayback HTTP 200 on 2014-03-02), Kaushik Patowary's Amusing Planet article reproduced the 30-word sentence nearly word-for-word\u2014preserving the idiosyncratic capitalization 'Historical Reenactment' and 'Private Reenactment Battles'\u2014and explicitly hyperlinked en.wikipedia.org/wiki/Copehill_Down under 'Sources: Wikipedia'. On July 30, 2019 (revid 908519463), an editor attached the Amusing Planet URL directly onto that sentence, where it remains the sole citation at HEAD (oldid=1365012724)."
+  },
+  "sha256_fingerprint": "c3e4e0710e5570b99f46cc9a62def00c38532479ebeb67fb37fffa1728eab660"
+}
