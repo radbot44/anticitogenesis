@@ -53,6 +53,26 @@ def observe(client, case, head, previous, limit):
     return result
 
 
+def track_changes(previous, current, checked):
+    """Carry forward confirmed intervals, including across an inconclusive read."""
+    if not previous or previous["fingerprint"] != current["fingerprint"]:
+        return current
+    events = list(previous.get("events", []))
+    for row in (previous, current):
+        removed = row.get("removal")
+        if removed and not any(e.get("removed") == removed for e in events):
+            events.append({"removed": removed})
+    if events and current["state"] in {"LIVE", "TAGGED"}:
+        last = events[-1]
+        head = current["head"]
+        if "present" not in last and head["revid"] > last["removed"]["revid"]:
+            # This proves presence by the checked revision. An intermediate
+            # edit may be responsible, so report the interval, not an exact edit.
+            last = dict(last, present=head, observed_at=checked)
+            events[-1] = last
+    return dict(current, events=events) if events else current
+
+
 def scan(client, cases, previous, limit):
     rows = {}
     for i in range(0, len(cases), 12):
@@ -81,16 +101,18 @@ def main():
         parser.error("Need ledgers and at least two revisions")
     output = ROOT / "public/observations.json"
     previous = json.loads(output.read_text(encoding="utf8"))["cases"] if output.exists() else {}
+    reuse = previous
     if args.refresh:
-        previous = {k: row for k, row in previous.items() if row.get("review_note")}
-    start = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    rows = scan(WikiForensicsClient(), cases, previous, args.history_limit)
+        reuse = {k: row for k, row in previous.items() if row.get("review_note")}
+    rows = scan(WikiForensicsClient(), cases, reuse, args.history_limit)
+    checked = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = {key: track_changes(previous.get(key), row, checked) for key, row in rows.items()}
     if args.write:
         # A network failure never replaces the last successful snapshot.
         scratch = ROOT / "scratch"
         scratch.mkdir(exist_ok=True)
         temp = scratch / "observations.json"
-        temp.write_text(json.dumps(dict(version=1, checked_at=start, cases=rows), indent=2) + "\n", encoding="utf8")
+        temp.write_text(json.dumps(dict(version=1, checked_at=checked, cases=rows), indent=2) + "\n", encoding="utf8")
         temp.replace(output)
 
 

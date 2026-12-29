@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import catalog from '../../public/packs/catalog.min.json';
 
 import snapshot from '../../public/observations.json';
+import {groupInvestigations} from './investigations.mjs';
 import { editorial, sourceDomain } from './editorial.mjs';
 import { observation } from './observations.mjs';
 
@@ -18,7 +19,7 @@ export const wikiObservation = (ledger: any) => observation(ledger, snapshot);
 
 export async function getHomeCases() {
   const entries = (await getCollection('cases')).sort((a, b) => a.data.caseId.localeCompare(b.data.caseId));
-  return entries.map((entry) => {
+  const records = entries.map((entry) => {
     const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
     const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
     const tl = ledger.timeline;
@@ -27,6 +28,7 @@ export async function getHomeCases() {
       entry,
       ...publication(entry),
       edited: Boolean(row),
+      explanation: row?.explanation,
       collections: row?.collections ?? [],
       subject: row?.subject ?? 'Other',
       pattern: row?.pattern ?? 'Other',
@@ -40,9 +42,12 @@ export async function getHomeCases() {
       ...wikiObservation(ledger),
     };
   });
+  return groupInvestigations(records,copy);
 }
 
 export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
+  const monitoredRecords = cases.flatMap(c=>c.records).length;
+  const mixedStatus = cases.filter(c=>c.wikiStatus==='MIXED').length;
   const fixedOnWikipedia = cases.filter((c) => c.wikiStatus === 'FIXED').length;
   const taggedOnWikipedia = cases.filter((c) => c.wikiStatus === 'TAGGED').length;
   const needsConfirmation = cases.filter((c) => c.wikiStatus === 'UNCERTAIN').length;
@@ -60,7 +65,7 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
   return {
     inconclusive: catalog.counts.needs_review,
     openEchoes: catalog.counts.stage_1_open_echo,
-    publishedCases: cases.length,
+    publishedCases: cases.length, monitoredRecords, mixedStatus,
     noReturn,
     liveAtAuditCases: cases.filter(c => c.ledger.timeline.t2_launder_attachment && c.ledger.timeline.t3_remediation?.status !== 'RESOLVED_PRE_AUDIT').length,
     checkedAt: snapshot.checked_at,
@@ -71,7 +76,8 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
     resolvedPreAudit,
     certifiedCases,
     echoCases,
-    circularLoops: certified_citogenesis + circular_textual_echo,
+    circularRecords: certified_citogenesis + circular_textual_echo,
+    circularLoops: certified_citogenesis + circular_textual_echo - (monitoredRecords - cases.length),
     negativeControls: negative_controls,
     trapFFlags: trap_f_hygiene_flags,
     longestUnsourcedYears: Math.max(...cases.map((c) => c.ledger.timeline.lag_years_t0_to_t1 ?? 0), 0),

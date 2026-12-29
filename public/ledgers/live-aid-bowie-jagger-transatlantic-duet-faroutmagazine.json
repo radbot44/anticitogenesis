@@ -47,19 +47,24 @@
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "NEEDS_REVIEW",
+  "verdict": "TRAP_A_ANACHRONISTIC_CITE",
   "red_team_audit": {
     "review_id": "RT-W19-04",
     "auditor_role": "Wave 19 Independent Blind Red-Team Auditor 2",
     "reviewed_at": "2026-12-23T01:45:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "1985-07-13",
+    "earliest_prior_art_date": "1985-07-06",
     "prior_art_citations": [
-      "Contemporary 1985 Live Aid broadcast histories documenting the aborted satellite link-up plan for David Bowie and Mick Jagger's 'Dancing in the Street' music video."
+      {
+        "title": "Paul Grein, “Live Aid Grows in Scope,” Billboard, pp. 1 and 84",
+        "date": "1985-07-06",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1985/BB-1985-07-06.pdf#page=80",
+        "note": "The first column of printed page 84 (scan 80) describes the proposed duet and signal delay."
+      }
     ],
-    "summary": "The adjacent list of countries matches. The duet itself is described in different language. The list does not establish dependence for the claim the reference actually accompanies."
+    "summary": "Billboard reported the planned duet in July 1985. The show’s producer named both singers and both cities, nearly nineteen years before the Wikipedia entry."
   },
-  "sha256_fingerprint": "9349eb3142f8f2565b880806775c94a2314377602299252d102cc2713a56619c",
+  "sha256_fingerprint": "8681244ee34e8d0044b2b3d55b086b18b3c828c5cf757fdf151f4e8c740c3852",
   "review_history": [
     {
       "date": "2026-12-29",
@@ -68,6 +73,13 @@
         "Far Out gives the same country sequence. The account of the planned duet uses its own wording, and the longer version previously quoted combined language from different accounts.",
         "The comparison now quotes the wording in revision 963937887 directly.",
         "The adjacent list of countries matches. The duet itself is described in different language. The list does not establish dependence for the claim the reference actually accompanies."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "NEEDS_REVIEW",
+      "findings": [
+        "In the July 6, 1985 Billboard, Paul Grein reported Michael Mitchell’s plan for Jagger in Philadelphia and Bowie in London. The first page identifies Mitchell’s production role. The continuation on page 84 explains the four-second signal delay. The matching list of countries in Far Out concerns a different point."
       ]
     }
   ]

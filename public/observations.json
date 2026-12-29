@@ -293,7 +293,7 @@
         "timestamp": "2026-12-12T18:06:00Z"
       },
       "state": "UNCERTAIN",
-      "review_note": "The forty-camera figure and the Messy Nessy footnote on Babbage occupy different sentences. Coverage is ambiguous."
+      "review_note": "Revision 1391154100 places the Messy Nessy footnote after a sentence about Babbage. The forty cams appear in the preceding sentence. The scope remains unclear."
     },
     "CASE-0027": {
       "fingerprint": "70c11041acc76252318e568ec9e1f8cd7409a4e5c6141f5449cf3ad9cdeb5cc7",
@@ -523,8 +523,8 @@
         "parentid": 1360637632,
         "timestamp": "2026-12-09T19:03:02Z"
       },
-      "state": "UNCERTAIN",
-      "review_note": "The cited fire report gives a different gas from the current text. The false figure cannot be treated as a surviving match."
+      "state": "LIVE",
+      "review_note": "Revision 1079196077 already said carbon monoxide when SoraNews24 was attached. In 1390520727, named reference :0 still directly follows the clause about 93 monoxide deaths. The source gives dioxide. The mismatch persists."
     },
     "CASE-0051": {
       "fingerprint": "a795ace0df87ab3ebea87f66e77292a574850625fe672a5937f66f857758e105",
@@ -623,14 +623,14 @@
       "state": "LIVE"
     },
     "CASE-0061": {
-      "fingerprint": "4c2fff8a1e69002891fabf962bcbd7ce5a4f126aed6f671817c0b0583ac98e7a",
+      "fingerprint": "5a963ab6fcde0c7307780ec23c0cc0ad6078ad978e17316a2215984caf4a5963",
       "head": {
         "revid": 1393008434,
         "parentid": 1393008421,
         "timestamp": "2026-12-23T17:22:02Z"
       },
       "state": "UNCERTAIN",
-      "review_note": "Quartz is cited on dimensions. Mashed appears later in the marketing passage. Its scope is unclear."
+      "review_note": "Revision 1393008434 cites Quartz on the dimensions. Mashed follows the next sentence about marketing. The older attachment also followed the marketing sentence, so its scope remains uncertain."
     },
     "CASE-0062": {
       "fingerprint": "92fa3981a2fa421f26857dd96efbc65f2ac2436d5dfb9d681ec610bfba1b9044",
@@ -875,14 +875,14 @@
       }
     },
     "CASE-0083": {
-      "fingerprint": "16656f7e21729da7ed1603f823db28303cc88bc347897bd7a5aeeac7e2d8c21f",
+      "fingerprint": "7424ac18bce82862b78fffa2ec1b46e192b0b6f53cc08efca18fb6d8df7e1d66",
       "head": {
         "revid": 1392485354,
         "parentid": 1392484649,
         "timestamp": "2026-12-20T05:06:37Z"
       },
       "state": "PRE_FIXED",
-      "review_note": "Revision 1053384591 removed the middle name. After several restorations, revision 1057841367 ended the pairing of Alejandra with Billboard.",
+      "review_note": "Revision 1057841367 removed the name and its citation. The continuous history through 1392485354 shows no renewed pairing. The later Billboard reference concerns languages.",
       "removal": {
         "revid": 1057841367,
         "timestamp": "2021-11-30T00:21:57Z",
@@ -912,7 +912,7 @@
         "timestamp": "2026-12-17T09:37:53Z"
       },
       "state": "UNCERTAIN",
-      "review_note": "The Wotherington wording was removed and remains absent. Two intervening revisions (812531425 and 812530798) were unavailable."
+      "review_note": "Wotherington is absent. Wikipedia hides the text of revisions 812530798 and 812531425, so the chain from 794374914 to 1392035040 cannot establish continuous absence."
     },
     "CASE-0086": {
       "fingerprint": "5baa421edb8e1e4d215c1b22672f25ee6b7abfabfa914266140f371ec7f2a0a7",
@@ -1075,14 +1075,14 @@
       "state": "TAGGED"
     },
     "CASE-0098": {
-      "fingerprint": "556269c201bc14c04e5871c33d05d0e97f22ba5ec0d44b602c049fce305cf3d0",
+      "fingerprint": "91ea8fa936be61a8aa9e65a84fe6f76e89281bfc8e89be711b7c0cd58d1d903a",
       "head": {
         "revid": 1391273695,
         "parentid": 1390479841,
         "timestamp": "2026-12-13T09:35:02Z"
       },
       "state": "TAGGED",
-      "review_note": "The Rail Gun reference carries a circular inline warning next to the older engineering citation."
+      "review_note": "Revision 1391273695 places the faculty PDF after the Hänsler statement, then a circularity warning dated June 2026."
     },
     "CASE-0099": {
       "fingerprint": "0a7907fddeac8382da2802644ac758d1dda7218f7672683698494a1d06019ae6",
@@ -1175,8 +1175,8 @@
         "parentid": 1372679720,
         "timestamp": "2026-11-15T09:32:12Z"
       },
-      "state": "UNCERTAIN",
-      "review_note": "The opening year has changed to 1990. The source also appears on the address, so its presence cannot establish survival of the original claim."
+      "state": "LIVE",
+      "review_note": "Revision 764180472 reused the address reference directly after the sentence giving 1990 and 2007. Revision 1385814277 retains this second use. Amusing Planet gives 1991. The mismatch persists."
     },
     "CASE-0109": {
       "fingerprint": "853c6319270bbc00e90e9050598dc54bc124a6d0fff0dbee5ab4b2a0939341d0",
@@ -1359,13 +1359,14 @@
       "state": "LIVE"
     },
     "CASE-0128": {
-      "fingerprint": "9349eb3142f8f2565b880806775c94a2314377602299252d102cc2713a56619c",
+      "fingerprint": "8681244ee34e8d0044b2b3d55b086b18b3c828c5cf757fdf151f4e8c740c3852",
       "head": {
         "revid": 1392537610,
         "parentid": 1389224220,
         "timestamp": "2026-12-20T16:12:31Z"
       },
-      "state": "LIVE"
+      "state": "LIVE",
+      "review_note": "Far Out follows the sentence naming both performers and both cities in revision 1392537610."
     },
     "CASE-0129": {
       "fingerprint": "48379664db1c31e2fcde2d92db837c53e8e0305a6591c7ebbaa8bd72631ba306",
@@ -1464,8 +1465,8 @@
         "parentid": 1385168647,
         "timestamp": "2026-11-24T00:17:14Z"
       },
-      "state": "UNCERTAIN",
-      "review_note": "The ClassicRockHistory citation follows the later replacement account. Its reach back to the tumor claim is unclear."
+      "state": "LIVE",
+      "review_note": "In 1269569546 and 1387449092, ClassicRockHistory follows the statement that Kelly Moneymaker replaced Bruno. The source describes that replacement. The placement leaves its reach over the preceding medical detail unclear."
     },
     "CASE-0140": {
       "fingerprint": "dd7f445cd3168560081ca76853c7ae2792affad3db92d34cd8aa5d542baa30ba",
@@ -1505,13 +1506,14 @@
       "state": "LIVE"
     },
     "CASE-0144": {
-      "fingerprint": "d6f2e05a539d41491a10b568f28a69e80f9509e2c20d9046c2c0f95c1399d456",
+      "fingerprint": "a6bd8ac4fd16b5c40a2877d2b2f1922610aabdf0c33c8d92c323f45e4f2521cd",
       "head": {
         "revid": 1391553215,
         "parentid": 1389203846,
         "timestamp": "2026-12-15T00:06:15Z"
       },
-      "state": "LIVE"
+      "state": "LIVE",
+      "review_note": "The reference to ClassicRockHistory immediately follows the two chart positions in revision 1391553215."
     },
     "CASE-0145": {
       "fingerprint": "41aed94f3812288431afaf2d2fbba72eeef9f8c3ec3037ac30e8272a4ff62faa",
@@ -1601,8 +1603,8 @@
         "parentid": 1377356224,
         "timestamp": "2026-09-29T02:01:41Z"
       },
-      "state": "UNCERTAIN",
-      "review_note": "Game Rant appears at the end of the robot sentence. Its connection to the planet detail remains ambiguous."
+      "state": "LIVE",
+      "review_note": "In 1147832678 and 1377356288, Game Rant follows the description of three vehicles combining to form Zambot 3. The source describes that combination. Its reach over the earlier planet detail remains unclear."
     },
     "CASE-0155": {
       "fingerprint": "82eed82bf8c699a348b4236e65c3e8a778ac2e40cf1ff5bb7df0c223557f32c1",

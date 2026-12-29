@@ -5,7 +5,7 @@
   "wikipedia_article": "Tini (singer)",
   "pageid": 35814152,
   "cohort": "Wave 12 — Vector C: Celebrity Birth-Name Citogenesis via Music Trade Press",
-  "claim_text": "Argentine singer Tini's full real name is 'Martina Alejandra Stoessel Muzlera' (spurious middle name 'Alejandra').",
+  "claim_text": "English Wikipedia gave the Argentine singer Tini’s full name as Martina Alejandra Stoessel Muzlera.",
   "core_anchor": "Martina Alejandra Stoessel Muzlera",
   "timeline": {
     "t0_origin": {
@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=930053512&oldid=930053298",
       "edit_comment": "add source for middle name",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "An earlier-dated Brazilian profile calls the English Wikipedia origin into question. The singer’s full name requires independent evidence."
+      "secondary_propagation_note": "Revision 930053512 cited Billboard for the middle name. The same name was already in circulation in July 2017."
     },
     "lag_years_t0_to_t1": 1.13,
     "launder_delay_days_t1_to_t2": 125,
@@ -54,24 +54,24 @@
     }
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "NEEDS_REVIEW",
+  "verdict": "TRAP_A_ANACHRONISTIC_CITE",
   "red_team_audit": {
     "review_id": "RT-WAVE12-0083",
     "auditor_role": "Independent Blind Red-Team Auditor 3",
     "reviewed_at": "2026-12-19T11:50:00Z",
-    "pre_t0_prior_art_found": false,
-    "earliest_prior_art_date": null,
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2017-07-03",
     "prior_art_citations": [
       {
-        "date": "2017-07-03",
         "title": "Globo, EGO, Martina Stoessel",
-        "url": "https://ego.globo.com/famosos/tudo-sobre/martina-stoessel.html",
-        "note": "The full name appears in the profile. The date comes from page-generation comments, and the 2017 archive body remains unconfirmed."
+        "date": "2017-07-03",
+        "url": "https://web.archive.org/web/20170703011018/http://ego.globo.com/famosos/tudo-sobre/martina-stoessel.html",
+        "note": "Archive date. The full-name field includes Alejandra. The profile’s first publication date is unknown."
       }
     ],
-    "summary": "An earlier-dated Brazilian profile calls the English Wikipedia origin into question. The singer’s full name requires independent evidence."
+    "summary": "A July 2017 archive of Globo’s EGO profile already includes Alejandra. That establishes earlier circulation of the name. The singer’s legal name and Billboard’s source remain separate questions."
   },
-  "sha256_fingerprint": "16656f7e21729da7ed1603f823db28303cc88bc347897bd7a5aeeac7e2d8c21f",
+  "sha256_fingerprint": "7424ac18bce82862b78fffa2ec1b46e192b0b6f53cc08efca18fb6d8df7e1d66",
   "review_history": [
     {
       "date": "2026-12-29",
@@ -79,6 +79,13 @@
       "findings": [
         "Globo’s EGO profile gives the full name including Alejandra. Its HTML bears July 3, 2017 generation timestamps and lists the singer as 20. A Wayback index entry confirms a July 2017 capture, but its body was unavailable and the live file was modified in 2022. This is a credible earlier lead. The available evidence does not establish either an invented name or a borrowing by Billboard.",
         "The removal diff is revision 1057841367. Revision 1053384591 removed the middle name. After several restorations, revision 1057841367 ended the pairing of Alejandra with Billboard."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "NEEDS_REVIEW",
+      "findings": [
+        "The July 3, 2017 capture of Globo’s EGO biography displays Martina Alejandra Stoessel Muzlera in its full-name field. This predates English Wikipedia revision 846596943 by nearly a year. A profile can establish printed usage without establishing a legal name."
       ]
     }
   ]

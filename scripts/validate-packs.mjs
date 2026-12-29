@@ -82,6 +82,15 @@ export function validatePacks({ rootDir = ROOT, writeCatalog = false } = {}) {
             (state === 'PRE_FIXED') !== (removal.timestamp < data.red_team_audit.reviewed_at))
           errors.push(fn + ': invalid removal chain or audit boundary');
       }
+      let boundary = 0;
+      for (const event of row?.events ?? []) {
+        const {removed,present,observed_at} = event;
+        if (removed.revid <= boundary || removed.revid > row.head.revid || removed.parentid >= removed.revid ||
+            (present && (present.revid <= removed.revid || present.revid > row.head.revid ||
+            present.timestamp < removed.timestamp || observed_at < present.timestamp || observed_at > snapshot.checked_at)))
+          errors.push(fn + ': invalid citation history interval');
+        boundary = present?.revid ?? removed.revid;
+      }
       const dates = caseDates(data.timeline);
       if (!dates.valid || data.timeline.lag_years_t0_to_t1 !== dates.lag ||
           data.timeline.launder_delay_days_t1_to_t2 !== dates.delay)

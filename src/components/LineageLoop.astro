@@ -1,20 +1,22 @@
 ---
-import {eventsFor} from '../utils/evidence.mjs';
+import {trailFor} from '../utils/evidence.mjs';
 import Evidence from './Evidence.astro';
 const {story, mini=false} = Astro.props;
-const {rows,closed}=eventsFor(story);
-const events=rows.filter(r=>!['snapshot','removal'].includes(r.key));
+const {rows,closed}=trailFor(story);
+const events=rows.filter(r=>!['snapshot','removal'].includes(r.kind??r.key));
+const extended=events.length>3;
+const gap=272/Math.max(2,events.length-1);
 ---
-<div class:list={['strand',{mini,closed}]} role="group" aria-label={events.map(e=>e.name+' '+(e.day||'undated')).join(', ')}>
+<div class:list={['strand',{mini,closed,extended}]} role="group" aria-label={events.map(e=>e.name+' '+(e.day||'undated')).join(', ')}>
   <svg class="helix" viewBox="0 0 420 112" preserveAspectRatio="none" aria-hidden="true">
     <use href="#dna" opacity={mini?0.66:1}/>
     {closed && <path class="return" d="M346 68 V93 Q346 106 333 106 H87 Q74 106 74 93 V73 m-4 5 4-6 4 6" stroke="var(--coral)" stroke-width="1.45" fill="none"/>}
   </svg>
   {events.map((event,i)=>
-    <div class="stop" data-step={event.key} style={'left:'+(74+136*i)/4.2+'%'}>
+    <div class="stop" data-step={event.kind??event.key} style={'left:'+(74+gap*i)/4.2+'%'}>
       <span class="year">{event.day?.slice(0,4) || 'Undated'}</span>
       {mini ? <i title={event.name}/> : <Evidence event={event}><span class="dot" aria-hidden="true"></span><span class="sr">{event.name} · {event.by}</span></Evidence>}
-      {!mini && <small>{['Wikipedia','Outside source',closed?'Cited back':'Reference'][i]}</small>}
+      {!mini && <small>{extended?String(i+1):['Wikipedia','Outside source',closed?'Cited back':'Reference'][i]}</small>}
     </div>)}
 </div>
 <style>
@@ -29,11 +31,13 @@ const events=rows.filter(r=>!['snapshot','removal'].includes(r.key));
   .stop :global(a:hover) .dot{scale:1.32}
   .return{stroke-dasharray:410;animation:trace 1s .1s ease-out both}
   @keyframes trace{from{stroke-dashoffset:410}to{stroke-dashoffset:0}}
+  .extended .year{font-size:clamp(.6rem,2.6vw,.76rem)}
   .mini{height:68px;margin:10px -3% 0}
   .mini .helix{height:49px;top:19px}
   .mini .stop{top:43.5px}
   .mini .stop i{width:9px;height:9px;border-width:2px;box-shadow:0 0 0 1px currentColor}
   .mini .year{bottom:calc(50% + 24px);font-size:11px;font-weight:500}
+  .extended.mini .year{font-size:.63rem}
   .mini .return{animation:none}
   @media(max-width:470px){.stop small{font-size:.73rem}}
 </style>

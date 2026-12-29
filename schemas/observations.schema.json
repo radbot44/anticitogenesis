@@ -24,6 +24,34 @@
         "timestamp"
       ],
       "additionalProperties": false
+    },
+    "interval": {
+      "type": "object",
+      "properties": {
+        "removed": {
+          "$ref": "#/$defs/revision"
+        },
+        "present": {
+          "$ref": "#/$defs/revision"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        }
+      },
+      "required": [
+        "removed"
+      ],
+      "dependentRequired": {
+        "present": [
+          "observed_at"
+        ],
+        "observed_at": [
+          "present"
+        ]
+      },
+      "additionalProperties": false
     }
   },
   "type": "object",
@@ -66,6 +94,13 @@
             "review_note": {
               "type": "string",
               "minLength": 10
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/interval"
+              },
+              "uniqueItems": true
             }
           },
           "required": [

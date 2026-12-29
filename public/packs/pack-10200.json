@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10200",
   "block_start": 10200,
-  "updated_at": "2026-12-29T17:35:02Z",
+  "updated_at": "2026-12-29T18:45:00Z",
   "entries": [
     {
       "cito_id": "CITO-10200",
@@ -1959,9 +1959,9 @@
       "had_cn_tag": false,
       "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "NEEDS_REVIEW",
-      "summary": "Far Out tells the duet story in its own words. Elsewhere in the article, seven countries appear in the same order as in Wikipedia’s account of Live Aid.",
-      "sha256_fingerprint": "35f6cbf03921f1b0621f3496d259b021d48aaebb625a01efec46515a1ac675d8"
+      "verdict": "TRAP_A_ANACHRONISTIC_CITE",
+      "summary": "Billboard reported the planned duet in July 1985. The show’s producer named both singers and both cities, nearly nineteen years before the Wikipedia entry.",
+      "sha256_fingerprint": "3b78e3ba873958470926257ad04917a38a2d89926c8fa9813d268952d597b87a"
     },
     {
       "cito_id": "CITO-10284",

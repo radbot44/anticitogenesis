@@ -1,0 +1,29 @@
+name: Check published edition
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: check-production
+  cancel-in-progress: true
+
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run editorial:report
+      - run: npm run test:production -- --wait
+      - if: failure()
+        run: echo "::error::Check Cloudflare deployment, dataset integrity and the Wikipedia snapshot date."

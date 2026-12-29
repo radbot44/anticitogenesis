@@ -47,25 +47,43 @@
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "NEEDS_REVIEW",
+  "verdict": "TRAP_A_ANACHRONISTIC_CITE",
   "red_team_audit": {
     "review_id": "RT-W23-03",
     "auditor_role": "Wave 23 Independent Blind Red-Team Auditor 2",
     "reviewed_at": "2026-12-26T01:28:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "1993-07-01",
+    "earliest_prior_art_date": "1993-06-26",
     "prior_art_citations": [
-      "1993 Billboard Modern Rock Tracks print chart listings for X's Mercury/Big Life album Hey Zeus! ('Country at War' and 'New Life', summer 1993); online searches show zero pre-2008 digitized web pages pairing the #15 and #26 peaks outside Wikipedia and its mirrors."
+      {
+        "title": "Billboard, Modern Rock Tracks, p. 82",
+        "date": "1993-06-26",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1993/BB-1993-06-26.pdf#page=78",
+        "note": "Number 15, “Country at War” by X."
+      },
+      {
+        "title": "Billboard, Modern Rock Tracks, p. 72",
+        "date": "1993-08-21",
+        "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1993/BB-1993-08-21.pdf#page=112",
+        "note": "Number 26, “New Life” by X."
+      }
     ],
-    "summary": "The reference gives both chart positions. No distinctive shared phrasing establishes the direction of transmission."
+    "summary": "Two 1993 Billboard charts show X at number 15 with “Country at War” and number 26 with “New Life.” Both positions were in print fifteen years before Wikipedia paired them."
   },
-  "sha256_fingerprint": "d6f2e05a539d41491a10b568f28a69e80f9509e2c20d9046c2c0f95c1399d456",
+  "sha256_fingerprint": "a6bd8ac4fd16b5c40a2877d2b2f1922610aabdf0c33c8d92c323f45e4f2521cd",
   "review_history": [
     {
       "date": "2026-12-29",
       "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
       "findings": [
         "The two chart positions appear under separate song headings, in a different order from the encyclopedia. Conventional chart descriptions and matching numbers offer little evidence of copying."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "NEEDS_REVIEW",
+      "findings": [
+        "The Modern Rock Tracks chart in Billboard for June 26, 1993 shows X at number 15 on printed page 82. The August 21 chart shows X at number 26 on printed page 72. The two songs appear separately in ClassicRockHistory. The shared numbers alone cannot establish dependence on Wikipedia."
       ]
     }
   ]

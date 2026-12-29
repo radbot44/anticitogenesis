@@ -8,19 +8,22 @@ import { SITE_TITLE, SITE_TAGLINE, SITE_ORIGIN, REPO_URL } from '../consts';
 interface Props {
   title: string;
   description?: string;
+  image?: string;
+  schema?: Record<string, unknown>;
   ogType?: 'website' | 'article';
 }
 
 const {
   title,
   description = SITE_TAGLINE,
+  image, schema,
   ogType = 'website',
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
 const siteBase = (Astro.site ? Astro.site.toString() : SITE_ORIGIN).replace(/\/$/, '');
 const canonicalUrl = `${siteBase}${pathname}`;
-const ogImageUrl = `${siteBase}/og-card.svg`;
+const ogImageUrl = new URL(image || '/og-card.svg', siteBase).href;
 const fullTitle = `${title} — ${SITE_TITLE}`;
 const gplUrl = ['https:', '', 'www.gnu.org/licenses/gpl-3.0.html'].join('/');
 const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/');
@@ -34,8 +37,15 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href={canonicalUrl} />
+    {pathname.startsWith('/404') ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonicalUrl} />}
     <link rel="alternate" type="application/rss+xml" title="Anticitogenesis RSS Feed" href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Anticitogenesis changes" href="/changes/rss.xml" />
+    {image && <><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+      <meta property="og:image:alt" content={title}/></>}
+    {schema && <script type="application/ld+json" is:inline set:html={JSON.stringify({
+      '@context':'https://schema.org', url:canonicalUrl, description, ...schema,
+      ...(image ? {image:ogImageUrl} : {})
+    }).replace(/</g,'\\u003c')} />}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE_TITLE} />
     <meta property="og:title" content={fullTitle} />
@@ -55,9 +65,12 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
         <a href="/" class="brand">
           <AtcgLogo showSub={false} />
         </a>
-        <nav class="navlinks" aria-label="Primary">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+        <nav id="main-nav" class="navlinks" aria-label="Primary">
           <a href="/" class:list={{active:pathname==='/'}}>Home</a>
           <a href="/cases/" class:list={{active:pathname.startsWith('/cases/')}}>Investigations</a>
+          <a href="/sources/" class:list={{active:pathname.startsWith('/sources/')}}>Sources</a>
+          <a href="/changes/" class:list={{active:pathname.startsWith('/changes/')}}>Changes</a>
           <a href="/packs/" class:list={{active:pathname.startsWith('/packs/')}}>Audit log</a>
           <a href="/methodology/" class:list={{active:pathname.startsWith('/methodology/')}}>How it works</a>
         </nav>
@@ -73,7 +86,7 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
         </div>
         <div class="footer-meta">
           <span>
-            <a href="/packs/">All Checked Claims</a> · <a href="/methodology/">How It Works</a> · <a href="/rss.xml">RSS</a> · <a href={REPO_URL} rel="noopener noreferrer">GitHub</a>
+            <a href="/data/">Download data</a> · <a href="/packs/">Audit log</a> · <a href="/methodology/">How It Works</a> · <a href="/rss.xml">RSS</a> · <a href={REPO_URL} rel="noopener noreferrer">GitHub</a>
           </span>
           <span>
             Code: <a href={gplUrl} rel="noopener noreferrer">GPL-3.0</a> · Data &amp; writeups: <a href={ccByUrl} rel="noopener noreferrer">CC BY 4.0</a>
@@ -81,6 +94,25 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
         </div>
       </div>
     </footer>
+    <script>
+      const nav=document.getElementById('main-nav')!;
+      const toggle=document.querySelector<HTMLButtonElement>('.menu-toggle')!;
+      function expand(open:boolean) {
+        toggle.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('expanded',open);
+      }
+      nav.classList.add('enhanced');
+      toggle.onclick=()=>expand(!nav.classList.contains('expanded'));
+      document.addEventListener('keydown',e=>{
+        if (e.key==='Escape' && nav.classList.contains('expanded')) {
+          expand(false);
+          toggle.focus();
+        }
+      });
+      for(const event of ['click','focusin']) document.addEventListener(event,e=>{
+        if(!(e.target as Element).closest('.topbar')) expand(false);
+      });
+    </script>
     <PreviewLayer />
   </body>
 </html>

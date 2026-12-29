@@ -56,7 +56,7 @@ def deliver(root, bundle):
         try:
             subprocess.run(["node", Path(__file__).resolve().with_name("validate-site.mjs"), tree], check=True)
             count = ingest_citopack(bundle, tree)
-            git(tree, "add", "--", *PARTS)
+            git(tree, "add", "--", *(p for p in PARTS if (tree / p).exists()))
             if git(tree, "diff", "--cached", "--name-only"):
                 git(tree, "-c", "user.name=anticitogenesis-bot", "-c",
                     "user.email=actions@users.noreply.github.com", "commit",
@@ -64,7 +64,7 @@ def deliver(root, bundle):
                 git(tree, "push", "origin", "HEAD:refs/heads/main")
             remote = remote_main(root)
             for folder in PARTS:
-                if git(tree, "rev-parse", f"HEAD:{folder}") != git(root, "rev-parse", f"{remote}:{folder}"):
+                if git(tree, "ls-tree", "HEAD", "--", folder) != git(root, "ls-tree", remote, "--", folder):
                     raise RuntimeError("Remote contents changed; leaving bundle queued for an idempotent retry")
         finally:
             git(root, "worktree", "remove", "--force", str(tree))

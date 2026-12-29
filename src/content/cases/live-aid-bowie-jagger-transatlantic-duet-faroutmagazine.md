@@ -5,11 +5,11 @@ caseId: "CASE-0128"
 citoId: "CITO-10283"
 ledgerSlug: "live-aid-bowie-jagger-transatlantic-duet-faroutmagazine"
 wikipediaArticle: "Live Aid"
-verdict: "NEEDS_REVIEW"
+verdict: "TRAP_A_ANACHRONISTIC_CITE"
 lagYears: 16.26
 pubDate: "2026-12-22"
 author: "Anticitogenesis Forensic Pipeline (Wave 19)"
-summary: "Far Out tells the duet story in its own words. Elsewhere in the article, seven countries appear in the same order as in Wikipedia’s account of Live Aid."
+summary: "Billboard reported the planned duet in July 1985. The show’s producer named both singers and both cities, nearly nineteen years before the Wikipedia entry."
 ---
 
 ## The duet and the broadcast
@@ -22,4 +22,8 @@ Joe Taysom’s [June 24 feature in *Far Out*](https://faroutmagazine.co.uk/david
 
 The feature also lists other participating countries in this order — the Soviet Union, Canada, Japan, Yugoslavia, Austria, Australia and West Germany. The sequence matches the Wikipedia account, as do several nearby audience figures. That combination suggests a connection between the accounts. The list could also have circulated through a common source.
 
-[In July 2021](https://en.wikipedia.org/w/index.php?oldid=1033562118), Wikipedia added the feature as a reference for the duet. The resemblance in the broadcast background cannot establish where Taysom learned about the performers’ plans. Production records or an account from a participant could answer that narrower question.
+[In July 2021](https://en.wikipedia.org/w/index.php?oldid=1033562118), Wikipedia added the feature as a reference for the duet. The resemblance in the broadcast background cannot establish where Taysom learned about the performers’ plans.
+
+## Before the concert
+
+A week before Live Aid, [Paul Grein reported the plan in *Billboard*](https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1985/BB-1985-07-06.pdf#page=80). Michael Mitchell, whose company was producing the broadcast, placed Jagger in Philadelphia and Bowie in London. He described a four-second delay in the signal. That account puts the proposed link on record nearly nineteen years before Wikipedia’s edit. It leaves Taysom’s choice of sources open.

@@ -9,16 +9,16 @@ verdict: "NEEDS_REVIEW"
 lagYears: null
 pubDate: "2026-12-20"
 author: "Anticitogenesis Forensic Pipeline (Wave 14)"
-summary: "A student report and Wikipedia use much the same words to describe Joachim Hänsler’s proposal for an electric anti-aircraft gun. An earlier engineering study offers an independent route to the history."
+summary: "A September 2011 archive preserves the student report and its Wikipedia reference nearly four years before the citation returned. The first posting date remains unknown."
 ---
 
 ## A university address and a student bibliography
 
 [In October 2008](https://en.wikipedia.org/w/index.php?oldid=245674192), an editor added a sentence about Joachim Hänsler and a proposed electric anti-aircraft gun during the Second World War. [The December 11 version](https://en.wikipedia.org/w/index.php?oldid=257322800) still gave no citation.
 
-The [archived EE 340 report](https://web.archive.org/web/20160304095823/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf) at King Fahd University of Petroleum and Minerals calls Hänsler a German scientist where Wikipedia had identified his office. The opening and the description of the gun follow Wikipedia closely. Reference 2 lists the English *Railgun* article.
+The [archived EE 340 report](https://web.archive.org/web/20110912131039id_/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf) at King Fahd University of Petroleum and Minerals calls Hänsler a German scientist where Wikipedia had identified his office. The opening and the description of the gun follow Wikipedia closely. Reference 2 lists the English *Railgun* article.
 
-The PDF records a creation date of December 24, 2008. That dates the file and leaves the first public posting uncertain.
+The PDF records a creation date of December 24, 2008. A September 12, 2011 capture preserves the same file available from the [university](https://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf), including the Hänsler passage and bibliography. The capture proves that the report was available by then. Its first posting date is still unknown.
 
 ## A separate source for the history
 

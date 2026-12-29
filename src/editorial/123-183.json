@@ -43,7 +43,7 @@
   },
   "CASE-0128": {
     "headline": "What can seven countries tell us about a Bowie and Jagger duet?",
-    "teaser": "Far Out and Wikipedia list the same seven countries in the same order. The footnote concerns a proposed Live Aid duet, and the accounts of that plan diverge.",
+    "teaser": "Wikipedia and Far Out list seven countries in the same order. But the footnote is about a duet, and a producer described that plan to Billboard before Live Aid even began.",
     "subject": "Music",
     "pattern": "Attribution",
     "collections": [
@@ -397,22 +397,17 @@
     "pattern": "Attribution"
   },
   "CASE-0175": {
-    "headline": "The seven-year journey of a footnote about Paul McCartney",
-    "teaser": "A 2026 edit supplied a source for why “Freedom” went unlisted on Driving Rain. The citation bore a date from December 2018. Another Wikipedia page explains where that date came from.",
-    "subject": "Music",
-    "pattern": "Dates",
-    "collections": [
-      "Public figures"
-    ]
-  },
-  "CASE-0176": {
-    "headline": "Was Paul McCartney’s hidden track an accident?",
-    "teaser": "The story goes that the artwork was ready before “Freedom” joined the album. The explanation moved between two Wikipedia pages. A rock retrospective brought it back, parentheses and all.",
+    "headline": "How a Paul McCartney footnote came full circle",
+    "teaser": "In 2026, a footnote appeared on the Wikipedia page for Driving Rain. Its access date was seven years old. The trail leads through a second page and the story of an unlisted song.",
     "subject": "Music",
     "pattern": "Wording",
     "collections": [
       "Public figures"
-    ]
+    ],
+    "explanation": "The sleeve leaves “Freedom” off the track list. That confirms the omission. The claim that finished artwork explains it is harder to trace. One retrospective ended up supporting the same explanation on two Wikipedia pages."
+  },
+  "CASE-0176": {
+    "mergedInto": "CASE-0175"
   },
   "CASE-0177": {
     "headline": "How a swimsuit shoot moved Montego Bay to the Bahamas",

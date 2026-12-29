@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "research-system")]
 from anticitogenesis_harness import investigate, parse_cs1_pub_date
 from wiki import canonical, build_ref_map, inspect_text, history
-from sync_wikipedia_fixes import observe
+from sync_wikipedia_fixes import observe, track_changes
 from pack_citopack_outbox import ingest_citopack, PARTS
 from poll_drive_outbox import deliver, git
 
@@ -70,6 +70,20 @@ class Monitor(unittest.TestCase):
             self.assertEqual(again["state"], "LIVE")
             self.assertNotIn("removal", again)
 
+    def test_interval_logging_survives_uncertainty_and_repeated_checks(self):
+        def stamp(n):
+            return {k:v for k,v in rev(n, "").items() if k != "text"}
+        before = dict(state="FIXED", fingerprint="a", head=stamp(4), removal=stamp(3))
+        gap = track_changes(before, dict(state="UNCERTAIN", fingerprint="a", head=stamp(5)), "ignored")
+        self.assertEqual(gap["events"], [{"removed": stamp(3)}])
+        after = dict(state="TAGGED", fingerprint="a", head=stamp(7))
+        found = track_changes(gap, after, stamp(8)["timestamp"])
+        self.assertEqual(found["events"][0]["present"], stamp(7))
+        self.assertEqual(track_changes(found, after, "later"), found)
+        self.assertNotIn("events", track_changes(found, dict(after, fingerprint="b"), "later"))
+        removed = track_changes(found, dict(before, removal=stamp(9), head=stamp(9)), "later")
+        self.assertEqual(len(removed["events"]), 2)
+
     def test_missing_history_never_means_fixed(self):
         head = rev(5, CLAIM)
         for incomplete in [[head], [head, rev(3, LIVE)], [head, rev(4, "Unrelated." + LINK)]]:
@@ -125,14 +139,61 @@ class Outbox(unittest.TestCase):
         self.item.pop("pack_id")
         self.bundle = self.base / "test.zip"
 
-    def pack(self, item, extra=None):
+    def pack(self, item, extra=None, copy=None):
         with zipfile.ZipFile(self.bundle, "w") as z:
             z.writestr("entries.json", json.dumps([item]))
             if item.get("monograph_slug"):
                 for src, dst in [(PARTS[1], "ledgers/kfar-hounah.json"), (PARTS[2], "cases/kfar-hounah.md")]:
                     z.write(ROOT / src / Path(dst).name, dst)
+            if copy is not None:
+                z.writestr("editorial/kfar-hounah.json", json.dumps(copy))
             if extra:
                 z.writestr(extra, "bad")
+
+    def test_companion_requires_review_before_ingest(self):
+        entries = json.loads((ROOT / "public/packs/catalog.min.json").read_bytes())["entries"]
+        pair = [e for e in entries if e["cito_id"] in {"CITO-10431", "CITO-10432"}]
+        self.assertEqual(len(pair), 2)
+        for entry in pair:
+            entry.pop("pack_id")
+
+        def bundle(rows):
+            with zipfile.ZipFile(self.bundle, "w") as z:
+                z.writestr("entries.json", json.dumps(rows))
+                for entry in rows:
+                    slug = entry["monograph_slug"]
+                    z.write(ROOT / "public/ledgers" / (slug+".json"), "ledgers/"+slug+".json")
+                    z.write(ROOT / "src/content/cases" / (slug+".md"), "cases/"+slug+".md")
+
+        bundle(pair)
+        with self.assertRaisesRegex(ValueError, "Possible duplicate investigation"):
+            ingest_citopack(self.bundle, self.root)
+        self.assertFalse(list((self.root / "public/ledgers").glob("*.json")))
+        bundle(pair[:1])
+        self.assertEqual(ingest_citopack(self.bundle, self.root), 1)
+        bundle(pair[1:])
+        with self.assertRaisesRegex(ValueError, "Possible duplicate investigation"):
+            ingest_citopack(self.bundle, self.root)
+        self.assertEqual(len(list((self.root / "public/ledgers").glob("*.json"))), 1)
+
+    def test_editorial_assignment_and_isolation(self):
+        copy = dict(headline="Two village names", teaser="One source supports two readings.",
+                    subject="Places", pattern="Translation", suggestFeature=True,
+                    explanation="The translation changes between editions.")
+        for wrong in (dict(copy, headline=""), dict(copy, suggestFeature="yes"), dict(copy, verdict="LIVE")):
+            self.pack(self.item, copy=wrong)
+            with self.assertRaises(ValueError):
+                ingest_citopack(self.bundle, self.root)
+            self.assertFalse(list((self.root / "public/ledgers").glob("*.json")))
+        self.pack(self.item, copy=copy)
+        self.assertEqual(ingest_citopack(self.bundle, self.root), 1)
+        file = self.root / "src/editorial/case-0001.json"
+        self.assertEqual(json.loads(file.read_text()), {"CASE-0001": copy})
+        self.assertEqual(ingest_citopack(self.bundle, self.root), 0)
+        self.pack(self.item, copy=dict(copy, teaser="Overwrite"))
+        with self.assertRaises(ValueError):
+            ingest_citopack(self.bundle, self.root)
+        self.assertEqual(json.loads(file.read_text()), {"CASE-0001": copy})
 
     def test_isolation_replay_and_collision(self):
         self.pack(self.item)

@@ -25,6 +25,13 @@
         "url": "https://en.wikipedia.org/w/index.php?diff=21193850&oldid=20876032",
         "verbatim_quote": "26 by 24 [[millimeter|mm]]",
         "note": "Converted T0's unsourced 2.6 by 2.4 cm to 26 by 24 mm."
+      },
+      {
+        "date": "2018-05-10",
+        "source": "Wil Fulton, Thrillist",
+        "url": "https://web.archive.org/web/20181213232504/https://www.thrillist.com/eat/nation/best-cheez-it-flavors",
+        "verbatim_quote": "the original size of the Cheez-It (approximately 26 by 24 millimeters)",
+        "note": "Entry 19. The same measurement appears in entry 1. The archive captured both on December 13, 2018."
       }
     ],
     "t1_minus_1d_snapshot": {
@@ -49,7 +56,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1006234546&oldid=1002389702",
       "edit_comment": "Restored lead from 26 by 26 mm square back to 26 by 24 mm rectangular and cited Mashed in new Cracker section",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "An older Wikipedia measurement circulated elsewhere. The immediate snapshot disagrees with Mashed, and the intervening source remains unverified."
+      "secondary_propagation_note": "Mashed follows the statement about cheese marketing. The measurement occurs in the previous sentence."
     },
     "lag_years_t0_to_t1": 14.04,
     "launder_delay_days_t1_to_t2": 604
@@ -63,15 +70,22 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "An older Wikipedia measurement circulated elsewhere. The immediate snapshot disagrees with Mashed, and the intervening source remains unverified."
+    "summary": "An archived Thrillist article gives the same dimensions twice. Mashed links directly to it. The trail from Wikipedia to Thrillist remains open."
   },
-  "sha256_fingerprint": "4c2fff8a1e69002891fabf962bcbd7ce5a4f126aed6f671817c0b0583ac98e7a",
+  "sha256_fingerprint": "5a963ab6fcde0c7307780ec23c0cc0ad6078ad978e17316a2215984caf4a5963",
   "review_history": [
     {
       "date": "2026-12-29",
       "previous_verdict": "CERTIFIED_CITOGENESIS",
       "findings": [
         "A 2016 BugGuide comment credits Wikipedia for the 26 by 24 mm dimensions. That establishes circulation of the old figures. The last Wikipedia version before Mashed’s article reads 26 by 26. Mashed links to Thrillist, but the text of its December 2018 capture could not be checked. In revision 1006234546 the citation follows a separate sentence about cheese marketing. The path from Wikipedia to Mashed remains unproved."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "NEEDS_REVIEW",
+      "findings": [
+        "The December 13, 2018 capture of Wil Fulton’s May 10 Thrillist ranking gives 26 by 24 millimeters in entries 19 and 1. In the January 25, 2021 capture, Mashed links the word “size” directly to that ranking. Neither passage names Wikipedia as Fulton’s source."
       ]
     }
   ]

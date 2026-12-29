@@ -1,13 +1,17 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import {reviewHistory} from '../../utils/changes.mjs';
 import Filters from '../../components/Filters.astro';
 import { humanizeVerdict } from '../../utils/sequencing';
 import { isLoop, sourceDomain } from '../../utils/editorial.mjs';
-import { getHomeCases } from '../../utils/home-cases';
+import { getHomeCases, getHomeStats } from '../../utils/home-cases';
 import { revision } from '../../utils/evidence.mjs';
 import catalog from '../../../public/packs/catalog.min.json';
 
-const cases = new Map((await getHomeCases()).map(story => [story.ledger.slug, story]));
+const investigations=await getHomeCases();
+const stats=getHomeStats(investigations);
+const cases = new Map(investigations.flatMap(s=>s.records.map(record=>[record.ledger.slug,
+  {...record,title:s.title,href:s.href+(record.caseId===s.caseId?'':'#'+record.caseId)}])));
 const labels: Record<string, string> = {
   TRAP_B_LIVE_EVENT_LAG: 'Reporting delay',
   TRAP_C1_CMS_REDATE: 'Updated publication date',
@@ -67,15 +71,15 @@ const counts = catalog.counts;
       <span class="eyebrow">{catalog.total_entries} claims checked</span>
       <a href="/packs/catalog.min.json" download>Download JSON ↓</a>
     </div>
-    <h1>Citation audit log</h1>
-    <p>Open any claim to inspect the Wikipedia edits and the outside source. Alongside {counts.certified_citogenesis + counts.circular_textual_echo} recorded loops, the log includes {counts.negative_controls} excluded leads and {counts.needs_review} inconclusive findings.</p>
+    <div class="row"><h1>Citation audit log</h1><a class="more" href="/data/">Download the dataset ↓</a></div>
+    <p>Open any claim to inspect the Wikipedia edits and the outside source. {stats.circularRecords} citation records trace {stats.circularLoops} distinct loops. The log also includes {counts.negative_controls} excluded leads and {counts.needs_review} inconclusive findings.</p>
   </section>
   <section data-browser aria-label="Browse checked claims">
     <Filters placeholder="Search claims, sources or IDs" fields={fields} sorts={sorts} />
     <div data-list>
       {entries.map(e => {
         const { story } = e;
-        const history = story?.ledger.review_history ?? e.review_history ?? [];
+        const history = reviewHistory(story?.ledger ?? e);
         const origin = order(e.t0_date);
         const tone = isLoop(e.verdict) ? 'confirmed' : e.verdict === 'NEEDS_REVIEW' ? 'unclear' :
           e.verdict === 'STAGE_1_OPEN_ECHO' ? 'open' : 'other';
@@ -122,10 +126,10 @@ const counts = catalog.counts;
                   </dd>
                 </div>
               </dl>
-              {history.map((review: {date:string; previous_verdict:string; findings:string[]}) => (
+              {history.map((review) => (
                 <div class="review">
-                  <strong>Evidence review · {dateText(review.date)}</strong>
-                  {review.previous_verdict !== e.verdict && <small>Previous finding · {finding(review.previous_verdict)}</small>}
+                  <strong>{review.latest?'Evidence review':'Earlier review'} · {dateText(review.date)}</strong>
+                  {review.previous_verdict !== review.verdict && <small>{finding(review.previous_verdict)} → {finding(review.verdict)}</small>}
                   {review.findings.map(text => <p>{text}</p>)}
                 </div>
               ))}

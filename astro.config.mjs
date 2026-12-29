@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import {editorial} from './src/utils/editorial.mjs';
 import { defineConfig } from 'astro/config';
 import { validateSite } from './scripts/validate-site.mjs';
 
@@ -7,6 +9,20 @@ function anticitogenesisBuildGate() {
   return {
     name: 'anticitogenesis-schema-and-invariant-gate',
     hooks: {
+      'astro:build:done': ({dir})=>{
+        // Cloudflare serves a permanent redirect. The static page also
+        // redirects on other hosts, including offline previews.
+        const cases=fs.readdirSync('public/ledgers').filter(f=>f.endsWith('.json'))
+          .map(f=>JSON.parse(fs.readFileSync('public/ledgers/'+f,'utf8')));
+        const slugs=new Map(cases.map(l=>[l.case_id,'/cases/'+l.slug]));
+        const rules=[];
+        for(const [id,row] of editorial(process.cwd())) {
+          if(!row.mergedInto) continue;
+          const from=slugs.get(id),to=slugs.get(row.mergedInto);
+          rules.push(from+' '+to+'/ 301',from+'/ '+to+'/ 301',from+'/* '+to+'/:splat 301');
+        }
+        if(rules.length) fs.writeFileSync(new URL('_redirects',dir),rules.join('\n')+'\n');
+      },
       'astro:build:start': () => {
         const result = validateSite();
         if (!result.ok) {

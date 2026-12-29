@@ -1,4 +1,5 @@
 export const statusLabels = {
+  MIXED: 'Status varies by page',
   NO_RETURN: 'No return citation established',
   LIVE: 'Citation present',
   TAGGED: 'Tagged on Wikipedia',
@@ -16,6 +17,7 @@ export function observation(ledger, snapshot) {
     wikiStatus: state,
     checked: snapshot.checked_at,
     reviewNote: row.review_note,
+    intervals: row.events ?? [],
     head,
     t3: removal ? {
       ...removal,

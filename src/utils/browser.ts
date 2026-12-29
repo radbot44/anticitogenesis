@@ -59,6 +59,12 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-browser]')) {
       if(field instanceof HTMLSelectElement && field.selectedIndex<0) field.selectedIndex=0;
     }
     update(false);
+    // A direct audit-log link opens the exact row even when its title repeats.
+    const q=params.get('q');
+    if(q && /^CITO-\d+$/.test(q)){
+      const target=matches.find(item=>item.el.id===q)?.el;
+      if(target instanceof HTMLDetailsElement) target.open=true;
+    }
   }
   form.addEventListener('input',()=>update(true));
   form.addEventListener('reset',event=>{

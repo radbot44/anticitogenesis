@@ -61,6 +61,7 @@ def main() -> int:
     json_files = (
         glob.glob(os.path.join(root, "public", "ledgers", "*.json"))
         + glob.glob(os.path.join(root, "public", "packs", "*.json"))
+        + glob.glob(os.path.join(root, "src", "editorial", "*.json"))
         + glob.glob(os.path.join(root, "schemas", "*.json"))
         + glob.glob(os.path.join(root, "public", "observations.json"))
     )

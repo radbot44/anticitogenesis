@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 CODE = Path(__file__).resolve().parent
-PARTS = ("public/packs", "public/ledgers", "src/content/cases")
+PARTS = ("public/packs", "public/ledgers", "src/content/cases", "src/editorial")
 SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 UNSIGNED = "0" * 64
 
@@ -34,7 +34,7 @@ def unpack(filename):
             name = info.filename
             if info.is_dir():
                 continue
-            if name in files or not re.fullmatch(rf"entries\.json|cases/{SLUG}\.md|ledgers/{SLUG}\.json", name):
+            if name in files or not re.fullmatch(rf"entries\.json|cases/{SLUG}\.md|editorial/{SLUG}\.json|ledgers/{SLUG}\.json", name):
                 raise ValueError("Duplicate or unexpected bundle member: " + name)
             raw = bundle.read(info).decode("utf-8-sig").replace("\r\n", "\n")
             files[name] = json.loads(raw, object_pairs_hook=unique) if name.endswith(".json") else raw
@@ -82,7 +82,10 @@ def save(path, obj):
 
 
 def stage(root, items, files, allow_historical):
-    packs, ledgers, cases = (root / folder for folder in PARTS)
+    packs, ledgers, cases, editorial = (root / folder for folder in PARTS)
+    published = {}
+    for filename in editorial.glob("*.json"):
+        published.update(load(filename))
     shards = {p.stem: load(p) for p in packs.glob("pack-*.json")}
     existing = {identity(e): e for shard in shards.values() for e in shard["entries"]}
     last = max((int(e["cito_id"][5:]) for e in existing.values()), default=9999)
@@ -119,6 +122,12 @@ def stage(root, items, files, allow_historical):
             raise ValueError("Invalid slug")
         data = files.pop(f"ledgers/{slug}.json")
         prose = files.pop(f"cases/{slug}.md")
+        copy_path = f"editorial/{slug}.json"
+        if copy_path in files and not isinstance(files[copy_path], dict):
+            raise ValueError("Expected an editorial object for " + slug)
+        copy = files.pop(copy_path, None)
+        if copy is not None and "mergedInto" in copy:
+            raise ValueError("Merges require a reviewed repository change")
         if not isinstance(data["timeline"], dict) or "cito_id" in data:
             raise ValueError("Malformed case ledger")
         if data["slug"] != slug:
@@ -126,6 +135,8 @@ def stage(root, items, files, allow_historical):
         lp, mp = ledgers / (slug + ".json"), cases / (slug + ".md")
         if old:
             saved = load(lp)
+            if copy is not None and published.get(saved["case_id"]) != copy:
+                raise ValueError("Conflicting editorial replay: " + slug)
             if (comparable(saved) != comparable(data) or
                     markdown(mp.read_text(encoding="utf8"), saved["case_id"], cid) !=
                     markdown(prose, saved["case_id"], cid)):
@@ -141,6 +152,11 @@ def stage(root, items, files, allow_historical):
         case_id = f"CASE-{case_num:04d}"
         assigned.append(case_id)
         data.update(case_id=case_id, sha256_fingerprint=UNSIGNED)
+        if copy is not None:
+            target = editorial / (case_id.lower() + ".json")
+            if target.exists() or case_id in published:
+                raise ValueError("Occupied editorial slot: " + case_id)
+            save(target, {case_id: copy})
         save(lp, data)
         mp.write_bytes(markdown(prose, case_id, cid).encode())
     if files:
@@ -159,6 +175,7 @@ def publish(root, staged):
                 if not src.is_file():
                     continue
                 dst = root / directory / src.name
+                dst.parent.mkdir(parents=True, exist_ok=True)
                 before = dst.read_bytes() if dst.exists() else None
                 if before == src.read_bytes():
                     continue
@@ -180,14 +197,19 @@ def ingest_citopack(zip_path, repo_dir, allow_historical=False):
     with tempfile.TemporaryDirectory(dir=scratch) as tmp:
         staged = Path(tmp)
         for directory in PARTS:
-            shutil.copytree(root / directory, staged / directory)
+            if directory == "src/editorial" and not (root / directory).exists():
+                (staged / directory).mkdir(parents=True)
+            else:
+                shutil.copytree(root / directory, staged / directory)
         try:
             assigned = stage(staged, *unpack(zip_path), allow_historical)
         except (ValueError, TypeError, AttributeError, KeyError, zipfile.BadZipFile) as exc:
             raise ValueError(f"Invalid bundle: {exc}") from exc
-        check = subprocess.run(["node", CODE / "stage-bundle.mjs", staged], input=json.dumps(assigned), text=True)
+        check = subprocess.run(["node", CODE / "stage-bundle.mjs", staged], input=json.dumps(assigned), text=True, stderr=subprocess.PIPE, encoding="utf8")
         if check.returncode == 2:
-            raise ValueError("Bundle failed schema or cross-record validation")
+            raise ValueError("Bundle failed validation: " + " ".join(check.stderr.split())[:800])
+        if check.returncode:
+            print(check.stderr, file=sys.stderr)
         check.check_returncode()
         check = subprocess.run([sys.executable, CODE / "validate_submission.py", "--stage", staged])
         if check.returncode:

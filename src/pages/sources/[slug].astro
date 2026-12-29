@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Evidence from '../../components/Evidence.astro';
+import {getHomeCases} from '../../utils/home-cases';
+import {groupSources} from '../../utils/sources.mjs';
+import {trailFor} from '../../utils/evidence.mjs';
+import {humanizeVerdict} from '../../utils/sequencing';
+import {statusLabels} from '../../utils/observations.mjs';
+
+export async function getStaticPaths(){
+  return groupSources(await getHomeCases()).map(source=>({params:{slug:source.slug},props:{source}}));
+}
+const {source} = Astro.props;
+const {stories,name,domains,span,patterns,findings} = source;
+const count = stories.length;
+const total = count + (count===1?' investigation':' investigations');
+const summary = 'Explore '+total+' involving '+name+' and see how the sources compare with Wikipedia revisions.';
+const timelines = stories.map(story=>({
+  story,
+  outside:story.ledger.timeline.t1_external_source,
+  events:trailFor(story).rows.filter(event=>event.key!=='snapshot')
+}));
+---
+<BaseLayout title={name+' · Sources'} description={summary} schema={{'@type':'CollectionPage',name:name+' investigations',
+  mainEntity:{'@type':'ItemList',numberOfItems:count,itemListElement:stories.map((s,i)=>({
+    '@type':'ListItem',position:i+1,url:new URL(s.href,Astro.url).href,name:s.title
+  }))}}}>
+  <header class="page-intro">
+    <a class="more" href="/sources/">← All sources</a>
+    <h1>{name}</h1>
+    <div class="details">
+      <span class="eyebrow">{total}</span>
+      <span>{span || 'Publication date unverified'}</span>
+      <span>{domains.join(' · ')}</span>
+    </div>
+  </header>
+  <div class="profile">
+    <aside>
+      <section>
+        <h2>What we found</h2>
+        <dl>
+          {findings.map(([value,n])=><div><dt>{humanizeVerdict(value)}</dt><dd>{n}</dd></div>)}
+        </dl>
+        <h3>Patterns in the claims</h3>
+        <dl>
+          {patterns.map(([value,n])=><div><dt>{value}</dt><dd>{n}</dd></div>)}
+        </dl>
+      </section>
+      <p>These figures describe the claims we selected for investigation. They cannot tell us how often a publication makes mistakes or how reliable it is overall.</p>
+      <a class="more" href="/methodology/">How to interpret findings →</a>
+    </aside>
+    <section class="timeline">
+      <h2>Publication timeline</h2>
+      <p>Dates refer to the outside sources. Select an event to inspect the evidence.</p>
+      <ol>
+        {timelines.map(({story,outside,events})=>
+          <li id={story.caseId}>
+            <div class="dateline">
+              {outside.verified_true_pub_date_iso ? <time>{outside.verified_true_pub_date_iso}</time> : 'Date unverified'}
+              <span>{story.pattern}</span>
+            </div>
+            <h3><a href={story.href}>{story.title}</a></h3>
+            <p>{story.summary}</p>
+            <div class="publication">
+              <span class="eyebrow">Outside source</span>
+              <a href={outside.url} rel="noopener noreferrer">{outside.title} ↗</a>
+              {outside.publisher_or_work!==name && <small>{outside.publisher_or_work}</small>}
+            </div>
+            <div class="events">
+              {events.map(event=>
+                <Evidence event={event}>
+                  <span>{event.name}</span><span class="mono">{event.day || 'Date unverified'}</span>
+                </Evidence>
+              )}
+            </div>
+            <footer>
+              <a href={story.href+'#finding'}>{humanizeVerdict(story.ledger.verdict)} →</a>
+              <span>{statusLabels[story.wikiStatus]}</span>
+            </footer>
+          </li>
+        )}
+      </ol>
+    </section>
+  </div>
+</BaseLayout>
+<style>
+  .details,.dateline,footer{display:flex;align-items:baseline;gap:.4rem 1rem;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+  .details{overflow-wrap:anywhere}
+  .profile{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,31%);gap:clamp(2rem,6vw,5rem);align-items:start}
+  aside{grid-column:2;grid-row:1;color:var(--muted);font-size:.92rem}
+  aside section{border-radius:12px;background:var(--panel);border:1px solid var(--line);padding:1.45rem}
+  aside h2,aside h3{font-size:1.6rem;color:var(--text)}
+  aside h3{margin-top:1.6rem}
+  aside p{margin:1.25rem 0 .6rem}
+  dl{margin:.7rem 0 0}
+  dl div{display:flex;justify-content:space-between;border-top:1px solid var(--line);gap:1rem;padding:.4rem 0}
+  dd{margin:0;color:var(--mint);font-family:var(--mono)}
+  .timeline>p{color:var(--muted);margin:.5rem 0 1.8rem}
+  ol{list-style:none;margin:0 0 0 6px;padding:0 0 0 1.7rem;border-left:1px solid #3a5371}
+  li{position:relative;max-width:74ch}
+  li+li{margin-top:3rem}
+  li::before{content:"";position:absolute;left:calc(-1.7rem - 6px);top:.24rem;width:11px;height:11px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #152234}
+  .dateline{font: .84rem/1.5 var(--mono);color:var(--blue)}
+  .dateline span{color:var(--muted)}
+  .timeline h3{font-size:clamp(1.6rem,3vw,2.1rem);margin:.65rem 0}
+  h3 a{color:var(--text);text-decoration:none}
+  h3 a:hover{color:var(--mint)}
+  .publication{margin:1.25rem 0;display:grid;gap:.3rem}
+  .publication small,li p{color:var(--muted)}
+  .publication a{color:var(--text);font-size:.94rem}
+  .events{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(142px,100%),1fr));gap:5px}
+  .events :global(.evidence a){display:flex;flex-direction:column;justify-content:space-between;padding:.65rem;font-size:.81rem;color:var(--tone);background:var(--panel);border-top:2px solid var(--tone);border-radius:1px 1px 6px 6px;text-decoration:none;height:100%}
+  .events :global(.evidence a:hover){background:#193144}
+  .events .mono{color:var(--muted)}
+  footer{margin-top:1rem;font-size:.86rem}
+  @media(max-width:860px){
+    .profile{display:block}
+    aside{margin-bottom:2rem}
+    aside section{padding:1.1rem}
+    .events{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:420px){
+    ol{padding-left:1rem}
+    li::before{left:calc(-1rem - 6px)}
+    .events :global(.evidence a){padding:.48rem;font-size:.78rem}
+  }
+</style>

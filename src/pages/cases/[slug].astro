@@ -6,39 +6,55 @@ import NucleotideStrip from '../../components/NucleotideStrip.astro';
 import Evidence from '../../components/Evidence.astro';
 import Compare from '../../components/Compare.astro';
 import StoryCard from '../../components/StoryCard.astro';
+import {reviewHistory} from '../../utils/changes.mjs';
+import Share from '../../components/Share.astro';
+import EvidenceLink from '../../components/EvidenceLink.astro';
+import {sourceFor} from '../../utils/sources.mjs';
 import Surprise from '../../components/Surprise.astro';
 import {getHomeCases} from '../../utils/home-cases';
-import {eventsFor,revision} from '../../utils/evidence.mjs';
+import {eventsFor,trailFor,revision} from '../../utils/evidence.mjs';
 import {humanizeVerdict} from '../../utils/sequencing';
 import {statusLabels} from '../../utils/observations.mjs';
 
 export async function getStaticPaths() {
   const stories=await getHomeCases();
-  return stories.map(story=>({params:{slug:story.ledger.slug},props:{story,stories}}));
+  return stories.flatMap(story=>story.records.map(record=>({
+    params:{slug:record.ledger.slug},props:record.caseId===story.caseId?{story,stories}:{target:story.href}
+  })));
 }
+if(Astro.props.target) return Astro.redirect(Astro.props.target,301);
 const {story:s,stories}=Astro.props;
 const {Content}=await render(s.entry);
-const {ledger:l,head,checked,wikiStatus,t3}=s;
+const {ledger:l,records}=s;
+const multiple=records.length>1;
+const paths=records.map(record=>({...record,...eventsFor(record)}));
 const t=l.timeline;
 const audit=l.red_team_audit;
-const {rows,bridges,closed}=eventsFor(s);
+const publisher=sourceFor(t.t1_external_source);
+const {rows,bridges,closed}=trailFor(s);
 const score=(a:any)=>Number(a.subject===s.subject)*2+Number(a.pattern===s.pattern);
 const related=stories.filter(a=>a.caseId!==s.caseId).sort((a,b)=>score(b)-score(a)||b.caseId.localeCompare(a.caseId)).slice(0,3);
 const evidence=[...rows,...bridges];
 ---
-<BaseLayout title={s.title} description={s.summary} ogType="article">
+<BaseLayout title={s.title} description={s.summary} ogType="article"
+  image={s.href+'preview.png'}
+  schema={{'@type':'Article', headline:s.title, identifier:s.caseId, alternateName:records.slice(1).map(r=>r.caseId),
+    datePublished:s.pubDate.toISOString().slice(0,10), author:{'@type':s.author && !s.author.startsWith('Anticitogenesis')?'Person':'Organization',name:s.author || 'Anticitogenesis'},
+    publisher:{'@type':'Organization',name:'Anticitogenesis'}, about:records.map(r=>r.ledger.wikipedia_article),
+    citation:evidence.map(e=>e.url).filter(Boolean),inLanguage:'en'}}>
   <article class="case">
     <header>
       <div class="row">
         <a class="more" href={'/cases/?subject='+encodeURIComponent(s.subject)}>← {s.subject}</a>
-        <span class="mono">{s.caseId} &nbsp; / &nbsp; {s.pattern}</span>
+        <span class="mono">{records.map(r=>r.caseId).join(' · ')} &nbsp; / &nbsp; {s.pattern}</span>
       </div>
       <h1>{s.title}</h1>
       <p class="deck">{s.summary}</p>
       <div class="byline">
-        <span>{l.wikipedia_article}</span><span>{s.pubDate.toISOString().slice(0,10)}</span>
+        <span>{records.map(r=>r.ledger.wikipedia_article).join(' · ')}</span><span>{s.pubDate.toISOString().slice(0,10)}</span>
         <a href="#finding">{humanizeVerdict(l.verdict)} ↓</a>
       </div>
+      <Share story={s}/>
     </header>
 
     <section id="paper-trail" class="section">
@@ -50,38 +66,49 @@ const evidence=[...rows,...bridges];
           <small>Select an event to inspect the source.</small>
         </div>
         <ol>
-          {rows.map(event=>
-            <li data-step={event.key}>
+          {rows.map((event,i)=>
+            <li data-step={event.kind??event.key} id={'evidence-'+event.key}>
               <Evidence event={event}>
-                <time>{event.day || 'Undated'}</time><span>{event.name}</span><span>↗</span>
+                <time>{event.day || 'Undated'}</time><span>{multiple && (i+1)+' · '}{event.name}</span><span>↗</span>
               </Evidence>
+              <EvidenceLink event={event} story={s}/>
             </li>)}
         </ol>
       </div>
+      <p class="source-link"><a class="more" href={publisher.href}>Explore the record for {publisher.name} →</a></p>
       {!t.t2_launder_attachment && <p>No revision establishing a citation back to this claim was found.</p>}
       {!t.t1_external_source.verified_true_pub_date_iso && <p>Publication date unverified. The Wikipedia comparison supplies a reference point only.</p>}
       {bridges.length>0 && <details>
         <summary>Related sources and intermediate versions ({bridges.length})</summary>
-        {bridges.map(e=><div class="bridge">
+        {bridges.map(e=><div class="bridge" id={'evidence-'+e.key}>
           <Evidence event={e}>{e.day} · {e.by} ↗</Evidence>
+          <EvidenceLink event={e} story={s}/>
           <blockquote>{e.text}</blockquote><p>{e.note}</p>
         </div>)}
       </details>}
     </section>
     <section class="section">
       <h2>Compare the wording</h2>
-      <Compare rows={rows} quoted={!!t.t1_external_source.verbatim_echo_quote}/>
+      {paths.map(path=><div>
+        {multiple && <h3>{path.ledger.wikipedia_article}</h3>}
+        <Compare rows={path.rows} quoted={!!path.ledger.timeline.t1_external_source.verbatim_echo_quote}/>
+      </div>)}
     </section>
     <section class="section" id="finding">
       <div class="reading">
         <span class="eyebrow">{humanizeVerdict(l.verdict)}</span>
         <h2>What the evidence supports</h2>
-        <p>{audit.summary}</p>
-        {l.review_history?.map((review:any)=>
+        {s.explanation && <p>{s.explanation}</p>}
+        {paths.map(({ledger:l,wikiStatus,head,checked,t3,reviewNote,caseId})=>{
+          const audit=l.red_team_audit;
+          return <div class="finding" id={caseId}>
+        {multiple && <h3>{l.wikipedia_article} · {caseId}</h3>}
+        {!multiple && <p>{audit.summary}</p>}
+        {reviewHistory(l).map(review=>
           <aside>
-            <strong>Evidence review · {review.date}</strong>
-            {review.previous_verdict!==l.verdict && <p>Previous finding — {humanizeVerdict(review.previous_verdict)}.</p>}
-            {review.findings.filter((f:string)=>f!==audit.summary).map((f:string)=><p>{f}</p>)}
+            <strong>{review.latest?'Evidence review':'Earlier review'} · {review.date}</strong>
+            {review.previous_verdict!==review.verdict && <p>{humanizeVerdict(review.previous_verdict)} → {humanizeVerdict(review.verdict)}</p>}
+            {review.findings.filter((f:string)=>multiple || f!==audit.summary).map((f:string)=><p>{f}</p>)}
           </aside>)}
         {audit.prior_art_citations?.length>0 && <details>
           <summary>Earlier sources and alternative accounts ({audit.prior_art_citations.length})</summary>
@@ -92,14 +119,16 @@ const evidence=[...rows,...bridges];
         </details>}
         <div class="current">
           <span class="eyebrow">Wikipedia status</span><h3>{statusLabels[wikiStatus]}</h3>
-          {s.reviewNote && <p>{s.reviewNote}</p>}
-          {t3 && !s.reviewNote && t.t3_remediation?.revid===t3.revid && <p>{t.t3_remediation.note}</p>}
+          <p><a class="more" href={'/changes/?q='+caseId}>View case history →</a></p>
+          {reviewNote && <p>{reviewNote}</p>}
+          {t3 && !reviewNote && t.t3_remediation?.revid===t3.revid && <p>{t.t3_remediation.note}</p>}
           {checked && head ? <div class="actions">
             <a href={revision(head.revid)}>Checked {checked.slice(0,10)} ↗</a>
             {t3 && <a href={t3.diff_url}>Removal on {t3.timestamp.slice(0,10)} ↗</a>}
             <a href={'https://en.wikipedia.org/?curid='+l.pageid}>Current article ↗</a>
           </div>:<p>No current observation for this evidence version.</p>}
         </div>
+        </div>})}
       </div>
     </section>
     <section class="section" id="investigation">
@@ -108,18 +137,19 @@ const evidence=[...rows,...bridges];
         <h2>{s.entry.data.title}</h2>
         <div class="byline">{s.author} · {s.pubDate.toISOString().slice(0,10)}</div>
         <div data-narrative><Content/></div>
-        <details id="record">
-          <summary>Technical record and raw excerpts</summary>
+        {paths.map(({ledger:l,caseId,citoId,rows,bridges},i)=>
+        <details id={i?'record-'+caseId:'record'}>
+          <summary>Technical record and raw excerpts{multiple && ' · '+caseId}</summary>
           <NucleotideStrip sha256={l.sha256_fingerprint}/>
           <code>{l.sha256_fingerprint}</code>
-          <p>{s.caseId} · <a href={'/packs/?q='+s.citoId}>{s.citoId}</a> · {l.verification_status.replaceAll('_',' ')}</p>
-          <p>Audit {audit.review_id} · {audit.reviewed_at}</p>
-          {evidence.map(e=><div class="bridge">
+          <p>{caseId} · <a href={'/packs/?q='+citoId}>{citoId}</a> · {l.verification_status.replaceAll('_',' ')}</p>
+          <p>Audit {l.red_team_audit.review_id} · {l.red_team_audit.reviewed_at}</p>
+          {[...rows,...bridges].map(e=><div class="bridge">
             <a href={e.url}>{e.name} · {e.day || 'Undated'} ↗</a>
             <pre>{e.raw || e.text}</pre>
           </div>)}
           <a class="btn" href={'/ledgers/'+l.slug+'.json'} download>Download evidence JSON ↓</a>
-        </details>
+        </details>)}
       </div>
     </section>
   </article>
@@ -129,6 +159,7 @@ const evidence=[...rows,...bridges];
   </section>
 </BaseLayout>
 <style>
+ .finding h3,.section>div>h3{margin:2rem 0 1rem}
  .case{max-width:960px;margin:auto}
  .reading,header{max-width:760px;margin:auto}
  header{padding:3rem 0 2.25rem}

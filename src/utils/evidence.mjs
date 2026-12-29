@@ -36,6 +36,27 @@ export function eventsFor(story) {
   return {rows, bridges, closed};
 }
 
+// One publication can connect multiple pages. Keep each pre-publication
+// snapshot for comparison, but plot the outside publication only once.
+export function trailFor(story) {
+  const base=eventsFor(story);
+  if(!story.records || story.records.length===1) return base;
+  const rows=[], bridges=[];
+  for(const record of story.records){
+    const events=eventsFor(record);
+    const suffix=record.caseId===story.caseId?'':'-'+record.caseId;
+    for(const event of events.rows){
+      if(event.key==='snapshot' || (event.key==='source' && suffix)) continue;
+      const name=event.key==='source' ? event.by :
+        ({origin:'Claim on ',return:'Cited on ',removal:'Removed from '})[event.key]+event.by;
+      rows.push({...event,kind:event.key,key:event.key+suffix,name});
+    }
+    bridges.push(...events.bridges.map(e=>({...e,key:e.key+suffix})));
+  }
+  rows.sort((a,b)=>a.day.localeCompare(b.day));
+  return {...base,rows,bridges};
+}
+
 // Align the two excerpts in order, preserving punctuation. A shared run (or a
 // distinctive long word/number) is a reading aid, never a finding of copying.
 export function comparison(left,right) {

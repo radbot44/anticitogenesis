@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { load as jsYamlLoad } from 'js-yaml';
+import {validateInvestigations} from '../src/utils/investigations.mjs';
 import { editorial } from '../src/utils/editorial.mjs';
 import { caseDates } from './chronology.mjs';
 import { validatePacks } from './validate-packs.mjs';
@@ -92,6 +93,7 @@ export function validateSite(rootDir = ROOT) {
     : [];
 
   const seen = new Set();
+  const ledgers = [];
   const links = new Map();
   for (const e of packRes.catalog.entries) {
     if (!e.monograph_slug) continue;
@@ -136,6 +138,7 @@ export function validateSite(rootDir = ROOT) {
     }
     if (seen.has(ledger.case_id)) errors.push('Duplicate case ID ' + ledger.case_id);
     seen.add(ledger.case_id);
+    ledgers.push(ledger);
     const e = links.get(slug);
     const t = ledger.timeline;
     if (!e || meta.caseId !== ledger.case_id || meta.citoId !== e.cito_id ||
@@ -204,7 +207,10 @@ export function validateSite(rootDir = ROOT) {
 
   }
 
-  try { editorial(rootDir, seen); } catch (err) { errors.push(err.message); }
+  try {
+    const copy = editorial(rootDir, seen);
+    errors.push(...validateInvestigations(ledgers, copy, packRes.catalog.entries));
+  } catch (err) { errors.push(err.message); }
   return {
     ok: errors.length === 0,
     errors,

@@ -26,3 +26,9 @@ All Proposer and Blind Red-Team subagents operating on **Anticitogenesis** must 
 5. **Live-at-`HEAD` Harvesting & Remediation Status Parity (`FIXED_ON_WIKIPEDIA` vs. `RESOLVED_PRE_AUDIT`)**:
    - Newly harvested Tier-1 monographs (`CASE-XXXX`) MUST target circular claims and `T1` footnotes that are **still live at English Wikipedia `HEAD`** at audit time (`timeline.t3_remediation` omitted or `null`). Do NOT mine `Talk:` pages or edit summaries for historical incidents that Wikipedians have already removed.
    - `FIXED_ON_WIKIPEDIA` is strictly reserved for cases cleaned up on Wikipedia *after* Anticitogenesis audited them (`t3_remediation.timestamp >= red_team_audit.reviewed_at`). Historical cases already cleaned up prior to audit (`t3_remediation.timestamp < red_team_audit.reviewed_at`) MUST carry `status: "RESOLVED_PRE_AUDIT"` and are excluded from the `Fixed on Wikipedia` KPI.
+
+6. **Reader edition**:
+   - Include display copy with a new monograph when available. Use the optional `editorial/<slug>.json` contract and example in the [README](README.md#incoming-editorial-copy). Follow the current [subject, pattern and collection lists](src/utils/editorial.mjs).
+   - Tell readers what changed, name the publication and give a concrete reason to inspect the evidence. Treat an earlier source, shared wording, and a proven return citation as distinct findings. Preserve uncertain publication dates. Keep all research and review decisions in the ledger.
+   - Omit IDs from the editorial object. The importer handles allocation. Use `suggestFeature` only for a proposed homepage story. Never change a verdict to make a case eligible.
+   - Check for shared sources and repeated passages before submitting. If the importer flags a possible duplicate, compare the two histories. Preserve both permanent IDs and refer to [the merge workflow](README.md#one-investigation-can-cover-several-pages) when a single story spans pages.

@@ -1,0 +1,17 @@
+---
+import {SITE_ORIGIN} from '../consts';
+const {story, event}=Astro.props;
+const link = new URL(story.href+'#evidence-'+event.key, Astro.site ?? SITE_ORIGIN);
+---
+<button type="button" class="copy-evidence" data-copy-value={link.href} data-feedback="Evidence link copied"
+  aria-label={'Copy link to '+event.name+' · '+event.by} title="Copy link to this evidence">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+    <path d="M9 15l6-6M8 9l-3 3a5 5 0 007 7l3-3m1-1 3-3a5 5 0 00-7-7L9 8"/>
+  </svg>
+</button>
+<style>
+ .copy-evidence{color:var(--muted);width:40px;height:40px;display:inline-grid;place-items:center;vertical-align:middle;border-radius:50%}
+ .copy-evidence:hover,.copy-evidence:focus-visible{background:var(--line);color:var(--mint)}
+ :global(#paper-trail li[id^=evidence-]){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ :global(#paper-trail [id^=evidence-]:target){outline:2px solid var(--gold);outline-offset:4px;border-radius:4px}
+</style>

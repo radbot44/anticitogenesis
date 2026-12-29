@@ -28,7 +28,7 @@
     "t1_external_source": {
       "stated_pub_date_iso": null,
       "verified_true_pub_date_iso": null,
-      "url": "https://web.archive.org/web/20160304095823/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf",
+      "url": "https://web.archive.org/web/20110912131039id_/http://faculty.kfupm.edu.sa/EE/husainm/EE%20340/Research%20Projects/Students%20Reports/6-%20Railguns-%20Al-Khaldi.pdf",
       "title": "The Rail Gun (EE 340 Student Research Project Report)",
       "publisher_or_work": "Muad Al Khaldi (King Fahd University of Petroleum and Minerals)",
       "verbatim_echo_quote": "During World War II the idea was revived by the German scientist Joachim Hänsler and an electric anti-aircraft gun was proposed.",
@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=677368244&oldid=677352917",
       "edit_comment": "",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "December 24, 2008 dates the PDF file. The public posting date and the last Wikipedia revision before posting remain unresolved."
+      "secondary_propagation_note": "Revision 677368244 added the faculty report. The archived 2011 copy already cites the Wikipedia article."
     },
     "lag_years_t0_to_t1": null,
     "launder_delay_days_t1_to_t2": null,
@@ -62,9 +62,9 @@
         "note": "Peer-reviewed pre-2008 historical survey documenting Dr. Joachim Hänsler's 1944 German Ordnance electric-gun proposal (also cited at HEAD as <ref name=':3' />)."
       }
     ],
-    "summary": "December 24, 2008 dates the PDF file. The public posting date and the last Wikipedia revision before posting remain unresolved."
+    "summary": "A September 2011 archive preserves the student report and its Wikipedia reference nearly four years before the citation returned. The first posting date remains unknown."
   },
-  "sha256_fingerprint": "556269c201bc14c04e5871c33d05d0e97f22ba5ec0d44b602c049fce305cf3d0",
+  "sha256_fingerprint": "91ea8fa936be61a8aa9e65a84fe6f76e89281bfc8e89be711b7c0cd58d1d903a",
   "review_history": [
     {
       "date": "2026-12-29",
@@ -72,6 +72,13 @@
       "findings": [
         "The archived PDF contains this sentence and cites the English Wikipedia Railgun article as reference 2. The PDF creation timestamp alone cannot date its public release.",
         "December 24, 2008 dates the PDF file. The public posting date and the last Wikipedia revision before posting remain unresolved."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "previous_verdict": "NEEDS_REVIEW",
+      "findings": [
+        "The September 12, 2011 archived PDF contains both the Hänsler passage and reference 2 to Wikipedia. Its bytes match the faculty copy. This sets an upper bound on public availability. The file creation date cannot establish the day of publication."
       ]
     }
   ]

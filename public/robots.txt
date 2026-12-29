@@ -3,3 +3,5 @@ Allow: /
 
 # Machine-readable sharded pack catalog:
 # https://atcg.callahan.here/packs/catalog.min.json
+
+Sitemap: https://atcg.callahan.here/sitemap.xml

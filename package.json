@@ -6,6 +6,10 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
+    "editorial:report": "node scripts/editorial-report.mjs",
+    "dataset": "node scripts/dataset.mjs",
+    "test:browser": "node scripts/check-browser.mjs",
+    "test:production": "node scripts/check-production.mjs",
     "build": "astro build",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
@@ -24,9 +28,12 @@
     "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
     "astro": "^5.7.14",
-    "js-yaml": "^4.3.3"
+    "fontkit": "^3.1.1",
+    "js-yaml": "^4.3.3",
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
+    "playwright-core": "^1.66.1",
     "wrangler": "^4.168.0"
   }
 }

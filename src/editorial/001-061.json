@@ -458,7 +458,7 @@
   },
   "CASE-0061": {
     "headline": "Is a Cheez-It really square?",
-    "teaser": "An old Wikipedia entry measured the cracker at 26 by 24 millimeters. Mashed gave the same figures, but by then Wikipedia said 26 by 26. An intervening link leaves the trail open.",
+    "teaser": "Wikipedia measured the cracker at 26 by 24 millimeters, then changed both sides to 26. Mashed kept the rectangle. One link in its article points to a snack ranking.",
     "subject": "Food",
     "pattern": "Numbers",
     "collections": [

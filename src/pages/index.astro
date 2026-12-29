@@ -42,7 +42,7 @@ const collections=[
     <div class="story-grid">{picks.map(story=><StoryCard story={story}/>)}</div>
   </section>
   <section class="section">
-    <div class="row"><h2>Explore the collection</h2><a class="more" href="/packs/">Full audit log →</a></div>
+    <div class="row"><h2>Explore the collection</h2><a class="more" href="/sources/">Browse by publication →</a></div>
     <div class="collections">{collections.map(([label,query])=><a href={'/cases/?'+query}>{label}<span>↗</span></a>)}</div>
   </section>
   <section class="section recent">

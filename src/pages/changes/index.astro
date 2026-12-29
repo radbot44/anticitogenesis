@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Filters from '../../components/Filters.astro';
+import catalog from '../../../public/packs/catalog.min.json';
+import {getHomeCases,getHomeStats} from '../../utils/home-cases';
+import {humanizeVerdict} from '../../utils/sequencing';
+import {changes,kinds} from '../../utils/changes.mjs';
+const stories=await getHomeCases();
+const stats=getHomeStats(stories);
+const events=changes(stories,catalog.entries);
+const options=Object.entries(kinds).map(([value,label])=>({value,label}));
+---
+<BaseLayout title="Changes" description="See when references disappeared or returned on Wikipedia, and how new evidence changed our findings.">
+  <section data-browser>
+    <header class="page-intro">
+      <span class="eyebrow">Last checked {stats.checkedAt.slice(0,10)} · UTC</span>
+      <div class="row"><h1>What changed?</h1><a class="more" href="/changes/rss.xml">Follow updates via RSS ↗</a></div>
+      <p>Trace a footnote through Wikipedia’s edit history, or see when a new source changed an investigation. An edit after our audit doesn’t tell us what prompted it.</p>
+    </header>
+    <div class="counts">
+      {[[stats.stillLiveOnWikipedia,'Citation present','/cases/?status=PRESENT','present'],
+        [stats.fixedOnWikipedia,'Removed after audit','/cases/?status=FIXED'],
+        [stats.resolvedPreAudit,'Removed before audit','/cases/?status=PRE_FIXED'],
+        [stats.needsConfirmation,'Needs confirmation','/cases/?status=UNCERTAIN']].map(([count,label,url,group])=>
+          <a href={String(url)}><strong>{count}</strong>{label}{group&&<small>Includes {stats.taggedOnWikipedia} tagged</small>}</a>)}
+    </div>
+    <p class="status">These counts describe the latest check. {stats.mixedStatus>0 && <a href="/cases/?status=MIXED">{stats.mixedStatus} with different statuses across pages. </a>} <a href="/cases/?status=NO_RETURN">{stats.noReturn} investigations have no confirmed return citation.</a> The history below also includes past events. A “seen again” date records the check that found a returning citation.</p>
+    <Filters placeholder="Search cases, topics or IDs" fields={[{key:'kind',label:'All events',options}]}
+      sorts={[{value:'date',label:'Newest first',desc:true},{value:'oldest',label:'Oldest first'}]}/>
+    <div data-list>
+      {events.map(e=>
+        <article data-row data-kind={e.kind} data-date={e.date} data-oldest={e.date} data-id={e.id}
+          data-search={[e.caseId,...e.records,e.title,e.article,e.text,e.label].join(' ')}>
+          <div class="when">
+            <time datetime={e.date}>{e.date}</time>
+            <div class="eyebrow">{e.label}</div>
+            {e.latest===false && <small>Earlier review</small>}
+          </div>
+          <div>
+            <h2><a href={e.href}>{e.title}</a></h2>
+            {e.kind==='revised' && <p class="change">{humanizeVerdict(e.previous)} → {humanizeVerdict(e.verdict)}</p>}
+            <p>{e.text}</p>
+            <div class="actions">
+              <a class="more" href={e.href}>{e.caseId} →</a>
+              {e.link && <a class="more" href={e.link}>{e.kind==='returned'?'Compare revisions':'Inspect removal'} ↗</a>}
+            </div>
+          </div>
+        </article>)}
+    </div>
+  </section>
+</BaseLayout>
+<style>
+ .counts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);gap:1.4rem;padding-block:1.35rem}
+ .counts a{display:flex;flex-direction:column;text-decoration:none;color:var(--text);line-height:1.35}
+ .counts strong{font:500 2.55rem/1.15 var(--serif);color:var(--mint)}
+ .counts a:hover,.change{color:var(--mint)}
+ .counts small,.when{color:var(--muted)}
+ .status{margin:.8rem 0 2.25rem}
+ article{display:grid;grid-template-columns:230px 1fr;gap:2rem;padding:1.7rem 0;border-top:1px solid var(--line)}
+ .when{font: .9rem/1.65 var(--mono)}
+ [data-kind=published] .eyebrow{color:var(--blue)}
+ [data-kind=revised] .eyebrow,[data-kind=reviewed] .eyebrow{color:var(--gold)}
+ h2{font-size:clamp(1.45rem,2.4vw,2rem)}
+ h2 a{color:inherit;text-decoration:none}
+ h2 a:hover{color:var(--mint)}
+ article p{margin:.6rem 0;max-width:76ch;color:#bfcede;overflow-wrap:anywhere}
+ .actions{gap:1.4rem}
+ @media(max-width:760px){
+   .counts{grid-template-columns:1fr 1fr;font-size:.92rem}
+   article{grid-template-columns:minmax(0,1fr);gap:.6rem}
+   .when{display:flex;align-items:center;gap:.75rem}
+ }
+</style>

@@ -14,7 +14,7 @@ Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWik
    - Renders the available stages of the `T0 -> T1 -> T2` diff timeline, side-by-side lexical echo comparison (`T1-1d` Wikipedia snapshot vs. `T1` external quote), Red-Team prior-art sweeps, and the latest checked revision.
 2. **Tier 2 — Block-Sharded Packs (`/packs/`, `10000+` Namespace)**:
    - Stores up to 100 audited entries per `public/packs/pack-XXXXX.json` shard (compiled into `public/packs/catalog.min.json` by `scripts/validate-packs.mjs --write-catalog`).
-   - The loop count includes only `CERTIFIED_CITOGENESIS` and `CIRCULAR_TEXTUAL_ECHO`. The log also preserves open echoes, partial or mismatched references, inconclusive cases and excluded leads. See [the Stage 3 reconciliation](docs/stage-3-review.md).
+   - The catalog counts individual evidence records. The homepage counts a reviewed multi-page loop once. The loop count includes only `CERTIFIED_CITOGENESIS` and `CIRCULAR_TEXTUAL_ECHO`. The log also preserves open echoes, partial or mismatched references, inconclusive cases and excluded leads. See [the initial reconciliation](docs/stage-3-review.md) and [the targeted follow-up](docs/stage-5-review.md).
 
 ## Editing the reader edition
 
@@ -24,6 +24,40 @@ The [investigation browser](/src/pages/cases/index.astro) and [audit log](/src/p
 - A new import immediately uses its Markdown title and summary until edited. The homepage, case pages, RSS and JSON feeds share the same display copy. Editing this copy leaves the research fingerprint and observation history intact.
 - To nominate a homepage feature, add its ID to `features` in [editorial.mjs](src/utils/editorial.mjs). Each build selects only edited cases whose current verdict is `CERTIFIED_CITOGENESIS`. The starting story is randomized on each visit.
 - Run `npm run build` to validate the copy and compile the site, then `python scripts/check_rendered.py` to check the published evidence trails and prior sources.
+
+### Incoming editorial copy
+
+A research agent can include an optional `editorial/<slug>.json` file alongside `cases/<slug>.md` and `ledgers/<slug>.json` in the same citopack. The file contains one object without a case ID. The importer assigns the permanent ID, validates the copy with the rest of the staged site and publishes it in the same transaction.
+
+```json
+{
+  "headline": "How a spelling fix turned a city into a group of hunters",
+  "teaser": "An edit changed Gow to Gao. A later article described the city as a group of hunters. Wikipedia then cited the article.",
+  "subject": "History",
+  "pattern": "Names & identities",
+  "explanation": "The hunters appear in earlier accounts. The spelling change is the part of the story we can trace through the edits.",
+  "suggestFeature": true
+}
+```
+
+Use a concrete headline and write the teaser for a reader who has never seen the research. Keep the finding within the evidence. The optional `explanation` can expand on the finding in up to 500 characters. A boolean `suggestFeature` nominates an eligible case for the editor. Only the curated list controls the homepage. Existing bundles without the file continue to work. A conflicting replay is rejected. Submit changes to published cases as reviewed repository edits.
+
+Run `npm run editorial:report` for missing copy, pending eligible nominations and retired homepage slots. The report also appears in GitHub Actions. Research agents can use the [submission notes](AGENTS.md).
+
+## One investigation can cover several pages
+
+An investigation is the reader-facing story. Each Wikipedia page keeps a separate numbered record, revision history, fingerprint and observation. For example, CASE-0175 and CASE-0176 follow one passage across *Driving Rain* and *Hidden track*. Both IDs find the same story. The audit log and dataset retain both records. The status is reported as mixed if the pages diverge.
+
+The build and the isolated importer check for matching claims or matching quoted passages at the same source, across the catalog and within a bundle. They ignore archive wrappers, tracking parameters, fragments, punctuation and case in the wording. Source paths and meaningful query parameters remain distinct. A publication can be used for multiple different passages. The check cannot identify every paraphrase or republication. A flagged bundle is rejected before publication with the matching IDs and reason. The Drive poller moves it to the failed folder for review.
+
+For a confirmed companion, review the evidence and make a repository change. Consolidate the primary narrative and copy, then replace the companion’s editorial row with `{"mergedInto":"CASE-0175"}` using the primary ID. This requires distinct Wikipedia pages, a shared quotation, source and date, and a consistent circular verdict. Never submit merges through the outbox. The site derives the combined timeline, status, redirects, feeds and counts from this relation. The dataset includes the same mapping. The original ledger and historical monograph remain available in the source archive.
+
+## Discovery and reuse
+
+- [Sources](https://atcg.callahan.here/sources/) groups published investigations by the outside publication. Add confirmed spelling variants to [the alias table](src/utils/sources.mjs). Counts reflect our selected cases and cannot measure overall publisher quality.
+- [Changes](https://atcg.callahan.here/changes/) and [the changes feed](https://atcg.callahan.here/changes/rss.xml) use case publication dates, dated reviews including catalog-only records, and verified citation removals. Future checks preserve a removal across an uncertain reading. If the same evidence is subsequently present, the log links the comparison and dates the observation. The monitor makes no inference about who restored it or why. A new research fingerprint starts a new observation history.
+- Use a case page to copy a citation, share a specific evidence step, print the investigation, or download a summary, BibTeX or RIS file. The build renders a social preview locally using the bundled fonts. The [sitemap](https://atcg.callahan.here/sitemap.xml) includes the investigations and publication profiles.
+- [Research data](https://atcg.callahan.here/data/) offers the catalog and full ledgers in one versioned JSON file, a SHA-256 checksum and a source archive pinned to the deployed commit. The site serves the current edition. To recover a cited edition, run `node scripts/dataset.mjs` from its archived source tree. The script recreates the file and checksum in `scratch/`. The frequently changing observation snapshot is separate.
 
 ## Public feeds
 
@@ -43,6 +77,12 @@ npm run test:py          # Offline history, attachment and local remote integrat
 npm test                 # Run Node.js validator & temporal-invariant test suite
 npm run build            # Run pre-build Astro schema gate & compile static site to ./dist
 ```
+
+## Publication checks
+
+After building, run `python scripts/check_rendered.py` to check the sitemap, feeds, internal links and fragments, sharing files, checksum, evidence records and navigation. For the interactive checks serve `dist/` on loopback with `python -m http.server 4337 --bind 127.0.0.1 --directory dist`, then run `npm run test:browser` with Chrome installed. Use `PREVIEW_URL` to select another local preview.
+
+The [production check](.github/workflows/production.yml) compares the deployed edition with the inputs on main, tests key routes and the dataset digest, and alerts on a Wikipedia snapshot older than 48 hours. It runs on pushes and every six hours to cover bot imports. Run `npm run test:production` for an immediate check or set `CHECK_ORIGIN` to a local build. The scheduled job allows time for deployment and yields to a newer main commit.
 
 ## Zero-Touch Google Drive Outbox Setup (`.citopack.zip`)
 
@@ -75,7 +115,7 @@ The history command follows consecutive revisions to catch deletions and returns
 
 ## Import contract
 
-- Use a root `entries.json` array or an object with an `entries` array. For each `monograph_slug` include matching `ledgers/<slug>.json` and `cases/<slug>.md`. No extra files. The importer allocates permanent IDs, replaces the two Markdown ID placeholders and computes derived fields. Published schemas live in [schemas](schemas).
+- Use a root `entries.json` array or an object with an `entries` array. For each `monograph_slug` include matching `ledgers/<slug>.json` and `cases/<slug>.md`. Only the optional `editorial/<slug>.json` described above may accompany them. The importer allocates permanent IDs, replaces the two Markdown ID placeholders and computes derived fields. Published schemas live in [schemas](schemas).
 - Use HIGH, MEDIUM, LOW or NONE for echo strength. Preserve more precise wording in `lexical_echo_detail`. Unknown metadata in an excluded lead must be explicit. A prior source may be plain text or an object with a title and optional date, URL and note.
 - Use ISO year, month or day for publication precision. The entire interval must fit the timeline. Calendar days are UTC dates and decimal years use 365.2425 days. Inexact endpoints suppress derived durations. Legacy Markdown lag fields are ignored.
 - Run `python scripts/pack_citopack_outbox.py <bundle.citopack.zip>` to import locally. Each bundle is checked in isolation. Equivalent replays are safe. A conflicting slug, changed evidence under the same identity, orphan file or malformed record rejects the bundle. Submit corrections through a reviewed repository change.

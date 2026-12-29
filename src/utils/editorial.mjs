@@ -17,12 +17,22 @@ export function editorial(root, ids) {
     for (const [id, row] of Object.entries(rows)) {
       if (!/^CASE-\d{4,5}$/.test(id) || entries.has(id) || (ids && !ids.has(id)))
         throw Error(file + ': duplicate or unknown case ' + id);
-      for (const [field,limit] of [['headline',85],['teaser',210]]) {
+      if (typeof row?.mergedInto==='string' && /^CASE-\d{4,5}$/.test(row.mergedInto) && Object.keys(row).length===1) {
+        entries.set(id,row);
+        continue;
+      }
+      const allowed = ['headline','teaser','subject','pattern','collections','suggestFeature','explanation'];
+      if (!row || typeof row !== 'object' || Array.isArray(row) || Object.keys(row).some(k=>!allowed.includes(k)) ||
+          ('suggestFeature' in row && typeof row.suggestFeature !== 'boolean'))
+        throw Error(file + ': invalid editorial fields for ' + id);
+      const limits = {headline:85,teaser:210};
+      if ('explanation' in row) limits.explanation = 500;
+      for (const [field,limit] of Object.entries(limits)) {
         const text = row?.[field];
-        if (typeof text !== 'string' || !text.trim() || [...text].length > limit || /[<>\n]/.test(text))
+        if (typeof text !== 'string' || !text.trim() || [...text].length > limit || /[<>\x00-\x1f]/.test(text))
           throw Error(file + ': invalid ' + field + ' for ' + id);
       }
-      if (row.collections && (!Array.isArray(row.collections) || row.collections.some(v => !collections.includes(v))))
+      if ('collections' in row && (!Array.isArray(row.collections) || row.collections.some(v => !collections.includes(v))))
         throw Error(file + ': invalid collection for ' + id);
       if (!subjects.includes(row.subject) || !patterns.includes(row.pattern))
         throw Error(file + ': invalid classification for ' + id);

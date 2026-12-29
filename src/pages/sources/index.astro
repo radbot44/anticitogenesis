@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Filters from '../../components/Filters.astro';
+import {getHomeCases} from '../../utils/home-cases';
+import {groupSources} from '../../utils/sources.mjs';
+
+const stories = await getHomeCases();
+const sources = groupSources(stories);
+const subjects = [...new Set(stories.map(s=>s.subject))].sort();
+const searchText = (source:typeof sources[number]) => [
+  source.name, ...source.domains, ...source.stories.flatMap(story=>[
+    story.publisher, story.title, ...story.records.flatMap(r=>[r.ledger.wikipedia_article,r.caseId,r.citoId])
+  ])
+].join(' ');
+---
+<BaseLayout title="Sources" schema={{'@type':'CollectionPage',name:'Sources'}} description="Browse the publications in our Wikipedia investigations. Follow recurring patterns in the claims, wording and references we checked.">
+  <section data-browser>
+    <header class="page-intro">
+      <span class="eyebrow">{sources.length} sources · {stories.length} investigations</span>
+      <h1>Sources</h1>
+      <p>Which stories connect a music magazine to Wikipedia? Follow a publication through the investigations in which it appears.</p>
+    </header>
+    <aside>
+      <strong>How to read the counts</strong>
+      We investigate selected claims, including ones that turn out to have earlier sources.
+      The sample is uneven and cannot measure a publisher’s reliability.
+      <a href="/methodology/">How we investigate →</a>
+    </aside>
+    <Filters placeholder="Search publications, domains or cases" fields={[
+      {key:'subject',label:'All subjects',options:subjects.map(value=>({value,label:value}))},
+      {key:'coverage',label:'All sources',options:[
+        {value:'multiple',label:'Multiple investigations'},
+        {value:'single',label:'One investigation'}
+      ]}
+    ]} sorts={[
+      {value:'name',label:'Source A–Z'},
+      {value:'date',label:'Latest publication',desc:true},
+      {value:'count',label:'Most investigations',desc:true}
+    ]}/>
+    <div data-list class="directory">
+      {sources.map(source=>
+        <a href={source.href} data-row data-id={source.slug} data-name={source.name}
+          data-search={searchText(source)} data-count={source.stories.length} data-date={source.latest}
+          data-coverage={source.stories.length>1?'multiple':'single'}
+          data-subject={source.subjects.map(([name])=>name).join('|')}>
+          <div class="row">
+            <span class="eyebrow">{source.stories.length} {source.stories.length===1?'investigation':'investigations'}</span>
+            <span>{source.span || 'Date unverified'}</span>
+          </div>
+          <h2>{source.name}</h2>
+          <div class="base">
+            <span>{source.subjects.slice(0,3).map(([name])=>name).join(' · ')}{source.subjects.length>3?' +'+(source.subjects.length-3):''}</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </a>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  aside{font-size:.94rem;color:var(--muted);border-left:2px solid var(--blue);padding:.35rem 1.1rem;margin-bottom:2rem;max-width:94ch}
+  aside strong{display:block;color:var(--text)}
+  .directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .directory a{display:flex;flex-direction:column;padding:1.35rem;border-radius:12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--muted)}
+  .directory a:hover{border-color:var(--mint);background:#11242d}
+  .row{font:.8rem var(--mono);gap:.4rem}
+  h2{font-size:1.75rem;color:var(--text);margin:1.2rem 0 .95rem;flex:1}
+  .base{display:flex;align-items:baseline;justify-content:space-between;font-size:.91rem;gap:1rem}
+  .base span:last-child{color:var(--mint);font-size:1.2rem}
+  @media(max-width:990px){.directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:660px){.directory{grid-template-columns:minmax(0,1fr)}.directory a{padding:1.1rem}h2{margin:.9rem 0 .45rem}}
+</style>

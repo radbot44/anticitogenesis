@@ -1,0 +1,69 @@
+---
+import {SITE_ORIGIN} from '../consts';
+import {citation, downloads} from '../utils/citations.mjs';
+import '../styles/investigation-print.css';
+const {story}=Astro.props;
+const {text, url}=citation(story, Astro.site ?? SITE_ORIGIN);
+---
+<div class="share">
+  <div class="tools">
+    <button type="button" data-copy-value={url}>Copy link</button>
+    <button type="button" data-copy-value={text} data-feedback="Citation copied">Copy citation</button>
+    <button type="button" data-print>Print</button>
+    <details>
+      <summary>Download</summary>
+      <div class="formats">
+        {downloads.map(file=>
+          <a href={story.href+file.name} download={story.ledger.slug+'.'+file.name.split('.')[1]}>{file.label}</a>)}
+      </div>
+    </details>
+  </div>
+  <div class="receipt" role="status" aria-live="polite"></div>
+  <div class="print-reference">{text}</div>
+</div>
+<script>
+  const receipt=document.querySelector<HTMLElement>('.share .receipt')!;
+  let timer:number;
+  for(const button of document.querySelectorAll<HTMLButtonElement>('[data-copy-value]')) {
+    button.onclick=async()=>{
+      const value=button.dataset.copyValue!;
+      try {
+        await navigator.clipboard.writeText(value);
+        window.clearTimeout(timer);
+        receipt.textContent=button.dataset.feedback || 'Link copied';
+        timer=window.setTimeout(()=>receipt.textContent='',2000);
+      } catch {
+        window.prompt('Copy this text',value);
+      }
+    };
+  }
+  const menu=document.querySelector<HTMLDetailsElement>('.share details')!;
+  document.addEventListener('click', e=>{
+    if(!menu.contains(e.target as Node) || (e.target as Element).closest('a')) menu.open=false;
+  });
+  menu.addEventListener('keydown', e=>{
+    if(e.key==='Escape'){
+      menu.open=false;
+      menu.querySelector('summary')!.focus();
+    }
+  });
+  menu.addEventListener('focusout', e=>{
+    if(e.relatedTarget && !menu.contains(e.relatedTarget as Node)) menu.open=false;
+  });
+  document.querySelector<HTMLButtonElement>('[data-print]')!.onclick=()=>window.print();
+</script>
+<style>
+ .tools{display:flex;flex-wrap:wrap;align-items:center;gap:4px 1.15rem;margin-top:12px;font-size:.9rem}
+ .tools button,summary{color:var(--mint);font-weight:600;min-height:40px;line-height:40px}
+ .tools button:hover,summary:hover{text-decoration:underline;text-underline-offset:.2em}
+ details{position:relative}
+ summary{list-style:none}
+ summary::-webkit-details-marker{display:none}
+ summary:after{content:' ↓'}
+ .formats{position:absolute;z-index:5;top:100%;right:0;background:var(--panel);border:1px solid #40536b;border-radius:10px;padding:5px;box-shadow:0 15px 27px #0005;min-width:10.5rem}
+ .formats a{display:block;color:var(--text);padding:.6rem .8rem;text-decoration:none}
+ .formats a:hover{background:var(--line);border-radius:6px}
+ .receipt:not(:empty){position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);background:var(--mint);color:var(--bg);box-shadow:0 8px 32px #0006;padding:.55rem 1.2rem;border-radius:2rem;z-index:200;font-size:.91rem;font-weight:650;pointer-events:none;white-space:nowrap}
+ .print-reference{display:none}
+ @media(max-width:480px){.tools{gap:0 .8rem}.formats{position:static;box-shadow:none}details[open]{flex-basis:100%}}
+</style>

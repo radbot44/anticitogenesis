@@ -1,0 +1,60 @@
+---
+import {execFileSync} from 'node:child_process';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {dataset} from '../../../scripts/dataset.mjs';
+import {REPO_URL,SITE_ORIGIN} from '../../consts';
+import snapshot from '../../../public/observations.json';
+
+const {file,version,digest,cases,entries}=dataset();
+const url=new URL('/data/'+file,Astro.site??SITE_ORIGIN).href;
+const description='Download Wikipedia citation investigations and the complete audit catalog, including inconclusive findings and excluded leads.';
+let commit='';
+try {
+  const git=(...args:string[])=>execFileSync('git',args,{encoding:'utf8'}).trim();
+  if(!git('status','--porcelain','--','public/ledgers','public/packs','src/editorial','src/utils/editorial.mjs','scripts/dataset.mjs'))
+    commit=git('rev-parse','HEAD');
+} catch { commit=process.env.CF_PAGES_COMMIT_SHA || process.env.WORKERS_CI_COMMIT_SHA || ''; }
+---
+<BaseLayout title="Research data" description={description} schema={{
+  '@type':'Dataset', name:'Anticitogenesis citation investigations', version,
+  license:'https://creativecommons.org/licenses/by/4.0/', creator:{'@type':'Organization',name:'Anticitogenesis'},
+  distribution:{'@type':'DataDownload',contentUrl:url,encodingFormat:'application/json'}
+}}>
+  <section class="page-intro">
+    <span class="eyebrow">Research archive</span>
+    <h1>Research data</h1>
+    <p>{description}</p>
+  </section>
+  <section class="download">
+    <span class="eyebrow">{version}</span>
+    <h2>{entries} checked claims · {cases} case records</h2>
+    <p>Each investigation includes revision IDs, source links, quotations and the basis for its finding. Match a catalog entry’s <code>monograph_slug</code> to the ledger’s <code>slug</code>. The <code>mergedInto</code> map links companion IDs to the investigation that covers them.</p>
+    <div class="actions">
+      <a class="btn primary" download href={'/data/'+file}>Download JSON ↓</a>
+      <a class="btn" download href="/data/SHA256SUMS.txt">SHA-256 file ↓</a>
+      {commit && <a class="more" href={REPO_URL+'/archive/'+commit+'.zip'}>Permanent source snapshot ↓</a>}
+    </div>
+    <small>SHA-256</small><code class="digest">{digest}</code>
+  </section>
+  <div class="notes">
+    <section><h2>Cite this edition</h2>
+      <p>Anticitogenesis. <em>Wikipedia citation investigations.</em> {version}. <a href={commit?REPO_URL+'/tree/'+commit:url}>Dataset</a>.</p>
+      <p>Keep the download and checksum together. The site serves the current edition. The version changes with the research. To reproduce this edition, run <code>node scripts/dataset.mjs</code> in the corresponding <a href={REPO_URL+(commit?'/tree/'+commit:'')}>source tree</a>.</p>
+      <p>Original data and prose use <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Wikipedia excerpts retain their attribution and share-alike terms. Follow revision links for credits.</p>
+    </section>
+    <section><h2>Follow the checks</h2>
+      <p>Wikipedia references can change after publication. The separate <a href="/observations.json">observation snapshot</a> was checked on {snapshot.checked_at.slice(0,10)} UTC. Match both case ID and evidence fingerprint before using a status.</p>
+      <p><a href="/methodology/">Read the method →</a> · <a href="/changes/">Browse changes →</a></p>
+      <p><a href="/rss.xml">Investigations RSS</a> · <a href="/changes/rss.xml">Changes RSS</a></p>
+    </section>
+  </div>
+</BaseLayout>
+<style>
+ .download{border:1px solid var(--line);border-radius:14px;padding:clamp(1.25rem,4vw,3rem);background:var(--panel)}
+ .download h2{margin:.8rem 0}.download p{max-width:75ch}
+ .actions{margin-block:1.6rem}
+ .digest{display:block;font-size:.88rem;color:var(--mint)}
+ .notes{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:3rem}
+ p,small{color:#bfcede}.notes p{margin-top:1rem}
+ @media(max-width:700px){.notes{grid-template-columns:minmax(0,1fr)}}
+</style>
