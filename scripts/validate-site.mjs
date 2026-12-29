@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { load as jsYamlLoad } from 'js-yaml';
+import { editorial } from '../src/utils/editorial.mjs';
 import { caseDates } from './chronology.mjs';
 import { validatePacks } from './validate-packs.mjs';
 
@@ -203,6 +204,7 @@ export function validateSite(rootDir = ROOT) {
 
   }
 
+  try { editorial(rootDir, seen); } catch (err) { errors.push(err.message); }
   return {
     ok: errors.length === 0,
     errors,

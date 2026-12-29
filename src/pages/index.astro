@@ -1,329 +1,96 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FeaturedLoop from '../components/FeaturedLoop.astro';
-import { humanizeVerdict } from '../utils/sequencing';
-import { statusLabels } from '../utils/observations.mjs';
-import { getHomeCases, getHomeStats } from '../utils/home-cases';
-
-const cases = await getHomeCases();
-const {
-  fixedOnWikipedia: fixedCount,
-  stillLiveOnWikipedia: stillLiveCount,
-  resolvedPreAudit: preFixedCount,
-  checkedAt, needsConfirmation, taggedOnWikipedia, noReturn,
-  certifiedCases,
-  echoCases,
-  circularLoops: circularTotal,
-  negativeControls,
-  claimsChecked,
-} = getHomeStats(cases);
+import StoryCard from '../components/StoryCard.astro';
+import Surprise from '../components/Surprise.astro';
+import {getHomeCases,getHomeStats} from '../utils/home-cases';
+import {eligible,isLoop} from '../utils/editorial.mjs';
+const stories=await getHomeCases();
+const stats=getHomeStats(stories);
+const featured=eligible(stories);
+const popular=['CASE-0177','CASE-0024','CASE-0129'].map(id=>stories.find(s=>s.caseId===id && s.edited && isLoop(s.verdict))).filter(Boolean);
+const picks=[...popular,...stories.filter(s=>!popular.includes(s)&&isLoop(s.verdict))].slice(0,3);
+const collections=[
+  ['Public figures','collection=Public%20figures'],['Organizations & groups','collection=Organizations%20%26%20groups'],
+  ['Games','subject=Games'],['History','subject=History'],['Music','subject=Music'],['Film & TV','subject=Film%20%26%20TV'],['Names & identities','pattern=Names%20%26%20identities'],
+  ['Surprising numbers','pattern=Numbers'],['Longest trails','sort=duration'],['Recent removals','sort=removed&status=FIXED'],
+  ['Mismatched footnotes','finding=TRAP_F_PARTIAL_OR_DRIFTED_REF'],['Inconclusive cases','finding=NEEDS_REVIEW']
+];
 ---
-<BaseLayout title="Wikipedia Circular Citation Tracker">
-  <section class="hero">
-    <div class="hero-split">
-      <div class="hero-copy">
-        <span class="badge badge-a">OPEN WIKIPEDIA CITATION AUDIT</span>
-        <h1>Every claim has an ancestor.</h1>
-        <p>
-          Someone drops an unsourced claim into Wikipedia. Years later, a blog, book, or reporter repeats it as fact&mdash;and someone else cites that piece right back onto Wikipedia as &ldquo;proof.&rdquo; We trace those loops down to the exact edit that started them and link to the revisions so readers can inspect the evidence.
-        </p>
-
-        <div class="hero-cta-row">
-          <a href="#cases" class="btn fl-btn-primary" data-jump-status="ALL">
-            Browse {cases.length} cases &darr;
-          </a>
-          <a href="#cases" class="btn" data-jump-status="LIVE">
-            Citation present ({stillLiveCount})
-          </a>
-          <a href="/methodology/" class="hero-text-link">How we verify &rarr;</a>
-        </div>
-
-        <div class="atcg-inline-key" aria-label="ATCG sequence color key">
-          <span><i class="yt-dot yt-a"></i><strong>A</strong> Unsourced edit</span>
-          <span><i class="yt-dot yt-c"></i><strong>C</strong> Outside copy</span>
-          <span><i class="yt-dot yt-g"></i><strong>G</strong> Mutation</span>
-          <span><i class="yt-dot yt-t"></i><strong>T</strong> Cited back</span>
-        </div>
+<BaseLayout title="Tracing circular citations on Wikipedia">
+  <section class="lead">
+    <div class="intro">
+      <div class="eyebrow">Wikipedia / Circular reporting</div>
+      <h1>Every claim<br/>has <em>an ancestor.</em></h1>
+      <p>A claim appears on Wikipedia. A writer repeats it. Then Wikipedia cites the writer as proof. Follow the edits that bring a story full circle.</p>
+      <div class="actions">
+        <a class="btn primary" href="/cases/">Browse cases →</a>
+        <Surprise stories={stories}/>
       </div>
-
-      <FeaturedLoop />
+      <a href="/methodology/" class="method">See how a citation loop works ↗</a>
     </div>
-
-    <div class="kpi-grid" aria-label="Audit totals and case breakdown">
-      <a href="/packs/" class="kpi-card kpi-c kpi-link">
-        <div class="kpi-val">{claimsChecked}</div>
-        <div class="kpi-lbl">Claims Checked &nearr;</div>
-        <div class="kpi-sub">Audit log incl. {negativeControls} excluded leads</div>
-      </a>
-      <a href="#cases" class="kpi-card kpi-g kpi-link" data-jump-status="ALL">
-        <div class="kpi-val">{cases.length}</div>
-        <div class="kpi-lbl">Cases Published</div>
-        <div class="kpi-sub">Full case files ({circularTotal} total loops logged)</div>
-      </a>
-      <a href="#cases" class="kpi-card kpi-t kpi-link" data-jump-status="LIVE">
-        <div class="kpi-val">{stillLiveCount}</div>
-        <div class="kpi-lbl">Citations Present</div>
-        <div class="kpi-sub">{taggedOnWikipedia} tagged · {needsConfirmation} need confirmation</div>
-      </a>
-      <a
-        href="#cases"
-        class="kpi-card kpi-a kpi-link"
-        data-jump-status="FIXED"
-        title={`${fixedCount} cleaned up after Anticitogenesis audit; ${preFixedCount} earlier cases were already cleaned up on Wikipedia before our audit`}
-      >
-        <div class="kpi-val">{fixedCount}</div>
-        <div class="kpi-lbl">Fixed After Audit</div>
-        <div class="kpi-sub">+{preFixedCount} prior Wiki cleanups archived separately</div>
-      </a>
-    </div>
+    {featured.length>0 && <FeaturedLoop stories={featured}/>}
   </section>
-
-  <section class="section" id="cases">
-    <div class="section-head">
-      <h2>Published Cases</h2>
-      <span id="case-visible-count" class="mono" role="status" style="color:var(--muted);">
-        Showing {cases.length} of {cases.length} cases
-      </span>
-    </div>
-
-    <p class="mono">Wikipedia checked {checkedAt.slice(0,10)} UTC. Presence describes the citation at that check. A wording match alone cannot establish copying.</p>
-    <div class="archive-controls">
-      <div class="archive-search-row">
-        <input
-          id="case-search"
-          class="home-search"
-          type="search"
-          placeholder="Search Wikipedia article, publisher, or claim…"
-          aria-label="Search published cases"
-        />
-        <button id="case-reset-btn" class="btn archive-reset" type="button" hidden>
-          Reset filters
-        </button>
-      </div>
-
-      <div class="filter-groups">
-        <div class="filter-group" role="group" aria-label="Filter by Wikipedia cleanup status">
-          <span class="filter-group-lbl mono">Status</span>
-          <div class="filter-pills" id="status-filter-bar">
-            <button class="btn btn-sm active" type="button" aria-pressed="true" data-sfilter="ALL">
-              All ({cases.length})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="LIVE">
-              Present ({stillLiveCount})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="TAGGED">
-              Tagged ({taggedOnWikipedia})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="UNCERTAIN">
-              Needs confirmation ({needsConfirmation})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="NO_RETURN">
-              No return ({noReturn})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="FIXED">
-              Fixed ({fixedCount})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-sfilter="PRE_FIXED">
-              Prior Cleanup ({preFixedCount})
-            </button>
-          </div>
-        </div>
-
-        <div class="filter-group" role="group" aria-label="Filter by type of circular evidence">
-          <span class="filter-group-lbl mono">Evidence</span>
-          <div class="filter-pills" id="evidence-filter-bar">
-            <button class="btn btn-sm active" type="button" aria-pressed="true" data-efilter="ALL">
-              All ({cases.length})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-efilter="CERTIFIED">
-              Certified Citogenesis ({certifiedCases})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-efilter="ECHO">
-              Circular Echo ({echoCases})
-            </button>
-            <button class="btn btn-sm" type="button" aria-pressed="false" data-efilter="OTHER">
-              Other findings ({cases.length - certifiedCases - echoCases})
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-grid" id="case-grid">
-      {cases.map(({ entry, ledger, t0Year, t1Year, t2Year, publisher, t3, wikiStatus }) => {
-        const isCertified = entry.data.verdict === 'CERTIFIED_CITOGENESIS';
-        return (
-          <article
-            class="case-card"
-            data-search={`${ledger.wikipedia_article} ${publisher} ${ledger.claim_text} ${entry.data.title} ${entry.data.subtitle} ${entry.data.summary}`}
-            data-status={wikiStatus}
-            data-verdict={isCertified ? 'CERTIFIED' : entry.data.verdict === 'CIRCULAR_TEXTUAL_ECHO' ? 'ECHO' : 'OTHER'}
-          >
-            <div class="case-card-top">
-              <h3 class="case-card-title">
-                <a href={`/cases/${entry.data.ledgerSlug}/`}>{ledger.wikipedia_article}</a>
-              </h3>
-              {wikiStatus === 'FIXED' && t3 ? (
-                <a
-                  href={t3.diff_url}
-                  rel="noopener noreferrer"
-                  class="status-fixed"
-                  title={`Cleaned up on Wikipedia after audit in oldid=${t3.revid}`}
-                >
-                  &#10003; Fixed
-                </a>
-              ) : wikiStatus === 'PRE_FIXED' && t3 ? (
-                <a
-                  href={t3.diff_url}
-                  rel="noopener noreferrer"
-                  class="status-prefixed"
-                  title={`Already cleaned up on Wikipedia prior to audit in oldid=${t3.revid} (${t3.timestamp.slice(0, 10)})`}
-                >
-                  Prior Cleanup
-                </a>
-              ) : (
-                <span class={['UNCERTAIN', 'NO_RETURN'].includes(wikiStatus) ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
-              )}
-            </div>
-
-            <p class="case-card-summary">{entry.data.subtitle}</p>
-
-            <div class="case-card-meta">
-              <div
-                class="year-trail"
-                title={`Wikipedia ${t0Year} · ${publisher} · ${t1Year}`}
-              >
-                <span class="yt-node"><i class="yt-dot yt-a"></i>{t0Year}</span>
-                <span class="yt-arrow">&rarr;</span>
-                <span class="yt-node"><i class="yt-dot yt-c"></i>{t1Year}</span>
-                {t2Year && <>
-                <span class="yt-arrow">&rarr;</span>
-                <span class="yt-node"><i class="yt-dot yt-t"></i>{t2Year}</span>
-                </>}
-                <span class="yt-lag">{ledger.timeline.lag_years_t0_to_t1 == null ? '—' : ledger.timeline.lag_years_t0_to_t1.toFixed(1) + 'y'}</span>
-              </div>
-              <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
-                {humanizeVerdict(entry.data.verdict)}
-              </span>
-            </div>
-
-            <div class="case-card-foot">
-              <a href={`/cases/${entry.data.ledgerSlug}/`}>See the receipts &rarr;</a>
-              <div class="case-card-foot-right">
-                {wikiStatus === 'FIXED' && t3 ? (
-                  <a href={t3.diff_url} rel="noopener noreferrer" class="mono" style="color:var(--base-a);font-size:0.78rem;">
-                    Cleanup diff &nearr;
-                  </a>
-                ) : wikiStatus === 'PRE_FIXED' && t3 ? (
-                  <a href={t3.diff_url} rel="noopener noreferrer" class="mono" style="color:var(--muted);font-size:0.78rem;">
-                    Prior diff &nearr;
-                  </a>
-                ) : (
-                  <a href={`/cases/${entry.data.ledgerSlug}/#paper-trail`} class="mono" style="color:var(--muted);font-size:0.78rem;">
-                    Paper trail
-                  </a>
-                )}
-                <span class="case-card-id mono">{entry.data.caseId}</span>
-              </div>
-            </div>
-          </article>
-        );
-      })}
-    </div>
-    <p id="case-no-results" hidden>No cases match your search and active filters.</p>
+  <div class="totals">
+    {[[stats.claimsChecked,'Claims checked','/packs/'],[stories.length,'Investigations','/cases/'],
+      [stats.circularLoops,'Documented loops','/packs/?collection=loops'],
+      [stats.fixedOnWikipedia,'Removed after audit','/cases/?status=FIXED&sort=removed']].map(([count,label,url])=>
+        <a href={String(url)}><strong>{count}</strong> {label}</a>)}
+  </div>
+  <section class="section" id="stories">
+    <div class="row"><h2>Stories to start with</h2><a class="more" href="/cases/">All investigations →</a></div>
+    <div class="story-grid">{picks.map(story=><StoryCard story={story}/>)}</div>
   </section>
-
-  <script is:inline>
-    (() => {
-      const sBtns = Array.from(document.querySelectorAll('#status-filter-bar button'));
-      const eBtns = Array.from(document.querySelectorAll('#evidence-filter-bar button'));
-      const jumpLinks = Array.from(document.querySelectorAll('[data-jump-status]'));
-      const cSearch = document.getElementById('case-search');
-      const resetBtn = document.getElementById('case-reset-btn');
-      const cCount = document.getElementById('case-visible-count');
-      const emptyResults = document.getElementById('case-no-results');
-      const cards = Array.from(document.querySelectorAll('#case-grid .case-card'));
-      const totalCases = cards.length;
-      const searchText = cards.map((card) =>
-        `${card.dataset.search || ''} ${card.textContent || ''}`.toLowerCase()
-      );
-
-      let activeStatus = 'ALL';
-      let activeEvidence = 'ALL';
-
-      function syncButtons() {
-        sBtns.forEach((b) => {
-          const on = (b.getAttribute('data-sfilter') || 'ALL') === activeStatus;
-          b.classList.toggle('active', on);
-          b.setAttribute('aria-pressed', String(on));
-        });
-        eBtns.forEach((b) => {
-          const on = (b.getAttribute('data-efilter') || 'ALL') === activeEvidence;
-          b.classList.toggle('active', on);
-          b.setAttribute('aria-pressed', String(on));
-        });
-      }
-
-      function filterCases() {
-        const q = (cSearch?.value || '').trim().toLowerCase();
-        let shown = 0;
-        for (const [i, card] of cards.entries()) {
-          const st = card.getAttribute('data-status');
-          const vd = card.getAttribute('data-verdict');
-          const matchStatus = activeStatus === 'ALL' || st === activeStatus || (activeStatus === 'LIVE' && st === 'TAGGED');
-          const matchEvidence = activeEvidence === 'ALL' || vd === activeEvidence;
-          const matchText = !q || searchText[i].includes(q);
-          const vis = matchStatus && matchEvidence && matchText;
-          card.hidden = !vis;
-          if (vis) shown++;
-        }
-        const isFiltered = activeStatus !== 'ALL' || activeEvidence !== 'ALL' || q.length > 0;
-        if (resetBtn) resetBtn.hidden = !isFiltered;
-        if (cCount) {
-          cCount.textContent = isFiltered
-            ? `Showing ${shown} of ${totalCases} cases`
-            : `Showing ${totalCases} of ${totalCases} cases`;
-        }
-        if (emptyResults) emptyResults.hidden = shown !== 0;
-      }
-
-      sBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          activeStatus = btn.getAttribute('data-sfilter') || 'ALL';
-          syncButtons();
-          filterCases();
-        });
-      });
-
-      eBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          activeEvidence = btn.getAttribute('data-efilter') || 'ALL';
-          syncButtons();
-          filterCases();
-        });
-      });
-
-      jumpLinks.forEach((link) => {
-        link.addEventListener('click', () => {
-          const targetStatus = link.getAttribute('data-jump-status') || 'ALL';
-          activeStatus = targetStatus;
-          activeEvidence = 'ALL';
-          if (cSearch) cSearch.value = '';
-          syncButtons();
-          filterCases();
-        });
-      });
-
-      resetBtn?.addEventListener('click', () => {
-        activeStatus = 'ALL';
-        activeEvidence = 'ALL';
-        if (cSearch) cSearch.value = '';
-        syncButtons();
-        filterCases();
-        cSearch?.focus();
-      });
-
-      cSearch?.addEventListener('input', filterCases);
-    })();
-  </script>
+  <section class="section">
+    <div class="row"><h2>Explore the collection</h2><a class="more" href="/packs/">Full audit log →</a></div>
+    <div class="collections">{collections.map(([label,query])=><a href={'/cases/?'+query}>{label}<span>↗</span></a>)}</div>
+  </section>
+  <section class="section recent">
+    <div><h2>New investigations</h2><p>From the latest additions to the archive.</p></div>
+    <div>{[...stories].sort((a,b)=>+b.pubDate-+a.pubDate || b.caseId.localeCompare(a.caseId)).slice(0,4).map(s=>
+      <a href={s.href}><span class="eyebrow">{s.subject}</span><span>{s.title}</span><span>→</span></a>)}</div>
+  </section>
 </BaseLayout>
+<script>
+ if(location.hash==='#cases') location.replace('/cases/'+location.search);
+</script>
+<style>
+ .lead{display:grid;grid-template-columns:.97fr 1.03fr;align-items:center;gap:clamp(32px,5vw,85px);padding-block:clamp(40px,4.5vw,72px)}
+ .intro>.eyebrow{display:flex;align-items:center;gap:12px}
+ .intro>.eyebrow:before{content:'';width:28px;height:1px;background:currentColor}
+ h1{font-size:clamp(3.8rem,6.25vw,5.55rem);letter-spacing:-.055em;line-height:.99;font-weight:480;margin:30px 0 18px;text-wrap:initial}
+ h1 em{color:var(--mint);font-weight:430}
+ .intro p{max-width:43ch;font-size:clamp(1.08rem,1.45vw,1.23rem);line-height:1.6;color:#c2cede}
+ .actions{margin:29px 0 18px}
+ .method{font-size:.9rem;color:var(--muted);text-decoration:none}
+ .method:hover{color:var(--mint)}
+ .totals{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);padding:24px 0}
+ .totals a{display:flex;justify-content:center;align-items:center;gap:.75rem;color:var(--muted);font-size:.92rem;text-decoration:none;border-right:1px solid var(--line)}
+ .totals strong{font:500 2.1rem/1 var(--serif);color:var(--text);padding-top:4px}
+ .totals a:last-child{border:0}
+ .totals a:hover strong,.recent a:hover,.collections a:hover{color:var(--mint)}
+ .collections{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+ .collections a,.recent a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--text);gap:12px;padding:18px;border:1px solid var(--line);border-radius:8px}
+ .collections a span,.recent a span:last-child{color:var(--mint)}
+ .recent{display:grid;grid-template-columns:1fr 1.5fr;gap:28px}
+ .recent p{color:var(--muted)}
+ .recent a{padding:16px 0;border:0;border-radius:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:105px 1fr auto}
+ @media(max-width:960px){
+   .lead{grid-template-columns:1fr;max-width:690px;margin:auto}
+   .intro p{max-width:55ch}
+   .totals a{flex-direction:column;gap:5px;text-align:center}
+   .collections{grid-template-columns:repeat(2,1fr)}
+   .recent{grid-template-columns:1fr}
+ }
+ @media(max-width:610px){
+   .lead{padding-block:32px}
+   h1{font-size:clamp(2.9rem,12vw,4.2rem);margin:22px 0 13px}
+   .actions{gap:8px;margin:22px 0 14px}
+   .actions :global(.btn){padding-inline:12px;font-size:.84rem}
+   .totals{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+   .totals a:nth-child(2){border:0}
+   .collections a{padding:12px;font-size:.86rem}
+   .recent a{grid-template-columns:1fr auto}
+   .recent .eyebrow{grid-column:1/-1}
+ }
+</style>

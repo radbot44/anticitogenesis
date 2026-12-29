@@ -5,7 +5,7 @@ import { getHomeCases, getHomeStats } from '../utils/home-cases';
 export const GET: APIRoute = async ({ site }) => {
   const cases = await getHomeCases();
   const latestCases = cases
-    .map(({ entry }) => entry.data)
+    .map(({ entry, title, summary }) => ({ ...entry.data, title, summary }))
     .sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf() || b.caseId.localeCompare(a.caseId))
     .slice(0, 3)
     .map((entry) => ({

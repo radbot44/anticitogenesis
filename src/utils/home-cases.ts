@@ -4,7 +4,15 @@ import { getCollection } from 'astro:content';
 import catalog from '../../public/packs/catalog.min.json';
 
 import snapshot from '../../public/observations.json';
+import { editorial, sourceDomain } from './editorial.mjs';
 import { observation } from './observations.mjs';
+
+const copy = editorial(process.cwd());
+
+export function publication(entry: any) {
+  const row = copy.get(entry.data.caseId);
+  return { ...entry.data, title: row?.headline ?? entry.data.title, summary: row?.teaser ?? entry.data.summary };
+}
 
 export const wikiObservation = (ledger: any) => observation(ledger, snapshot);
 
@@ -14,8 +22,16 @@ export async function getHomeCases() {
     const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
     const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
     const tl = ledger.timeline;
+    const row = copy.get(ledger.case_id);
     return {
       entry,
+      ...publication(entry),
+      edited: Boolean(row),
+      collections: row?.collections ?? [],
+      subject: row?.subject ?? 'Other',
+      pattern: row?.pattern ?? 'Other',
+      domain: sourceDomain(tl.t1_external_source.url),
+      href: '/cases/' + ledger.slug + '/',
       ledger,
       t0Year: tl.t0_origin.timestamp.slice(0, 4),
       t1Year: tl.t1_external_source.verified_true_pub_date_iso?.slice(0, 4) ?? 'Undated',
@@ -42,6 +58,8 @@ export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {
     trap_f_hygiene_flags,
   } = catalog.counts;
   return {
+    inconclusive: catalog.counts.needs_review,
+    openEchoes: catalog.counts.stage_1_open_echo,
     publishedCases: cases.length,
     noReturn,
     liveAtAuditCases: cases.filter(c => c.ledger.timeline.t2_launder_attachment && c.ledger.timeline.t3_remediation?.status !== 'RESOLVED_PRE_AUDIT').length,

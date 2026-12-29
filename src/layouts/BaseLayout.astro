@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import HelixGlyph from '../components/HelixGlyph.astro';
+import PreviewLayer from '../components/PreviewLayer.astro';
 import AtcgLogo from '../components/AtcgLogo.astro';
 import { SITE_TITLE, SITE_TAGLINE, SITE_ORIGIN, REPO_URL } from '../consts';
 
@@ -46,32 +48,22 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
     <meta name="twitter:image" content={ogImageUrl} />
   </head>
   <body>
+    <HelixGlyph />
+    <a href="#main" class="skip">Skip to content</a>
     <header class="topbar">
       <div class="wrap topbar-inner">
         <a href="/" class="brand">
-          <AtcgLogo />
+          <AtcgLogo showSub={false} />
         </a>
         <nav class="navlinks" aria-label="Primary">
-          <a href="/" class={pathname === '/' || pathname.startsWith('/cases') ? 'active' : ''}>Cases</a>
-          <a href="/packs/" class={pathname.startsWith('/packs') ? 'active' : ''}>
-            <span class="nav-lbl-full">All Checked Claims</span>
-            <span class="nav-lbl-short">Audit Log</span>
-          </a>
-          <a href="/methodology/" class={`nav-desktop-item ${pathname.startsWith('/methodology') ? 'active' : ''}`}>How It Works</a>
-          <a href="/rss.xml" class="nav-desktop-item">RSS</a>
-          <a href={REPO_URL} class="nav-desktop-item" rel="noopener noreferrer">GitHub</a>
-          <details class="nav-more">
-            <summary class="nav-more-btn">More</summary>
-            <div class="nav-more-menu">
-              <a href="/methodology/" class={pathname.startsWith('/methodology') ? 'active' : ''}>How It Works</a>
-              <a href="/rss.xml">RSS Feed</a>
-              <a href={REPO_URL} rel="noopener noreferrer">GitHub &nearr;</a>
-            </div>
-          </details>
+          <a href="/" class:list={{active:pathname==='/'}}>Home</a>
+          <a href="/cases/" class:list={{active:pathname.startsWith('/cases/')}}>Investigations</a>
+          <a href="/packs/" class:list={{active:pathname.startsWith('/packs/')}}>Audit log</a>
+          <a href="/methodology/" class:list={{active:pathname.startsWith('/methodology/')}}>How it works</a>
         </nav>
       </div>
     </header>
-    <main class="wrap">
+    <main class="wrap" id="main">
       <slot />
     </main>
     <footer class="site-footer">
@@ -89,5 +81,6 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
         </div>
       </div>
     </footer>
+    <PreviewLayer />
   </body>
 </html>

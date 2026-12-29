@@ -1,136 +1,199 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Filters from '../../components/Filters.astro';
 import { humanizeVerdict } from '../../utils/sequencing';
+import { isLoop, sourceDomain } from '../../utils/editorial.mjs';
+import { getHomeCases } from '../../utils/home-cases';
+import { revision } from '../../utils/evidence.mjs';
 import catalog from '../../../public/packs/catalog.min.json';
+
+const cases = new Map((await getHomeCases()).map(story => [story.ledger.slug, story]));
+const labels: Record<string, string> = {
+  TRAP_B_LIVE_EVENT_LAG: 'Reporting delay',
+  TRAP_C1_CMS_REDATE: 'Updated publication date',
+  TRAP_C2_EVERGREEN_ACCESS_DATE: 'Access date only',
+  TRAP_C3_WAYBACK_DATE_POISON: 'Archive date only',
+  TRAP_E_ANCHOR_COLLISION: 'Ambiguous wording',
+};
+const finding = (code: string) => labels[code] || humanizeVerdict(code);
+const entries = catalog.entries.map(record => ({
+  ...record,
+  domain: sourceDomain(record.t1_url),
+  story: record.monograph_slug ? cases.get(record.monograph_slug) : undefined,
+}));
+const options = (key: 'verdict' | 'domain', label = (s: string) => s) => {
+  const counts = new Map<string, number>();
+  for (const row of entries) {
+    const value = row[key];
+    if (value) counts.set(value, (counts.get(value) ?? 0) + 1);
+  }
+  return [...counts].map(([value, count]) => ({value, label: label(value) + ' (' + count + ')'}))
+    .sort((a,b) => a.label.localeCompare(b.label, 'en'));
+};
+const fields = [
+  {key:'collection',label:'All records',options:[
+    {value:'loops',label:'Documented loops'},
+    {value:'other',label:'Other outcomes'}
+  ]},
+  {key:'finding', label:'All findings', options:options('verdict', finding)},
+  {key:'domain', label:'All source domains', options:options('domain')},
+];
+const sorts = [
+  {value:'id', label:'Claim ID'},
+  {value:'date', label:'Latest Wikipedia edit', desc:true},
+  {value:'origin', label:'Earliest Wikipedia edit'},
+  {value:'source', label:'Newest publication', desc:true},
+  {value:'gap', label:'Longest interval', desc:true},
+];
+
+// Preserve partial dates as such in the display. Padded zeros are sorting keys only.
+const order = (date: string | null) => date ? Number(date.replaceAll('-', '').padEnd(8, '0')) : 0;
+const dateText = (date: string | null) => {
+  if (!date) return 'Date unverified';
+  if (date.length === 4) return date;
+  return new Date(date).toLocaleDateString('en-GB', {
+    day: date.length === 10 ? 'numeric' : undefined, month:'short', year:'numeric', timeZone:'UTC'
+  });
+};
+const interval = (years: number | null) => years == null ? null :
+  years === 0 ? 'Less than two days apart' :
+  Math.abs(years) + (Math.abs(years) === 1 ? ' year ' : ' years ') + (years < 0 ? 'before' : 'after') + ' the Wikipedia edit';
+const diff = (id: number) => revision(id) + '&diff=prev';
+const counts = catalog.counts;
 ---
-<BaseLayout title="All Checked Claims">
-  <section class="hero" style="padding-bottom:1.5rem;">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-      <span class="badge badge-c">PUBLIC AUDIT LOG · {catalog.total_entries} CLAIMS CHECKED</span>
-      <a href="/packs/catalog.min.json" class="mono">Download JSON &nearr;</a>
+<BaseLayout title="Citation audit log" description="Browse all checked Wikipedia claims, compare the source dates and follow the individual edits behind each finding.">
+  <section class="page-intro">
+    <div class="audit-kicker">
+      <span class="eyebrow">{catalog.total_entries} claims checked</span>
+      <a href="/packs/catalog.min.json" download>Download JSON ↓</a>
     </div>
-    <h1>Every Claim We&rsquo;ve Checked</h1>
-    <p>
-      We log our dead ends alongside the real catches. Whenever an older Wikipedia claim turns out to be backed by real historical sources—just paired with a lazy modern link—we record it here too so nobody wastes time re-investigating it.
-    </p>
-
-    <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;margin-top:1.25rem;">
-      <input
-        id="pack-search"
-        type="search"
-        placeholder="Filter by Wikipedia article, publisher, ID, or claim…"
-        aria-label="Search pack entries"
-        style="background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:0.48rem 0.85rem;font-size:0.88rem;min-width:280px;flex:1;max-width:440px;"
-      />
-      <span id="visible-count" class="mono" style="color:var(--muted);">
-        Showing {catalog.total_entries} of {catalog.total_entries}
-      </span>
-    </div>
-
-    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.85rem;" id="filter-bar">
-      <button class="btn active" data-filter="ALL">All Checked ({catalog.total_entries})</button>
-      <button class="btn" data-filter="CIRCULAR">Recorded loops ({catalog.counts.certified_citogenesis + catalog.counts.circular_textual_echo})</button>
-      <button class="btn" data-filter="OPEN_ECHO">Open Echoes ({catalog.counts.stage_1_open_echo})</button>
-      <button class="btn" data-filter="TRAP_F">Mismatched Footnotes ({catalog.counts.trap_f_hygiene_flags})</button>
-      <button class="btn" data-filter="REVIEW">Inconclusive ({catalog.counts.needs_review})</button>
-      <button class="btn" data-filter="NEG">Excluded leads ({catalog.counts.negative_controls})</button>
+    <h1>Citation audit log</h1>
+    <p>Open any claim to inspect the Wikipedia edits and the outside source. Alongside {counts.certified_citogenesis + counts.circular_textual_echo} recorded loops, the log includes {counts.negative_controls} excluded leads and {counts.needs_review} inconclusive findings.</p>
+  </section>
+  <section data-browser aria-label="Browse checked claims">
+    <Filters placeholder="Search claims, sources or IDs" fields={fields} sorts={sorts} />
+    <div data-list>
+      {entries.map(e => {
+        const { story } = e;
+        const history = story?.ledger.review_history ?? e.review_history ?? [];
+        const origin = order(e.t0_date);
+        const tone = isLoop(e.verdict) ? 'confirmed' : e.verdict === 'NEEDS_REVIEW' ? 'unclear' :
+          e.verdict === 'STAGE_1_OPEN_ECHO' ? 'open' : 'other';
+        const search = [e.cito_id, story?.ledger.case_id, story?.title, e.wikipedia_article, e.claim_text,
+          e.domain, e.t1_publisher, e.verdict, finding(e.verdict), e.t0_revid, e.t2_revid,
+          e.t0_date, e.t1_verified_date, e.t2_date, e.summary].join(' ');
+        return (
+          <details data-row data-collection={isLoop(e.verdict)?'loops':'other'} id={e.cito_id} data-search={search} data-finding={e.verdict} data-domain={e.domain}
+            data-id={Number(e.cito_id.slice(5))} data-origin={origin} data-date={Math.max(origin,order(e.t2_date))}
+            data-source={order(e.t1_verified_date) || undefined} data-gap={e.lag_years == null ? undefined : Math.abs(e.lag_years)}>
+            <summary>
+              <span class="record-id mono">{e.cito_id}</span>
+              <span class="claim">
+                <strong>{e.wikipedia_article}</strong>
+                <span class="claim-text">{e.claim_text}</span>
+              </span>
+              <span class="source">{e.domain || e.t1_publisher || 'Source unlisted'}</span>
+              <span class="outcome" data-tone={tone}>{finding(e.verdict)}</span>
+              <span class="toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="record-body">
+              <p class="conclusion">{e.summary}</p>
+              <dl>
+                <div>
+                  <dt>Wikipedia edit</dt>
+                  <dd><a href={diff(e.t0_revid)}>{dateText(e.t0_date)} ↗</a>
+                    <small>Revision {e.t0_revid}</small>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Outside publication</dt>
+                  <dd><a href={e.t1_url}>{dateText(e.t1_verified_date)} ↗</a>
+                    <small>{e.t1_publisher || e.domain}</small>
+                    {e.t1_stated_date && e.t1_stated_date !== e.t1_verified_date &&
+                      <small>Displayed date · {dateText(e.t1_stated_date)}</small>}
+                    {e.lag_years != null && <small>{interval(e.lag_years)}</small>}
+                  </dd>
+                </div>
+                <div>
+                  <dt>{isLoop(e.verdict) ? 'Cited back' : 'Reference checked'}</dt>
+                  <dd>{e.t2_revid ?
+                    <><a href={diff(e.t2_revid)}>{dateText(e.t2_date)} ↗</a><small>Revision {e.t2_revid}</small></>
+                    : 'No return established'}
+                  </dd>
+                </div>
+              </dl>
+              {history.map((review: {date:string; previous_verdict:string; findings:string[]}) => (
+                <div class="review">
+                  <strong>Evidence review · {dateText(review.date)}</strong>
+                  {review.previous_verdict !== e.verdict && <small>Previous finding · {finding(review.previous_verdict)}</small>}
+                  {review.findings.map(text => <p>{text}</p>)}
+                </div>
+              ))}
+              <div class="record-links">
+                {story && <a href={story.href}>Read {story.ledger.case_id} →</a>}
+                <a href={'https://en.wikipedia.org/?curid=' + e.pageid}>Wikipedia article ↗</a>
+                <a href={'/packs/' + e.pack_id + '.json'}>Source data ↗</a>
+              </div>
+            </div>
+          </details>
+        );
+      })}
     </div>
   </section>
-
-  <section class="section">
-    <div style="overflow-x:auto;">
-      <table class="ledger-table" id="pack-table">
-        <thead>
-          <tr>
-            <th>ID</th>
-            <th>Wikipedia Article</th>
-            <th>Timeline</th>
-            <th>Finding</th>
-            <th>Claim &amp; What We Found</th>
-          </tr>
-        </thead>
-        <tbody>
-          {catalog.entries.map((e) => {
-            const group = (e.verdict === 'CERTIFIED_CITOGENESIS' || e.verdict === 'CIRCULAR_TEXTUAL_ECHO')
-              ? 'CIRCULAR'
-              : e.verdict === 'STAGE_1_OPEN_ECHO'
-                ? 'OPEN_ECHO'
-                : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
-                  ? 'TRAP_F'
-                  : e.verdict === 'NEEDS_REVIEW' ? 'REVIEW' : 'NEG';
-            const badgeClass = e.verdict === 'CERTIFIED_CITOGENESIS'
-              ? 'badge-a'
-              : e.verdict === 'CIRCULAR_TEXTUAL_ECHO' || e.verdict === 'STAGE_1_OPEN_ECHO'
-                ? 'badge-g'
-                : e.verdict === 'TRAP_F_PARTIAL_OR_DRIFTED_REF'
-                  ? 'badge-t'
-                  : 'badge-muted';
-            const wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(e.wikipedia_article.replace(/ /g, '_'))}`;
-            return (
-              <tr data-group={group}>
-                <td class="mono" style="white-space:nowrap;">
-                  {e.monograph_slug ? <a href={`/cases/${e.monograph_slug}/`}>{e.cito_id}</a> : e.cito_id}
-                </td>
-                <td>
-                  <a href={wikiUrl} rel="noopener noreferrer"><strong>{e.wikipedia_article}</strong></a>
-                </td>
-                <td class="mono" style="white-space:nowrap;font-size:0.8rem;">
-                  <span style="color:var(--base-a);">T0</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t0_revid}&diff=prev`} rel="noopener noreferrer">{e.t0_date}</a><br />
-                  <span style="color:var(--base-c);">T1</span> {new URL(e.t1_url).hostname.endsWith('wikipedia.org') ? e.t1_verified_date : <a href={e.t1_url} rel="noopener noreferrer">{e.t1_verified_date ?? 'Date unverified'}</a>} {e.lag_years == null ? '' : '(' + e.lag_years + 'y)'}<br />
-                   {e.t2_revid ? <><span style="color:var(--base-t);">{group === 'CIRCULAR' ? 'T2' : 'Ref'}</span> <a href={`https://en.wikipedia.org/w/index.php?oldid=${e.t2_revid}&diff=prev`} rel="noopener noreferrer">{e.t2_date}</a></> : 'No return established'}
-                </td>
-                <td>
-                  <span class={`badge ${badgeClass}`}>
-                    {humanizeVerdict(e.verdict)}
-                  </span>
-                </td>
-                <td>
-                  <div style="margin-bottom:0.28rem;">“{e.claim_text}”</div>
-                  <div style="color:var(--muted);font-size:0.83rem;">{e.summary} {e.t1_publisher && <span class="mono">({e.t1_publisher})</span>}</div>
-                  {e.review_history?.map(review => (
-                    <details>
-                      <summary>Evidence review · {review.date}</summary>
-                      {review.findings.map(finding => <p>{finding}</p>)}
-                    </details>
-                  ))}
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <script is:inline>
-    const btns = document.querySelectorAll('#filter-bar button');
-    const searchInput = document.getElementById('pack-search');
-    const countEl = document.getElementById('visible-count');
-    const rows = Array.from(document.querySelectorAll('#pack-table tbody tr'));
-    const total = rows.length;
-    let activeGroup = 'ALL';
-
-    function applyFilters() {
-      const q = (searchInput?.value || '').trim().toLowerCase();
-      let shown = 0;
-      for (const r of rows) {
-        const matchGroup = activeGroup === 'ALL' || r.getAttribute('data-group') === activeGroup;
-        const matchText = !q || (r.textContent || '').toLowerCase().includes(q);
-        const vis = matchGroup && matchText;
-        r.hidden = !vis;
-        if (vis) shown++;
-      }
-      if (countEl) countEl.textContent = `Showing ${shown} of ${total}`;
-    }
-
-    btns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        btns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeGroup = btn.getAttribute('data-filter') || 'ALL';
-        applyFilters();
-      });
-    });
-    searchInput?.addEventListener('input', applyFilters);
-  </script>
 </BaseLayout>
+<style>
+  .audit-kicker, .record-links {display:flex; align-items:center; flex-wrap:wrap; gap:1rem; font-size:.875rem}
+  .audit-kicker {justify-content:space-between}
+  [data-browser] {margin-bottom:4rem}
+  [data-list] {margin-top:1rem; border-top:1px solid var(--line)}
+  details {border-bottom:1px solid var(--line); overflow-wrap:anywhere}
+  summary {
+    display:grid;
+    grid-template-columns:6.5rem minmax(0,1fr) minmax(7rem,16%) minmax(9rem,17%) 1.2rem;
+    grid-template-areas:"id claim source finding icon";
+    gap:1rem;
+    padding:1.15rem .75rem;
+    list-style:none;
+    align-items:center;
+  }
+  summary::-webkit-details-marker {display:none}
+  summary:hover, details[open] {background:var(--panel)}
+  summary:hover strong, details[open] summary strong {color:var(--mint)}
+  .record-id {grid-area:id; color:var(--muted); font-size:.78rem}
+  .claim {grid-area:claim}
+  .claim strong {display:block; font-size:1.02rem; margin-bottom:.25rem}
+  .claim-text, .source {color:var(--muted); line-height:1.5; font-size:.9rem}
+  .claim-text {display:block}
+  details:not([open]) .claim-text {display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden}
+  .source {grid-area:source}
+  .outcome {display:flex; align-items:baseline; gap:.5rem; grid-area:finding; color:var(--muted); font-size:.84rem; font-weight:560; line-height:1.45}
+  .outcome::before {content:""; flex:none; width:.42rem; height:.42rem; border-radius:50%; background:currentColor; align-self:flex-start; margin-top:.4rem}
+  [data-tone=confirmed] {color:var(--mint)}
+  [data-tone=open] {color:var(--blue)}
+  [data-tone=unclear] {color:var(--gold)}
+  .toggle {grid-area:icon; width:1.15rem; height:1.15rem; display:grid; place-items:center; color:var(--mint)}
+  .toggle::before, .toggle::after {content:""; grid-area:1/1; height:2px; width:100%; background:currentColor}
+  .toggle::after {transform:rotate(90deg)}
+  details[open] .toggle::after {display:none}
+  .record-body {padding:0 3rem 1.6rem 8.25rem; font-size:.96rem}
+  .conclusion, .review {max-width:78ch}
+  dl {display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:1.5rem; margin:1.25rem 0; padding:1rem 0; border-block:1px solid var(--line)}
+  dt {font:600 .75rem/1.5 var(--mono); text-transform:uppercase; letter-spacing:.06em; color:var(--muted)}
+  dd {margin:.25rem 0 0}
+  small {display:block; color:var(--muted); font-size:.82rem}
+  .review {font-size:.9rem; margin-bottom:1.2rem}
+  .review p {margin-top:.4rem; color:var(--muted)}
+  .record-links {gap:.6rem 1.5rem}
+  @media (max-width: 950px) {
+    summary {grid-template-columns:6.5rem minmax(0,1fr) 11rem 1.2rem; grid-template-areas:"id claim finding icon" "id claim source icon"; row-gap:.25rem}
+    .outcome {align-self:end}
+    .source {align-self:start; font-size:.82rem}
+    .record-body {padding:0 1rem 1.5rem}
+  }
+  @media (max-width: 680px) {
+    summary {grid-template-columns:1fr 1.2rem; grid-template-areas:"id icon" "claim claim" "finding finding" "source source"; gap:.4rem; padding:1rem .5rem}
+    .source {margin-left:.92rem}
+    .record-body {padding:0 .5rem 1.25rem}
+    dl {grid-template-columns:1fr; gap:1rem}
+  }
+</style>

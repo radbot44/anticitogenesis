@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Filters from '../../components/Filters.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import {getHomeCases} from '../../utils/home-cases';
+import {humanizeVerdict} from '../../utils/sequencing';
+import {statusLabels} from '../../utils/observations.mjs';
+const stories=await getHomeCases();
+const field=(key:string,label:string,values:string[],title=(v:string)=>v)=>({
+  key,label,options:[...new Set(values)].sort().map(value=>({value,label:title(value)}))
+});
+---
+<BaseLayout title="Investigations">
+  <section data-browser>
+    <div class="page-intro">
+      <span class="eyebrow">{stories.length} case files</span>
+      <div class="row"><h1>Investigations</h1><button class="btn" data-random>Surprise me ↗</button></div>
+      <p>Trace a claim, check a source or see which stories fell apart. Surprise me picks from your results.</p>
+    </div>
+    <Filters placeholder="Search names, sources or IDs" fields={[
+      field('subject','All subjects',stories.map(s=>s.subject)),
+      field('collection','All collections',stories.flatMap(s=>s.collections)),
+      field('pattern','All patterns',stories.map(s=>s.pattern)),
+      field('finding','All findings',stories.map(s=>s.ledger.verdict),humanizeVerdict),
+      field('status','All statuses',stories.map(s=>s.wikiStatus),v=>statusLabels[v])
+    ]} sorts={[
+      {value:'date',label:'Newest cases',desc:true},
+      {value:'title',label:'Article A–Z'},
+      {value:'duration',label:'Longest to publication',desc:true},
+      {value:'removed',label:'Latest removals',desc:true},
+      {value:'id',label:'Case ID'}
+    ]}/>
+    <div data-list class="story-grid">{stories.map(story=><StoryCard story={story} filterable/>)}</div>
+  </section>
+</BaseLayout>

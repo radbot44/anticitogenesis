@@ -1,0 +1,15 @@
+---
+const {event}=Astro.props;
+---
+<span class="evidence" data-step={event.key}>
+  <a href={event.url} data-preview aria-haspopup="dialog"><slot/></a>
+  <template>
+    <div data-step={event.key}>
+      <span class="eyebrow">{event.name} · {event.day || 'Undated'}</span>
+      <h3>{event.by}</h3>
+      <p>{event.text}</p>
+      {event.note && <small>{event.note}</small>}
+      <span data-action>{event.label} ↗</span>
+    </div>
+  </template>
+</span>

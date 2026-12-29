@@ -1,0 +1,468 @@
+{
+  "CASE-0123": {
+    "headline": "Two childhood homes and a school year followed Zak Starkey into print",
+    "teaser": "A music site listed Sunny Heights, Tittenhurst Park and a final year at Highgate in the same order as Wikipedia. Its article later answered a request for a source on the drummer’s childhood.",
+    "subject": "Music",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0124": {
+    "headline": "Why did an Oasis article announce the same single twice?",
+    "teaser": "Rock and Roll Garage gave the release date of “Supersonic” in consecutive sentences. On Wikipedia, the two lines had lived in separate sections. The story returned as a source for the chart figures.",
+    "subject": "Music",
+    "pattern": "Numbers"
+  },
+  "CASE-0125": {
+    "headline": "The pilot vanished. His footnote left a trail.",
+    "teaser": "A feature on missing aviators credited Wikipedia among its sources. Wikipedia later cited that feature for the outcome of the search for Andrew Carnegie Whitfield’s plane.",
+    "subject": "History",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0126": {
+    "headline": "The levitating medium and the mystery of one word, “Welsh”",
+    "teaser": "An article about famous photographs called the medium Welsh in almost the same words as his Wikipedia biography. Ten months later it became the source for that very line.",
+    "subject": "People",
+    "pattern": "Names & identities",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0127": {
+    "headline": "Neve Campbell’s first starring role came back word for word",
+    "teaser": "A profile traced Campbell’s path from ballet injuries to playing Daisy in Catwalk. Its sentence about the Canadian series matched Wikipedia’s exactly. Then it became the footnote.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0128": {
+    "headline": "What can seven countries tell us about a Bowie and Jagger duet?",
+    "teaser": "Far Out and Wikipedia list the same seven countries in the same order. The footnote concerns a proposed Live Aid duet, and the accounts of that plan diverge.",
+    "subject": "Music",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0129": {
+    "headline": "How a manga title became the name of a police unit",
+    "teaser": "“Mobile Armored Riot Police” appeared on the cover of Ghost in the Shell. Wikipedia gave the phrase to Section 9. A comics article repeated the new name, then became the source for it.",
+    "subject": "Culture",
+    "pattern": "Translation"
+  },
+  "CASE-0130": {
+    "headline": "Who put a Marvel republic northeast of Chechnya?",
+    "teaser": "The Eternals comics gave Druig a job in the fictional republic of Vorozheika. A much more precise location turned up on Wikipedia, then in the comics feature cited for it.",
+    "subject": "Culture",
+    "pattern": "Origins"
+  },
+  "CASE-0131": {
+    "headline": "Did HBO want Rodney Dangerfield to play Sledge Hammer?",
+    "teaser": "The story of a teenage writer, a Get Smart producer and an unlikely casting request spent years awaiting a source. A Mental Floss feature brought the same sequence back.",
+    "subject": "Film & TV",
+    "pattern": "Origins"
+  },
+  "CASE-0132": {
+    "headline": "The Everly Brothers lasted one single at Columbia",
+    "teaser": "Music histories document the brothers’ brief time at the label. The puzzle is why a later account of their flop and Chet Atkins’s intervention reads so much like the Wikipedia passage it backs.",
+    "subject": "Music",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0133": {
+    "headline": "How Monty Python’s creative freedom got a footnote",
+    "teaser": "An account of the troupe moves from Terry Gilliam’s animation to the freedom the comedians enjoyed. Far Out followed the same path, then became Wikipedia’s source for the argument.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0134": {
+    "headline": "Two accounts of Ella Harper echoed one opening paragraph",
+    "teaser": "Two websites paired a medical description of the circus performer’s knees with the same observation about how she preferred to walk. Both became sources for the older Wikipedia passage.",
+    "subject": "People",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0135": {
+    "headline": "Who moved Comic Relief to the end of the eighties?",
+    "teaser": "HBO’s first benefit with Whoopi Goldberg, Robin Williams and Billy Crystal aired in 1986. One rewrite traded the year for a vague phrase that resurfaced in the story cited for it.",
+    "subject": "Film & TV",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0136": {
+    "headline": "Dakota Fanning’s childhood theater opened three years too late",
+    "teaser": "She appeared in a Tide commercial in 1999. The arts center where two accounts place her earlier stage work dates its founding to 2002.",
+    "subject": "Film & TV",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0137": {
+    "headline": "Do young racers often eat moths?",
+    "teaser": "A snake’s menu got less specific when a footnote arrived. The source mentions insects and other invertebrates. What would it take to put crickets and moths back on the list?",
+    "subject": "Science & nature",
+    "pattern": "Wording"
+  },
+  "CASE-0138": {
+    "headline": "Two lookalike snakes and a footnote that crossed between them",
+    "teaser": "A profile of the scarlet kingsnake cited Wikipedia’s coral snake page. It returned to Wikipedia to back a sentence about both their colors and where the two species live.",
+    "subject": "Science & nature",
+    "pattern": "Attribution"
+  },
+  "CASE-0139": {
+    "headline": "A twenty-year wait for a footnote on Exposé’s lineup change",
+    "teaser": "A song countdown compressed Wikipedia’s account of Gioia Bruno’s vocal troubles and Kelly Moneymaker’s arrival. Where the footnote landed leaves its reach unclear.",
+    "subject": "Music",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures",
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0140": {
+    "headline": "The Mr. Mister album that waited twenty years for release",
+    "teaser": "A 2012 edit paired the recording dates of Pull with its delayed release in Pat Mastelotto’s biography. An album guide repeated the pairing and came back as the footnote.",
+    "subject": "Music",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0141": {
+    "headline": "When did Jarrad Morrice pick up Airbourne’s rhythm guitar?",
+    "teaser": "Wikipedia put three guitarists in succession. A rock site followed the same sequence seven months later. A concert photograph offers another way to check the handover.",
+    "subject": "Music",
+    "pattern": "Names & identities",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0142": {
+    "headline": "The missing year in Rita Hayek’s acting biography",
+    "teaser": "TVOvermind places Hayek at Stella Adler in Hollywood. Wikipedia gives a year too. A film distributor’s press kit takes the search for 2011 a step further.",
+    "subject": "Film & TV",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0143": {
+    "headline": "Who coined “pataphor”?",
+    "teaser": "A writer’s alias traveled with the definition of a word for going beyond metaphor. Listverse repeated both names and the description between them, then became Wikipedia’s source.",
+    "subject": "Culture",
+    "pattern": "Origins"
+  },
+  "CASE-0144": {
+    "headline": "Did a rock site borrow two chart positions for X?",
+    "teaser": "Both accounts put “Country at War” at 15 and “New Life” at 26. The songs appear in opposite order. Can a pair of numbers tell us where the writer looked?",
+    "subject": "Music",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0145": {
+    "headline": "The first role in Avan Jogia’s biography came back with company",
+    "teaser": "An entertainment profile follows Wikipedia from Jogia’s role as Danny Araujo through his citizenship and early TV work. The profile later became a source for the debut.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0146": {
+    "headline": "Does Lock Island really have the world’s biggest lock?",
+    "teaser": "A travel writer repeated a list of islands on Qiandao Lake, right down to the word “supposedly.” Nine years later the article became evidence for the record.",
+    "subject": "Places",
+    "pattern": "Wording"
+  },
+  "CASE-0147": {
+    "headline": "How one stone inspired a map of the world in a Danish lake",
+    "teaser": "A rock shaped like Jutland inspired Søren Poulsen’s map at Lake Klejtrup, the story goes. A travel article repeated the phrase “a small world of his own” and became the source for it.",
+    "subject": "Places",
+    "pattern": "Origins"
+  },
+  "CASE-0148": {
+    "headline": "On Rio’s famous steps, the neighbors lost a letter",
+    "teaser": "The story of Jorge Selarón’s “neighbours” mocking his tiles resurfaced with American spelling. Blue, green and yellow stayed in the same order. The travel story came back as a footnote.",
+    "subject": "Places",
+    "pattern": "Wording"
+  },
+  "CASE-0149": {
+    "headline": "Did the Crickets announce their last show after playing it?",
+    "teaser": "A week after the band played the Surf Ballroom in Iowa, Wikipedia reported J. I. Allison’s announcement. The later story cited for it includes a clue in the words “via Live About.”",
+    "subject": "Music",
+    "pattern": "Attribution",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0150": {
+    "headline": "The river that grew a thousand times longer in one evening",
+    "teaser": "On Wikipedia, someone changed the length of Biel Water from 4.5 meters to 4.5 kilometers. Years later, a source about a bridge appeared at the end of the same sentence.",
+    "subject": "Places",
+    "pattern": "Numbers"
+  },
+  "CASE-0151": {
+    "headline": "A thirteen-year-old, a summer vacation and a handful of colored sand",
+    "teaser": "An Iowa history describes Andrew Clemens collecting sand for his art. His age, school vacations and method of sorting colors resurface in sequence in two later accounts.",
+    "subject": "Culture",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0152": {
+    "headline": "A Top Gun crash story pointed back to the pilot’s biography",
+    "teaser": "For the final flight of camera pilot Art Scholl, Wikipedia cited a Listverse story. Inside the story, a link led straight back to the very same biography.",
+    "subject": "Film & TV",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0153": {
+    "headline": "How a Brooklyn gallery show traveled with Sasha Velour’s Drag Race win",
+    "teaser": "Hours after the finale, a Wikipedia edit described Velour’s exhibition Nightrooms. A profile repeated the gallery, month and title 26 days later. The profile eventually became the footnote.",
+    "subject": "Culture",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0154": {
+    "headline": "Where did Zambot 3 get a planet called Beal?",
+    "teaser": "A Wikipedia plot summary put a name to a lost planet in 2005. Game Rant used the same spelling nearly seventeen years later, alongside the same three vehicles that combine into one robot.",
+    "subject": "Film & TV",
+    "pattern": "Translation"
+  },
+  "CASE-0155": {
+    "headline": "What makes Mongolian beef Mongolian?",
+    "teaser": "From a “somewhat misleading” name to a bed of crispy noodles, familiar details traveled from Wikipedia to a food feature. The same feature became a source for three parts of the story.",
+    "subject": "Food",
+    "pattern": "Origins"
+  },
+  "CASE-0156": {
+    "headline": "Did Poison Ivy use a love potion the first time she met Batman?",
+    "teaser": "An account of Poison Ivy’s powers moved into a sentence about her 1966 debut. Four days after the two appeared together on Wikipedia, Screen Rant paired them too.",
+    "subject": "Culture",
+    "pattern": "Dates"
+  },
+  "CASE-0157": {
+    "headline": "When did Lake Karachay disappear from view?",
+    "teaser": "A Wikipedia editor described what looked like a filled lake in satellite images. A website repeated that observation and the count of 10,000 concrete blocks. A second Wikipedia article cited it.",
+    "subject": "Science & nature",
+    "pattern": "Wording"
+  },
+  "CASE-0158": {
+    "headline": "Did a show selling San Diego homes invent the infomercial?",
+    "teaser": "A history of paid TV called XETV’s program the first “modern-styled” infomercial. Dropping that one qualifier opens the field to much earlier contenders.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0159": {
+    "headline": "The actress, the bishop and a footnote that seemed to come too early",
+    "teaser": "A blog put the phrase in a 1928 novel. Wikipedia cited it before the date now printed on the article. An archived May edition explains the timing and leaves the literary puzzle open.",
+    "subject": "Culture",
+    "pattern": "Dates"
+  },
+  "CASE-0160": {
+    "headline": "How a Giants outfielder picked up two extra teams",
+    "teaser": "Marvin Benard played every major league game for San Francisco. A profile of his actor cousin gave him three clubs. All three appear as headings in the ballplayer’s Wikipedia biography.",
+    "subject": "Sport",
+    "pattern": "Numbers",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0161": {
+    "headline": "Two Smashing Pumpkins, one drum machine and a Chicago bar",
+    "teaser": "A Wikipedia account put Billy Corgan and James Iha at Chicago 21 on July 9, 1988. NME repeated the lineup, date and description of the bar before becoming the footnote for their first gig.",
+    "subject": "Music",
+    "pattern": "Dates",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0162": {
+    "headline": "How “Eastern Havana” found its way into Camila Cabello’s biography",
+    "teaser": "Wikipedia translated a district name in a box beside the article. NME used the English label too. The feature became a source for Cabello’s birthday seven months before it reached her birthplace.",
+    "subject": "Music",
+    "pattern": "Translation",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0163": {
+    "headline": "Was Ring of Honor born out of a rejection?",
+    "teaser": "Two stories put an unsuccessful approach to Combat Zone Wrestling just before the new promotion launched. The people selling the tapes already had a deal with the company.",
+    "subject": "Sport",
+    "pattern": "Origins",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0164": {
+    "headline": "Did the Yellow Pages make Acme a household name?",
+    "teaser": "A spot near the front of the phone book is a tempting explanation for all those Acmes. A story about the cartoon supplier repeated the idea, then became Wikipedia’s source for it.",
+    "subject": "Culture",
+    "pattern": "Origins"
+  },
+  "CASE-0165": {
+    "headline": "How a definition of TV syndication went into circulation",
+    "teaser": "Wikipedia explained how one show reaches many stations, then walked through two kinds of syndication. A later explainer followed the same route back to the opening sentence.",
+    "subject": "Film & TV",
+    "pattern": "Wording"
+  },
+  "CASE-0166": {
+    "headline": "Hokey Cokey or Hokey Pokey? It depends where you dance.",
+    "teaser": "One dance, two names. An account of the dance’s origins linked to Wikipedia and echoed its British and American histories. It later took the place of a BBC America reference.",
+    "subject": "Music",
+    "pattern": "Origins"
+  },
+  "CASE-0167": {
+    "headline": "Why did the man who sold the Eiffel Tower pick André Poisson?",
+    "teaser": "An early Wikipedia account described a scrap dealer eager to impress Parisian business leaders. A retelling of Victor Lustig’s con came back as evidence for Poisson’s state of mind.",
+    "subject": "History",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0168": {
+    "headline": "What made the Olympic salute fall out of use?",
+    "teaser": "A sentence connecting the gesture’s decline to its resemblance to the Nazi salute disappeared from Wikipedia. It returned with a footnote to a feature that had covered the same history.",
+    "subject": "Sport",
+    "pattern": "Attribution",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0169": {
+    "headline": "Who vetoed “E for England”?",
+    "teaser": "An edit joined New Order’s proposed lyrics to a claim about the Football Association. One NME footnote now covers both, but the songwriter’s own explanation names other parties.",
+    "subject": "Music",
+    "pattern": "Attribution",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0170": {
+    "headline": "Who found the two men in lead masks, and on which day?",
+    "teaser": "Wikipedia describes a boy flying a kite on a Brazilian hill. Its source opens with the authorities arriving a day later. The boy figures in both accounts, but his kite appears in only one.",
+    "subject": "History",
+    "pattern": "Dates"
+  },
+  "CASE-0171": {
+    "headline": "The Silicon Valley address that kept adding tenants to a 2011 footnote",
+    "teaser": "Logitech, Google and PayPal all appear in the story of 165 University Avenue. The list grew to include a 2017 acquisition. The date on the source stayed put.",
+    "subject": "Technology",
+    "pattern": "Dates"
+  },
+  "CASE-0172": {
+    "headline": "How Joan Crawford got onto a Rolling Stones album",
+    "teaser": "A Robert Frank photograph connects A Woman’s Face to Exile on Main St. The unusual word order “later was included” connects Wikipedia’s account to the story it cites.",
+    "subject": "Film & TV",
+    "pattern": "Wording"
+  },
+  "CASE-0173": {
+    "headline": "What do you call the sleep in your eyes?",
+    "teaser": "A Wikipedia entry distinguished “rheum” from “gound” and listed what goes into that crust. A blog tackled the same question and wound up as a source for three parts of the answer.",
+    "subject": "Science & nature",
+    "pattern": "Wording"
+  },
+  "CASE-0174": {
+    "headline": "Who answered the phone with “ahoy-hoy”?",
+    "teaser": "A footnote about Alexander Graham Bell named an etymology dictionary as publisher. The link led to a trivia article that listed Wikipedia as a source. Mr. Burns makes an appearance too.",
+    "subject": "Technology",
+    "pattern": "Attribution"
+  },
+  "CASE-0175": {
+    "headline": "The seven-year journey of a footnote about Paul McCartney",
+    "teaser": "A 2026 edit supplied a source for why “Freedom” went unlisted on Driving Rain. The citation bore a date from December 2018. Another Wikipedia page explains where that date came from.",
+    "subject": "Music",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0176": {
+    "headline": "Was Paul McCartney’s hidden track an accident?",
+    "teaser": "The story goes that the artwork was ready before “Freedom” joined the album. The explanation moved between two Wikipedia pages. A rock retrospective brought it back, parentheses and all.",
+    "subject": "Music",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0177": {
+    "headline": "How a swimsuit shoot moved Montego Bay to the Bahamas",
+    "teaser": "One account put the shoot in Montego Bay, Jamaica. Another said the Bahamas. A Wikipedia edit joined the two. A fashion story repeated the impossible location and became the footnote.",
+    "subject": "Culture",
+    "pattern": "Names & identities"
+  },
+  "CASE-0178": {
+    "headline": "Did it take 56 aquariums to build one in Georgia?",
+    "teaser": "Bernard and Billi Marcus reportedly visited 56 aquariums in 13 countries. The feature that became Wikipedia’s source for those numbers lists Wikipedia among its own sources.",
+    "subject": "Places",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0179": {
+    "headline": "A 196-word Wikipedia article came back as its own source",
+    "teaser": "A vintage photo feature reproduced four paragraphs on testing how far a vehicle can tilt. Two years later Wikipedia cited it for both the definition and the British double-decker bus test.",
+    "subject": "Technology",
+    "pattern": "Wording"
+  },
+  "CASE-0180": {
+    "headline": "When does an ostrich look like a heap of dirt?",
+    "teaser": "An explanation of the head-in-the-sand myth turned a “mound of earth” into a “mound of dirt.” The shimmering heat stayed in the picture when the story returned as a footnote.",
+    "subject": "Science & nature",
+    "pattern": "Wording"
+  },
+  "CASE-0181": {
+    "headline": "Who staged “Private Reenactment Battles” at Copehill Down?",
+    "teaser": "A travel writer preserved three conspicuous capital letters from Wikipedia’s account of a military training village. By the time the story became the footnote, the capitals had disappeared.",
+    "subject": "History",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0182": {
+    "headline": "Who put a French château on the market for $57 million?",
+    "teaser": "A 2009 report gives the asking price. A later edit names creditors as the sellers. The phrase “$57 million U.S. dollars” and a conversion from acres help trace where the new version went.",
+    "subject": "Places",
+    "pattern": "Attribution"
+  },
+  "CASE-0183": {
+    "headline": "Was the Iveria Hotel payment $7,000 per room or per family?",
+    "teaser": "A 2004 report described compensation for each family leaving the Tbilisi hotel. Wikipedia and the travel feature it cites agree on the amount. Both use the room as the unit.",
+    "subject": "History",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ]
+  }
+}

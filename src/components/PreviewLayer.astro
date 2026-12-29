@@ -1,0 +1,368 @@
+<div id="evidence-layer">
+  <aside aria-label="Pinned evidence" class="preview-dock"></aside>
+  <dialog aria-label="Evidence preview"></dialog>
+  <template id="preview-card">
+    <div class="preview-card">
+      <div class="preview-actions">
+        <button type="button" class="preview-pin">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M15 3l6 6-3 1-4 4-1 5-8-8 5-1 4-4zM9 15l-6 6" />
+          </svg>
+          <span>Pin</span>
+        </button>
+        <button type="button" class="preview-close" aria-label="Close preview">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M6 6l12 12M6 18L18 6"/>
+          </svg>
+        </button>
+      </div>
+      <div class="preview-body"></div>
+    </div>
+  </template>
+</div>
+
+<script>
+  const layer = document.querySelector<HTMLElement>('#evidence-layer')!;
+  const dock = layer.querySelector('aside')!;
+  const dialog = layer.querySelector('dialog')!;
+  const shell = layer.querySelector<HTMLTemplateElement>('#preview-card')!;
+  const compact = matchMedia('(max-width: 760px), (hover: none), (pointer: coarse)');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const delay = 230;
+  const sources = new Map<HTMLAnchorElement, HTMLTemplateElement>();
+  const byURL = new Map<string, HTMLTemplateElement>();
+
+  // A numeric diff identifies the destination edit. In a comparison, oldid
+  // alone usually identifies the parent and must not open the wrong record.
+  function revision(url: string) {
+    const {hostname, pathname, searchParams} = new URL(url);
+    if (!/^en(?:\.m)?\.wikipedia\.org$/.test(hostname)) return;
+    const diff = searchParams.get('diff');
+    const id = (diff && diff !== 'prev' ? diff : searchParams.get('oldid'))
+      || pathname.match(/\/Special:(?:Diff|PermanentLink)\/(?:\d+\/)?(\d+)$/i)?.[1];
+    return id && /^\d+$/.test(id) ? 'revision-' + id : undefined;
+  }
+
+  for (const anchor of document.querySelectorAll<HTMLAnchorElement>('a[data-preview]')) {
+    const source = anchor.nextElementSibling;
+    if (!(source instanceof HTMLTemplateElement)) continue;
+    sources.set(anchor, source);
+    byURL.set(anchor.href, source);
+    const key = revision(anchor.href);
+    if (key) byURL.set(key, source);
+  }
+  for (const anchor of document.querySelectorAll<HTMLAnchorElement>('[data-narrative] a[href]')) {
+    const source = byURL.get(anchor.href) || byURL.get(revision(anchor.href) ?? '');
+    if (source) {
+      sources.set(anchor, source);
+      anchor.setAttribute('aria-haspopup', 'dialog');
+    }
+  }
+
+  type Preview = {
+    anchor: HTMLAnchorElement;
+    card: HTMLElement;
+    pin: HTMLButtonElement;
+    fragment: number;
+  };
+  let active: Preview | undefined;
+  let opening: number | undefined;
+  let leaving: number | undefined;
+  let serial = 0;
+  let pressed = false;
+  let touch = false;
+  const pinned = new Map<HTMLAnchorElement, Preview>();
+
+  function cancelTimers() {
+    clearTimeout(opening);
+    clearTimeout(leaving);
+  }
+
+  function selected() {
+    return !!window.getSelection()?.toString().trim();
+  }
+
+  function dismiss(item: Preview, restore = false) {
+    const {anchor, card} = item;
+    if (item === active) {
+      clearTimeout(leaving);
+      active = undefined;
+    }
+    pinned.delete(anchor);
+    anchor.setAttribute('aria-expanded', 'false');
+    anchor.removeAttribute('aria-controls');
+    card.classList.remove('is-visible');
+    card.inert = true;
+    const modal = dialog.contains(card);
+    if (modal) dialog.classList.remove('is-visible');
+    if (restore && !modal) anchor.focus({preventScroll:true});
+    const finish = () => {
+      card.remove();
+      if (modal) {
+        dialog.close();
+        if (restore) anchor.focus({preventScroll:true});
+      }
+    };
+    if (reduced.matches) finish();
+    else window.setTimeout(finish, 155);
+  }
+
+  function maybeLeave(item: Preview) {
+    if (active !== item || dialog.open) return;
+    clearTimeout(leaving);
+    leaving = window.setTimeout(() => {
+      if (item === active && !item.anchor.matches(':hover') &&
+          !item.card.matches(':hover, :focus-within')) dismiss(item);
+    }, 180);
+  }
+
+  function position() {
+    if (!active || dialog.open) return;
+    const {anchor, card, fragment} = active;
+    const r = anchor.getClientRects()[fragment] || anchor.getBoundingClientRect();
+    const width = document.documentElement.clientWidth;
+    const height = window.innerHeight;
+    if (!r.width || r.bottom < 0 || r.top > height || r.right < 0 || r.left > width) {
+      dismiss(active);
+      return;
+    }
+    const right = pinned.size ? dock.getBoundingClientRect().left - 10 : width - 12;
+    const left = Math.max(12, Math.min(right - card.offsetWidth, r.left + (r.width - card.offsetWidth) / 2));
+    const roomBelow = height - r.bottom;
+    const room = Math.max(roomBelow, r.top);
+    card.style.maxHeight = 'min(28rem, 68dvh, ' + Math.max(140, room - 21) + 'px)';
+    const below = roomBelow >= card.offsetHeight + 21 || roomBelow >= r.top;
+    const top = below ? r.bottom + 9 : r.top - 9 - card.offsetHeight;
+    card.style.left = left + 'px';
+    card.style.top = Math.max(12, Math.min(height - card.offsetHeight - 12, top)) + 'px';
+    card.style.setProperty('--lift', below ? '-5px' : '5px');
+  }
+
+  function togglePin(item: Preview) {
+    const {card, anchor, pin} = item;
+    const anchored = pinned.has(anchor);
+    const focused = pin.matches(':focus-visible');
+    if (anchored) {
+      if (active) dismiss(active);
+      pinned.delete(anchor);
+      active = item;
+      layer.append(card);
+    } else {
+      cancelTimers();
+      active = undefined;
+      pinned.set(anchor, item);
+      card.style.removeProperty('max-height');
+      dock.prepend(card);
+      dock.scrollTop = 0;
+    }
+    pin.querySelector('span')!.textContent = anchored ? 'Pin' : 'Unpin';
+    pin.setAttribute('aria-pressed', String(!anchored));
+    position();
+    if (focused && !card.inert) pin.focus({preventScroll:true});
+    if (anchored && !focused) maybeLeave(item);
+  }
+
+  function show(anchor: HTMLAnchorElement, focus: boolean, fragment = 0) {
+    cancelTimers();
+    if (dialog.open) return;
+    const existing = pinned.get(anchor) || (active?.anchor === anchor ? active : null);
+    if (existing) {
+      if (focus) existing.pin.focus();
+      return;
+    }
+    if (active) dismiss(active);
+    const card = shell.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    const pin = card.querySelector<HTMLButtonElement>('.preview-pin')!;
+    const close = card.querySelector<HTMLButtonElement>('.preview-close')!;
+    const item = {anchor, card, pin, fragment};
+    active = item;
+    card.id = 'evidence-preview-' + ++serial;
+    const body = card.querySelector<HTMLElement>('.preview-body')!;
+    body.append(sources.get(anchor)!.content.cloneNode(true));
+    const action = body.querySelector('[data-action]')!;
+    const link = document.createElement('a');
+    link.href = anchor.href;
+    link.rel = 'noopener noreferrer';
+    link.target = '_blank';
+    link.textContent = action.textContent;
+    action.replaceWith(link);
+    const metadata = body.querySelector('.eyebrow');
+    if (metadata) {
+      card.dataset.step = body.firstElementChild?.getAttribute('data-step') || '';
+      pin.before(metadata);
+    }
+    const label = body.querySelector('h3')!;
+    label.id = card.id + '-title';
+    anchor.setAttribute('aria-expanded', 'true');
+    anchor.setAttribute('aria-controls', card.id);
+    close.onclick = () => dismiss(item, true);
+    const modal = compact.matches || touch;
+    if (modal) {
+      dialog.setAttribute('aria-labelledby', label.id);
+      dialog.append(card);
+      dialog.showModal();
+      close.focus();
+    } else {
+      card.setAttribute('role', 'dialog');
+      card.setAttribute('aria-labelledby', label.id);
+      pin.setAttribute('aria-pressed', 'false');
+      pin.onclick = () => togglePin(item);
+      card.onpointerenter = () => { if (active === item) cancelTimers(); };
+      card.onpointerleave = () => maybeLeave(item);
+      card.addEventListener('focusout', () => maybeLeave(item));
+      layer.append(card);
+      position();
+      if (focus) pin.focus({preventScroll:true});
+    }
+    // Commit the hidden state before starting the transition.
+    card.getBoundingClientRect();
+    card.classList.add('is-visible');
+    if (modal) dialog.classList.add('is-visible');
+  }
+
+  for (const [anchor] of sources) {
+    anchor.setAttribute('aria-expanded', 'false');
+    anchor.addEventListener('pointerenter', e => {
+      if (compact.matches || e.pointerType === 'touch' || e.buttons || pressed || selected()) return;
+      touch = false;
+      if (active?.anchor === anchor) { cancelTimers(); return; }
+      clearTimeout(opening);
+      const fragment = Array.from(anchor.getClientRects()).findIndex(r => e.clientY >= r.top && e.clientY <= r.bottom);
+      opening = window.setTimeout(() => {
+        if (!pressed && !selected() && anchor.matches(':hover')) show(anchor, false, fragment);
+      }, delay);
+    });
+    anchor.addEventListener('pointerleave', () => {
+      clearTimeout(opening);
+      if (active?.anchor === anchor) maybeLeave(active);
+    });
+    anchor.addEventListener('click', e => {
+      if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      if (selected() && e.detail !== 0) return;
+      show(anchor, true);
+    });
+    anchor.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === ' ') {
+        e.preventDefault();
+        show(anchor, true);
+      }
+    });
+  }
+
+  document.addEventListener('pointerdown', e => {
+    pressed = true;
+    touch = e.pointerType === 'touch';
+    clearTimeout(opening);
+    if (active && !dialog.open && !active.anchor.contains(e.target as Node) &&
+        !active.card.contains(e.target as Node)) dismiss(active);
+  }, true);
+  const released = () => { pressed = false; };
+  window.addEventListener('pointerup', released);
+  window.addEventListener('pointercancel', released);
+  window.addEventListener('blur', released);
+  document.addEventListener('selectionchange', () => {
+    if (selected()) clearTimeout(opening);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || dialog.open) return;
+    clearTimeout(opening);
+    const item = [...pinned.values()].find(p => p.card.contains(e.target as Node)) || active;
+    if (item) {
+      e.preventDefault();
+      dismiss(item, item.card.contains(document.activeElement));
+    }
+  });
+  dialog.addEventListener('cancel', e => {
+    e.preventDefault();
+    if (active) dismiss(active, true);
+  });
+  dialog.addEventListener('click', e => {
+    if (e.target === dialog && active) dismiss(active, true);
+  });
+
+  let frame = 0;
+  function follow() {
+    if (!frame && active && !dialog.open) {
+      frame = requestAnimationFrame(() => { frame = 0; position(); });
+    }
+  }
+  window.addEventListener('scroll', follow, {capture:true, passive:true});
+  window.addEventListener('resize', follow);
+  compact.addEventListener('change', () => {
+    cancelTimers();
+    if (active) dismiss(active);
+    if (compact.matches) for (const item of pinned.values()) dismiss(item);
+  });
+</script>
+
+<style is:global>
+  #evidence-layer .preview-card {
+    --lift: -5px;
+    display:flex;
+    flex-direction:column;
+    width:min(25rem, calc(100vw - 24px));
+    max-height:min(28rem, 68dvh);
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    box-shadow:0 16px 46px #0007,0 2px 6px #0004;
+    color:var(--text);
+    text-align:left;
+    font: 1rem/1.52 var(--sans);
+    opacity:0;
+    transform:translateY(var(--lift));
+    transition:opacity .15s, transform .15s;
+  }
+  #evidence-layer .preview-card.is-visible { opacity:1; transform:none; }
+  #evidence-layer > .preview-card { position:fixed; z-index:102; }
+  #evidence-layer .preview-actions {
+    display:flex; align-items:center; justify-content:flex-end; gap:8px;
+    padding:11px 12px 2px 19px;
+  }
+  #evidence-layer button {
+    display:inline-flex; align-items:center; justify-content:center;
+    gap:5px; background:transparent; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    font:600 .8rem var(--sans); cursor:pointer;
+    min-width:34px; min-height:34px; padding:0 8px;
+  }
+  #evidence-layer button:hover,
+  #evidence-layer button[aria-pressed="true"] { color:var(--mint); border-color:currentColor; }
+  #evidence-layer .preview-body {
+    padding:4px 19px 18px;
+    overflow:auto; overflow-wrap:anywhere;
+    overscroll-behavior:contain;
+  }
+  #evidence-layer .eyebrow { color:var(--tone, var(--mint)); margin-right:auto; overflow-wrap:anywhere; }
+  #evidence-layer h3 {
+    margin:8px 0 10px; font:600 1.3rem/1.25 var(--serif);
+  }
+  #evidence-layer p {
+    margin:0; color:var(--text); border-left:2px solid var(--tone, var(--line)); padding-left:13px;
+  }
+  #evidence-layer small { display:block; margin-top:12px; color:var(--muted); line-height:1.5; }
+  #evidence-layer a { display:inline-block; margin-top:14px; color:var(--tone, var(--mint)); font:600 .9rem var(--sans); }
+  #evidence-layer .preview-dock {
+    position:fixed; z-index:101; top:min(74px, 12dvh); right:0;
+    padding:14px; width:clamp(18rem,29vw,24rem); max-height:calc(100dvh - min(74px, 12dvh));
+    display:flex; flex-direction:column; gap:10px;
+    overflow-y:auto; overscroll-behavior:contain;
+  }
+  #evidence-layer .preview-dock:empty { display:none; }
+  #evidence-layer .preview-dock .preview-card { flex:none; width:100%; max-height:min(46dvh,24rem); }
+  #evidence-layer dialog {
+    position:fixed; inset:0; margin:auto; width:fit-content; height:fit-content;
+    max-width:calc(100vw - 24px); max-height:86dvh;
+    background:none; border:none; padding:0; overflow:visible;
+  }
+  #evidence-layer dialog .preview-card { max-height:86dvh; --lift:6px; }
+  #evidence-layer dialog::backdrop { background:#02050bc9; opacity:0; transition:opacity .15s; }
+  #evidence-layer dialog.is-visible::backdrop { opacity:1; }
+  #evidence-layer dialog .preview-pin { display:none; }
+  #evidence-layer dialog .preview-close { height:44px; width:44px; }
+  html:has(#evidence-layer dialog[open]) { overflow:hidden; }
+  @media (prefers-reduced-motion:reduce) {
+    #evidence-layer .preview-card, #evidence-layer dialog::backdrop { transition:none; }
+  }
+</style>

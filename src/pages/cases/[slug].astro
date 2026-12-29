@@ -1,188 +1,176 @@
 ---
-import fs from 'node:fs';
-import path from 'node:path';
-import { getCollection, render } from 'astro:content';
+import {render} from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import HelixGlyph from '../../components/HelixGlyph.astro';
-import NucleotideStrip from '../../components/NucleotideStrip.astro';
 import LineageLoop from '../../components/LineageLoop.astro';
-import { statusLabels } from '../../utils/observations.mjs';
-import { wikiObservation } from '../../utils/home-cases';
-import { humanizeVerdict } from '../../utils/sequencing';
+import NucleotideStrip from '../../components/NucleotideStrip.astro';
+import Evidence from '../../components/Evidence.astro';
+import Compare from '../../components/Compare.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import Surprise from '../../components/Surprise.astro';
+import {getHomeCases} from '../../utils/home-cases';
+import {eventsFor,revision} from '../../utils/evidence.mjs';
+import {humanizeVerdict} from '../../utils/sequencing';
+import {statusLabels} from '../../utils/observations.mjs';
 
 export async function getStaticPaths() {
-  const cases = await getCollection('cases');
-  return cases.map((entry) => ({
-    params: { slug: entry.data.ledgerSlug },
-    props: { entry },
-  }));
+  const stories=await getHomeCases();
+  return stories.map(story=>({params:{slug:story.ledger.slug},props:{story,stories}}));
 }
-
-const { entry } = Astro.props;
-const { Content } = await render(entry);
-
-const ledgerPath = path.resolve('./public/ledgers', `${entry.data.ledgerSlug}.json`);
-const ledger = JSON.parse(fs.readFileSync(ledgerPath, 'utf-8'));
-const tl = ledger.timeline;
-const wikiArticleUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(ledger.wikipedia_article.replace(/ /g, '_'))}`;
-const circular = ['CERTIFIED_CITOGENESIS', 'CIRCULAR_TEXTUAL_ECHO'].includes(ledger.verdict);
-const isCertified = ledger.verdict === 'CERTIFIED_CITOGENESIS';
-const bridgeYear = tl.intermediate_bridges?.[0]?.date?.slice(0, 4) ?? null;
-const { wikiStatus, checked, head, t3, reviewNote } = wikiObservation(ledger);
-const isPreFixed = wikiStatus === 'PRE_FIXED';
-const lag = tl.lag_years_t0_to_t1;
-const delay = tl.launder_delay_days_t1_to_t2;
+const {story:s,stories}=Astro.props;
+const {Content}=await render(s.entry);
+const {ledger:l,head,checked,wikiStatus,t3}=s;
+const t=l.timeline;
+const audit=l.red_team_audit;
+const {rows,bridges,closed}=eventsFor(s);
+const score=(a:any)=>Number(a.subject===s.subject)*2+Number(a.pattern===s.pattern);
+const related=stories.filter(a=>a.caseId!==s.caseId).sort((a,b)=>score(b)-score(a)||b.caseId.localeCompare(a.caseId)).slice(0,3);
+const evidence=[...rows,...bridges];
 ---
-<BaseLayout title={entry.data.title} description={entry.data.summary} ogType="article">
-  <section class="hero" style="padding-bottom:1.6rem;">
-    <div style="display:flex;gap:0.6rem;align-items:center;flex-wrap:wrap;">
-      <span class={`badge ${isCertified ? 'badge-a' : 'badge-g'}`}>
-        {humanizeVerdict(ledger.verdict)}
-      </span>
-      <span class="badge badge-muted">{ledger.case_id} · {entry.data.citoId}</span>
-      {wikiStatus === 'FIXED' && t3 ? (
-        <a href={t3.diff_url} rel="noopener noreferrer" class="status-fixed" title="Cleaned up on Wikipedia after Anticitogenesis audit">
-          &#10003; Fixed on Wikipedia ({t3.timestamp.slice(0, 10)}) &nearr;
-        </a>
-      ) : isPreFixed && t3 ? (
-        <a href={t3.diff_url} rel="noopener noreferrer" class="status-prefixed" title="Already removed on Wikipedia prior to Anticitogenesis audit">
-          Prior Wiki Cleanup ({t3.timestamp.slice(0, 10)}) &nearr;
-        </a>
-      ) : (
-        <span class={['UNCERTAIN', 'NO_RETURN'].includes(wikiStatus) ? 'status-prefixed' : 'status-live'}>{statusLabels[wikiStatus]}</span>
-      )}
-      <div style="margin-left:auto;display:flex;gap:1rem;flex-wrap:wrap;" class="mono">
-        <a href={wikiArticleUrl} rel="noopener noreferrer">Wikipedia: {ledger.wikipedia_article} &nearr;</a>
-        <a href={`/ledgers/${ledger.slug}.json`}>Raw JSON &nearr;</a>
+<BaseLayout title={s.title} description={s.summary} ogType="article">
+  <article class="case">
+    <header>
+      <div class="row">
+        <a class="more" href={'/cases/?subject='+encodeURIComponent(s.subject)}>← {s.subject}</a>
+        <span class="mono">{s.caseId} &nbsp; / &nbsp; {s.pattern}</span>
       </div>
-    </div>
-
-    {checked && head && <p class="mono" style="font-size:0.85rem;">
-      Checked {checked.slice(0, 10)} UTC · <a href={'https://en.wikipedia.org/w/index.php?oldid=' + head.revid}>View the checked revision &nearr;</a>
-    </p>}
-    {reviewNote && !t3 && <p class="mono" style="font-size:0.85rem;">{reviewNote}</p>}
-    <h1>{entry.data.title}</h1>
-    <p>{entry.data.subtitle}</p>
-
-    <div class="seq-card" style="margin-top:1.35rem;">
-      <div class="seq-eyebrow">
-        <span>{ledger.case_id} / INFORMATION LINEAGE</span>
-        <HelixGlyph size={19} />
+      <h1>{s.title}</h1>
+      <p class="deck">{s.summary}</p>
+      <div class="byline">
+        <span>{l.wikipedia_article}</span><span>{s.pubDate.toISOString().slice(0,10)}</span>
+        <a href="#finding">{humanizeVerdict(l.verdict)} ↓</a>
       </div>
-      <NucleotideStrip sha256={ledger.sha256_fingerprint} bars={48} />
-      {circular && <LineageLoop
-        t0Year={tl.t0_origin.timestamp.slice(0, 4)}
-        t1Year={tl.t1_external_source.verified_true_pub_date_iso.slice(0, 4)}
-        t2Year={tl.t2_launder_attachment.timestamp.slice(0, 4)}
-        bridgeYear={bridgeYear}
-      />}
-      <div class="seq-footer">
-        <div>
-          <span class="seq-metric-lbl">Time to outside publication</span>
-          <span class="seq-metric-val">{lag == null ? 'Date uncertain' : lag.toFixed(2) + 'y'}</span>
+    </header>
+
+    <section id="paper-trail" class="section">
+      <div class="row"><h2>Follow the evidence</h2><a class="more" href="#investigation">Read the full investigation ↓</a></div>
+      <div class="route">
+        <div class="route-side">
+          {t.t2_launder_attachment && closed ? <LineageLoop story={s}/> :
+            <div><span class="eyebrow">Finding</span><h3>{humanizeVerdict(l.verdict)}</h3><p>{audit.summary}</p></div>}
+          <small>Select an event to inspect the source.</small>
         </div>
-        <div>
-          <span class="seq-metric-lbl">{circular ? 'Time to return citation' : 'Return citation'}</span>
-          <span class="seq-metric-val">{!circular ? 'Loop unconfirmed' : delay == null ? 'Date uncertain' : delay + (delay === 1 ? ' day' : ' days')}</span>
-        </div>
-        <div>
-          <span class="seq-metric-lbl">Finding</span>
-          <span class={`seq-class-val ${isCertified ? 'class-certified' : 'class-echo'}`}>
-            {humanizeVerdict(ledger.verdict)}
-          </span>
+        <ol>
+          {rows.map(event=>
+            <li data-step={event.key}>
+              <Evidence event={event}>
+                <time>{event.day || 'Undated'}</time><span>{event.name}</span><span>↗</span>
+              </Evidence>
+            </li>)}
+        </ol>
+      </div>
+      {!t.t2_launder_attachment && <p>No revision establishing a citation back to this claim was found.</p>}
+      {!t.t1_external_source.verified_true_pub_date_iso && <p>Publication date unverified. The Wikipedia comparison supplies a reference point only.</p>}
+      {bridges.length>0 && <details>
+        <summary>Related sources and intermediate versions ({bridges.length})</summary>
+        {bridges.map(e=><div class="bridge">
+          <Evidence event={e}>{e.day} · {e.by} ↗</Evidence>
+          <blockquote>{e.text}</blockquote><p>{e.note}</p>
+        </div>)}
+      </details>}
+    </section>
+    <section class="section">
+      <h2>Compare the wording</h2>
+      <Compare rows={rows} quoted={!!t.t1_external_source.verbatim_echo_quote}/>
+    </section>
+    <section class="section" id="finding">
+      <div class="reading">
+        <span class="eyebrow">{humanizeVerdict(l.verdict)}</span>
+        <h2>What the evidence supports</h2>
+        <p>{audit.summary}</p>
+        {l.review_history?.map((review:any)=>
+          <aside>
+            <strong>Evidence review · {review.date}</strong>
+            {review.previous_verdict!==l.verdict && <p>Previous finding — {humanizeVerdict(review.previous_verdict)}.</p>}
+            {review.findings.filter((f:string)=>f!==audit.summary).map((f:string)=><p>{f}</p>)}
+          </aside>)}
+        {audit.prior_art_citations?.length>0 && <details>
+          <summary>Earlier sources and alternative accounts ({audit.prior_art_citations.length})</summary>
+          <ul>{audit.prior_art_citations.map((p:any)=><li>{typeof p==='string'?p:<>
+            {p.date && <strong>{p.date} · </strong>}
+            {p.url?<a href={p.url} rel="noopener noreferrer">{p.title} ↗</a>:p.title}
+            {p.note && <p>{p.note}</p>}</>}</li>)}</ul>
+        </details>}
+        <div class="current">
+          <span class="eyebrow">Wikipedia status</span><h3>{statusLabels[wikiStatus]}</h3>
+          {s.reviewNote && <p>{s.reviewNote}</p>}
+          {t3 && !s.reviewNote && t.t3_remediation?.revid===t3.revid && <p>{t.t3_remediation.note}</p>}
+          {checked && head ? <div class="actions">
+            <a href={revision(head.revid)}>Checked {checked.slice(0,10)} ↗</a>
+            {t3 && <a href={t3.diff_url}>Removal on {t3.timestamp.slice(0,10)} ↗</a>}
+            <a href={'https://en.wikipedia.org/?curid='+l.pageid}>Current article ↗</a>
+          </div>:<p>No current observation for this evidence version.</p>}
         </div>
       </div>
-    </div>
-
-  </section>
-
-  <section class="section" id="paper-trail">
-    <h2>The Paper Trail</h2>
-    {ledger.review_history?.map((review: any) => (
-      <section class="card" style="margin:1rem 0;">
-        <h3>Evidence review · {review.date}</h3>
-        {review.previous_verdict !== ledger.verdict &&
-          <p>Reclassified from {humanizeVerdict(review.previous_verdict).toLowerCase()} to {humanizeVerdict(ledger.verdict).toLowerCase()}.</p>}
-        {review.findings.map((finding: string) => <p>{finding}</p>)}
-      </section>
-    ))}
-    <div class="timeline">
-      <div class="step step-t0">
-        <div class="mono" style="color:var(--base-a);">
-          {tl.t0_origin.wikipedia_article && <>{tl.t0_origin.wikipedia_article} · </>}T0 · {circular ? 'UNSOURCED INSERTION' : 'WIKIPEDIA WORDING'} · {tl.t0_origin.timestamp.slice(0, 10)} · <a href={tl.t0_origin.diff_url} rel="noopener noreferrer">oldid={tl.t0_origin.revid}</a>
-        </div>
-        <div class="quote-box">{tl.t0_origin.verbatim_clause}</div>
+    </section>
+    <section class="section" id="investigation">
+      <div class="reading">
+        <span class="eyebrow">Full investigation</span>
+        <h2>{s.entry.data.title}</h2>
+        <div class="byline">{s.author} · {s.pubDate.toISOString().slice(0,10)}</div>
+        <div data-narrative><Content/></div>
+        <details id="record">
+          <summary>Technical record and raw excerpts</summary>
+          <NucleotideStrip sha256={l.sha256_fingerprint}/>
+          <code>{l.sha256_fingerprint}</code>
+          <p>{s.caseId} · <a href={'/packs/?q='+s.citoId}>{s.citoId}</a> · {l.verification_status.replaceAll('_',' ')}</p>
+          <p>Audit {audit.review_id} · {audit.reviewed_at}</p>
+          {evidence.map(e=><div class="bridge">
+            <a href={e.url}>{e.name} · {e.day || 'Undated'} ↗</a>
+            <pre>{e.raw || e.text}</pre>
+          </div>)}
+          <a class="btn" href={'/ledgers/'+l.slug+'.json'} download>Download evidence JSON ↓</a>
+        </details>
       </div>
-
-      {(tl.intermediate_bridges || []).map((b: any) => (
-        <div class="step step-bridge">
-          <div class="mono" style="color:var(--base-g);">
-            MUTATION / INTERMEDIATE ECHO · {b.date} · <a href={b.url} rel="noopener noreferrer">{b.source} &nearr;</a>
-          </div>
-          <div class="quote-box">{b.verbatim_quote}</div>
-        </div>
-      ))}
-
-      <div class="step step-t1">
-        <div class="mono" style="color:var(--base-c);">
-          T1 · OUTSIDE SOURCE · {tl.t1_external_source.verified_true_pub_date_iso ?? 'Publication date unverified'} · <a href={tl.t1_external_source.url} rel="noopener noreferrer">{tl.t1_external_source.publisher_or_work}: “{tl.t1_external_source.title}” &nearr;</a>
-        </div>
-        <div style="font-size:0.87rem;color:var(--muted);margin-top:0.35rem;">
-          {tl.t1_minus_1d_snapshot.wikipedia_article ?? ledger.wikipedia_article} comparison dated {tl.t1_minus_1d_snapshot.timestamp.slice(0, 10)} (<a href={`https://en.wikipedia.org/w/index.php?oldid=${tl.t1_minus_1d_snapshot.revid}`} rel="noopener noreferrer">oldid={tl.t1_minus_1d_snapshot.revid}</a>): <code>{tl.t1_minus_1d_snapshot.verbatim_clause}</code>
-        </div>
-        <div class="quote-box">{tl.t1_external_source.verbatim_echo_quote ?? 'No verified excerpt available.'}</div>
-      </div>
-
-      {tl.t2_launder_attachment ? <div class="step step-t2">
-        <div class="mono" style="color:var(--base-t);">
-          {circular ? 'T2 · RETURN CITATION' : 'REFERENCE UNDER REVIEW'} · {tl.t2_launder_attachment.timestamp.slice(0, 10)} · <a href={tl.t2_launder_attachment.diff_url} rel="noopener noreferrer">oldid={tl.t2_launder_attachment.revid}</a>
-        </div>
-        <p style="margin:0.45rem 0 0;font-size:0.92rem;color:var(--muted);">
-          {tl.t2_launder_attachment.secondary_propagation_note || `Attached ${tl.t1_external_source.publisher_or_work} back onto ${ledger.wikipedia_article} as the footnote.`}
-        </p>
-      </div> : <p>No revision establishing a citation back to this claim was found.</p>}
-
-      {t3 && (
-        <div class={`step ${isPreFixed ? 'step-t3-pre' : 'step-t3'}`}>
-          {isPreFixed ? (
-            <div class="mono" style="color:var(--muted);">
-              T3 · PRIOR WIKIPEDIA CLEANUP (RESOLVED PRE-AUDIT) · {t3.timestamp.slice(0, 10)} · <a href={t3.diff_url} rel="noopener noreferrer">oldid={t3.revid}</a>
-            </div>
-          ) : (
-            <div class="mono" style="color:var(--base-a);">
-              &#10003; T3 · FIXED ON WIKIPEDIA · {t3.timestamp.slice(0, 10)} · <a href={t3.diff_url} rel="noopener noreferrer">oldid={t3.revid}</a>
-            </div>
-          )}
-          <p style="margin:0.45rem 0 0;font-size:0.92rem;color:var(--text);">
-            {tl.t3_remediation?.revid === t3.revid ? tl.t3_remediation.note : 'The edit changed the reference attached to this claim.'}
-          </p>
-        </div>
-      )}
-    </div>
-
-    <div class="card" style="margin-top:1.2rem;">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
-        <span class="badge badge-muted">SOURCE CHECK</span>
-        <span class="mono" style="color:var(--muted);font-size:0.77rem;">SHA-256: {ledger.sha256_fingerprint.slice(0, 12)}…</span>
-      </div>
-      <p style="margin:0;font-size:0.93rem;">{ledger.red_team_audit.summary}</p>
-      {(ledger.red_team_audit.prior_art_citations || []).length > 0 && (
-        <ul style="margin:0.35rem 0 0;padding-left:1.2rem;font-size:0.88rem;color:var(--muted);">
-          {ledger.red_team_audit.prior_art_citations.map((p: any) => (
-            <li>{typeof p === 'string' ? p : (
-              <>
-                {p.date && <strong>{p.date} · </strong>}
-                {p.url ? <a href={p.url} rel="noopener noreferrer">{p.title} &nearr;</a> : p.title}
-                {p.note && <span> — {p.note}</span>}
-              </>
-            )}</li>
-          ))}
-        </ul>
-      )}
-    </div>
-  </section>
-
-  <section class="section prose" style="padding-top:0;">
-    <Content />
+    </section>
+  </article>
+  <section class="section">
+    <div class="row"><h2>Keep investigating</h2><Surprise stories={stories} current={s.caseId}/></div>
+    <div class="story-grid">{related.map(story=><StoryCard story={story}/>)}</div>
   </section>
 </BaseLayout>
+<style>
+ .case{max-width:960px;margin:auto}
+ .reading,header{max-width:760px;margin:auto}
+ header{padding:3rem 0 2.25rem}
+ header .row,.byline,small,.actions{color:var(--muted);font: .83rem/1.5 var(--mono)}
+ .byline{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.35rem;margin-top:1.1rem}
+ h1{margin:1.65rem 0 1rem;font-size:clamp(2.5rem,5vw,4.05rem);line-height:1.04}
+ .deck{font-size:clamp(1.1rem,1.55vw,1.3rem);color:#c7d6e5}
+ .route{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px}
+ .route-side{text-align:center;min-width:0}
+ .route-side>div{text-align:left}
+ .route-side h3,.current h3{margin:.65rem 0}
+ .route-side p{font-size:.97rem}
+ small{font: .85rem var(--sans)}
+ ol{margin:0;list-style:none;padding:0}
+ ol li+li{border-top:1px solid var(--line)}
+ ol :global(a){display:grid;grid-template-columns:95px 1fr auto;gap:8px;text-decoration:none;padding:14px 2px;align-items:center;color:var(--text)}
+ ol :global(a:hover),ol time,ol span:last-child{color:var(--tone)}
+ ol time{font: .85rem var(--mono)}
+ .reading>h2{margin:.65rem 0 1.1rem}
+ p,li,blockquote{color:#ced9e7}
+ .reading{font-size:1.08rem;line-height:1.75}
+ .reading li,.bridge{margin:1rem 0}
+ .reading p+p{margin-top:12px}
+ aside,.current{padding:1.25rem;margin-top:24px;background:var(--panel);border-left:2px solid var(--gold);font-size:1rem}
+ .current{border-color:var(--mint)}
+ .actions{margin-top:1rem;font:600 .9rem var(--sans)}
+ details{margin-top:22px;padding:.9rem 0;border-block:1px solid var(--line)}
+ summary{font-weight:620;color:var(--mint)}
+ details[open] summary{margin-bottom:20px}
+ pre,code{font:.86rem/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}
+ [data-narrative]{margin:2rem 0 3rem;color:#d3deea}
+ [data-narrative] :global(p),[data-narrative] :global(li){margin:.9em 0}
+ [data-narrative] :global(h2),[data-narrative] :global(h3){font-size:1.65rem;margin:1.7em 0 .5em;color:var(--text)}
+ [data-narrative] :global(blockquote){margin:20px 0;border-left:2px solid var(--blue);padding-left:20px;font:1.25rem/1.55 var(--serif)}
+ [data-narrative] :global(code){color:#adcfff;font-size:.86em;white-space:pre-wrap}
+ [data-narrative] :global(table){display:block;overflow:auto}
+ [data-narrative] :global(a[aria-haspopup]){text-decoration-style:dotted}
+ @media(max-width:810px){
+   .route{grid-template-columns:minmax(0,1fr);gap:14px;padding:16px}
+   header{padding:1.75rem 0}
+   ol :global(a){font-size:.92rem;grid-template-columns:82px 1fr auto}
+   ol time{font-size:.75rem}
+   .reading{font-size:1rem}
+ }
+</style>

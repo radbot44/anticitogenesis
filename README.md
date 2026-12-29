@@ -16,11 +16,20 @@ Modeled after **DRAgNEt**, Anticitogenesis pairs a deterministic Python MediaWik
    - Stores up to 100 audited entries per `public/packs/pack-XXXXX.json` shard (compiled into `public/packs/catalog.min.json` by `scripts/validate-packs.mjs --write-catalog`).
    - The loop count includes only `CERTIFIED_CITOGENESIS` and `CIRCULAR_TEXTUAL_ECHO`. The log also preserves open echoes, partial or mismatched references, inconclusive cases and excluded leads. See [the Stage 3 reconciliation](docs/stage-3-review.md).
 
+## Editing the reader edition
+
+The [investigation browser](/src/pages/cases/index.astro) and [audit log](/src/pages/packs/index.astro) use the same filters and shareable URLs. The investigation browser lists published monographs. The audit log includes every pack entry, including excluded leads and checks with no monograph.
+
+- Add one entry per permanent case ID in [src/editorial](src/editorial). Use plain text for `headline` (up to 85 characters) and `teaser` (up to 210). Choose a `subject`, a `pattern` and optional `collections` from the lists in [editorial.mjs](src/utils/editorial.mjs).
+- A new import immediately uses its Markdown title and summary until edited. The homepage, case pages, RSS and JSON feeds share the same display copy. Editing this copy leaves the research fingerprint and observation history intact.
+- To nominate a homepage feature, add its ID to `features` in [editorial.mjs](src/utils/editorial.mjs). Each build selects only edited cases whose current verdict is `CERTIFIED_CITOGENESIS`. The starting story is randomized on each visit.
+- Run `npm run build` to validate the copy and compile the site, then `python scripts/check_rendered.py` to check the published evidence trails and prior sources.
+
 ## Public feeds
 
 - [RSS](https://atcg.callahan.here/rss.xml) lists published case files.
-- [Stats JSON](https://atcg.callahan.here/stats.json) is a compact, public, cross-origin endpoint for website widgets. Version 1 returns `schemaVersion`, the homepage's `stats`, and up to three `latestCases` with `title` (full case title), `label` (Wikipedia article title), `summary`, canonical `url`, and `publishedAt` (UTC date). Cases posted on the same day are ordered by descending case ID. The endpoint updates with each site build.
-- [Cases index JSON](https://atcg.callahan.here/cases-index.json) lists every published case as `{ schemaVersion: 1, cases }`. Each row has `label` (Wikipedia article title), `title` (full case title), `url` (canonical case page), and `publishedAt` (UTC date), without the case summary. Newest cases come first, with descending case ID as the same-day tiebreaker. This public, cross-origin file updates with each site build.
+- [Stats JSON](https://atcg.callahan.here/stats.json) is a compact, public, cross-origin endpoint for website widgets. Version 1 returns `schemaVersion`, the homepage's `stats`, and up to three `latestCases` with `title` (display headline), `label` (Wikipedia article title), `summary`, canonical `url`, and `publishedAt` (UTC date). Cases posted on the same day are ordered by descending case ID. The endpoint updates with each site build.
+- [Cases index JSON](https://atcg.callahan.here/cases-index.json) lists every published case as `{ schemaVersion: 1, cases }`. Each row has `label` (Wikipedia article title), `title` (display headline), `url` (canonical case page), and `publishedAt` (UTC date), without the case summary. Newest cases come first, with descending case ID as the same-day tiebreaker. This public, cross-origin file updates with each site build.
 
 ## Quickstart
 

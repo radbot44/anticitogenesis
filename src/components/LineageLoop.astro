@@ -1,73 +1,39 @@
 ---
-interface Props {
-  t0Year: string;
-  t1Year: string;
-  t2Year: string;
-  bridgeYear?: string | null;
-}
-
-const {
-  t0Year,
-  t1Year,
-  t2Year,
-  bridgeYear = null,
-} = Astro.props;
-
-const t1Display = bridgeYear && bridgeYear !== t1Year ? bridgeYear : t1Year;
+import {eventsFor} from '../utils/evidence.mjs';
+import Evidence from './Evidence.astro';
+const {story, mini=false} = Astro.props;
+const {rows,closed}=eventsFor(story);
+const events=rows.filter(r=>!['snapshot','removal'].includes(r.key));
 ---
-<div class="lineage-loop">
-  <svg
-    viewBox="0 0 560 184"
-    width="100%"
-    class="lineage-svg"
-    role="img"
-    aria-label={`Circular citation loop: T0 Insertion (${t0Year}) to T1 Replication (${t1Display}) to T2 Reinfection (${t2Year}), looping back to T0`}
-  >
-    <text x="80" y="20" text-anchor="middle" class="ll-code ll-a">T0</text>
-    <text x="280" y="20" text-anchor="middle" class="ll-code ll-c">T1</text>
-    <text x="480" y="20" text-anchor="middle" class="ll-code ll-t">T2</text>
-
-    <text x="80" y="47" text-anchor="middle" class="ll-year">{t0Year}</text>
-    <text x="280" y="47" text-anchor="middle" class="ll-year">{t1Display}</text>
-    <text x="480" y="47" text-anchor="middle" class="ll-year">{t2Year}</text>
-
-    <line x1="94" y1="74" x2="266" y2="74" stroke="#4B5B73" stroke-width="2.2" />
-    <line x1="294" y1="74" x2="456" y2="74" stroke="#4B5B73" stroke-width="2.2" />
-    <polygon points="464,74 452,67.5 452,80.5" fill="#647792" />
-
-    {bridgeYear && bridgeYear !== t1Year && (
-      <g>
-        <circle cx="378" cy="74" r="4.5" fill="#FACC15" />
-        <text x="378" y="62" text-anchor="middle" class="ll-mut">Mutation · {t1Year}</text>
-      </g>
-    )}
-
-    <circle cx="80" cy="74" r="10.5" fill="#4ADE80" />
-    <circle cx="280" cy="74" r="10.5" fill="#60A5FA" />
-    <circle cx="480" cy="74" r="10.5" fill="#F87171" />
-
-    <text x="80" y="110" text-anchor="middle" class="ll-stage">Insertion</text>
-    <text x="280" y="110" text-anchor="middle" class="ll-stage">Replication</text>
-    <text x="480" y="110" text-anchor="middle" class="ll-stage">Reinfection</text>
-
-    <path
-      d="M 480 120 L 480 150 Q 480 162 468 162 L 368 162"
-      fill="none"
-      stroke="#F87171"
-      stroke-width="2"
-      stroke-dasharray="5.5 6"
-      stroke-linecap="round"
-    />
-    <text x="280" y="166" text-anchor="middle" class="ll-loop-lbl">CIRCULAR CITATION</text>
-    <path
-      d="M 192 162 L 92 162 Q 80 162 80 150 L 80 120"
-      fill="none"
-      stroke="#F87171"
-      stroke-width="2"
-      stroke-dasharray="5.5 6"
-      stroke-linecap="round"
-    />
-    <line x1="80" y1="98" x2="80" y2="91" stroke="#647792" stroke-width="2" />
-    <polygon points="80,87 74,98 86,98" fill="#647792" />
+<div class:list={['strand',{mini,closed}]} role="group" aria-label={events.map(e=>e.name+' '+(e.day||'undated')).join(', ')}>
+  <svg class="helix" viewBox="0 0 420 112" preserveAspectRatio="none" aria-hidden="true">
+    <use href="#dna" opacity={mini?0.66:1}/>
+    {closed && <path class="return" d="M346 68 V93 Q346 106 333 106 H87 Q74 106 74 93 V73 m-4 5 4-6 4 6" stroke="var(--coral)" stroke-width="1.45" fill="none"/>}
   </svg>
+  {events.map((event,i)=>
+    <div class="stop" data-step={event.key} style={'left:'+(74+136*i)/4.2+'%'}>
+      <span class="year">{event.day?.slice(0,4) || 'Undated'}</span>
+      {mini ? <i title={event.name}/> : <Evidence event={event}><span class="dot" aria-hidden="true"></span><span class="sr">{event.name} · {event.by}</span></Evidence>}
+      {!mini && <small>{['Wikipedia','Outside source',closed?'Cited back':'Reference'][i]}</small>}
+    </div>)}
 </div>
+<style>
+  .strand{position:relative;height:152px;margin:22px -3% 16px}
+  .helix{position:absolute;inset:20px 0;width:100%;height:108px;overflow:visible}
+  .stop{position:absolute;top:74px;transform:translate(-50%,-50%);color:var(--tone);display:grid;place-items:center}
+  .year,.stop small{position:absolute;white-space:nowrap;font:600 13px var(--mono);letter-spacing:.035em;bottom:calc(50% + 52px)}
+  .stop small{bottom:auto;top:calc(50% + 60px);font:500 .82rem var(--sans);color:var(--muted);letter-spacing:0}
+  .dot,.stop i{display:block;width:16px;height:16px;border:3px solid var(--bg);background:currentColor;border-radius:100%;box-shadow:0 0 0 1.5px currentColor,0 0 17px currentColor}
+  .stop :global(.evidence){display:flex}
+  .stop :global(a){display:grid;place-items:center;width:42px;height:42px;color:inherit;border-radius:100%}
+  .stop :global(a:hover) .dot{scale:1.32}
+  .return{stroke-dasharray:410;animation:trace 1s .1s ease-out both}
+  @keyframes trace{from{stroke-dashoffset:410}to{stroke-dashoffset:0}}
+  .mini{height:68px;margin:10px -3% 0}
+  .mini .helix{height:49px;top:19px}
+  .mini .stop{top:43.5px}
+  .mini .stop i{width:9px;height:9px;border-width:2px;box-shadow:0 0 0 1px currentColor}
+  .mini .year{bottom:calc(50% + 24px);font-size:11px;font-weight:500}
+  .mini .return{animation:none}
+  @media(max-width:470px){.stop small{font-size:.73rem}}
+</style>

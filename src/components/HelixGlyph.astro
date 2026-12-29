@@ -1,24 +1,18 @@
 ---
-interface Props {
-  size?: number;
-}
-const { size = 20 } = Astro.props;
+const curve=(x:number,s:number)=> 56+s*37*Math.sin((x-210)*Math.PI/136);
+const strand=(s:number)=>Array.from({length:141},(_,i)=>(i?'L':'M')+(i*3)+','+curve(i*3,s).toFixed(2)).join(' ');
+const ticks=Array.from({length:98},(_,i)=>{
+  const x=(i+1)*420/99;
+  return 'M'+x.toFixed(1)+' '+curve(x,-1).toFixed(1)+'V'+curve(x,1).toFixed(1);
+});
 ---
-<svg
-  width={size}
-  height={size}
-  viewBox="0 0 24 24"
-  fill="none"
-  class="helix-glyph"
-  aria-hidden="true"
->
-  <g transform="rotate(35 12 12)">
-    <line x1="8.8" y1="6.2" x2="15.2" y2="6.2" stroke="#4ADE80" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="8.6" y1="9.6" x2="15.4" y2="9.6" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="8.6" y1="14.4" x2="15.4" y2="14.4" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="8.8" y1="17.8" x2="15.2" y2="17.8" stroke="#FACC15" stroke-width="1.8" stroke-linecap="round" />
-    <path d="M 12 2.5 C 7 5.2, 7 9.5, 10.7 11.3" stroke="#8E9EB5" stroke-width="1.65" stroke-linecap="round" />
-    <path d="M 13.3 12.7 C 17 14.5, 17 18.8, 12 21.5" stroke="#8E9EB5" stroke-width="1.65" stroke-linecap="round" />
-    <path d="M 12 2.5 C 17 5.5, 17 9.2, 12 12 C 7 14.8, 7 18.5, 12 21.5" stroke="#ECF2FA" stroke-width="1.75" stroke-linecap="round" />
-  </g>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="dna">
+      {['var(--blue)','var(--mint)','var(--coral)','var(--gold)'].map((color,n)=>
+        <path d={ticks.filter((_,i)=>i%4===n).join('')} stroke={color} opacity=".48"/>)}
+    <path d={strand(-1)} fill="none" stroke="var(--mint)" stroke-width="1.6"/>
+    <path d={strand(1)} fill="none" stroke="var(--blue)" stroke-width="1.6"/>
+    </g>
+  </defs>
 </svg>

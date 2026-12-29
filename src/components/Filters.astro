@@ -1,0 +1,45 @@
+---
+const {fields,sorts,placeholder}=Astro.props;
+---
+<form class="filters" role="search" autocomplete="off">
+  <label class="searchbox">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+    <input type="search" name="q" placeholder={placeholder} aria-label={placeholder}/>
+  </label>
+  <div class="selects">
+    {fields.map(({key,label,options})=>
+      <select name={key} aria-label={label}>
+        <option value="">{label}</option>
+        {options.map(({value,label})=><option value={value}>{label}</option>)}
+      </select>)}
+    <select name="sort" aria-label="Sort results">
+      {sorts.map(({value,label,desc})=><option value={value} data-desc={desc?'yes':'no'}>{label}</option>)}
+    </select>
+  </div>
+  <div class="row">
+    <output aria-live="polite"></output>
+    <div class="actions">
+      <button type="reset">Clear filters</button>
+      <button type="button" data-copy>Copy link</button>
+    </div>
+  </div>
+  <p hidden data-empty>No matches. Try fewer words or clear the filters.</p>
+</form>
+<script>
+  import '../utils/browser';
+</script>
+<style>
+  .filters{margin-bottom:20px}
+  .searchbox,.selects select{border:1px solid #344860;border-radius:7px;background:var(--panel)}
+  .searchbox{display:flex;gap:10px;padding:0 16px;align-items:center;color:var(--muted)}
+  .searchbox:focus-within{border-color:var(--mint)}
+  input{width:100%;min-width:0;border:0;background:none;padding:14px 0;outline:0;color:var(--text)}
+  input::placeholder{color:var(--muted)}
+  .selects{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 20px}
+  .selects select{width:100%;min-width:0;padding:10px;font-size:.91rem;text-overflow:ellipsis}
+  .selects select.active{color:var(--mint);border-color:var(--mint)}
+  .row{font-size:.9rem;color:var(--muted)}
+  button{color:var(--mint);padding:6px 0}
+  [data-empty]{padding-block:36px;text-align:center}
+  @media(max-width:630px){.selects{grid-template-columns:repeat(2,minmax(0,1fr))}.selects select:last-child:nth-child(odd){grid-column:1/-1}}
+</style>

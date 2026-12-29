@@ -1,0 +1,61 @@
+---
+import {comparison} from '../utils/evidence.mjs';
+import Evidence from './Evidence.astro';
+const {rows,quoted}=Astro.props;
+const [origin,snapshot,publication]=rows;
+const views=quoted?[[snapshot,publication],[origin,snapshot]]:[[origin,snapshot]];
+---
+<div class="compare">
+  {quoted && <div class="modes">
+    <button aria-pressed="true">Wikipedia vs. publication</button>
+    <button aria-pressed="false">Earlier vs. later Wikipedia</button>
+  </div>}
+  {!quoted && <p>No verified excerpt available. These two revisions show the wording on Wikipedia.</p>}
+  {views.map((pair,n)=>{
+    const texts=comparison(pair[0].text,pair[1].text);
+    return <div class="pair" hidden={n!==0}>
+      {pair.map((event,i)=>
+        <section data-step={event.key}>
+          <span class="eyebrow">{event.name} · {event.day ?? 'Date unverified'}</span>
+          <blockquote>{texts[i].map(token=><span class={token.kind}>{token.text}</span>)}</blockquote>
+          <Evidence event={event}>{event.by} ↗</Evidence>
+        </section>)}
+    </div>
+  })}
+  <div class="legend">
+    <span class="same">Shared words</span><span class="different">Different wording</span>
+    <button aria-pressed="true" data-mark>Hide highlights</button>
+  </div>
+  <small>Highlights compare words in sequence. A match alone cannot establish copying. See the raw excerpts below for original markup.</small>
+</div>
+<script>
+  for (const root of document.querySelectorAll('.compare')) {
+    const buttons=root.querySelectorAll<HTMLButtonElement>('.modes button');
+    buttons.forEach((b,i)=>b.onclick=()=>{
+      buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn===b)));
+      root.querySelectorAll<HTMLElement>('.pair').forEach((panel,n)=>panel.hidden=n!==i);
+    });
+    const mark=root.querySelector<HTMLButtonElement>('[data-mark]')!;
+    mark.onclick=()=>{
+      const plain=root.classList.toggle('plain');
+      mark.textContent=plain?'Show highlights':'Hide highlights';
+      mark.setAttribute('aria-pressed',String(!plain));
+    };
+  }
+</script>
+<style>
+ .compare{margin-top:1.1rem}
+ .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+ section{border-radius:10px;background:var(--panel);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;align-items:start;gap:15px}
+ section .eyebrow,section :global(a){color:var(--tone)}
+ blockquote{font:400 1.25rem/1.58 var(--serif);flex:1;white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%}
+ .same{color:var(--mint);background:#21433f}
+ .different{text-decoration:underline solid var(--gold);text-underline-offset:4px}
+ .plain blockquote span{color:inherit;background:transparent;text-decoration:none}
+ .legend,.modes{display:flex;flex-wrap:wrap;gap:12px;font-size:.87rem;margin-bottom:12px;align-items:center}
+ .legend button{color:var(--blue);margin-left:auto}
+ .modes button{padding:.6rem 0;color:var(--muted);border-bottom:2px solid transparent}
+ .modes button[aria-pressed=true]{color:var(--text);border-color:var(--mint)}
+ small{display:block;color:var(--muted)}
+ @media(max-width:680px){.pair{grid-template-columns:minmax(0,1fr)}.modes{gap:4px 15px}.legend button{margin:0}}
+</style>

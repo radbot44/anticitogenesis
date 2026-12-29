@@ -1,0 +1,479 @@
+{
+  "CASE-0062": {
+    "headline": "Did Ringo Starr play drums on Peter Frampton’s I’m in You?",
+    "teaser": "A Wikipedia edit put Starr behind the kit. In 2012, a rock poll put him in the studio. The poll never says what he played.",
+    "subject": "Music",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0063": {
+    "headline": "Did Korn’s debut really sell ten million copies?",
+    "teaser": "A Wikipedia entry and a concert announcement paired the same sales figure with a claim about the birth of nu metal. The available US sales tally leaves the worldwide total open.",
+    "subject": "Music",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0064": {
+    "headline": "Where did the fourteen million copies of Follow the Leader come from?",
+    "teaser": "A guide to Korn put the album’s worldwide sales above fourteen million, just as Wikipedia had five years earlier. A US platinum award can only take us so far.",
+    "subject": "Music",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0065": {
+    "headline": "The edit that moved Omen’s birthday by five days",
+    "teaser": "August 26 became August 21 on Wikipedia in 2010. Fifteen years later, an obituary repeated the revised date and a familiar list of production credits. The next day it became a footnote.",
+    "subject": "Music",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0066": {
+    "headline": "Does this Japanese train line really mean “Research City Line”?",
+    "teaser": "Japan Rail Atlas gives the same translation as Wikipedia and credits the encyclopedia. On the way back, its footnote landed beside a station name.",
+    "subject": "Places",
+    "pattern": "Translation",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0067": {
+    "headline": "Who put fantasy football online nationwide first?",
+    "teaser": "A Wikipedia edit credited Grandstand with a national first in 1985, then mentioned a fantasy football magazine. Nearly eight years later, both milestones appeared in the same order on RotoWire.",
+    "subject": "Sport",
+    "pattern": "Origins"
+  },
+  "CASE-0068": {
+    "headline": "Which Greek poet earned the nickname “female Homer”?",
+    "teaser": "The nickname turns up in accounts of Anyte. Wikipedia gave it to Cleitagora. The crucial passage in the book cited for her remains out of view.",
+    "subject": "History",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0069": {
+    "headline": "Did Roger Corman win an award at Cannes or from Cannes?",
+    "teaser": "A small change of preposition gives the festival a starring role. A film essay dated four years before the Wikipedia edit complicates the trail to Variety’s obituary.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0070": {
+    "headline": "When Wikipedia and Figma sent readers back and forth",
+    "teaser": "Both pages explain fallback fonts. One describes the last font your computer tries. The other adds a claim about how many characters it should cover.",
+    "subject": "Technology",
+    "pattern": "Wording"
+  },
+  "CASE-0071": {
+    "headline": "How many copies did Gex really sell?",
+    "teaser": "An edit put the video game series above fifteen million copies. PlayStation Universe repeated the total, and Wikipedia cited it. Sales reports for the first game leave a sizable gap.",
+    "subject": "Games",
+    "pattern": "Numbers"
+  },
+  "CASE-0072": {
+    "headline": "The digit that aged a wrestler by nine years",
+    "teaser": "A Wikipedia edit changed Brazo de Oro’s birth year from 1959 to 1950. An obituary echoed the year and put his age at 66. Within hours, that obituary was evidence for his birthday.",
+    "subject": "Sport",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0073": {
+    "headline": "How a story about Hagrid’s height became a source on Robbie Coltrane’s family",
+    "teaser": "Two Scottish businessmen became entrepreneurs in a later profile. Their names, order and places on the actor’s family tree traveled together back to Wikipedia.",
+    "subject": "Film & TV",
+    "pattern": "Names & identities",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0074": {
+    "headline": "Two unusual words in the family history of Susan Roces",
+    "teaser": "“Firstly settled” appears in both Wikipedia and a newspaper account of the actor’s ancestry. By the time the obituary became a footnote, an edit had smoothed away the clue.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0075": {
+    "headline": "Did Zombieland really tell survivors to pack clean socks?",
+    "teaser": "Rule 34 appeared on Wikipedia alongside Rule 49, “Always have backup.” Screen Rant printed both in the same eight-rule sequence. Then its list helped restore the deleted rules.",
+    "subject": "Film & TV",
+    "pattern": "Numbers"
+  },
+  "CASE-0076": {
+    "headline": "How fast could you drive past an Australian derestriction sign?",
+    "teaser": "A Wikipedia paragraph about “unlimited” speed paired a popular belief with a statistic about drivers exceeding 120 km/h. WhichCar repeated the pairing and helped the deleted passage return.",
+    "subject": "History",
+    "pattern": "Wording"
+  },
+  "CASE-0077": {
+    "headline": "Did a Wyoming town inherit a fort’s founding date?",
+    "teaser": "Wikipedia once gave Buford the year 1866 and a population of 2,000. The year disappeared before TIME printed both details. A fort near Laramie offers another lead.",
+    "subject": "Places",
+    "pattern": "Dates"
+  },
+  "CASE-0078": {
+    "headline": "Did Lady Gaga give Just Dance its name?",
+    "teaser": "The song turns up in the fifth game. Wikipedia and iMore paired that detail with a harder question about the first game. What inspired the title?",
+    "subject": "Games",
+    "pattern": "Origins"
+  },
+  "CASE-0079": {
+    "headline": "Why early obituaries put Pokémon’s Rachael Lillis at 46",
+    "teaser": "A 1978 birth year appeared on Wikipedia in 2005. Nearly nineteen years later it returned in an obituary cited within minutes. Her family gave the year as 1969.",
+    "subject": "Film & TV",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0080": {
+    "headline": "Where did Mel Brooks get the middle name James?",
+    "teaser": "Earlier biographies called him Melvin Kaminsky. A Wikipedia edit slipped James between the two names. A profile in The Independent later helped put it back.",
+    "subject": "Film & TV",
+    "pattern": "Names & identities",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0081": {
+    "headline": "The missing “of” that traveled into a mathematics journal",
+    "teaser": "A tribute to Zuhair Nashed named his employer twice. The second time, it read “University Central Florida.” A Wikipedia sentence had dropped the same word nearly a decade earlier.",
+    "subject": "Science & nature",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0082": {
+    "headline": "Did library checkout technology ever cost someone a job?",
+    "teaser": "Wikipedia said surveys found no library that cut staff after introducing radio tags. A journal article repeated the finding. Neither account named the surveys.",
+    "subject": "Technology",
+    "pattern": "Attribution"
+  },
+  "CASE-0083": {
+    "headline": "Was Tini already “Alejandra” before the Wikipedia edit?",
+    "teaser": "Billboard and Wikipedia both gave the singer a middle name. A Brazilian profile may have used it earlier, but the crucial archived text remains out of reach.",
+    "subject": "Music",
+    "pattern": "Names & identities",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0084": {
+    "headline": "Did Yan Diomande ever play for the Yulee Hornets?",
+    "teaser": "Wikipedia and FOX Sports traced the footballer’s path from a Florida high school to an academy. The available rosters leave the high school stop in doubt.",
+    "subject": "Sport",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0085": {
+    "headline": "Who was Stanley Wotherington of Accrington Stanley?",
+    "teaser": "Local histories describe a group effort to revive the football club in 1968. One Wikipedia edit named a founder. A football blog repeated his name and soon became the source for it.",
+    "subject": "Sport",
+    "pattern": "Names & identities",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0086": {
+    "headline": "Who taught Mavis Beacon to teach typing?",
+    "teaser": "Wikipedia credited a lone programmer named Charles Haymond. A gaming site echoed the credit, then became its source. Years later, one of the original developers weighed in.",
+    "subject": "Technology",
+    "pattern": "Attribution"
+  },
+  "CASE-0087": {
+    "headline": "When could Phil LaMarr talk about returning to Samurai Jack?",
+    "teaser": "Wikipedia placed an exchange about the fifth season at AwesomeCon. The cited story gives the convention a different role in the timeline.",
+    "subject": "Film & TV",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0088": {
+    "headline": "Did Juilliard praise the voice of Patrick Star for playing Shylock?",
+    "teaser": "An Idaho newspaper and Wikipedia paired two stage roles with the same unusual name for Juilliard. A review confirming the praise for Bill Fagerbakke remains elusive.",
+    "subject": "Film & TV",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0089": {
+    "headline": "Did Satyajit Ray and Stan Lee meet to discuss an Indian Spider-Man?",
+    "teaser": "One Wikipedia edit gave Ray the idea. The next added a meeting in New York. A tribute to Lee repeated the story, and Ray’s son later challenged it.",
+    "subject": "Film & TV",
+    "pattern": "Origins",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0090": {
+    "headline": "Did Kansas really name the Etch A Sketch its state toy?",
+    "teaser": "A newspaper quiz gave 1960 as the year Kansas made it official. Wikipedia had already printed that answer. The missing piece is a law or resolution.",
+    "subject": "Culture",
+    "pattern": "Attribution"
+  },
+  "CASE-0091": {
+    "headline": "How did Fatima Sheikh’s biography acquire an exact date of death?",
+    "teaser": "An edit gave the educator a death date of October 9, 1900. The Indian Express repeated it in a piece marking her birthday, and Wikipedia cited the piece for the date.",
+    "subject": "History",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0092": {
+    "headline": "How a dog’s address became her breed",
+    "teaser": "Muco lived in Akita Prefecture. English Wikipedia called her an Akita, and an Italian anime site did too. The Japanese description of the manga’s star points to a Shiba Inu.",
+    "subject": "Film & TV",
+    "pattern": "Translation"
+  },
+  "CASE-0093": {
+    "headline": "The report of an engineer’s death that nobody had announced",
+    "teaser": "A Wikipedia edit gave James Floyd an exact date of death and said it had gone unreported. Ten days later, Aerospace America repeated both details. The public record remains thin.",
+    "subject": "People",
+    "pattern": "Dates",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0094": {
+    "headline": "How twelve berserkers ended up inside a sword",
+    "teaser": "The sagas tell of Skofnung and the king’s warriors. Where do they say the blade held the souls of his bodyguards? A reference book takes the trail back to Wikipedia.",
+    "subject": "Culture",
+    "pattern": "Origins"
+  },
+  "CASE-0095": {
+    "headline": "What Jeff Walker actually said about sabotaging hunts",
+    "teaser": "An interviewer put a Wikipedia claim to the Carcass musician. Walker recalled a spell of teenage activism. His answer became a citation for how well known he was in Liverpool.",
+    "subject": "Music",
+    "pattern": "Quotation",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0096": {
+    "headline": "When a bank’s history and Wikipedia share the same sentence",
+    "teaser": "The phrase “major propaganda opportunity” links accounts of the Creditanstalt crisis. Two snapshots narrow the window when the Rothschild Archive’s guide changed.",
+    "subject": "History",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0097": {
+    "headline": "Sandra Bullock’s childhood took a round trip through Germany",
+    "teaser": "Die Welt described the actor’s years in Nuremberg, Salzburg and Vienna. English Wikipedia later cited the newspaper. The giveaway was a credit at the foot of the story.",
+    "subject": "Film & TV",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0098": {
+    "headline": "The railgun report with Wikipedia in its bibliography",
+    "teaser": "A student paper and Wikipedia tell much the same story of a wartime anti-aircraft proposal. The paper’s second reference is Wikipedia. Its posting date is harder to pin down.",
+    "subject": "Technology",
+    "pattern": "Attribution"
+  },
+  "CASE-0099": {
+    "headline": "How Photoshop entered the story of Rick and Morty",
+    "teaser": "A list of animation tools appeared on Wikipedia, then in a trivia article that came back as a footnote. Animators were already discussing the same software elsewhere.",
+    "subject": "Film & TV",
+    "pattern": "Wording"
+  },
+  "CASE-0100": {
+    "headline": "How New Weird America got its name and its cast of three",
+    "teaser": "Two accounts trace a folk music label back to Old Weird America, then pick out the same three acts. One account went on to serve as the other’s source.",
+    "subject": "Music",
+    "pattern": "Origins"
+  },
+  "CASE-0101": {
+    "headline": "Which NHL All-Star Game did Carlton the Bear attend?",
+    "teaser": "Two accounts put the mascot summit in Toronto in 2000. One says it was the 50th All-Star Game, the other the 69th. An archive caught the discrepancy six seconds after the citation landed.",
+    "subject": "Sport",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0102": {
+    "headline": "What was the “cultural solace” for Sameera Moussa?",
+    "teaser": "An unusual phrase for a memorial appears in two biographies of the Egyptian physicist. A citation brought the second account back to Wikipedia on a sentence about her awards.",
+    "subject": "Science & nature",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0103": {
+    "headline": "Did a crackdown on payola make it easier to buy airplay?",
+    "teaser": "Wikipedia offered a neat explanation. A record label could now approach one program director instead of a roomful of DJs. A music magazine repeated the argument and became its source.",
+    "subject": "Music",
+    "pattern": "Wording"
+  },
+  "CASE-0104": {
+    "headline": "Seven jobs for a Soviet army dog",
+    "teaser": "A Wikipedia edit listed duties from first aid to attacking targets. Eleven years later, a history feature repeated the list and spelled out a council’s name in telling detail.",
+    "subject": "History",
+    "pattern": "Wording"
+  },
+  "CASE-0105": {
+    "headline": "The air show crash report that came with a Wikipedia byline",
+    "teaser": "Wings Over Kansas reprinted an account of a fatal Thunderbirds crash, right down to the missing conjunctions. Another Wikipedia page cited the reprint.",
+    "subject": "History",
+    "pattern": "Attribution",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0106": {
+    "headline": "Where exactly was the “Commonwealth of Philadelphia”?",
+    "teaser": "Christian Febiger served as Pennsylvania’s treasurer. A family website repeated a curious variation on the title and credited Wikipedia. Another Wikipedia page then cited the site.",
+    "subject": "History",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0107": {
+    "headline": "Did the Ronettes inspire “the best part of waking up”?",
+    "teaser": "A song title and a Folgers slogan share their opening words. Wikipedia suggested an influence. The music site cited for that idea went further and put the song in an ad.",
+    "subject": "Music",
+    "pattern": "Origins"
+  },
+  "CASE-0108": {
+    "headline": "How the World of Coca-Cola lost a year",
+    "teaser": "Two Wikipedia edits moved opening day into 1991 and shortened the museum’s run to sixteen years. A travel blog repeated both figures, then became a source for the corrected date of 1990.",
+    "subject": "Places",
+    "pattern": "Dates",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0109": {
+    "headline": "Could you dodge closing time by moving to a table in Belgium?",
+    "teaser": "In a story about Baarle-Hertog, diners crossed the Dutch border without leaving the restaurant. A travel article preserved a clue to which version of the story it followed.",
+    "subject": "Places",
+    "pattern": "Wording"
+  },
+  "CASE-0110": {
+    "headline": "The little word that followed a Faroese farmhouse into a headline",
+    "teaser": "Wikipedia called King’s Farm the oldest inhabited wooden house “of the world.” Ten years later, a website put the same curious phrase in a headline. That headline came back as evidence.",
+    "subject": "Places",
+    "pattern": "Wording"
+  },
+  "CASE-0111": {
+    "headline": "Is that medieval football carved into a cathedral seat?",
+    "teaser": "A caption for a Gloucester Cathedral image became a Wikipedia footnote. The quotation stopped two words short of the end, just before “Wikimedia Commons.”",
+    "subject": "History",
+    "pattern": "Attribution",
+    "collections": [
+      "Organizations & groups"
+    ]
+  },
+  "CASE-0112": {
+    "headline": "Before Boy George, there was Lieutenant Lush",
+    "teaser": "An account of the singer’s brief stint with Bow Wow Wow reappeared on Smooth Radio. “Tenure” became “time” and “problematic” became “difficult.” The three sentences still ran in the same order.",
+    "subject": "Music",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0113": {
+    "headline": "Who beat Federer and Nadal when each was world number one?",
+    "teaser": "Wikipedia singled out Marcos Baghdatis for a rare feat in 2010. A sports site echoed the claim. Comparing two lists of losses gives us a way to check it.",
+    "subject": "Sport",
+    "pattern": "Numbers",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0114": {
+    "headline": "Who counted all thirty million flounder?",
+    "teaser": "A Wikipedia edit proposed a worldwide fish count and asked for a source in the same breath. Eleven years later, an animal fact sheet offered the same number. Where was the survey?",
+    "subject": "Science & nature",
+    "pattern": "Numbers"
+  },
+  "CASE-0115": {
+    "headline": "What MTV’s third music video can tell us about a historic first",
+    "teaser": "A Wikipedia note identified Rod Stewart’s bassist Phil Chen as the first nonwhite musician on MTV. A later list repeated it. Checking the claim takes more than a running order.",
+    "subject": "Music",
+    "pattern": "Attribution",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0116": {
+    "headline": "How five sentences about wallabies hopped from site to site",
+    "teaser": "Start with two Dharug spellings, add “brush-kangaroo,” then move on to joeys and boomers. Two accounts of the word wallaby take the same route, right down to the names for females.",
+    "subject": "Science & nature",
+    "pattern": "Origins"
+  },
+  "CASE-0117": {
+    "headline": "How many demo CDs did Skrillex sell in those baby blue envelopes?",
+    "teaser": "Wikipedia put the limit at thirty per show. NME repeated the story about hand-drawn envelopes and became the source for the whole paragraph. Its account left out the number.",
+    "subject": "Music",
+    "pattern": "Numbers",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0118": {
+    "headline": "Did Pete Townshend borrow the Stone Roses’ drummer?",
+    "teaser": "An NME gallery repeated a striking comparison between Reni and Keith Moon. Along the way, a charity show with Townshend became a rehearsal with the Who.",
+    "subject": "Music",
+    "pattern": "Quotation",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0119": {
+    "headline": "Which rock drummer inspired Animal of the Muppets?",
+    "teaser": "Bushy eyebrows, wild behavior and three famous drummers accumulated across four Wikipedia edits. In a magazine feature, a resemblance grew into a claim about the puppet’s design.",
+    "subject": "Film & TV",
+    "pattern": "Origins"
+  },
+  "CASE-0120": {
+    "headline": "The Simpsons actor, the 200 episodes and the voice of Bill Clinton",
+    "teaser": "Two Wikipedia edits gave Karl Wiedergott over 200 episodes and a list of celebrity voices. A later profile kept Clinton and the episode count. Its citation helped clear a longstanding warning.",
+    "subject": "Film & TV",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ]
+  },
+  "CASE-0121": {
+    "headline": "How the Cylons acquired more refined voices",
+    "teaser": "A description of glittering robes and human voices waited fifteen years for a source. An editor replaced it with an account that sounded remarkably like the original.",
+    "subject": "Film & TV",
+    "pattern": "Wording"
+  },
+  "CASE-0122": {
+    "headline": "Why did Aerosmith’s Tom Hamilton switch to bass at fourteen?",
+    "teaser": "Wikipedia pieced together a guitar lesson, a teenage bassist and a vacancy in a local band. Aerosmith’s own website told the story before the music article that Wikipedia later cited.",
+    "subject": "Music",
+    "pattern": "Origins",
+    "collections": [
+      "Public figures"
+    ]
+  }
+}

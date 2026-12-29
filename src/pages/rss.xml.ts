@@ -1,3 +1,4 @@
+import { publication } from '../utils/home-cases';
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { SITE_TITLE, SITE_TAGLINE, SITE_ORIGIN } from '../consts';
@@ -22,11 +23,11 @@ export const GET: APIRoute = async ({ site }) => {
       const url = `${base}/cases/${c.data.ledgerSlug}/`;
       const pub = new Date(c.data.pubDate).toUTCString();
       return `    <item>
-      <title>${escXml(`${c.data.caseId}: ${c.data.title}`)}</title>
+      <title>${escXml(`${c.data.caseId}: ${publication(c).title}`)}</title>
       <link>${escXml(url)}</link>
       <guid isPermaLink="true">${escXml(url)}</guid>
       <pubDate>${escXml(pub)}</pubDate>
-      <description>${escXml(c.data.summary)}</description>
+      <description>${escXml(publication(c).summary)}</description>
     </item>`;
     })
     .join('\n');

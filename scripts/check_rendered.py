@@ -14,6 +14,13 @@ def check():
     if stats["publishedCases"] != len(ledgers) or sum(stats[key] for key in (
             "stillLiveOnWikipedia", "fixedOnWikipedia", "resolvedPreAudit", "needsConfirmation", "noReturn")) != len(ledgers):
         raise ValueError("Status totals do not reconcile")
+    catalog = json.loads((pages / "packs/catalog.min.json").read_text(encoding="utf8"))
+    audit = (pages / "packs/index.html").read_text(encoding="utf8")
+    browser = (pages / "cases/index.html").read_text(encoding="utf8")
+    if any('id="' + row["cito_id"] + '"' not in audit for row in catalog["entries"]):
+        raise ValueError("Missing claim in audit log")
+    if 'name="status"' not in browser or 'name="finding"' not in browser:
+        raise ValueError("Missing independent case filters")
     prior = 0
     home = (pages / "index.html").read_text(encoding="utf8")
     if "view=talk-slip" in home:
@@ -24,9 +31,14 @@ def check():
         if "slip-wikitext" in html or 'id="paper-trail"' not in html:
             raise ValueError(f"{path.name}: check evidence links")
         text = " ".join(unescape(re.sub(r"<[^>]*>", "", html)).split())
+        if '/cases/' + case["slug"] + '/' not in browser or 'id="record"' not in html:
+            raise ValueError(f"{path.name}: missing investigation or record")
+        if 'data-mark' not in html or 'data-preview' not in html:
+            raise ValueError(f"{path.name}: missing comparison or preview")
         timeline = case["timeline"]
+        trail = html.split('id="paper-trail"', 1)[1].split('</section>', 1)[0]
         if timeline["t2_launder_attachment"] is None:
-            if "No revision establishing a citation back" not in text or "T2 · RETURN CITATION" in text:
+            if "No revision establishing a citation back" not in text or 'data-step="return"' in trail:
                 raise ValueError(f"{path.name}: unsupported return citation")
         if timeline["t1_external_source"]["verified_true_pub_date_iso"] is None and "Publication date unverified" not in text:
             raise ValueError(f"{path.name}: missing publication caveat")
