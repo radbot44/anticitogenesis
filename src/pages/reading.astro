@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Library from '../components/Library.astro';
+import ReaderCatalog from '../components/ReaderCatalog.astro';
+import {getHomeCases} from '../utils/home-cases';
+const stories=(await getHomeCases()).sort((a,b)=>+b.pubDate-+a.pubDate||b.caseId.localeCompare(a.caseId));
+---
+<BaseLayout title="My reading" description="Continue an investigation, revisit something you read, or find a saved case.">
+  <ReaderCatalog stories={stories}/>
+  <div class="page-intro">
+    <span class="eyebrow">Your library</span>
+    <h1>My reading</h1>
+    <p data-storage-note>Your bookmarks and reading progress stay in this browser.</p>
+    <noscript>Enable JavaScript to use your reading list. <a href="/cases/">Browse investigations</a></noscript>
+  </div>
+  <Library stories={stories}/>
+</BaseLayout>
+<style>.page-intro{max-width:900px;margin:auto}</style>

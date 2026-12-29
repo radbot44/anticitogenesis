@@ -63,6 +63,7 @@ def main() -> int:
         + glob.glob(os.path.join(root, "public", "packs", "*.json"))
         + glob.glob(os.path.join(root, "src", "editorial", "*.json"))
         + glob.glob(os.path.join(root, "src", "visuals", "*.json"))
+        + glob.glob(os.path.join(root, "src", "stories", "*.json"))
         + glob.glob(os.path.join(root, "public", "artwork", "*", "record.json"))
         + glob.glob(os.path.join(root, "schemas", "*.json"))
         + glob.glob(os.path.join(root, "public", "observations.json"))

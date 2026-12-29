@@ -6,7 +6,7 @@ import { SITE_ORIGIN } from '../consts';
 
 export const GET:APIRoute=async({site})=>{
   const cases=await getHomeCases();
-  const urls=['/','/cases/','/changes/','/packs/','/methodology/','/sources/','/data/',
+  const urls=['/','/cases/','/reading/','/changes/','/packs/','/methodology/','/sources/','/data/',
     ...cases.map(s=>s.href),...groupSources(cases).map(g=>g.href)];
   return documentResponse(`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

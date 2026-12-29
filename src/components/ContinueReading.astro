@@ -1,0 +1,34 @@
+<section class="resume" hidden data-continue>
+  <a><img width="124" height="62" hidden alt=""/>
+    <div><span class="eyebrow"></span><h2></h2></div>
+  </a>
+  <a class="more" href="/reading/">My reading →</a>
+</section>
+<script>
+ import {library} from '../reading/library.mjs';
+ const resume=document.querySelector<HTMLElement>('[data-continue]')!;
+ const catalog=JSON.parse(document.querySelector<HTMLElement>('[data-reader-catalog]')!.dataset.readerCatalog!);
+ function update(){
+   const {items}=library();
+   const next=catalog.filter(s=>items[s.id]?.progress&&!items[s.id].read)
+     .sort((a,b)=>items[b.id].opened-items[a.id].opened)[0];
+   resume.hidden=!next;
+   if(!next)return;
+   resume.querySelector('a')!.href=next.href+'#resume';
+   resume.querySelector('h2')!.textContent=next.title;
+   resume.querySelector('.eyebrow')!.textContent='Continue reading · '+Math.max(1,Math.round(items[next.id].progress*100))+'%';
+   const image=resume.querySelector('img')!;
+   image.hidden=!next.image;
+   if(next.image)image.src=next.image;
+ }
+ window.addEventListener('readerchange',update);
+ update();
+</script>
+<style>
+ .resume,.resume a:first-child{display:flex;align-items:center;gap:1.2rem}
+ .resume{justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding:1.45rem 0}
+ .resume a:first-child{color:var(--text);text-decoration:none}
+ .resume a:hover{color:var(--mint)}
+ h2{font-size:clamp(1.3rem,2.1vw,1.75rem);margin-top:.4rem}
+ img{width:clamp(84px,22vw,124px);height:auto;border-radius:6px}
+</style>

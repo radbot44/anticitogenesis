@@ -1,0 +1,116 @@
+---
+import Save from './Save.astro';
+const {stories}=Astro.props;
+const tabs=[['continue','Continue reading'],['saved','Saved'],['recent','Recently opened'],['new','New since your last visit'],['finished','Read']];
+---
+<section data-library class="library" hidden>
+   <div class="tabs" role="group" aria-label="Reading lists">
+    {tabs.map(([key,label])=><button aria-pressed="false" data-shelf={key}>{label} <span></span></button>)}
+   </div>
+  <p class="empty" hidden data-no-items></p>
+  <div data-entries>
+  {stories.map(s=>
+    <div class="item" data-entry={s.caseId} hidden>
+      <a href={s.href} data-url={s.href}>
+        {s.art && <img loading="lazy" width="140" height="70" src={s.art.small} alt=""/>}
+        <div><span class="eyebrow">{s.subject}<span data-progress></span></span><h3>{s.title}</h3></div>
+      </a>
+      <Save story={s} compact/>
+    </div>)}
+  </div>
+  <div class="row controls">
+    <a class="more" href="/cases/">Browse investigations →</a>
+    <details><summary>Manage history</summary>
+      <p>Clear your visits, progress and read markers on this browser? Your saved investigations will stay.</p>
+      <button class="btn" data-clear>Clear reading history</button>
+    </details>
+  </div>
+</section>
+<script>
+ import {library,change} from '../reading/library.mjs';
+ const empty:Record<string,string>={
+   continue:'Open an investigation and start reading to pick up where you left off.',
+   saved:'Use the bookmark on a card or investigation to save it here.',
+   recent:'Investigations you open will appear here.',
+   new:'You’re caught up. New investigations will appear here when you return.',
+   finished:'Read to the end of an investigation or mark it as read to find it here.'
+ };
+ for(const root of document.querySelectorAll<HTMLElement>('[data-library]')){
+   const entries=[...root.querySelectorAll<HTMLElement>('[data-entry]')];
+   const tabs=[...root.querySelectorAll<HTMLButtonElement>('[data-shelf]')];
+   const list=root.querySelector('[data-entries]')!;
+   const message=root.querySelector<HTMLElement>('[data-no-items]');
+   let selected='';
+   function show(){
+     const active=document.activeElement;
+     const focus=active instanceof HTMLElement && list.contains(active)?active:null;
+     const {items,fresh}=library();
+     const groups:Record<string,HTMLElement[]>={continue:[],saved:[],recent:[],new:[],finished:[]};
+     for(const row of entries){
+       const id=row.dataset.entry!, state=items[id];
+       row.hidden=true;
+       if(fresh.includes(id))groups.new.push(row);
+       if(!state)continue;
+       if(state.opened)groups.recent.push(row);
+       if(state.saved)groups.saved.push(row);
+       if(state.read)groups.finished.push(row);
+       else if(state.progress>0)groups.continue.push(row);
+     }
+     if(!selected)selected=tabs.find(b=>b.dataset.shelf===location.hash.slice(1))?.dataset.shelf||
+       ['continue','saved','new','recent'].find(k=>groups[k].length)||'saved';
+     for(const tab of tabs){
+       const key=tab.dataset.shelf!;
+       tab.setAttribute('aria-pressed',String(key===selected));
+       tab.querySelector('span')!.textContent=String(groups[key].length);
+     }
+     const group=groups[selected],field=selected==='saved'?'saved':'opened';
+     if(selected!=='new')group.sort((a,b)=>items[b.dataset.entry!][field]-items[a.dataset.entry!][field]);
+     root.hidden=false;
+     if(message){message.hidden=!!group.length;message.textContent=empty[selected]}
+     for(const row of group){
+       const state=items[row.dataset.entry!], resume=state?.progress>0&&!state.read;
+       const link=row.querySelector<HTMLAnchorElement>('[data-url]')!;
+       link.href=link.dataset.url!+(resume?'#resume':'');
+       row.querySelector('[data-progress]')!.textContent=resume?' · '+Math.max(1,Math.round(state.progress*100))+'% read':state?.read?' · Read':'';
+       row.hidden=false;
+       list.append(row);
+     }
+     if(focus){
+       const target=focus.closest('[hidden]')?tabs.find(tab=>tab.dataset.shelf===selected):focus;
+       target?.focus({preventScroll:true});
+     }
+   }
+   window.addEventListener('hashchange',()=>{selected='';show()});
+   for(const tab of tabs)tab.onclick=()=>{selected=tab.dataset.shelf!;history.replaceState(null,'','#'+selected);show()};
+   root.querySelector('[data-clear]')?.addEventListener('click',()=>{
+     change(data=>{
+       for(const [key,row] of Object.entries(data.items) as [string,any][]){
+         if(row.saved)data.items[key]={saved:row.saved,read:false,progress:0,opened:0};
+         else delete data.items[key];
+       }
+       data.fresh=[];
+     });
+     root.querySelector('details')!.open=false;
+     tabs.find(b=>b.dataset.shelf===selected)?.focus();
+   });
+   window.addEventListener('readerchange',show);
+   show();
+ }
+</script>
+<style>
+ .library{max-width:900px;margin:auto}
+ .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+ .tabs button{padding:.55rem .9rem;border-radius:30px;border:1px solid var(--line);color:var(--muted);font-size:.9rem}
+ .tabs [aria-pressed=true]{color:var(--mint);border-color:var(--mint);background:#13302e}
+ .tabs span{margin-left:4px;font-family:var(--mono)}
+ .item{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line)}
+
+ .item a{display:flex;align-items:center;gap:clamp(.85rem,3vw,1.6rem);padding:1.15rem 0;flex:1;text-decoration:none;color:var(--text)}
+ .item a:hover{color:var(--mint)}
+ img{width:clamp(85px,21vw,154px);height:auto;border-radius:7px}
+ h3{font-size:clamp(1.2rem,2.1vw,1.65rem);margin-top:.4rem}
+ .empty{color:var(--muted);padding-block:2rem}
+ .controls{align-items:start;border-top:1px solid var(--line);padding-block:1.5rem}
+ details{max-width:390px;font-size:.9rem;color:var(--muted)}
+ details p{margin-block:.9rem}
+</style>

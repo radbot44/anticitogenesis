@@ -69,6 +69,7 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
         <nav id="main-nav" class="navlinks" aria-label="Primary">
           <a href="/" class:list={{active:pathname==='/'}}>Home</a>
           <a href="/cases/" class:list={{active:pathname.startsWith('/cases/')}}>Investigations</a>
+          <a href="/reading/" class:list={{active:pathname==='/reading/'}}>My reading <span data-saved-count hidden></span></a>
           <a href="/sources/" class:list={{active:pathname.startsWith('/sources/')}}>Sources</a>
           <a href="/changes/" class:list={{active:pathname.startsWith('/changes/')}}>Changes</a>
           <a href="/packs/" class:list={{active:pathname.startsWith('/packs/')}}>Audit log</a>
@@ -113,6 +114,8 @@ const ccByUrl = ['https:', '', 'creativecommons.org/licenses/by/4.0/'].join('/')
         if(!(e.target as Element).closest('.topbar')) expand(false);
       });
     </script>
+    <div role="status" data-reader-status></div>
+    <script>import '../reading/controls.mjs';</script>
     <PreviewLayer />
   </body>
 </html>

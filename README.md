@@ -25,6 +25,25 @@ The [investigation browser](/src/pages/cases/index.astro) and [audit log](/src/p
 - To nominate a homepage feature, add its ID to `features` in [editorial.mjs](src/utils/editorial.mjs). Each build selects only edited cases whose current verdict is `CERTIFIED_CITOGENESIS`. The starting story is randomized on each visit.
 - Run `npm run build` to validate the copy and compile the site, then `python scripts/check_rendered.py` to check the published evidence trails and prior sources.
 
+### Reading and discovery
+
+The homepage, investigation browser, case pages and My reading use the same canonical case IDs. The browser keeps bookmarks, reading position, read status and visit timestamps in local storage under `anticitogenesis.reader.v1`. After 30 minutes away, the next visit shows additions since the previous one. Clearing reading history keeps bookmarks. New cases enter discovery automatically. Add specific connections between primary case numbers to [connections.json](src/reading/connections.json) when appropriate. Recommendations also consider shared publishers, subjects and patterns.
+
+### Optional reader stories
+
+A case opens directly on the monograph until a separate story exists. A reader story lives in `src/stories/CASE-XXXX.json` under the primary ID. For new citopacks, use `stories/<slug>.json` and let the importer assign that ID. The original monograph remains available at `#investigation`. A replay cannot overwrite an existing story.
+
+```json
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {"text": "The clue was in an earlier edit.", "links": [{"phrase": "an earlier edit", "step": "origin"}]}
+  ]
+}
+```
+
+Use plain text. A paragraph can include a `heading` and a list of `links` in reading order. Each phrase matches the exact words in that paragraph. Supply at least one link in the story. The build resolves `origin`, `snapshot`, `source`, `return` when present, and numbered bridges such as `bridge-0` from the ledger. To reference a merged page, supply its `slug` on the link. No external URL, raw markup or case number belongs in the prose. Both ingestion and the site build reject unresolvable links.
+
 ### Investigation artwork
 
 Use the [artwork guide](artwork/README.md) for authentic source images, team ownership, visual checks and release. Run `npm run art:desk` for the local review page and copyable [team handoffs](artwork/HANDOFFS.md). Source images retain their individual rights and credits. Unreleased drafts stay in ignored scratch storage. An approved bundle under `public/artwork/<primary-case-id>/` supplies the homepage cards, investigation index, related cards and case page. The interactive evidence diagram remains available on the case page.
@@ -121,7 +140,7 @@ The history command follows consecutive revisions to catch deletions and returns
 
 ## Import contract
 
-- Use a root `entries.json` array or an object with an `entries` array. For each `monograph_slug` include matching `ledgers/<slug>.json` and `cases/<slug>.md`. The optional `editorial/<slug>.json` and `visuals/<slug>.json` described above may accompany them. The importer allocates permanent IDs, replaces the two Markdown ID placeholders and computes derived fields. Published schemas live in [schemas](schemas).
+- Use a root `entries.json` array or an object with an `entries` array. For each `monograph_slug` include matching `ledgers/<slug>.json` and `cases/<slug>.md`. The optional `editorial/<slug>.json`, `stories/<slug>.json` and `visuals/<slug>.json` described above may accompany them. The importer allocates permanent IDs, replaces the two Markdown ID placeholders and computes derived fields. Published schemas live in [schemas](schemas).
 - Use HIGH, MEDIUM, LOW or NONE for echo strength. Preserve more precise wording in `lexical_echo_detail`. Unknown metadata in an excluded lead must be explicit. A prior source may be plain text or an object with a title and optional date, URL and note.
 - Use ISO year, month or day for publication precision. The entire interval must fit the timeline. Calendar days are UTC dates and decimal years use 365.2425 days. Inexact endpoints suppress derived durations. Legacy Markdown lag fields are ignored.
 - Run `python scripts/pack_citopack_outbox.py <bundle.citopack.zip>` to import locally. Each bundle is checked in isolation. Equivalent replays are safe. A conflicting slug, changed evidence under the same identity, orphan file or malformed record rejects the bundle. Submit corrections through a reviewed repository change.

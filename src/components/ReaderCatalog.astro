@@ -1,0 +1,7 @@
+---
+import {discoveryPool} from '../reading/discovery.mjs';
+const {stories,resume=false}=Astro.props;
+const pool=discoveryPool(stories);
+if(resume)pool.forEach((row,i)=>Object.assign(row,{title:stories[i].title,image:stories[i].art?.small}));
+---
+<span hidden data-reader-catalog={JSON.stringify(pool)}></span>

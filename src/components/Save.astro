@@ -1,0 +1,15 @@
+---
+const {story,compact=false}=Astro.props;
+---
+<button class:list={['save',{compact}]} type="button" hidden data-save={story.caseId} aria-label={'Save '+story.title} aria-pressed="false">
+  <svg width="18" height="20" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+    <path d="M3 2h12v17l-6-4-6 4Z" stroke-linejoin="round"/>
+  </svg>
+  {!compact&&<span>Save</span>}
+</button>
+<style>
+ .save{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;font-weight:600;font-size:.9rem;color:var(--muted);position:relative;z-index:1}
+ .save:hover,.save[aria-pressed=true]{color:var(--mint)}
+ .save[aria-pressed=true] svg{fill:currentColor}
+ .compact{width:44px;margin-right:-12px}
+</style>

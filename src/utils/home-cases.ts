@@ -4,6 +4,8 @@ import { getCollection } from 'astro:content';
 import catalog from '../../public/packs/catalog.min.json';
 
 import snapshot from '../../public/observations.json';
+import {narratives} from '../reading/narratives.mjs';
+import {minutes} from '../reading/discovery.mjs';
 import {publishedArt} from './artwork.mjs';
 import {groupInvestigations} from './investigations.mjs';
 import { editorial, sourceDomain } from './editorial.mjs';
@@ -47,7 +49,12 @@ export async function getHomeCases() {
       ...wikiObservation(ledger),
     };
   });
-  return groupInvestigations(records,copy);
+  const articles=narratives(process.cwd(),records.map(r=>r.ledger),copy);
+  return groupInvestigations(records,copy).map(story=>{
+    const narrative=articles.get(story.caseId);
+    const text=narrative?narrative.paragraphs.flatMap(p=>p.parts.map(part=>part.text)).join(' '):story.entry.body;
+    return {...story,narrative,minutes:minutes(text??'')};
+  });
 }
 
 export function getHomeStats(cases: Awaited<ReturnType<typeof getHomeCases>>) {

@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FeaturedLoop from '../components/FeaturedLoop.astro';
 import StoryCard from '../components/StoryCard.astro';
+import ReaderCatalog from '../components/ReaderCatalog.astro';
+import ContinueReading from '../components/ContinueReading.astro';
 import Surprise from '../components/Surprise.astro';
 import {getHomeCases,getHomeStats} from '../utils/home-cases';
 import {eligible,isLoop} from '../utils/editorial.mjs';
@@ -18,14 +20,15 @@ const collections=[
 ];
 ---
 <BaseLayout title="Tracing circular citations on Wikipedia">
+  <ReaderCatalog stories={stories} resume/>
   <section class="lead">
     <div class="intro">
       <div class="eyebrow">Wikipedia / Circular reporting</div>
       <h1>Every claim<br/>has <em>an ancestor.</em></h1>
       <p>A claim appears on Wikipedia. A writer repeats it. Then Wikipedia cites the writer as proof. Follow the edits that bring a story full circle.</p>
       <div class="actions">
-        <a class="btn primary" href="/cases/">Browse cases →</a>
-        <Surprise stories={stories}/>
+        <Surprise primary/>
+        <a class="btn" href="/cases/">Browse cases →</a>
       </div>
       <a href="/methodology/" class="method">See how a citation loop works ↗</a>
     </div>
@@ -37,6 +40,7 @@ const collections=[
       [stats.fixedOnWikipedia,'Removed after audit','/cases/?status=FIXED&sort=removed']].map(([count,label,url])=>
         <a href={String(url)}><strong>{count}</strong> {label}</a>)}
   </div>
+  <ContinueReading/>
   <section class="section" id="stories">
     <div class="row"><h2>Stories to start with</h2><a class="more" href="/cases/">All investigations →</a></div>
     <div class="story-grid">{picks.map(story=><StoryCard story={story}/>)}</div>

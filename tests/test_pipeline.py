@@ -199,6 +199,23 @@ class Outbox(unittest.TestCase):
         self.assertEqual(json.loads((self.root / "src/visuals/CASE-0001.json").read_bytes()), lead)
         self.assertFalse((self.root / "public/artwork").exists())
 
+    def test_optional_reader_story_is_validated_before_publication(self):
+        def send(step, text="Inspect the edit."):
+            self.pack(self.item)
+            payload = dict(byline="Test", paragraphs=[dict(text=text, links=[dict(phrase="edit", step=step)])])
+            with zipfile.ZipFile(self.bundle, "a") as z:
+                z.writestr("stories/kfar-hounah.json", json.dumps(payload))
+            return ingest_citopack(self.bundle, self.root)
+
+        with self.assertRaises(ValueError):
+            send("missing")
+        self.assertFalse(list((self.root / "public/ledgers").glob("*.json")))
+        self.assertEqual(send("origin"), 1)
+        self.assertTrue((self.root / "src/stories/CASE-0001.json").exists())
+        self.assertEqual(send("origin"), 0)
+        with self.assertRaisesRegex(ValueError, "Conflicting story replay"):
+            send("origin", "Another edit.")
+
     def test_editorial_assignment_and_isolation(self):
         copy = dict(headline="Two village names", teaser="One source supports two readings.",
                     subject="Places", pattern="Translation", suggestFeature=True,

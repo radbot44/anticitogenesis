@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ReaderCatalog from '../../components/ReaderCatalog.astro';
 import Filters from '../../components/Filters.astro';
 import StoryCard from '../../components/StoryCard.astro';
 import {getHomeCases} from '../../utils/home-cases';
@@ -17,13 +18,14 @@ const field=(key:string,label:string,values:string[],title=(v:string)=>v)=>({
 });
 ---
 <BaseLayout title="Investigations" description="Search Wikipedia investigations by topic, publisher, evidence, and the latest status of the reference." schema={{'@type':'CollectionPage',name:'Investigations'}}>
+  <ReaderCatalog stories={stories}/>
   <section data-browser>
     <div class="page-intro">
       <span class="eyebrow">{stories.length} case files</span>
-      <div class="row"><h1>Investigations</h1><button class="btn" data-random>Surprise me ↗</button></div>
+      <div class="row"><h1>Investigations</h1><button class="btn primary" hidden data-random>Surprise me ↗</button></div>
       <p>Trace a claim, check a source or see which stories fell apart. Surprise me picks from your results.</p>
     </div>
-    <Filters placeholder="Search names, sources or IDs" fields={[
+    <Filters reading placeholder="Search names, sources or IDs" fields={[
       field('subject','All subjects',stories.map(s=>s.subject)),
       field('collection','All collections',stories.flatMap(s=>s.collections)),
       field('pattern','All patterns',stories.map(s=>s.pattern)),
@@ -39,3 +41,12 @@ const field=(key:string,label:string,values:string[],title=(v:string)=>v)=>({
     <div data-list class="story-grid">{stories.map(story=><StoryCard story={story} filterable/>)}</div>
   </section>
 </BaseLayout>
+<style>
+ .page-intro .row{gap:.6rem 1rem}
+ .page-intro p{margin-top:.8rem}
+ @media(max-width:660px){
+   .page-intro h1{font-size:clamp(2.2rem,9vw,3rem)}
+   .page-intro{padding-block:1.4rem}
+   .page-intro p{font-size:1rem}
+ }
+</style>

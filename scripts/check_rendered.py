@@ -75,6 +75,16 @@ def check():
             for field in ("t0_origin","t2_launder_attachment"):
                 if case["timeline"][field]["diff_url"] not in unescape(html):
                     raise ValueError(f"{key}: missing evidence link")
+        if key not in aliases:
+            has_story = (ROOT / "src/stories" / (key + ".json")).is_file()
+            first = html.partition('id="paper-trail"')[0]
+            if html.count("data-primary-text") != 1 or "data-primary-text" not in first:
+                raise ValueError(f"{key}: missing primary reading text before evidence")
+            if html.count('id="investigation"') != 1 or ('id="story"' in first) != has_story:
+                raise ValueError(f"{key}: missing or duplicated investigation or reader story")
+            if has_story and ('data-preview' not in first.split('data-primary-text')[1]
+                              or 'id="investigation"' in first):
+                raise ValueError(f"{key}: check reader citations and full investigation placement")
         if "slip-wikitext" in html or 'id="paper-trail"' not in html:
             raise ValueError(f"{path.name}: check evidence links")
         text = " ".join(unescape(re.sub(r"<[^>]*>", "", html)).split())

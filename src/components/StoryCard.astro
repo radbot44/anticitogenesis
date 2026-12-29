@@ -3,7 +3,8 @@ import {humanizeVerdict} from '../utils/sequencing';
 import {statusLabels} from '../utils/observations.mjs';
 import Artwork from './Artwork.astro';
 import LineageLoop from './LineageLoop.astro';
-const {story:s,filterable=false}=Astro.props;
+import Save from './Save.astro';
+const {story:s,filterable=false,reason,hidden=false}=Astro.props;
 const {ledger:l,wikiStatus:state}=s;
 const search=[...s.records.flatMap(r=>[r.caseId,r.citoId,r.ledger.wikipedia_article,r.ledger.claim_text]),s.title,s.summary,s.domain,s.publisher,s.subject,s.pattern].join(' ');
 const fields=filterable?{
@@ -13,7 +14,7 @@ const fields=filterable?{
   'data-removed':s.t3?.timestamp,'data-id':l.case_id,
 }: {};
 ---
-<article class:list={['story',{illustrated:s.art}]} {...fields}>
+<article hidden={hidden} data-story={s.caseId} class:list={['story',{illustrated:s.art}]} {...fields}>
   <div class="cover">
     {s.art ? <Artwork story={s} compact/> :
       <div class="timeline">
@@ -22,13 +23,14 @@ const fields=filterable?{
       </div>}
   </div>
   <div class="row"><span class="eyebrow">{s.subject}</span><span class="mono">{s.records.map(r=>r.caseId).join(' · ')}</span></div>
+  {reason && <div class="connection">{reason}</div>}
   <div class="publisher">{s.publisher}</div>
   <h3><a href={s.href}>{s.title}</a></h3>
   <p>{s.summary}</p>
   <footer>
     <span>{humanizeVerdict(l.verdict)}</span>
     <span class="status">{statusLabels[state]}</span>
-    <span aria-hidden="true">↗</span>
+    <div class="marks"><span hidden data-read-label={s.caseId}></span><Save story={s} compact/></div>
   </footer>
 </article>
 <style>
@@ -48,5 +50,7 @@ const fields=filterable?{
  .publisher{color:var(--blue);font-size:.83rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:10px}
  footer{margin-top:auto;padding-top:13px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;font-size:.84rem}
  .status{grid-row:2}
- footer span:last-child{color:var(--mint);grid-area:1/2/3;align-self:center;font-size:1.4rem}
+ .marks{color:var(--mint);grid-area:1/2/3;align-self:center;display:flex;align-items:center;font-size:.78rem;gap:4px}
+ .connection{font-size:.9rem;color:var(--gold);padding-top:.6rem;overflow-wrap:anywhere}
+ .connection+.publisher{margin-top:.25rem}
 </style>

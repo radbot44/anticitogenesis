@@ -1,5 +1,5 @@
 ---
-const {fields,sorts,placeholder}=Astro.props;
+const {fields,sorts,placeholder,reading=false}=Astro.props;
 ---
 <form class="filters" role="search" autocomplete="off">
   <label class="searchbox">
@@ -19,6 +19,7 @@ const {fields,sorts,placeholder}=Astro.props;
   <div class="row">
     <output aria-live="polite"></output>
     <div class="actions">
+      {reading && <label hidden data-unread><input type="checkbox" name="unread" value="1"/> Hide read</label>}
       <button type="reset">Clear filters</button>
       <button type="button" data-copy>Copy link</button>
     </div>
@@ -33,7 +34,9 @@ const {fields,sorts,placeholder}=Astro.props;
   .searchbox,.selects select{border:1px solid #344860;border-radius:7px;background:var(--panel)}
   .searchbox{display:flex;gap:10px;padding:0 16px;align-items:center;color:var(--muted)}
   .searchbox:focus-within{border-color:var(--mint)}
-  input{width:100%;min-width:0;border:0;background:none;padding:14px 0;outline:0;color:var(--text)}
+  [data-unread]{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-size:.91rem}
+  [data-unread] input{width:1.1rem;height:1.1rem;accent-color:var(--mint)}
+  input[type=search]{width:100%;min-width:0;border:0;background:none;padding:14px 0;outline:0;color:var(--text)}
   input::placeholder{color:var(--muted)}
   .selects{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 20px}
   .selects select{width:100%;min-width:0;padding:10px;font-size:.91rem;text-overflow:ellipsis}
