@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1369246842&diff=prev",
       "edit_comment": "Funnily enough I couldn't find any sources supporting the claim that Go-Tarts were discontinued specifically because of low sales.",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Remains live at HEAD revid=1390924965 in Related products while 'due to low sales' sits tagged {{citation needed|date= May 2020}} immediately afterward."
+      "secondary_propagation_note": "Revision 1369244014 added the sales explanation on August 13, 2026. The next revision added Mashed after the packaging description and a request dated May 2020 after the sales explanation."
     },
     "lag_years_t0_to_t1": 15.73,
     "launder_delay_days_t1_to_t2": 682
@@ -57,7 +57,7 @@
       "Popdose, 'the great gross-off: kellogg's go-tarts edition' (2006-03-20), attesting Go-Tarts' spring 2006 retail launch.",
       "Taquitos.net, 'Go-Tarts! Snack Bars Frosted Chocolate Fudge' (April 2006), describing individually pouched hot-dog-shaped bars without any 'thicker' or 'discontinued in 2008' attestation."
     ],
-    "summary": "While Go-Tarts genuinely launched in spring 2006 as narrow individually pouched bars, zero pre-2009 prior art attests the 'thicker' mutation or 'discontinued in 2008' date added unsourced at revid=262241269 (2009-01-06). Published two days after revid=1248170890, Mashed (2024-09-30) lifted Wikipedia's '==Related products==' section title into its headline ('Discontinued Pop-Tart Related Products...'), echoed 'thicker', individual unwrapping, and 2006-2008 dates, and explicitly noted 'the reasons surrounding the product's quick demise are unknown' because Wikipedia's T1-1d revision gave no reason—leading the T2 editor (revid=1369246842) to marvel that Mashed verified everything except 'low sales'."
+    "summary": "The September 2024 comparison ends at 2008. Mashed also reports that end date and says the reason was unknown. On August 13, 2026 the low-sales explanation appeared about 24 minutes before the Mashed citation. The citation follows the packaging description, leaving its reach over the year unclear."
   },
-  "sha256_fingerprint": "df9692a04d9e11559e46633d0488e42d034e9f68497508497e65a7b32b063d98"
+  "sha256_fingerprint": "ea8a88ccc5c747e3d15eac2af4e89b6a1d1421836d910fdcd220ea8781f9a975"
 }

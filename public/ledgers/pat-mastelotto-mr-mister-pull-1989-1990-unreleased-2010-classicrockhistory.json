@@ -52,11 +52,17 @@
     "auditor_role": "Wave 22 Independent Blind Red-Team Auditor 2",
     "reviewed_at": "2026-12-25T11:40:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "2010-11-23",
+    "earliest_prior_art_date": "2010-08-11",
     "prior_art_citations": [
-      "Little Dume Recordings liner notes for Mr. Mister, Pull (released November 23, 2010) and Richard Page interview with Popdose (August 11, 2010), confirming 1989–1990 recording sessions with co-producer Paul DeVilliers and late-2010 release."
+      {
+        "date": "2010-08-11",
+        "title": "Popdose interview with Richard Page",
+        "url": "https://popdose.com/the-popdose-interview-richard-page/",
+        "note": "Evidence for the recording sessions. The interview preceded the album release."
+      },
+      "Mr. Mister, Pull (Little Dume Recordings, November 23, 2010). Release and liner credits."
     ],
     "summary": "Deep revision bisection back to Pat Mastelotto's 2002 creation isolated revid 474130331 (2012-01-31, parent 463543863) as the exact edit that expanded 'They recorded four albums, with the fourth remaining unreleased' into the unsourced sentence 'They recorded four albums, with the fourth \"Pull\", recorded in 1989-1990 but remaining unreleased until late 2010.' That sentence remained completely uncited for 12.36 years through T1-1d (revid 1227724296, 2024-06-07). Two days later, on 2024-06-09, Brian Kachejian's ClassicRockHistory.com listicle synthesized Wikipedia's Pull (Mr. Mister album) infobox/lead and Pat Mastelotto wording almost clause-for-clause ('fourth studio album by Mr. Mister, recorded in 1989-1990... Ocean Way Recording... Paul DeVilliers... it remained unreleased until 2010') without inline sources, and on 2024-11-26 (revid 1259690770) an editor cited ClassicRockHistory.com directly onto Pat Mastelotto's 2012 sentence, where it remains live at HEAD (oldid=1392132142)."
   },
-  "sha256_fingerprint": "dd7f445cd3168560081ca76853c7ae2792affad3db92d34cd8aa5d542baa30ba"
+  "sha256_fingerprint": "e926c32d832c7fd2dc844e65db655ba5b334276fb89fb93b4999dd4780a503f3"
 }

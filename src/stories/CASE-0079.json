@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "At 19:09:25 by Wikipedia’s clock on August 12, 2024, an editor restored a missing detail to the biography of Rachael Lillis, the voice of Misty and Jessie in Pokémon."
+    },
+    {
+      "text": "“Adding source for birthdate.”",
+      "links": [
+        {
+          "phrase": "Adding source for birthdate.",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Three seconds later the Internet Archive saved a copy of the obituary the editor had cited. That extraordinary bit of timing lets us read a headline that has since changed."
+    },
+    {
+      "text": "The Hollywood Reporter’s headline ended “Dies at 46.” Further down, the obituary gave Lillis’s birthday as July 8, 1978. She had died on August 10, just over a month after her birthday. If the year was right, the age followed.",
+      "links": [
+        {
+          "phrase": "The Hollywood Reporter",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "To see how long that year had been in circulation, you have to look for Lillis under a different spelling of her name."
+    },
+    {
+      "heading": "Two missing letters",
+      "text": "On August 28, 2005, someone started a short Wikipedia entry for “Rachel Lillis.” Even her birthplace was missing a letter. “She was born in Niagra Falls, New York on July 8, 1978.”",
+      "links": [
+        {
+          "phrase": "Rachel Lillis",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The little biography gave no source. It merged into the article with her name spelled Rachael in 2006. The date made its way into Wikidata and other sites. The search of earlier entertainment records and news accounts turned up no trace of a 1978 birth for Lillis before that first entry."
+    },
+    {
+      "text": "By the time Variety, ComicBook.com and The Hollywood Reporter all reported that Lillis had died at 46, a writer could have found that birthday in any number of places. The trail from Wikipedia might have run through an entertainment database. We can follow the return trip almost to the second."
+    },
+    {
+      "text": "At 18:52 UTC on August 12, Wikipedia was displaying July 8, 1978 without a source. The Hollywood Reporter published at 19:02. At 19:03 a Wikipedia editor took the date out.",
+      "links": [
+        {
+          "phrase": "displaying July 8, 1978",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Six minutes after the removal, and just under seven minutes after publication, the date was back. The edit that restored it cited Variety for the date of death and The Hollywood Reporter for the date of birth."
+    },
+    {
+      "text": "By early August 13 the link between that obituary and the 1978 date on Wikipedia had been broken. Edits to the year continued."
+    },
+    {
+      "text": "The New York Times got an answer from Lillis’s sister, Laurie Orr. The family gave the same month and day that had appeared in the little biography nearly nineteen years earlier. The year was 1969."
+    },
+    {
+      "text": "The Hollywood Reporter changed the date in its obituary. The corrected headline ends “Dies at 55.”"
+    }
+  ]
+}

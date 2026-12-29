@@ -1,0 +1,85 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Superman is a useful witness to a small mystery about the first time Poison Ivy met Batman. You’ll find him in an old version of her Wikipedia biography."
+    },
+    {
+      "text": "On June 7, 2006, someone added a line about the range of people who had fallen under Ivy’s spell. “She has created love potions that have ensnared Batman, Superman and other strong-willed individuals.”",
+      "links": [
+        {
+          "phrase": "a line about the range of people",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "That left her plenty of time. By then Poison Ivy had been appearing in comics for forty years. The sentence gave no source and named no particular issue."
+    },
+    {
+      "text": "Eleven years later the idea turned up again in a list under the heading Relationships. This time only Batman figured in the sentence. “She creates love potions that ensnare Batman.”",
+      "links": [
+        {
+          "phrase": "a list under the heading Relationships",
+          "reference": "diff=787290842"
+        }
+      ]
+    },
+    {
+      "text": "By October 3, 2017, even that short sentence had lost its independence. An editor had joined it to an account of Ivy trying to persuade Batman to come over to her side. Four words at the front now applied to everything that followed.",
+      "links": [
+        {
+          "phrase": "joined it to an account",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "“In her first appearance”"
+    },
+    {
+      "text": "All at once there was a particular comic to check. Batman number 181, June 1966."
+    },
+    {
+      "text": "Four days after that October version of Wikipedia, Britt Poteet published a list of sixteen things readers might not know about Poison Ivy in Screen Rant. The first meeting got a mention there too. “In her original meeting with the Dark Knight, she creates love potions to trap him.”",
+      "links": [
+        {
+          "phrase": "Screen Rant",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The change from “ensnare” to “trap” is slight. The striking agreement is on when she did it."
+    },
+    {
+      "heading": "Back to Batman number 181",
+      "text": "A link to Poteet’s piece appeared in the Wikipedia subsection in December 2017. It took nearly another year for the reference to reach the end of the sentence about the potions. On November 25, 2018, it landed right after “ensnare him.”",
+      "links": [
+        {
+          "phrase": "appeared in the Wikipedia subsection",
+          "reference": "diff=814221907"
+        },
+        {
+          "phrase": "landed right after",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "In the story Robert Kanigher and Sheldon Moldoff wrote and drew for Ivy’s debut, she does try to recruit Batman. The account of the issue at Atomic Junk Shop describes what she uses on Bruce Wayne. It looks like an ordinary cosmetic.",
+      "links": [
+        {
+          "phrase": "account of the issue at Atomic Junk Shop",
+          "reference": "Atomic Junk Shop"
+        }
+      ]
+    },
+    {
+      "text": "Lipstick laced with chloroform."
+    },
+    {
+      "text": "Love potions belong to later adventures. In the story that introduced Poison Ivy, the effect of the lipstick on Bruce Wayne is quite specific. He loses consciousness."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In a short account of the 1923 attempt on the life of Japan’s crown prince Hirohito, Tokyo Weekender introduces the attacker as Daisuke Nanba. A few lines later, in the same paragraph, he’s Nambu."
+    },
+    {
+      "text": "Go back to the day English Wikipedia opened a page about the attack, known as the Toranomon incident, and you’ll find a third spelling. On October 12, 2006, he was Namba.",
+      "links": [
+        {
+          "phrase": "the day English Wikipedia opened a page",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "One thing survives all three spellings. It’s a curious way of saying what the authorities told people about him."
+    },
+    {
+      "text": "“was proclaimed insane to the public”"
+    },
+    {
+      "text": "The distinction between what the public heard and what Nanba said in court has a long history. In 1973 Richard H. Mitchell described officials’ efforts to portray Nanba as deranged despite the political reasons he gave for his actions. In 2000 Herbert Bix wrote about Nanba’s refusal to feign insanity in Hirohito and the Making of Modern Japan."
+    },
+    {
+      "text": "By March 2021 a reader of the Wikipedia article could find references to Bix on either side of the paragraph about Nanba’s state of mind. The paragraph itself had none.",
+      "links": [
+        {
+          "phrase": "references to Bix",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "A second page",
+      "text": "By then the six words had a second home on Wikipedia. In April 2020 the sentence had gone into Nanba’s biography, alongside an account of his anger at the killing of Japanese anarchists and Koreans “during the panic of the Great Kanto earthquake.”"
+    },
+    {
+      "text": "On May 15, 2021, Tokyo Weekender published a list of assassination plots in Japan. In the space of two sentences it reproduced the account of the killings, right down to “the panic of the Great Kanto Earthquake,” and all six words about the public declaration.",
+      "links": [
+        {
+          "phrase": "list of assassination plots",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "There’s even a clue in the choice of whom to write about next. Fumiko Kaneko and Pak Yol follow Nanba in the magazine. On the Toranomon page both names appear under “See also.”"
+    },
+    {
+      "text": "We can’t reconstruct anyone’s reading from those matches. We can follow the magazine back to Wikipedia. In November 2022 an editor put a link to it in the gap between the references to Bix.",
+      "links": [
+        {
+          "phrase": "put a link to it",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The footnote landed after the account of Nanba’s death sentence on November 13, 1924, and his execution two days later. The magazine gives neither date. It also says nothing about Wikipedia’s claim that the court records backed Nanba’s insistence that he was rational."
+    },
+    {
+      "text": "In December 2026 an editor removed the magazine citation from the Toranomon article. For both November dates, readers had a source close at hand all along. They’re on pages 140 to 142 of the book cited on either side."
+    }
+  ]
+}

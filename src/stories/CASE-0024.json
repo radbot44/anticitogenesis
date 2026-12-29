@@ -1,0 +1,64 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "A Wikipedia editor worried that somebody would read a sentence about Esperanto, repeat it elsewhere and get cited as the authority for it. In April 2021 the editor left instructions for the next person who came along with a source."
+    },
+    {
+      "text": "“Needs offline (literature) citation to prevent citogenesis.”"
+    },
+    {
+      "text": "You can see the warning inside the request for a citation. And you can see why it might have been worth asking for something in print. By then, versions of the sentence had been circulating online for years.",
+      "links": [
+        {
+          "phrase": "warning inside the request",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The sentence had arrived in September 2012 in a discussion of how different regimes treated speakers of Esperanto. Fascist Italy allowed the language, the entry said, “finding its phonology similar to that of Italian” and publishing tourist material in Esperanto.",
+      "links": [
+        {
+          "phrase": "September 2012",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The tourist literature makes a promising place to start. There’s even an encyclopedia to consult."
+    },
+    {
+      "text": "In 1934 the Enciklopedio de Esperanto recorded the work of the Italian tourism agency ENIT and the Touring Club Italiano. Both put out pamphlets in Esperanto. Historians have also described how Mussolini’s government tolerated nonpolitical use of the language into the mid-1930s."
+    },
+    {
+      "text": "That leaves the middle of the sentence. Did the government take kindly to Esperanto because it sounded Italian?"
+    },
+    {
+      "heading": "Two references for one request",
+      "text": "On April 21, 2024, an editor removed the warning and supplied both kinds of source. One was a 2017 research paper on tourism by Alenka Divjak, who drew on the old Esperanto encyclopedia. The other was a history of the language published just 107 days earlier on TheCollector.",
+      "links": [
+        {
+          "phrase": "removed the warning",
+          "step": "return"
+        },
+        {
+          "phrase": "TheCollector",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Take a tour through that history and the Wikipedia article as it stood the day before publication. Both go from a letter written in 1895 to a congress at Boulogne-sur-Mer and all the way to cancellations during the pandemic. Then it’s back in time to Neutral Moresnet and on to the League of Nations."
+    },
+    {
+      "text": "Even Yugoslavia and Korea turn up as a pair on the way to Fascist Italy. There TheCollector reports that the country “even promoted tourism in Esperanto.”"
+    },
+    {
+      "text": "That peculiar itinerary suggests just the sort of trip out of Wikipedia and back again that the warning anticipated. For the pamphlets, at least, the editor also had a route back to 1934."
+    },
+    {
+      "text": "The comparison of the languages’ sounds survived the day the warning came down. Neither new source said a word about it. The comparison disappeared in February 2026. The link to TheCollector stayed until December."
+    }
+  ]
+}

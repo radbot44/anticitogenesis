@@ -1,0 +1,79 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "“add source for middle name”",
+      "links": [
+        {
+          "phrase": "add source for middle name",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "On December 9, 2019, a Wikipedia editor left that unusually helpful note on a change to the biography of the Argentine pop star Tini. A footnote in the little box of facts about her could have been there for any of four names. Now we know exactly which one to look for."
+    },
+    {
+      "text": "Martina Alejandra Stoessel Muzlera."
+    },
+    {
+      "text": "The second name, Alejandra, had turned up in the opening line of her English Wikipedia biography on June 19, 2018. The editor who put it there gave no source. By August 1 of the following year, all four names sat together in the box under the heading for her birth name.",
+      "links": [
+        {
+          "phrase": "opening line",
+          "step": "origin"
+        },
+        {
+          "phrase": "all four names",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Five days later Billboard published a list of seven things to know about Tini. One item gave her birthday and what the magazine called her “real name.” Every letter agreed with Wikipedia.",
+      "links": [
+        {
+          "phrase": "a list of seven things",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "That was the article the December editor chose. If the magazine had looked up Tini on Wikipedia, the name had just come round in a tidy circle."
+    },
+    {
+      "heading": "Before the Wikipedia edit",
+      "text": "There’s a good way to test how much we can tell from a match that exact. Try the same four names in Brazil."
+    },
+    {
+      "text": "Globo’s entertainment site EGO had a profile of Martina Stoessel. The Internet Archive saved a copy on July 3, 2017. Look for the field that gives her full name.",
+      "links": [
+        {
+          "phrase": "saved a copy",
+          "reference": "The July 3, 2017 capture of Globo’s EGO profile"
+        }
+      ]
+    },
+    {
+      "text": "Martina Alejandra Stoessel Muzlera."
+    },
+    {
+      "text": "The date belongs to the copy. We don’t know when Globo first put the profile up. By the time the archive saved it, that spelling was already in circulation, nearly a year before the English Wikipedia edit. We’ve gained a place to find Alejandra and lost our best reason for thinking we knew where Billboard found it."
+    },
+    {
+      "text": "Which names appear on Tini’s legal documents is a question none of those three profiles can settle."
+    },
+    {
+      "text": "Alejandra came out of the Wikipedia biography and went back in several times. On November 30, 2021, an edit finally removed the name along with its Billboard citation. The magazine did make a return appearance in the biography.",
+      "links": [
+        {
+          "phrase": "removed the name",
+          "reference": "On November 30, 2021"
+        }
+      ]
+    },
+    {
+      "text": "This time the footnote was there for the languages Tini speaks."
+    }
+  ]
+}

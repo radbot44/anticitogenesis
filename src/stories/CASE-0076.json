@@ -1,0 +1,61 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "You could look at an Australian derestriction sign all day without finding the number 120. There’s a black slash across the face of the sign. How fast could you go on the other side of it?"
+    },
+    {
+      "text": "According to Wikipedia, plenty of people took the slash to mean they could go as fast as they liked. And the article had a wonderfully specific figure for how fast people did go."
+    },
+    {
+      "text": "On February 3, 2009, a contributor to the history of Australian speed limits described studies on major roads that repeatedly found “85th percentile speeds in excess of 120 km/h.”",
+      "links": [
+        {
+          "phrase": "February 3, 2009",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Imagine writing down the speeds of a hundred passing cars and sorting them from slowest to fastest. Go all the way down to number 85 on the list. According to that account, even before you get to the fastest fifteen cars, you’re already over 120."
+    },
+    {
+      "text": "The figure did quite a bit of work in the story. Together with the popular reading of the signs, it was supposed to explain why New South Wales settled on a rural limit of 100 km/h in 1978. There was no footnote to take you to the studies."
+    },
+    {
+      "heading": "The paragraph goes missing",
+      "text": "In August 2017, Wikipedia still described a “widespread but misleading belief” that no limit applied. The following February, the motoring magazine WhichCar published a history of open speed limits in Australia.",
+      "links": [
+        {
+          "phrase": "August 2017",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "WhichCar",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Start at the black slash again. WhichCar reported a “false belief” in unlimited speed. Next came the studies. Speeds at the 85th percentile were “often in excess of 120km/h.” Then came New South Wales, 1978 and the new limit of 100 km/h."
+    },
+    {
+      "text": "There’s a way to check some of this story that predates both accounts. In 1980 Australia’s Federal Office of Road Safety published a review of rural speed limits. It records the work done in 1978 and 1979 and puts the New South Wales limit at 100 km/h by 1980. It doesn’t give us that whole explanation of how the state got there."
+    },
+    {
+      "text": "Meanwhile, Wikipedia’s history had a problem. Someone took the unreferenced section out."
+    },
+    {
+      "text": "On January 6, 2021, another editor put it back. The edit note explains what had changed. The section was back “this time with refs.”",
+      "links": [
+        {
+          "phrase": "put it back",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "One of them was WhichCar. A reader could once again follow the argument from the sign to the speed studies. And now, by following the footnote, a reader could make exactly the same trip a second time."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Chuck Menville helped create Little Wizards, an ABC cartoon about a prince who loses his crown and accidentally brings three monsters to life. In the opening of the show’s Wikipedia article, Chuck got his due. A little farther down, under Production, the credit went to Check Menville."
+    },
+    {
+      "text": "There’s a way to work out where that extra creator came from. Start with the name of the villain."
+    },
+    {
+      "text": "In a 2003 entry for an episode called The Singing Sword, the Big Cartoon DataBase called the wicked wizard Renwick. On Polish Wikipedia, where the show goes by Mali czarodzieje, he was Renvick."
+    },
+    {
+      "text": "When Little Wizards arrived on English Wikipedia in September 2013, the wizard brought his Polish v with him. He had plenty of company. The Polish account described the death of the prince’s father with the words “ojciec-król umarł.” The English version gave us a prince “whose King-Father is dead.”",
+      "links": [
+        {
+          "phrase": "Little Wizards arrived on English Wikipedia",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The monsters had an even rougher passage through machine translation. A Polish phrase for bringing something to life left Dexter, the young prince, responsible for an “explosion referring to life three monsters.”"
+    },
+    {
+      "text": "By April 2017 the King-Father had retired. Look up Dexter in the list of characters and you’ll find a prince “whose father, the former king is dead.” The article still had Renvick and still lacked a source.",
+      "links": [
+        {
+          "phrase": "Dexter in the list of characters",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "A change of tense",
+      "text": "Six days after that version of the page, Comic Book Resources included Little Wizards in a roundup of Marvel cartoons. Item seven begins its account of Dexter in the past tense.",
+      "links": [
+        {
+          "phrase": "a roundup of Marvel cartoons",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“The show followed Dexter, a young prince whose father, the former King, is dead.”"
+    },
+    {
+      "text": "Followed. Is. The sentence slips back into Wikipedia’s present tense just in time for the familiar news about the king. Here comes Renvick to claim the throne, still with a v."
+    },
+    {
+      "text": "And in the credits, alongside Len Janson, here comes “Check Menville.”"
+    },
+    {
+      "text": "The Washington Post and the Los Angeles Times covered the show in 1987, when the partnership was Janson and Chuck Menville. Thirty years later the comics feature offered Wikipedia a source for the adventures of Dexter, Winkle, Gump and Boo, and a new spelling for one of the men behind them."
+    },
+    {
+      "text": "In February 2018 an editor put the feature’s credit into the Production section. A second edit, just 93 minutes later, spread the same reference through the article.",
+      "links": [
+        {
+          "phrase": "A second edit",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The two spellings landed on the same page. To get from Check back to Chuck, all a reader had to do was scroll up."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On March 31, 2008, Karl Wiedergott acquired a credit on Wikipedia for supplying additional voices on “more than 200 epiosdes” of The Simpsons.",
+      "links": [
+        {
+          "phrase": "more than 200 epiosdes",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "It took seven minutes to put the letters in the right order. Finding a reference for the actor’s work would take the better part of twelve years.",
+      "links": [
+        {
+          "phrase": "seven minutes",
+          "reference": "diff=202235571"
+        }
+      ]
+    },
+    {
+      "text": "Until that morning, Wiedergott’s biography ran to two sentences. The expansion that gave him all those episodes also took in his career “on stage, in film, and on television.” A month later another edit supplied a couple of examples of the celebrities a viewer might have heard him impersonate."
+    },
+    {
+      "text": "John Travolta and Bill Clinton."
+    },
+    {
+      "text": "In October 2008 the page acquired a warning asking for better sources than IMDb. It was still there in January 2020. By then the biography gave a starting year of 1998 for Wiedergott’s work on the show and put his most recent appearance in 2010.",
+      "links": [
+        {
+          "phrase": "still there in January 2020",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The dates give us a way to check that remarkable number. Start with “The Trouble with Trillions,” which aired on April 5, 1998, in season nine. Follow the credits through season 22 and Wiedergott does indeed have more than 200 episodes to his name. Cast indexes from before the Wikipedia expansion also document his Bill Clinton impression."
+    },
+    {
+      "text": "That still leaves a question about the figure on the page in 2008. Two years of work lay ahead of him. The search for an earlier press account giving that total came up empty."
+    },
+    {
+      "heading": "A shorter cast list",
+      "text": "The source Wikipedia eventually found was a ranking of the cast by net worth. On March 13, 2020, TheThings devoted three sentences to Wiedergott.",
+      "links": [
+        {
+          "phrase": "a ranking of the cast by net worth",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The profile runs through the same three branches of acting in reverse order, “television, film, and on stage.” There’s the long run on The Simpsons, the count of over 200 episodes and a familiar turn of phrase about the voices."
+    },
+    {
+      "text": "“He even voiced celebrities such as Bill Clinton.”"
+    },
+    {
+      "text": "Twenty-two days later an editor added TheThings to the biography and removed the old warning. The reference sits on the sentence with the two famous names.",
+      "links": [
+        {
+          "phrase": "added TheThings",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "How much the profile owes to Wikipedia is hard to say. Counting celebrity impressions is easier. The biography names two. TheThings names one. Try as you might, you won’t find John Travolta in that footnote."
+    }
+  ]
+}

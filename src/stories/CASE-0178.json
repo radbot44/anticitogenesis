@@ -1,0 +1,62 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "If you were going to check one number in the story of how Georgia Aquarium got built, the obvious candidate would be $250 million."
+    },
+    {
+      "text": "That was Bernard Marcus’s gift toward the new aquarium in Atlanta. When a reader of Wikipedia asked for a source in September 2018, the question landed a little earlier in the sentence, on the part about what Marcus and his wife Billi did before he gave the money."
+    },
+    {
+      "text": "They visited 56 aquariums in 13 countries, the article said."
+    },
+    {
+      "text": "Try keeping track of those three numbers while everything around them changes."
+    },
+    {
+      "text": "In February 2007, a contributor to Wikipedia gave the couple a joint role in the planning. Marcus and Billi had gone abroad “to research and design a structure” and the money went “toward Georgia Aquarium’s construction.”",
+      "links": [
+        {
+          "phrase": "a joint role in the planning",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By March 1, 2013, the sentence began with the visits. The couple still traveled together. Now the sentence gave Bernard alone credit for the donation, and the account acquired a new ending. The money went “toward what was to become Georgia Aquarium.”",
+      "links": [
+        {
+          "phrase": "a new ending",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Ten days later, Kaushik Patowary published a feature about the aquarium on the travel site Amusing Planet. In his telling the couple visited “56 of them” in 13 countries. He left out Billi’s name in that sentence. From the word “he” right through the gift and the name of the aquarium, you can read the two accounts in unison.",
+      "links": [
+        {
+          "phrase": "a feature about the aquarium",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "There are two credits at the foot of the feature. One goes to HowStuffWorks. The other links to the very page on Wikipedia where that ending had appeared. Neither credit tells us which details came from which source."
+    },
+    {
+      "text": "The gift and the international research trip had figured in accounts around the time the aquarium opened, well before the 2007 edit. For the precise itinerary, the new wording made it particularly hard to count the travel feature as a second witness."
+    },
+    {
+      "text": "In December 2019 a Wikipedia editor answered the request about the trip with a link to Amusing Planet.",
+      "links": [
+        {
+          "phrase": "answered the request",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "For $250 million, a record of the gift would do nicely. For 56 and 13, a far more interesting document would be the couple’s list of stops."
+    }
+  ]
+}

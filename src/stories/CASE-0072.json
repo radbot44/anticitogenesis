@@ -1,0 +1,63 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In March 2017 you could take nine years off the Mexican wrestler Brazo de Oro’s age by scrolling to the bottom of his Wikipedia page.",
+      "links": [
+        {
+          "phrase": "his Wikipedia page",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The opening line gave his name as Jesús Alvarado Nieves and his birthday as October 7, 1950. The box of facts beside it agreed. Down among the categories that help readers find people with something in common, he belonged to “1959 births.”"
+    },
+    {
+      "text": "It had once been 1959 at the top, too. On March 26, 2009, an editor expanding the article typed a zero in place of the final nine in the box. The editor would later acknowledge the slip. In October 2015 the opening line fell into step with the box.",
+      "links": [
+        {
+          "phrase": "expanding the article",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "For more than a year the two most conspicuous dates on the page agreed with each other. Neither had a reference."
+    },
+    {
+      "text": "When Brazo de Oro died on April 28, 2017, La Opinión ran an obituary from Agencia Reforma. It gave his age as 66 and his date of birth as October 7, 1950.",
+      "links": [
+        {
+          "phrase": "La Opinión",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The arithmetic works. His October birthday was still more than five months away. Start with 1950 and you can calculate 66 without knowing anything else about the man."
+    },
+    {
+      "heading": "His first match",
+      "text": "A few words further into the sentence about his birth, the obituary supplies a much better check. Following in the footsteps of his father, Shadito Cruz, Brazo de Oro had made his professional debut at 16."
+    },
+    {
+      "text": "The date recorded for that debut is October 5, 1975."
+    },
+    {
+      "text": "With the birthday at the top of the page, he would have been two days short of 25. With the one suggested by the category at the bottom, he would have been two days short of 16. Even that’s a little shy of the age in the obituary. At least it puts a teenager in the ring."
+    },
+    {
+      "text": "Within hours of the news, an editor put a reference to La Opinión beside the 1950 birthday in the box. The note on the edit read “birthdate sourced.”",
+      "links": [
+        {
+          "phrase": "put a reference to La Opinión",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The search found no wrestling record giving 1950 before the Wikipedia slip. Luchawiki and Cagematch both give October 7, 1959. On April 29, after some back and forth over the date, an editor restored 1959. The category at the foot of the page had been right all along."
+    }
+  ]
+}

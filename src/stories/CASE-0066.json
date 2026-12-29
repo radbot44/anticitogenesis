@@ -1,0 +1,68 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "A railway that serves Kansai Science City has a ready-made name in English. For a while, Wikipedia’s introduction to the Katamachi Line gave it just the name you’d expect. The Science City Line."
+    },
+    {
+      "text": "On July 26, 2008, an editor changed the English translation. Suddenly there was a choice of two English words for anyone trying to explain how the train line got its name.",
+      "links": [
+        {
+          "phrase": "changed the English translation",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Readers now learned that the common name was Gakkentoshi Line. For anyone who didn’t read Japanese, the editor supplied a translation, “Research City Line.” The word just before it promised a fair degree of precision."
+    },
+    {
+      "text": "“literally.”"
+    },
+    {
+      "text": "The explanation went on to say that the line took its name from Kansai Science City, near the border of Osaka and Nara prefectures. The distinction between science and research survived into January 2025 without a reference for the translation.",
+      "links": [
+        {
+          "phrase": "into January 2025",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "A reader looking for a second opinion might try Japan Rail Atlas. It goes a little further than Wikipedia in describing the status of the name. Where the encyclopedia calls Gakkentoshi the “common name,” the atlas says the line is “officially nicknamed” that. When it comes to translating the nickname, the two accounts agree down to the last word. You even get “literally.”",
+      "links": [
+        {
+          "phrase": "Japan Rail Atlas",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "There’s a useful bit of information on the archived atlas page for anyone wondering how independent that second opinion might be. The page lists its sources. Along with Wikidata it credits Wikipedia twice, once in English and once in Japanese. It gives June 5, 2026 as the publication date and October 16 as the date of an update.",
+      "links": [
+        {
+          "phrase": "the archived atlas page",
+          "reference": "Japan Rail Atlas"
+        }
+      ]
+    },
+    {
+      "text": "On October 31 the atlas itself became a reference on Wikipedia. It arrived with a warning about circular reporting. The warning drew attention both to the similar wording and to the atlas’s choice of sources.",
+      "links": [
+        {
+          "phrase": "became a reference on Wikipedia",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "So where, exactly, did the editor put it?"
+    },
+    {
+      "text": "The Katamachi Line connects Kizu Station in Kyoto Prefecture with Kyōbashi Station in Osaka. That’s a useful thing to check in a railway atlas, and the footnote sits right there at the Osaka end of the route."
+    },
+    {
+      "text": "Go looking for the little number beside “Research City Line” and you’ll have passed it already."
+    }
+  ]
+}

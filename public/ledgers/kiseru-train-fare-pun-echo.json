@@ -56,7 +56,7 @@
     "prior_art_citations": [
       "Shinmura Izuru (ed.), Kōjien (Iwanami Shoten, 1st ed. 1955) & Nihon Kokugo Daijiten (Shōgakukan), s.v. 'kiseru-nori' / 'kiseru-jōsha': documents the Japanese railway slang punning on kane (金 = 'metal' at the pipe mouthpiece and bowl with bamboo rau stem in between / 'money' paid only at entry and exit gates)."
     ],
-    "summary": "Although kiseru-jōsha is a genuine 20th-century Japanese pun attested in Kōjien (1955), HTML link forensics on Tokyo Weekender (2018-02-01) falsify independent lexicographical reporting: in the immediately preceding paragraph, the writer links directly to English Wikipedia (en.wikipedia.org/wiki/HKT48) and to a December 6, 2017 Tokyo Reporter crime brief that contained zero pipe or metal etymology. Consulting English Wikipedia's Kiseru (oldid=805203291) to gloss the word, the writer took 'wood' from paragraph 2 (Japanese dictionaries specify a bamboo stem, 竹), hedged with 'is supposed to metaphorically describe' because paragraph 5 carried {{fact|date=September 2017}}, and flattened Wikipedia's 'money (metal) only covers the beginning and end' into 'much like metal only covers the two ends'—completely losing the Japanese kane homophone before being cited back at T2 (oldid=952081646) to delete the {{fact}} tag."
+    "summary": "Kōjien documents the pun in 1955. Tokyo Weekender links to HKT48 and shares the wood detail with Kiseru. Its “metal only” drops the connection between money and metal. This is evidence of a parallel, with the particular revision and the reason for the hedge unresolved."
   },
-  "sha256_fingerprint": "615c1b1c4ab3599e69d99158fce0ec24cd2d5af5987675015415caa5170ff18c"
+  "sha256_fingerprint": "f8c4f334dee7368e0d1135a9d758740436bba6e05402ddf8a0711c3f4648d34a"
 }

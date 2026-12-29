@@ -9,14 +9,14 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 15.73
 pubDate: 2026-12-15
 author: "Joshua Callahan"
-summary: "Kellogg's launched Go-Tarts in spring 2006, and an unsourced January 2009 Wikipedia edit described them as 'thicker, narrow, and wrapped individually' before adding 'Go-Tarts were discontinued in 2008.' Nearly sixteen years later, Mashed mirrored that exact section—even turning Wikipedia's lack of a discontinuation reason into 'the reasons surrounding the product's quick demise are unknown'—and was cited back onto Pop-Tarts in August 2026."
+summary: "The September 2024 comparison ends at 2008. Mashed also reports that end date and says the reason was unknown. On August 13, 2026 the low-sales explanation appeared about 24 minutes before the Mashed citation. The citation follows the packaging description, leaving its reach over the year unclear."
 ---
 
 ## Forensic Overview
 
 Circular listicles betray their Wikipedia dependence not only through **shared adjectives**, but also through **shared omissions**. On September 28, 2024, English Wikipedia's `==Related products==` section on `Pop-Tarts` attributed neighboring spin-off cancellations (`Pastry Swirls`, `Snak-Stix`, `Mini Crisps`) to poor sales, while its unsourced 2009 entry on `Go-Tarts` stopped abruptly at `"Go-Tarts were discontinued in 2008."`
 
-Two days later, *Mashed* published `"Discontinued Pop-Tart Related Products We May Never Eat Again"`—borrowing the awkward `"Pop-Tart Related Products"` phrase straight from Wikipedia's section heading, echoing `"thicker"`, individual unwrapping, and `2006–2008`, and declaring that `"the reasons surrounding the product's quick demise are unknown"`. When a Wikipedia editor later appended `"due to low sales"` unsourced and another editor arrived in August 2026 armed with *Mashed*, the returning editor cited *Mashed* for the physical description and dates while noting in bewilderment that no source could be found for `"low sales"`.
+Two days later, *Mashed* published `"Discontinued Pop-Tart Related Products We May Never Eat Again"`—borrowing the awkward `"Pop-Tart Related Products"` phrase straight from Wikipedia's section heading, echoing `"thicker"`, individual unwrapping, and `2006–2008`, and declaring that `"the reasons surrounding the product's quick demise are unknown"`. The August 2026 citation sits after the description of the wrappers. The next sentence gives a year and a reason. Only the year appears in *Mashed*.
 
 ## Step-by-Step Chain of Custody
 
@@ -26,7 +26,7 @@ Two days later, *Mashed* published `"Discontinued Pop-Tart Related Products We M
    > *"'''Go-Tarts''' were another attempt at a snack-sized product, released in 2006. These were thicker, narrow, and wrapped individually (instead of in packages of two). Go-Tarts were discontinued in 2008."*
 3. **September 30, 2024 (`T1`, 15.73 years after `T0`)**: *Mashed* published `"Discontinued Pop-Tart Related Products We May Never Eat Again"`, mirroring every attribute and boundary of `oldid=1248170890`:
    > *"...this particular branch-off product, which resembled a thicker, longer version of a standard Pop-Tart... simply unwrap, and go... coming out in 2006 and then ultimately being discontinued in 2008. Though the reasons surrounding the product's quick demise are unknown..."*
-4. **August 13, 2026 (`T2`, `oldid=1369246842`, +682 days)**: Finding an unsourced `"due to low sales"` tail that had crept in after `T1`, an editor wired *Mashed* onto the 2009 sentences, tagged `"due to low sales"` with `[citation needed]`, and wrote in the edit summary: *"Funnily enough I couldn't find any sources supporting the claim that Go-Tarts were discontinued specifically because of low sales."*
+4. **August 13, 2026 (`T2`, `oldid=1369246842`, +682 days)**: [The preceding edit](https://en.wikipedia.org/w/index.php?diff=1369244014&oldid=1366499353) added “due to low sales” at 19:37 UTC. At 20:01 UTC another edit put *Mashed* after the packaging sentence and a citation request after the sales explanation. The request carried an older May 2020 date. The editor wrote: *"Funnily enough I couldn't find any sources supporting the claim that Go-Tarts were discontinued specifically because of low sales."*
 
 ## Red-Team Prior-Art Verification
 

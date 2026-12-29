@@ -14,6 +14,8 @@ summary: "Hours after Sasha Velour won RuPaul's Drag Race Season 9, an editor ex
 
 ## Forensic Overview
 
+[Time Out New York, February 19, 2016](https://www.timeout.com/newyork/lgbt/night-rooms) independently supplies the spelling “Night Rooms.” The listing alone cannot establish how the gallery billed the exhibition.
+
 Rapid-turnaround entertainment listicles (`"Five Things You Didn't Know About..."`) frequently scrape newly expanded Wikipedia biographies days or weeks after a performer wins a major competition (`T0` → `T1`), creating an apparently dated 2017 article that later editors mistake for contemporaneous press coverage (`T2`).
 
 On `Sasha Velour` (`pageid=53982783`), an editor added an unsourced illustration-career paragraph on June 24, 2017 (`T0`, the morning after the *RuPaul's Drag Race* Season 9 finale aired), stating that a solo gallery show of her illustration work titled `"Nightrooms"` was held at `"the Black Box Gallery in Brooklyn in March 2016"`. Twenty-six days later, on July 20, 2017 (`T1`), *TVOvermind* published `"Five Things You Didn't Know About Sasha Velour,"` repackaging five consecutive sections of Wikipedia's July 13, 2017 text—including the exact `"Nightrooms"` / `"Black Box Gallery in Brooklyn"` / `"March 2016"` tuple. Nearly four years later, on March 27, 2021 (`T2`, **CASE-0153**), an editor attached *TVOvermind* back onto that sentence on `Sasha Velour`, where it remains live at `HEAD` ([oldid=1386308756](https://en.wikipedia.org/w/index.php?oldid=1386308756)) and has been copied across at least five other language editions of Wikipedia.

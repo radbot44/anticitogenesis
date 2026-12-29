@@ -14,7 +14,7 @@ summary: "Wikipedia's 2019 WP:SYNTH arithmetic sum ('over 2 million copies world
 
 ## Forensic Overview
 
-In **March 2019** (`T0`, revision `885882939`), an edit to English Wikipedia's *Ogre Battle* article bumped an unsourced hand-summed franchise sales figure from *"over 1.9 million copies"* (parent `885412714`, manually totaling `1,944,419` across 9 rows) to *"The series has sold over 2 million copies worldwide"* by adding a tenth row to reach `2,081,160`. No publisher announcement from Quest or Square Enix had ever announced a 2 million franchise milestone.
+In **March 2019** (`T0`, revision `885882939`), an edit to English Wikipedia's *Ogre Battle* article bumped an unsourced hand-summed franchise sales figure from *"over 1.9 million copies"* (parent `885412714`, manually totaling `1,944,419` across 9 rows) to *"The series has sold over 2 million copies worldwide"* by revising several figures and adding a tenth row to reach `2,081,160`. No publisher announcement from Quest or Square Enix had ever announced a 2 million franchise milestone.
 
 ## Timeline Reconstruction
 

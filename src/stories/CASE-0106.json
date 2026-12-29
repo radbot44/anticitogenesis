@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Colonel Christian Febiger had been dead for more than two centuries when Philadelphia acquired a treasurer of a rather unusual kind."
+    },
+    {
+      "text": "You can still see the appointment go through in the history of his Wikipedia biography. It took two edits on July 26, 2007."
+    },
+    {
+      "text": "In the first edit, the Revolutionary War officer known as “Old Denmark” became Treasurer of Pennsylvania on November 13, 1789. He held the office, the new introduction said, “until his death nearly seven years later.”",
+      "links": [
+        {
+          "phrase": "first edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Forty-one minutes later the story of his appointment came up again, further down the page. This time Febiger was “Treasurer for the Commonwealth of Philadelphia.”",
+      "links": [
+        {
+          "phrase": "Treasurer for the Commonwealth of Philadelphia",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "The first version has the geography right. Pennsylvania is the commonwealth. Philadelphia is a city in it. In the September version of the biography you could still find Febiger serving both, depending on how far you read.",
+      "links": [
+        {
+          "phrase": "September version of the biography",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "That second job turns out to be much the more useful one if you want to trace the travels of the first."
+    },
+    {
+      "heading": "A family resemblance",
+      "text": "A Danish family history website has a page devoted to the colonel. The copy saved by the Internet Archive in May 2008 carries an update date of November 19, 2007. It repeats the extraordinary title and goes on to explain that Febiger received the appointment every year until he died in 1796. Even a parenthesis expressing uncertainty about the cause of death is there in the same words.",
+      "links": [
+        {
+          "phrase": "Danish family history website",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "At the foot of the page the family history names a reference. Wikipedia."
+    },
+    {
+      "text": "On January 21, 2011, an editor found room for the colonel on another Wikipedia page, in the military section of Danish Americans. Back came “Old Denmark,” the precise November date and the reckoning of his tenure as nearly seven years, all in the words of the 2007 introduction. Beside them went a link to the family history.",
+      "links": [
+        {
+          "phrase": "another Wikipedia page",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "There are independent accounts of the colonel’s career going back to the nineteenth century, including an entry in Appletons’ Cyclopædia of American Biography. His nickname and his service to Pennsylvania have a history in print."
+    },
+    {
+      "text": "In 2017 a warning about circular reporting appeared next to the reference on Danish Americans. You could read the whole entry there without finding anything odd about the name of the state. To see why a perfectly good account of the treasurer of Pennsylvania got a warning, you have to follow the footnote to Philadelphia."
+    }
+  ]
+}

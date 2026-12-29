@@ -1,0 +1,88 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On Saturday night, January 11, 1975, the Minnesota Vikings won Super Bowl IX on The Mary Tyler Moore Show. Over the closing credits, Moore offered an apology to the Pittsburgh Steelers and their fans, just in case Pittsburgh won the real game the following day."
+    },
+    {
+      "text": "Pittsburgh did."
+    },
+    {
+      "text": "The episode is called “Systematically Speaking.” A television viewer could look it up in The Ted Baxter System, an episode guide available by 2002. A football fan looking it up on Wikipedia would eventually have a choice of two pages, one about the game and one about the team.",
+      "links": [
+        {
+          "phrase": "The Ted Baxter System",
+          "reference": "The Ted Baxter System"
+        }
+      ]
+    },
+    {
+      "text": "The page about the game got the story first. In October 2006 someone described the Vikings’ victory and Moore’s apology. In June 2007 an editor added a line to send the reader off with a smile.",
+      "links": [
+        {
+          "phrase": "In October 2006",
+          "step": "origin"
+        },
+        {
+          "phrase": "In June 2007",
+          "reference": "The June 2007 rewrite"
+        }
+      ]
+    },
+    {
+      "text": "“And, as it turned out, her apology did go into effect.”"
+    },
+    {
+      "text": "There was no reference. There was, however, a second copy. In 2008 a site selling Super Bowl travel packages reproduced the Wikipedia page word for word. In January 2011, when an editor put Mary Tyler Moore on the Steelers’ page, that travel site supplied the footnote.",
+      "links": [
+        {
+          "phrase": "put Mary Tyler Moore on the Steelers’ page",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "The Steelers got a single line. It gave the exact airdate and said the show had used the team’s first Super Bowl as a plot device. No apology. No punchline.",
+      "links": [
+        {
+          "phrase": "a single line",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "heading": "The joke comes back",
+      "text": "In January 2018 the sports site Yardbarker published a collection of odd stories, one for each Super Bowl. The feature has been refreshed over the years. A February 2025 date on it would put it too late for what happened next, but the publication date tucked into the page is January 31, 2018.",
+      "links": [
+        {
+          "phrase": "Yardbarker",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Slide nine follows the longer Wikipedia account almost step for step. Even the aside “which was set in Minneapolis” turns up. The Vikings win, Moore apologizes as the credits roll, and Yardbarker gets in a parting shot. At least the apology was a success.",
+      "links": [
+        {
+          "phrase": "the longer Wikipedia account",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "By May 2018 the travel link was dead. An editor replaced it with a request for a citation. Four years later another editor supplied a link to Yardbarker, complete with instructions in the address to highlight the passage about the show.",
+      "links": [
+        {
+          "phrase": "supplied a link to Yardbarker",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The first footnote led to a copy of the page about the game. The second led to a close retelling of the same joke. Yardbarker even tells you when to tune in, provided you know the date of the game."
+    },
+    {
+      "text": "The one detail the Steelers’ page put first, January 11, 1975, is nowhere on the slide."
+    }
+  ]
+}

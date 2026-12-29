@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10400",
   "block_start": 10400,
-  "updated_at": "2026-12-29T17:35:02Z",
+  "updated_at": "2026-12-29T23:03:07Z",
   "entries": [
     {
       "cito_id": "CITO-10400",
@@ -378,8 +378,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Verified live [citation needed] resurrection loop: revid 168944474 (2007-11-03) added an unsourced claim to Olympic symbols that the Olympic salute ceased after World War II due to its Nazi reference ('although no official statement on this is known'). Twenty-six hours after revid 506178823 (2012-08-07, carrying {{Citation needed|date=July 2011}}), Daven Hiskey's August 8, 2012 Today I Found Out post explicitly linked en.wikipedia.org/wiki/Olympic_symbols in 'Expand for References' and echoed both the post-WWII abandonment and the 'IOC hasn't yet replaced it' caveat; on September 14, 2017 (revid 800670556), Wikipedia re-inserted the post-WWII abandonment sentence citing Today I Found Out, where it remains live at HEAD (revid 1389002327).",
-      "sha256_fingerprint": "222078a9a5e20203df09ce03e32f4010f14339d8da116bfad6e75bc899d92afb"
+      "summary": "The Wikipedia comparison describes a salute that had “fallen out of use” and says the IOC took no official stance. Today I Found Out says it “fell out of favor” and had not been replaced. Hiskey’s references link to Olympic symbols, which later cited his article.",
+      "sha256_fingerprint": "a66e545cfadbba3135a51103b31161251304ffa88b1cbc3c99c827778d668b51"
     },
     {
       "cito_id": "CITO-10416",

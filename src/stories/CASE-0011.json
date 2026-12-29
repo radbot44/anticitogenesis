@@ -1,0 +1,78 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "When Wikipedia first quoted Fouad Chehab on the revolution in Lebanon, the quotation began with a lowercase r."
+    },
+    {
+      "text": "The original entry, written in February 2004, described the election of a Lebanese president who could bring two sides together. At the end of a long sentence we find him “famously proclaiming” something. Look at where the opening quotation mark falls.",
+      "links": [
+        {
+          "phrase": "original entry",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Chehab gets “revolution has no winners and no losers.” The little word “the” still belongs to the person telling the story."
+    },
+    {
+      "text": "In April 2005, Chehab got a sentence of his own. Now he was speaking on taking office. The opening quotation mark moved one word to the left.",
+      "links": [
+        {
+          "phrase": "In April 2005",
+          "reference": "In April 2005"
+        }
+      ]
+    },
+    {
+      "text": "“The revolution has no winners and no losers.”"
+    },
+    {
+      "text": "It’s a small change on the page and a considerable one for anyone hoping to quote the president. We now have what looks like a complete line from a particular speech. We even know which day to look for in the archives. Chehab took his oath on September 23, 1958."
+    },
+    {
+      "heading": "The company the quotation kept",
+      "text": "By October 2019, the declaration was the middle sentence of a paragraph. The sentence before it explained why Chehab had been a consensus choice for president. The one after it described how his dealings with different religious groups helped him “cool tensions.” There was no source for the speech.",
+      "links": [
+        {
+          "phrase": "the middle sentence",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Eight days after that version of the page, The961 published a profile of Chehab. Try reading the paragraph again there. A reference to American support drops out of the first sentence. In the third, the new president helps “mitigate tensions.”",
+      "links": [
+        {
+          "phrase": "a profile of Chehab",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Almost the entire paragraph matches, right down to the introduction to the words in the middle. In both accounts “On taking office, Chehab declared” leads straight into the quotation."
+    },
+    {
+      "text": "On August 27, 2025, a Wikipedia editor put a footnote on that very sentence. It sent readers to The961.",
+      "links": [
+        {
+          "phrase": "put a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The profile gives no transcript. There’s a particular reason to want one. A version of the reconciliation slogan, rendered in English as “no victor, no vanquished,” also circulates under the name of another Lebanese politician, Saeb Salam."
+    },
+    {
+      "text": "In December 2026, an editor removed the declaration and its reference together. We can follow that opening quotation mark back as far as 2004. To put it around Chehab’s words with any confidence, we’d need a record of him saying them that September day in 1958.",
+      "links": [
+        {
+          "phrase": "removed the declaration",
+          "reference": "A December 2026 edit"
+        }
+      ]
+    }
+  ]
+}

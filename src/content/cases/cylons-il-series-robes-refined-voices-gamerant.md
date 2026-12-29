@@ -1,6 +1,6 @@
 ---
 title: "'Gut OR and Trivia, Add Sources': How a Cleanup Editor Replaced 19-Year-Old Wikipedia Cylon Lore with Game Rant's Paraphrase of It"
-subtitle: "Flagged with [citation needed] from January 2009 to May 2024, Wikipedia's unsourced IL-Series Cylon description was laundered through a 2023 Game Rant explainer and re-imported by an anti-OR cleanup edit"
+subtitle: "Where the 2009 request sits in the passage about the Centurions"
 caseId: "CASE-0121"
 citoId: "CITO-10250"
 ledgerSlug: "cylons-il-series-robes-refined-voices-gamerant"
@@ -9,10 +9,12 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 18.08
 pubDate: "2026-12-21"
 author: "Anticitogenesis Forensic Pipeline (Wave 17)"
-summary: "In December 2004 and September 2005, unsourced edits to English Wikipedia's Cylons article described 1978 IL-series Cylons as wearing 'glittering robes' and speaking with 'an effete human-sounding voice, unlike the flat mechanical tones of Centurions.' Flagged with [citation needed] since January 2009, the paragraph was systematically paraphrased by Game Rant on October 27, 2023—and on May 13, 2024, a Wikipedia editor seeking to 'Gut OR and trivia... add sources' deleted the 2005 prose and replaced it with Game Rant's synonym-swapped echo."
+summary: "The 2009 citation request in revision 1180291499 follows the sentence on command and governance. The description of robes and voices appears later in the paragraph. The phrase “tones of Centurions” is a separate point of comparison."
 ---
 
 ## Forensic Overview
+
+In revision 1180291499 the January 2009 request follows the command and governance sentence. The robes and voices follow it, so the tag alone cannot establish its scope over those details.
 
 Even diligent Wikipedia editors actively hunting down unsourced Original Research (`WP:OR`) fall victim to modern SEO explainer mills. When an unsourced 2005 fan description sits on Wikipedia for eighteen years, gets synonym-swapped by an entertainment vertical (`"unlike the flat mechanical tones of Centurions"` → `"Contrasting the monotonous tones of Centurions"`), and is then used by a cleanup editor to **"Gut OR and trivia... add sources"**, Wikipedia ends up replacing its own first-generation fan prose with a second-generation content-farm mirror of the same text (**CASE-0121**).
 

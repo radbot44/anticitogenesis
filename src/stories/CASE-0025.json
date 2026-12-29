@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "A red cross in the shape of a capital T stood in the Nevada desert at Burning Man in 2005. A festivalgoer photographed it. That February, the Polish artist Zdzisław Beksiński had died. Crosses of just that shape turn up in his work."
+    },
+    {
+      "text": "How much of a memorial can you make out of those facts?"
+    },
+    {
+      "text": "In 2008, someone added a link to the picture in Burning Man’s gallery to the Wikipedia article on Beksiński. The sentence that went with it gave the object a name, a “Beksiński cross,” and said where it stood."
+    },
+    {
+      "text": "Six years later an editor changed the end of the sentence. The cross “was installed for Burning Man.”",
+      "links": [
+        {
+          "phrase": "changed the end of the sentence",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Think of the difference between putting up a work of art for a festival and having the festival put it up for you. The sentence left plenty of room for either reading."
+    },
+    {
+      "text": "A cleanup in 2020 swept away the link to the picture. By May 3, 2021, readers of the section on Beksiński’s legacy had the name of the cross, its shape and the short phrase about Burning Man. There was nothing to click on to see the cross for themselves.",
+      "links": [
+        {
+          "phrase": "section on Beksiński’s legacy",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Who put it there?",
+      "text": "Two days later TheCollector published a profile of the artist. One sentence began “After his death, Burning Man erected a cross in his memory” and went on to tell readers about a museum.",
+      "links": [
+        {
+          "phrase": "TheCollector",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The festival had acquired a job and a reason for doing it. The shape of the cross had disappeared."
+    },
+    {
+      "text": "There’s a clue to the kinship between these accounts in the second half of the very same sentence. TheCollector put the opening of a museum in 2006 in Beksiński’s hometown of Sanok. On Wikipedia the reader could find Sanok nearby, too. The 2006 date belonged to a museum in another city, Częstochowa."
+    },
+    {
+      "text": "In February 2022 someone asked for a source for the cross on Wikipedia. In May, an editor removed the request, cited TheCollector and extended the sentence by five words.",
+      "links": [
+        {
+          "phrase": "removed the request",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "“to honour the artist’s memory.”"
+    },
+    {
+      "text": "Burning Man’s own list of art installations for 2005 has no entry for a Beksiński memorial. That leaves room for someone at the festival to have made a private tribute. For that part of the story we’d need to hear from whoever built the cross.",
+      "links": [
+        {
+          "phrase": "list of art installations",
+          "reference": "2005 Art Installations registry"
+        }
+      ]
+    }
+  ]
+}

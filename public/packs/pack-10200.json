@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10200",
   "block_start": 10200,
-  "updated_at": "2026-12-29T18:45:00Z",
+  "updated_at": "2026-12-29T23:08:52Z",
   "entries": [
     {
       "cito_id": "CITO-10200",
@@ -70,8 +70,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An August 2009 sentence on Anti-tank dog listing seven specific military dog duties approved in 1924 by the 'Revolutionary Military Council of the Union of Soviet Socialist Republics' was copied nearly verbatim by History of Yesterday on April 10, 2020 and cited back onto Anti-tank dog on March 2, 2022, where it remains live at HEAD with a migration-corrupted 2020-09-12 citation date.",
-      "sha256_fingerprint": "d18a3fd1d04979242ad3874ef5425d71304d46ec3695d92c26aa75b03f300b9d"
+      "summary": "History of Yesterday preserves the council name but omits rescue, reverses tracking and communication, and separates the transport duties. The evidence supports reuse of a related list with changes.",
+      "sha256_fingerprint": "4bbb21a58c24d4bc6f7df77b4415ca7aa79570179d83a43ea0f1687e77d98216"
     },
     {
       "cito_id": "CITO-10203",
@@ -116,8 +116,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced July 26, 2007 rewrite of Christian Febiger ('Known by the moniker \"Old Denmark,\" Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later', alongside the typo 'Commonwealth of Philadelphia') was mirrored by fibiger.net on November 19, 2007 (explicitly citing Wikipedia) and pasted with fibiger.net as its source onto Danish Americans in January 2011.",
-      "sha256_fingerprint": "beb211447164f68ad3575322160d19a566f7f85d08c709e1a9614efbad3eb44f"
+      "summary": "Christian Febiger’s July 2007 biography combined the state treasurer title with “Commonwealth of Philadelphia.” A genealogy page marked updated November 19, 2007 and preserved in May 2008 repeats the error and credits Wikipedia. The page became a source on Danish Americans in 2011.",
+      "sha256_fingerprint": "ed4f70881cf6efa22b13915142ce0acb7f97a50123ebe3f440d35cc34606bfa6"
     },
     {
       "cito_id": "CITO-10205",
@@ -530,8 +530,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A three-sentence unsourced May 2014 passage on Boy George ('Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer Annabella Lwin...') received an April 2018 [citation needed] tag, was copied via three synonym swaps by Smooth Radio on June 19, 2018, and was cited back eight days later on June 27, 2018 to delete the tag.",
-      "sha256_fingerprint": "510f3ef06338d61b5f001e45a4c4a0549e00c1e0b3f4bb0535d7a8a067e4c0c8"
+      "summary": "Smooth Radio retained the Lieutenant Lush sequence, changed “tenure,” “problematic” and “George,” and expanded “joined by Jon Moss” to “joined by drummer Jon Moss.” Eight days later the profile replaced the citation request.",
+      "sha256_fingerprint": "1322521bee1dd86832e3ba5a47cdd9746e475f2d6241d7b1a2b58fbefb0408c1"
     },
     {
       "cito_id": "CITO-10223",
@@ -875,8 +875,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2006–2007 narrative on Reni (musician) claiming Pete Townshend hailed Alan 'Reni' Wren as 'the most naturally gifted drummer he had seen since Keith Moon' and borrowed him to perform 'Pictures of Lily' was copied verbatim into an April 2009 NME photo gallery—which mutated the charity jam into 'once rehearsed with The Who'—and was cited back onto Wikipedia in December 2009.",
-      "sha256_fingerprint": "95d61e97237fafa65a43c55e9e8f9e90303c9f5ab2657bbfc1775e1ea9ff05ca"
+      "summary": "NME shares the early-gig description and Keith Moon comparison, with “and remarked” replacing “he commented.” The gallery calls the performance a rehearsal with The Who. Accounts of the 1984 benefit describe a solo appearance by Townshend.",
+      "sha256_fingerprint": "2150200811d8d6179319c956f8fc12ffe5fbcf1d4e2b2ca46e428221eb1bd03b"
     },
     {
       "cito_id": "CITO-10238",
@@ -1128,8 +1128,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Composite 2009–2017 unsourced sentence on Animal (Muppet) pairing the descriptive triplet 'bushy eyebrows and hair, outrageous behavior, and wild drumming' with rock drummers Keith Moon, John Bonham, and Ginger Baker was lifted nearly verbatim by Far Out Magazine in September 2021 and attached back onto Wikipedia in December 2021 to clear a [citation needed] tag on John Bonham.",
-      "sha256_fingerprint": "25b6568861ec17c0ea20e685eb029f15f3597dc49038372bff5d883b58887a3f"
+      "summary": "The comparison spans five Wikipedia revisions including 376923527. Far Out Magazine changes the order of the drummers and calls the style “loose.” Its account turns a possible association into a claim about the design of Animal that the comparison alone cannot support.",
+      "sha256_fingerprint": "1785bff090cf1cb34c61b7f67d32275207ec62881e3ef01ff0ec75b4b9c40f21"
     },
     {
       "cito_id": "CITO-10249",
@@ -1151,8 +1151,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced March–April 2008 family/fan edits to Simpsons voice actor Karl Wiedergott's Wikipedia biography ('on stage, in film, and on television,' 'more than 200 episodes,' and 'celebrities such as John Travolta and Bill Clinton') sat under a BLP refimprove banner for nearly 12 years until TheThings paraphrased all four clauses in March 2020 and was cited back 22 days later to remove the maintenance tag.",
-      "sha256_fingerprint": "5197c86439de5949963e042c4646aaaaafc1e28cf0d43bb9b20baf202c4696d9"
+      "summary": "The 2008 biography gave an episode count and celebrity examples. A later correction disclosed a connection but did not establish authorship. TheThings repeated the count and Clinton example in March 2020. Wikipedia cited it 22 days later.",
+      "sha256_fingerprint": "85750ac7bc19687f27bb725a0fe51acfa00376d4963b4bf5856da14d22711e34"
     },
     {
       "cito_id": "CITO-10250",
@@ -1174,8 +1174,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Unsourced 2004–2005 fan descriptions of 1978 IL-series Cylons ('full-length glittering robes' and 'an effete human-sounding voice, unlike the flat mechanical tones of Centurions') sat under a January 2009 [citation needed] tag for nearly 15 years until Game Rant paraphrased the entire paragraph in October 2023 and a May 2024 editor cited Game Rant while trying to 'Gut OR and trivia... add sources.'",
-      "sha256_fingerprint": "9f0d8171bcdfedc2d20370b6ef966f14f7d5cb273f33af01802a12dd978d3729"
+      "summary": "The 2009 citation request in revision 1180291499 follows the sentence on command and governance. The description of robes and voices appears later in the paragraph. The phrase “tones of Centurions” is a separate point of comparison.",
+      "sha256_fingerprint": "f359d692fab22716d8391fdc2a4ab7aa0faee7d2c97e2f83d9a9c8646f29246e"
     },
     {
       "cito_id": "CITO-10251",
@@ -1519,8 +1519,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "In September 2017, an unsourced edit to English Wikipedia's Supersonic (Oasis song) article updated an older 2009 fan ranking to call the track Oasis's 'second lowest-peaking single, after Half The World Away which peaked at 56,' followed by an unsourced comparison against three 2000s UK No. 1 singles. On January 18, 2019, Rock and Roll Garage appended two whole paragraphs (92 consecutive words) from Wikipedia's Supersonic article onto a short blurb about Metallica drummer Lars Ulrich—preserving a telltale back-to-back 'released on 11 April 1994' stitch—and in June 2022, Wikipedia cited that Lars Ulrich post back onto Supersonic, where it now supports two separate chart claims.",
-      "sha256_fingerprint": "3c9c0df3a7041207695cdaf713a19955f1362ca9fb0c77409bc6c9ffb5f55485"
+      "summary": "The comparison from “Written” through “Idle” spans 105 words, including 76 from “The song was released” onward. The repeated April 11, 1994 release date marks the join in Rock and Roll Garage’s post about Lars Ulrich. In 2022 that post became a source for the chart comparison.",
+      "sha256_fingerprint": "361d92ef930274f716c02f31f69cf4a0283eab91397df401aecb4d251daee292"
     },
     {
       "cito_id": "CITO-10266",
@@ -1937,8 +1937,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Originated unsourced on September 19, 2004 (revid 6071249) and refined by January 9, 2014 (revid 589920763) into the 12-word sentence 'Her first starring role was as Daisy in the Canadian drama series Catwalk', Neve Campbell's Wikipedia early-career line was copied word-for-word by Far Out Magazine on November 11, 2020 (just three days after T1-1d revid 987646627) and cited back onto that exact sentence on August 24, 2021 (revid 1040440331), remaining live at HEAD.",
-      "sha256_fingerprint": "a09219270ea6f2d3bccabcfb84119303a56bb9098def14b6b4b0364d0613f6c5"
+      "summary": "Originated unsourced on September 19, 2004 (revid 6071249) and refined by January 9, 2014 (revid 589920763) into the 13-word sentence 'Her first starring role was as Daisy in the Canadian drama series Catwalk', Neve Campbell's Wikipedia early-career line was copied word-for-word by Far Out Magazine on November 11, 2020 (just three days after T1-1d revid 987646627) and cited back onto that exact sentence on August 24, 2021 (revid 1040440331), remaining live at HEAD.",
+      "sha256_fingerprint": "5bc5f564516fa140389ae9b3426168e382a69e21d99cec7d8415ecd98f4e2eeb"
     },
     {
       "cito_id": "CITO-10283",
@@ -2259,8 +2259,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced 2006 Wikipedia geographic gloss locating Marvel's fictional ex-Soviet republic Vorozheika 'to the northeast of Chechnya' (shared across Druig and Features of the Marvel Universe) was copied verbatim—parenthetical and all—by CBR on August 25, 2019, and cited back onto Features of the Marvel Universe on February 1, 2024.",
-      "sha256_fingerprint": "c502326a449ed3105a1d4a49c94fa1c786689775952a77d61d51b989e984f786"
+      "summary": "Druig revision 912325356 places Vorozheika northeast of Chechnya and adds “formerly part of the USSR.” CBR closes the parenthesis after Chechnya. In 2024 the profile became a citation on Features of the Marvel Universe, which also carried the direction.",
+      "sha256_fingerprint": "1eb1e444ddce2e4b2d12a4240986ed86ea181cded23dbbe862b830c043bd491f"
     },
     {
       "cito_id": "CITO-10297",

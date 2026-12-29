@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For a typing exercise, try this sentence from the history of Mavis Beacon Teaches Typing. Mind the comma.",
+      "links": [
+        {
+          "phrase": "history of Mavis Beacon Teaches Typing",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“It was originally created by an independent computer programming expert, Charles Haymond.”"
+    },
+    {
+      "text": "That went into Wikipedia on September 2, 2009. The note accompanying the edit said “Included name of original programmer.” The program was nearly twenty-two years old. This was the first time Charles Haymond had turned up in any of the accounts of its creation the investigation could find."
+    },
+    {
+      "text": "By July 2010 somebody had shortened the job description. A little word at the beginning of it disappeared too. Here’s the sentence again.",
+      "links": [
+        {
+          "phrase": "shortened the job description",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "“It was originally created by independent computer programmer, Charles Haymond.”"
+    },
+    {
+      "text": "Now try it against the entry in Codex Gamicus, an encyclopedia of games. The archived page comes from 2019, but the site’s own editing history puts the passage there by August 10, 2010, just two weeks after the Wikipedia version above.",
+      "links": [
+        {
+          "phrase": "entry in Codex Gamicus",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Every keystroke matches. The missing “an,” the comma left hanging between the job and the name. Keep typing and you’ll get a match on the next sentence too. Both name Encore Software as the publisher and end with the same odd phrase, “available throughout retail.”"
+    },
+    {
+      "heading": "An independent programmer",
+      "text": "Eventually Wikipedia lost the line about Haymond. On October 31, 2019, he came back with a middle initial and a place of residence, Berkeley, California. A further edit that day gave him a reference.",
+      "links": [
+        {
+          "phrase": "gave him a reference",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "It went to Codex Gamicus, by then on Gamepedia. The new source for the programmer’s name was a copy of the paragraph that had given him the job."
+    },
+    {
+      "text": "There was an older account to hand. On December 31, 1998, J. D. Biersdorfer had written about Mavis Beacon in The New York Times. The original program, released in 1987, was the work of a team at The Software Toolworks. Norm Worthington, Walt Bilofsky and Mike Duffy wrote the software. Les Crane came up with the fictional typing teacher."
+    },
+    {
+      "text": "In 2022 one of those programmers brought the Times article to Wikipedia’s attention and asked for a correction. On February 2 an editor took out the Haymond credit and the reference to Gamepedia."
+    },
+    {
+      "text": "This time the edit note included the name of an original programmer."
+    },
+    {
+      "text": "“Per edit request by Walt Bilofsky himself.”"
+    }
+  ]
+}

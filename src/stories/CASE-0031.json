@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For seven years you could look up the name of the cartoon box that sold Nesquik in Italy and get two answers without leaving the page."
+    },
+    {
+      "text": "“Mr. Nesquick,” said the heading on Wikipedia.",
+      "links": [
+        {
+          "phrase": "heading on Wikipedia",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "“Mr. Quickness,” said the sentence underneath."
+    },
+    {
+      "text": "The box had a perfectly good name of his own. Italian children could hear it on television in the 1980s, before Quicky the bunny took the job. They could also find the yellow carton in advertisements in the comic Topolino."
+    },
+    {
+      "text": "The funny thing is that English Wikipedia had got it right the first time."
+    },
+    {
+      "text": "On April 2, 2013, a list of mascots moved over from an article about the drink mix to the page for Nesquik. At the end of the list, Italy’s entry described a box of Nesquik called “Mr.Nesquik.” All he lacked was a space after the period and a reference.",
+      "links": [
+        {
+          "phrase": "the page for Nesquik",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Six weeks later an edit gave him his two new names. By August 2020 he still had both."
+    },
+    {
+      "heading": "A monster, a kangaroo and a box",
+      "text": "On September 1, the food site Mashed ran The Untold Truth Of Nesquik. Look at the route it takes to get to Italy.",
+      "links": [
+        {
+          "phrase": "The Untold Truth Of Nesquik",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "First come France and Greece, which shared a big yellow creature whose species presents something of a puzzle. Mashed calls him a “fat yellow cartoon monster,” just as Wikipedia did. Both accounts supply translations in parentheses. Groquik in French gets “Fat Quik” and Quikáras in Greek gets “Big Quik.”"
+    },
+    {
+      "text": "Next stop Portugal, home of a cartoon kangaroo. Then Italy, where Mashed introduces the animated box as Mr. Nesquik."
+    },
+    {
+      "text": "The order of all four countries and those little lessons in French and Greek suggest that the two lists are closely related. In Italy, though, Mashed had another source to go on. A Nestlé commercial from 1985 supplies the name that had gone missing from Wikipedia."
+    },
+    {
+      "text": "In March 2021 an editor changed the heading and the sentence in the same edit. Under the heading “Mr. Nesquik,” readers could once again meet Mr. Nesquik.",
+      "links": [
+        {
+          "phrase": "changed the heading and the sentence",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "And at last there was a footnote. It quoted the sentence from Mashed that departed from Wikipedia in just the right place."
+    }
+  ]
+}

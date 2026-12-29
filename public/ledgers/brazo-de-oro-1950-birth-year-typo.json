@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=777728862&oldid=777727561",
       "edit_comment": "birthdate sourced",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Multiple Mexican outlets (Milenio, El Universal, Excélsior, MedioTiempo, ESPN Deportes, Publimetro) echoed the 1950/age-66 error from Wikipedia on death day; Talk:Brazo de Oro (wrestler) exposed the 1950 + 16 != 1975 debut contradiction the very next day."
+      "secondary_propagation_note": "The April 29 discussion questioned the obituary’s dates. The reported age of 16 at debut is imprecise even using October 7, 1959."
     },
     "lag_years_t0_to_t1": 8.09,
     "launder_delay_days_t1_to_t2": 0,
@@ -62,9 +62,9 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Zero pre-2009 lucha libre sources give a 1950 birth year. Established lucha libre databases (Luchawiki, Cagematch) confirm October 7, 1959 (matching his documented October 5, 1975 debut at age 16). La Opinión's own sentence is mathematically self-contradictory, and the 2009 Wikipedia editor acknowledged the 1950 infobox typo on the Talk page."
+    "summary": "The infobox read September 7, 1950 in March 2009. By April 2017 it gave October 7, 1950. La Opinión repeated the October date and age 66. An October 5, 1975 debut would fall two days before his 25th birthday under that account and two days before his 16th with the restored 1959 date."
   },
-  "sha256_fingerprint": "0efe7b572ac126a66f97eeedce7b80e7d88be1fa3094667e892b0aaa4349549b",
+  "sha256_fingerprint": "42f170e416fab7174b7728c5fdf65e553159d458cca902625e63d7ef9b33759f",
   "review_history": [
     {
       "date": "2026-12-29",

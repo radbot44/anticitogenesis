@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "“Referenced now.”"
+    },
+    {
+      "text": "With those two words on June 30, 2026, a Wikipedia editor restored a claim about Yan Diomande’s soccer career that another editor had taken out. The sentence said the Ivorian winger had played high school soccer for the Yulee Hornets before joining DME Academy in Daytona Beach, Florida.",
+      "links": [
+        {
+          "phrase": "restored a claim about Yan Diomande’s soccer career",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "There was good reason to expect that a reader could now check the story. The editor had supplied a profile on FOX Sports. It even gave Diomande’s age when he made the move."
+    },
+    {
+      "text": "Start at the Daytona Beach end of the trip. DME Academy ran a feature on Diomande in December 2023. It covered his time with the academy and AS Frenzi. It had nothing to say about Yulee."
+    },
+    {
+      "text": "An academy profile can easily leave out an earlier stop. Nearly 120 miles north, there’s a more promising place to look."
+    },
+    {
+      "text": "Yulee High School has team rosters on MaxPreps. The investigation couldn’t find Diomande on the available lists. School rosters can have gaps, of course. What we can date quite precisely is the first time Diomande made the team on Wikipedia."
+    },
+    {
+      "heading": "A name in two places",
+      "text": "In the space of one edit, the Hornets went from no appearances on his page to two."
+    },
+    {
+      "text": "On July 14, 2025, an editor put the Hornets in the list of youth clubs beside Diomande’s biography and into the account of his move to DME in 2022. None of the thirteen earlier versions of the page mentioned Yulee.",
+      "links": [
+        {
+          "phrase": "an editor put the Hornets",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The link in the sentence went to Yulee High School. The words visible to readers were “Yulee Hornets.” On December 13 the team was still there, with no source for the connection.",
+      "links": [
+        {
+          "phrase": "December 13",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Six days later FOX Sports ran a profile from Goal. “After playing high-school soccer for Yulee Hornets in Florida,” it said, Diomande joined DME Academy “down the road” at fourteen.",
+      "links": [
+        {
+          "phrase": "FOX Sports ran a profile from Goal",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The same choice of team name, the same move from one school to the other. The profile’s account of that particular stretch of road sounded remarkably like the biography it would be called on to defend."
+    },
+    {
+      "text": "The reference bought the Hornets two days. On July 2, 2026, the team came out of both the list and the sentence. A Yulee team sheet bearing Diomande’s name would still be worth finding."
+    }
+  ]
+}

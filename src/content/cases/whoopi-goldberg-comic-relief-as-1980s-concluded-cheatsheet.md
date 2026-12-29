@@ -24,7 +24,7 @@ MediaWiki revision bisection captures the exact two-step origin of the late-1980
 
 1. **November 19, 2006 (initial accurate year, unsourced)** ([diff=88727304](https://en.wikipedia.org/w/index.php?diff=88727304&oldid=88586076), edit summary: `/* Background */ Added Comic Relief`):
    > *"In 1986, Goldberg started hosting Comic Relief on HBO with [[Robin Williams]] and [[Billy Crystal]]."*
-2. **December 11, 2006 (`T0`, chronological drift + 7-word tail)** ([diff=93649207](https://en.wikipedia.org/w/index.php?diff=93649207&oldid=93648569), edit summary: `/* Stand-up success */`): An editor placed the sentence at the bottom of the 1980s paragraph and replaced `"In 1986"` with `"As the 1980s concluded"`:
+2. **December 11, 2006 (`T0`, chronological drift + eight-word tail)** ([diff=93649207](https://en.wikipedia.org/w/index.php?diff=93649207&oldid=93648569), edit summary: `/* Stand-up success */`): An editor placed the sentence at the bottom of the 1980s paragraph and replaced `"In 1986"` with `"As the 1980s concluded"`:
    > *"As the 1980s concluded, Whoopi participated in the numerous HBO specials of [[Comic Relief]] with fellow comedians [[Robin Williams]] and [[Billy Crystal]]."*
 3. **April 7, 2019 (`T1-1d`)** ([oldid=891341032](https://en.wikipedia.org/w/index.php?oldid=891341032)): Twenty-four hours before `T1`, the sentence carried an unresolved 2015 maintenance tag:
    > *"As the 1980s concluded, she participated in the numerous HBO specials of ''[[Comic Relief USA|Comic Relief]]'' with fellow comedians [[Robin Williams]] and [[Billy Crystal]].{{citation needed|date=September 2015}}"*

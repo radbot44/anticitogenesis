@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10100",
   "block_start": 10100,
-  "updated_at": "2026-12-29T18:45:00Z",
+  "updated_at": "2026-12-29T23:03:07Z",
   "entries": [
     {
       "cito_id": "CITO-10100",
@@ -845,8 +845,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2017 Grandstand Sports Services 1985 self-claim carried {{citation needed|date=October 2020}}, was lifted verbatim by RotoWire (2025-08-23), and cleared at T2 (2026-09-30); now tagged {{Circular reporting}}.",
-      "sha256_fingerprint": "c6505475f015f58a5d7997dced449728df58f74c9b71e6e3684f15c0c796cad0"
+      "summary": "Unsourced 2017 Grandstand Sports Services 1985 self-claim carried {{citation needed|date=October 2020}}, was echoed by RotoWire (2025-08-23), and cleared at T2 (2026-09-30); now tagged {{Circular reporting}}.",
+      "sha256_fingerprint": "c11603798240f34dc3b5a86599a3afec0d60bd8cc9beb9995fc71b144a5ae77f"
     },
     {
       "cito_id": "CITO-10136",
@@ -960,8 +960,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "A 2009 Wikipedia infobox typo changing Mexican wrestler Brazo de Oro's birth year from 1959 to 1950 was echoed in La Opinión's April 28, 2017 obituary (creating a 1950 + 16 != 1975 debut contradiction) and cited back hours later.",
-      "sha256_fingerprint": "b680c04c7d99c2cc552e7567dc3a8b61c6fe823c4a01983556cd03664bbc9acf"
+      "summary": "The infobox read September 7, 1950 in March 2009. By April 2017 it gave October 7, 1950. La Opinión repeated the October date and age 66. An October 5, 1975 debut would fall two days before his 25th birthday under that account and two days before his 16th with the restored 1959 date.",
+      "sha256_fingerprint": "85201a9e0fd24e3059b4ea58974338c095f6977eb2ed0f6b44c787c399534fb9"
     },
     {
       "cito_id": "CITO-10141",
@@ -1006,8 +1006,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "A distinctive phrase links two accounts of Susan Roces’s ancestry. The newspaper’s obituary became a citation for the paragraph within hours of publication.",
-      "sha256_fingerprint": "fb06989abba042a77e97c0c5eb87b81461c6cf054e564ffbe669c763ce39e426"
+      "summary": "Panay News appeared at 05:43 on May 21 in the Philippines. The citation followed at 15:00 local time. The wording overlaps in parts. The ancestry passage was removed and the citation had a separate use for the birth date.",
+      "sha256_fingerprint": "e6b0887e0b62f550313a1a932b00b8fa204c65f4d7e813d04f543429d8d13c7c"
     },
     {
       "cito_id": "CITO-10143",
@@ -1185,8 +1185,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "Unsourced 2012 Wikipedia claim that Ubisoft's Just Dance series derived its title from the 2008 Lady Gaga song (playable in the fifth game) was echoed verbatim across both clauses by iMore in Oct 2018 and cited back in Feb 2019 to clear {{Citation needed}}.",
-      "sha256_fingerprint": "46fd9cd3203a1159e5c1b2fd893c3eee8e10701c25ae036386ea688f3f189feb"
+      "summary": "Unsourced 2012 Wikipedia claim that Ubisoft's Just Dance series derived its title from the 2008 Lady Gaga song (playable in the fifth game) was echoed across both clauses by iMore in Oct 2018 and cited back in Feb 2019 to clear {{Citation needed}}.",
+      "sha256_fingerprint": "4aacd7a84361f7f7ba74a0697fc96e33563b493046b3e9f76a5945eef53b7ea1"
     },
     {
       "cito_id": "CITO-10150",
@@ -1438,8 +1438,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A 2016 unsourced Wikipedia sentence containing the missing-'of' typo 'Since 2007 he is a Professor at the University Central Florida, Orlando' was copied verbatim—typo included—into a May 2026 Springer mathematics journal tribute and cited back onto Wikipedia in November 2026.",
-      "sha256_fingerprint": "da7156f607e2ace7a231ac0c4a4f960e4c713bda4d8166b71c7a6e6b0990d2b2"
+      "summary": "Freeden moves “in 2002” from after Orlando to the opening of the first sentence in revision 1334536443. The second sentence matches after spacing is normalized, including the missing “of” in the university name. The journal tribute was cited back in November 2026.",
+      "sha256_fingerprint": "dee4a627de7538349fcaa158080568a4aa4f5c2d02b071656ee36985031d583b"
     },
     {
       "cito_id": "CITO-10161",
@@ -1801,7 +1801,7 @@
       "wikipedia_article": "Lovely Muco",
       "pageid": 47090660,
       "cohort": "Wave 13 — Vector B: Cross-Wiki Prefecture-vs-Breed Translation Scar",
-      "claim_text": "Muco, the titular dog of the manga and anime Lovely Muco, is an Akita dog (rather than a Shiba Inu living in Akita Prefecture).",
+      "claim_text": "Muco, the dog in Lovely Muco, is an Akita.",
       "t0_date": "2015-06-27",
       "t0_revid": 668862203,
       "t1_stated_date": "2015-09-13",
@@ -1815,8 +1815,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CERTIFIED_CITOGENESIS",
-      "summary": "A June 2015 cross-wiki translation error at the creation of Lovely Muco misidentifying glassblower Komatsu's Shiba Inu (from Akita Prefecture) as an 'Akita dog' was echoed by Italian outlet AnimeClick in September 2015, wired back in October 2015 to clear a [citation needed] tag, and corrected the next day.",
-      "sha256_fingerprint": "b615fe2292d1ff621d91203b1d36e737a7258cb110172ba951c1f86f1c47a102"
+      "summary": "The Akita Keizai Shimbun described the real dog as a Shiba mix in 2011. Japanese revision 55823043 describes a character resembling a Shiba. English Wikipedia called Muco an Akita, as did AnimeClick, then changed the breed to Shiba Inu in October 2015. Geography may explain the confusion.",
+      "sha256_fingerprint": "6071c329c9d940afd18ff2a436bd8d5cc4260b1ccc145c8e5f5400c3674cdd7a"
     },
     {
       "cito_id": "CITO-10177",
@@ -2068,8 +2068,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An unsourced 2006–2008 cross-wiki biography line on English and German Wikipedia stating Sandra Bullock spent her first 12 years in Nuremberg, Salzburg, and Vienna was copied verbatim on April 30, 2008 by German newspaper Die Welt (complete with an explicit GNU FDL Wikipedia license credit), then cited back onto English Wikipedia in December 2016 as an independent newspaper source, where it remains live.",
-      "sha256_fingerprint": "be6e0019c3581ad5b90fd71b34ce3d3c08f6cad7d9abdd8f47c980b3cd277d9d"
+      "summary": "English revision 208203810 mentions Nuremberg. German revision 45357631 also names Salzburg and Vienna. Die Welt credited Wikipedia in April 2008. In December 2016 the newspaper became the English page’s source for the three cities.",
+      "sha256_fingerprint": "9e8c9747dc1dcf89c3944704510e4ad51987418cb705cbcbf81da2bc895473e9"
     },
     {
       "cito_id": "CITO-10188",

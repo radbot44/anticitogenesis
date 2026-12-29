@@ -1,0 +1,83 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In October 2017 you could read the name of the district where Camila Cabello was born in two languages on the same Wikipedia page. The paragraph about her childhood gave it in Spanish, Habana del Este. The box of biographical details gave it in English, Eastern Havana."
+    },
+    {
+      "text": "There was a shortcut between the two languages. Click on “Eastern Havana” and you’d land on the page for Habana del Este."
+    },
+    {
+      "text": "An edit on October 11 had changed just the words readers saw on that link. By March 4, 2018, the English name had made its way into the paragraph as well. The box gave no source for the birthplace. The paragraph had two, PopSugar and AllMusic.",
+      "links": [
+        {
+          "phrase": "An edit on October 11",
+          "step": "origin"
+        },
+        {
+          "phrase": "March 4, 2018",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Two days later NME published 21 geeky facts about Camila Cabello. The very first item gave her birthplace as “Cojimar, Eastern Havana, Cuba.”",
+      "links": [
+        {
+          "phrase": "21 geeky facts about Camila Cabello",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Two writers could easily have arrived at that translation. It’s what happens next that makes the resemblance interesting."
+    },
+    {
+      "heading": "Five, six or almost seven",
+      "text": "In both accounts the family went back and forth between Havana and Mexico City before settling in Miami. And in both, Cabello was five when she made the move."
+    },
+    {
+      "text": "Try checking that age against the sources in the Wikipedia paragraph. AllMusic’s biography gives six. In her own essay for PopSugar, Cabello put her age at almost seven when she immigrated. You could even find that part of her account quoted in the notes to the very Wikipedia page that gave her age as five.",
+      "links": [
+        {
+          "phrase": "AllMusic’s biography",
+          "reference": "AllMusic’s biography"
+        },
+        {
+          "phrase": "her own essay for PopSugar",
+          "reference": "personal essay"
+        }
+      ]
+    },
+    {
+      "text": "The birthplace had independent support. What the English label and the choice of five suggest is a connection between the two tellings of her childhood."
+    },
+    {
+      "text": "There’s a small trap in trying to date the moment Wikipedia began using NME to support the story. On February 6, 2019, an editor exchanged one reference for another. In came the list of 21 facts. Look just to the left of the new footnote.",
+      "links": [
+        {
+          "phrase": "February 6, 2019",
+          "reference": "On February 6, 2019"
+        }
+      ]
+    },
+    {
+      "text": "March 3, 1997."
+    },
+    {
+      "text": "The magazine had supplied a reference for Cabello’s birthday. Nothing in the references for her birthplace had changed."
+    },
+    {
+      "text": "It took another seven months. On September 14 an editor added the same feature to the birthplace in the box where the English translation first appeared.",
+      "links": [
+        {
+          "phrase": "added the same feature to the birthplace",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "By the time the footnote arrived, readers could see where the district link went without clicking on it. The box said Habana del Este again."
+    }
+  ]
+}

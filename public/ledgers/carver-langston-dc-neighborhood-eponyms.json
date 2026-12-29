@@ -39,8 +39,8 @@
       "timestamp": "2025-11-11T19:49:04Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=1321642911&diff=prev",
       "edit_comment": "+source #NOV25",
-      "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Cleared the 16-year-old {{Unreferenced|date=December 2009}} banner during the November 2025 Unreferenced Articles Drive (#NOV25), leaving Mental Floss as the sole citation of the entire article at HEAD revid=1370583622."
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Revision 1321642911 replaced the article-wide Unreferenced banner in 1229103841 with One source. Mental Floss was the only reference. The change cleared no inline citation request."
     },
     "lag_years_t0_to_t1": 9,
     "launder_delay_days_t1_to_t2": 3065
@@ -59,5 +59,5 @@
     ],
     "summary": "Historically, D.C.'s Carver-Langston civic designation joins two specific mid-century residential complexes on Maryland Avenue NE: Langston Terrace Dwellings (1938) and Carver Terrace (1945). English Wikipedia's completely unreferenced stub (revid=47263504 in 2006 + revid=221020958 in 2008) omitted Carver Terrace and claimed the two neighborhoods are combined 'because they are two small triangular neighborhoods' named directly after George Washington Carver and John Mercer Langston. Mental Floss (2017-06-21) paraphrased that exact stub ('It's two neighborhoods that are too small to be referred to as individual neighborhoods...') and was wired back in #NOV25 (revid=1321642911) to clear {{Unreferenced|date=December 2009}}."
   },
-  "sha256_fingerprint": "7cb78757cb170d67fc9f22e7b9e97ff367c3ad543524ffb9d61a0210587e3abc"
+  "sha256_fingerprint": "9058a841d145a7d24a647151e487af09c1db3f90eff8a965a1bbcb731a8fa068"
 }

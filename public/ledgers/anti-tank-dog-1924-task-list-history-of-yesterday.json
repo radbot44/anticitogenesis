@@ -64,7 +64,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Verified live HTTP 200 on historyofyesterday.com and HTTP 200 on the 2022-03-02 Wayback capture of the original Medium slug (-7f00425652eb), proving true original publication date 2020-04-10 (strictly satisfying T0 2009-08-28 < T1 2020-04-10 <= T2 2022-03-02). Pre-2009 English searches found zero matches for this seven-item English list sequence; T1 reproduces both Wikipedia's exact expanded wikilink string ('Revolutionary Military Council of the Union of Soviet Socialist Republics') and six of the seven duties in near-identical phrasing. Still live as sole citation for that sentence at HEAD (oldid=1365800379)."
+    "summary": "History of Yesterday preserves the council name but omits rescue, reverses tracking and communication, and separates the transport duties. The evidence supports reuse of a related list with changes."
   },
-  "sha256_fingerprint": "03428db2c1687122786698cb5ec4ac400495d13bc3ebc20ce81e7ca587cefc06"
+  "sha256_fingerprint": "4b646858e808431dfabc00a159c01bd085e2460ae654154ce8e12b78022000e8"
 }

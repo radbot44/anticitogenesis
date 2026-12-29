@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On October 9, 2009, someone edited the entry for 1981 in Wikipedia’s list of air show accidents. The note that went with the change left little doubt about the editor’s view of the previous account.",
+      "links": [
+        {
+          "phrase": "edited the entry for 1981",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "“removed false description of crash and inserted correct description of the event.”"
+    },
+    {
+      "text": "The accident had taken the life of Captain David “Nick” Hauck of the U.S. Air Force Thunderbirds. On May 9, 1981, his T-38 Talon crashed at Hill Air Force Base. The change concerned the last stretch of the aircraft’s flight."
+    },
+    {
+      "text": "The replacement account followed the plane for about half a mile. It described a collision with an oak tree and a barn, a slide across a field and a flip at an irrigation canal. It even placed the spectators along a nearby road."
+    },
+    {
+      "text": "That’s a lot of detail to check. The editor supplied a reference to the aviation site Wings Over Kansas."
+    },
+    {
+      "heading": "The words that went missing",
+      "text": "In the archived copy of the feature, try reading “hitting a large oak tree a barn” aloud. It’s hard to get through it without putting an “and” in there.",
+      "links": [
+        {
+          "phrase": "archived copy of the feature",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "An apostrophe goes missing in “the runways end.” The wreck occurred “adjacent a roadway.”"
+    },
+    {
+      "text": "All three gaps turn up together on a different Wikipedia page. On June 10, 2006, someone added a long sentence about Hauck’s crash to the article on the Thunderbirds. It came without a reference.",
+      "links": [
+        {
+          "phrase": "added a long sentence",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "There’s even a way to distinguish the first draft from a later version. In June the sentence went straight from “irrigation canal” to “and erupting into a fireball.” By November 6 someone had changed “and” to “ultimately.” The tree and the barn still ran together.",
+      "links": [
+        {
+          "phrase": "a later version",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Wings Over Kansas has “ultimately.” The Internet Archive saved the feature on November 14, 2006. To see why the two versions agree so closely, go back to the top, just under the title."
+    },
+    {
+      "text": "“From Wikipedia, the free encyclopedia.”"
+    },
+    {
+      "text": "The air show list acquired a warning about its source in August 2023. A contemporary accident report could help establish the path of Hauck’s aircraft. The footnote supplied in 2009 lets us trace the path of a sentence, right down to which “and” an editor changed and which one was missing all along."
+    }
+  ]
+}

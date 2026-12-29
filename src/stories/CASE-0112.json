@@ -1,0 +1,63 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For a brief spell with Bow Wow Wow, the singer we know as Boy George went by the name Lieutenant Lush. On Wikipedia, the honor of wearing that name fell to a rather unlikely member of the sentence."
+    },
+    {
+      "text": "“Going by the stage name Lieutenant Lush, his tenure with Bow Wow Wow proved problematic with lead singer Annabella Lwin.”"
+    },
+    {
+      "text": "His tenure went by the stage name Lieutenant Lush."
+    },
+    {
+      "text": "It’s the sort of slip you can read straight past, especially when the story itself is familiar. Malcolm McLaren arranged for George to make guest appearances with the group. Lwin took little pleasure in having to share the spotlight. George told the story in Take It Like a Man, the autobiography he wrote with Spencer Bright in 1995."
+    },
+    {
+      "text": "The sentence about his tenure came along nineteen years later. In May 2014 an edit to the career section of George’s Wikipedia biography took him from Bow Wow Wow to the beginnings of Culture Club in three sentences. George left the group, started a band with bassist Mikey Craig and the pair were joined by Jon Moss.",
+      "links": [
+        {
+          "phrase": "an edit to the career section",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "In April 2018 somebody asked for evidence. You can see exactly where the request went in the version of June 15, just after Annabella Lwin’s name.",
+      "links": [
+        {
+          "phrase": "exactly where the request went",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "A shorter word for tenure",
+      "text": "Four days later Smooth Radio published a profile of Boy George. The page later displayed a date in November 2022, which would make the next part of the story a little difficult to explain. Fortunately the Internet Archive saved the profile on June 19, 2018, the very day it appeared.",
+      "links": [
+        {
+          "phrase": "saved the profile on June 19, 2018",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Where Wikipedia had “proved problematic” with Lwin, Smooth Radio had “proved difficult.” The second sentence began with “He” where Wikipedia had “George.” Again we meet Mikey Craig, then Jon Moss, whom the broadcaster identifies as the drummer."
+    },
+    {
+      "text": "And who went by the stage name Lieutenant Lush this time?"
+    },
+    {
+      "text": "“Going by the stage name Lieutenant Lush, his time with Bow Wow Wow proved difficult with lead singer Annabella Lwin.”"
+    },
+    {
+      "text": "On June 27, just eight days after publication, the request beside Lwin’s name disappeared. In its place an editor put a link to Smooth Radio. George’s own account had been in print for twenty-three years. The source that got the job was the one that shared Wikipedia’s dangling modifier.",
+      "links": [
+        {
+          "phrase": "the request beside Lwin’s name disappeared",
+          "step": "return"
+        }
+      ]
+    }
+  ]
+}

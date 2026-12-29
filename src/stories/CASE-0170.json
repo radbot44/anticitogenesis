@@ -1,0 +1,63 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "A kite appears in the very first version of Wikipedia’s account of the lead masks case. It explains what a young man was doing on a hill in Brazil when he came across the bodies of two men."
+    },
+    {
+      "text": "The hill was Morro do Vintém in Niterói. The men were Miguel José Viana and Manoel Pereira da Cruz. The question for anyone following the footnote at the end of the discovery paragraph is what the young man told the authorities."
+    },
+    {
+      "text": "According to Wikipedia, he told them he’d found the bodies."
+    },
+    {
+      "text": "According to Today I Found Out, the source in the footnote, he reported a smell."
+    },
+    {
+      "text": "The deaths had been the subject of speculation for decades before Wikipedia took them up. Charles Bowen wrote about the case in Flying Saucer Review in 1967 and again in 1968. By the time the Wikipedia article began in September 2007, the story of the kite flyer came with a name and an age. He was eighteen, the entry said. It gave no source.",
+      "links": [
+        {
+          "phrase": "the Wikipedia article began",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By July 2017, the account on Wikipedia divided the discovery neatly over two days. The young man found the bodies on the afternoon of August 20, 1966. The terrain was difficult. It took until the next day for police and firefighters to reach the men, lying side by side, partly covered by grass.",
+      "links": [
+        {
+          "phrase": "the account on Wikipedia",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "August 21 comes first",
+      "text": "That’s where Today I Found Out begins its version, published on August 29, 2017. The authorities discover the men on the 21st. The boy comes into the story later. He had seen the men earlier, and on the 20th he reported the smell. There’s no kite.",
+      "links": [
+        {
+          "phrase": "Today I Found Out",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Go back a few days in the lives of the two electronics technicians and the accounts have much more in common. Both trace their August 17 journey from Campos dos Goytacazes by bus to Niterói. The feature also describes purchases of water and raincoats."
+    },
+    {
+      "text": "Open the references beneath the feature and one of the links takes you to Wikipedia’s account of the case."
+    },
+    {
+      "text": "On June 3, 2019, the feature became a footnote twice on that very page. It went with the account of the men’s journey and with the paragraph about the discovery.",
+      "links": [
+        {
+          "phrase": "became a footnote twice",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "For the bus trip you can follow either reference and find the story again. For the kite, we could use a report from August 1966 of what the young man actually said."
+    }
+  ]
+}

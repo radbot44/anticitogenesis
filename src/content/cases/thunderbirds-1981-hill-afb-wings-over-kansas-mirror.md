@@ -1,5 +1,5 @@
 ---
-title: "The 1981 Hill AFB Thunderbirds Crash: How an Unattributed Wings Over Kansas Mirror Re-Entered Wikipedia Three Years Later as Primary Proof"
+title: "The 1981 Hill AFB Thunderbirds crash and the Wings Over Kansas reprint crediting Wikipedia"
 subtitle: "A 66-word unsourced run-on sentence from 'United States Air Force Thunderbirds'—complete with 'oak tree a barn' and 'runways end' typos—returned onto 'List of air show accidents' via a verbatim Wikipedia mirror"
 caseId: "CASE-0105"
 citoId: "CITO-10203"

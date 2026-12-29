@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "By February 22, 2011, less than eight weeks into the year, Wikipedia was already describing part of Rita Hayek’s 2011 education in the past tense.",
+      "links": [
+        {
+          "phrase": "February 22, 2011",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“In 2011 She attended intensive acting courses at the Stella Adler studio of acting in Hollywood.”"
+    },
+    {
+      "text": "Imagine trying to check that date by tracking down the oldest reference to it. You could hardly hope to get much closer to 2011 than an edit made that February. Yet the sentence gave no indication of how the writer knew when Hayek had taken the classes."
+    },
+    {
+      "text": "By July 2017 “She” had become “she” and “intensive” had disappeared. The year held its place at the head of the sentence. Read it together with the line just above and you get a short itinerary for the Lebanese actor’s training. First Beirut, where Wikipedia names the Institut National des Beaux Arts, then Hollywood.",
+      "links": [
+        {
+          "phrase": "By July 2017",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "In January 2018 TVOvermind published Five Things You Didn’t Know About Rita Hayek. Its account of her training also starts in Beirut, with a slightly different rendering of the school’s name. For the next stop the profile says Hayek studied acting at Stella Adler “once she arrived in Hollywood.”",
+      "links": [
+        {
+          "phrase": "TVOvermind",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "That August, the profile became the footnote at the end of Wikipedia’s sentence. Work backward from the little number and it’s a good match for Hollywood, for the studio and for the subject Hayek studied. Then you get to the first two words.",
+      "links": [
+        {
+          "phrase": "became the footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "“In 2011.”"
+    },
+    {
+      "text": "TVOvermind gives no year. Two writers describing the same actor’s training could easily name the same studio. That match alone can’t tell us where the profile got its information."
+    },
+    {
+      "text": "Hayek’s workshops in Los Angeles also turn up in the Lebanese newspaper L’Orient-Le Jour. For the date itself, there’s a more promising place to look. Open the press kit for the film The Insult and turn to page six.",
+      "links": [
+        {
+          "phrase": "L’Orient-Le Jour",
+          "reference": "L’Orient-Le Jour"
+        },
+        {
+          "phrase": "press kit for the film The Insult",
+          "reference": "press materials for *The Insult*, page 6"
+        }
+      ]
+    },
+    {
+      "text": "There it is. 2011."
+    },
+    {
+      "text": "The press biography follows a sequence close enough to Wikipedia’s to leave its own source in doubt. A record from the studio could tell us which course Hayek took and when. For now, the document that gives the year and the document that got the footnote are two different things."
+    }
+  ]
+}

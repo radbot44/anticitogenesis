@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "“$7000 per room” looks like a very expensive night at a hotel. On Wikipedia’s page for the Radisson Blu Iveria in Tbilisi, the money was going the other way. It was compensation offered to the displaced families who lived there.",
+      "links": [
+        {
+          "phrase": "$7000 per room",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "When the families left the Iveria in 2004, a local news report described how the investors had paid them."
+    },
+    {
+      "text": "Civil Georgia’s report of September 8 puts the payment at $7,000 for each family. Five years later, when Civil Georgia returned to the story, each family was again the unit it used.",
+      "links": [
+        {
+          "phrase": "Civil Georgia’s report of September 8",
+          "reference": "On September 8, 2004, *Civil Georgia*"
+        }
+      ]
+    },
+    {
+      "text": "The change to rooms appears in the February 2010 Wikipedia entry. It would be easy to read right past it. A room is such a natural way of reckoning a sum of money in a hotel."
+    },
+    {
+      "text": "Consider what the two accounts would mean for two families sharing a room. In one account there would be $14,000 between them. In the other there would be $7,000. Neither account tells us how many families shared rooms, if any."
+    },
+    {
+      "heading": "One reference at the end",
+      "text": "By July 2013 the Wikipedia paragraph had three sentences. The first described the offer per room. The second said the building had been stripped down to its steel frame and rebuilt. The third gave the year it reopened as the Radisson Blu Iveria, 2009.",
+      "links": [
+        {
+          "phrase": "three sentences",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "In July 2014 the travel site Amusing Planet ran a feature about the hotel. “The residents were given $7000 per room and moved out of the hotel.” An offer had become a payment. The two words after the figure stayed exactly where they were.",
+      "links": [
+        {
+          "phrase": "Amusing Planet",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The feature also gives the reopening year. It lists Wikipedia among its sources, along with Atlas Obscura and Buro Happold, without saying which supplied the terms of the payment."
+    },
+    {
+      "text": "Eleven years later a Wikipedia editor added the feature as a footnote at the very end of the paragraph. Work backward from there and the reference takes you a curious route. It covers the reopening, skips the steel frame entirely and picks up again at the $7,000.",
+      "links": [
+        {
+          "phrase": "added the feature",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "We have a contemporary report of what each family received. To find out whether the investors ever counted rooms, we’d need the terms of the offer."
+    }
+  ]
+}

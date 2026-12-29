@@ -1,6 +1,6 @@
 ---
 title: "Mel Brooks and the 'Melvin James Kaminsky' Middle-Name Loop"
-subtitle: "How an unsourced 2012 infobox edit invented a middle name for Mel Brooks, laundered via The Independent and still live in 2026"
+subtitle: "How an unsourced 2012 infobox edit introduced an unsourced middle name for Mel Brooks, laundered via The Independent and still live in 2026"
 caseId: "CASE-0080"
 citoId: "CITO-10159"
 ledgerSlug: "mel-brooks-melvin-james-kaminsky-middle-name"
@@ -16,7 +16,7 @@ summary: "An unsourced September 2012 edit inserting 'James' into Mel Brooks's b
 
 For the first decade of English Wikipedia's **Mel Brooks** biography (`2002`–`2012`), the comedian and filmmaker's birth name was accurately recorded as **Melvin Kaminsky**. On September 24, 2012 (`revid=514240193`), an anonymous edit inserted the middle name **James** into the infobox (`| birth_name = Melvin James Kaminsky`) without any source—immediately after a prior attempt had been reverted two days earlier (`revid=513962739`) with the edit summary *"needs a source"*.
 
-Three years later, on December 4, 2015, *The Independent* published a feature profile by Gill Pringle stating: *"He was born Melvin James Kaminsky into a Jewish family in Brooklyn in 1928"* (simultaneously misstating Brooks's 1926 birth year). When a Wikipedia cleanup finally stripped the unsupported middle name in September 2022 (`revid=1112988071`), another edit (`revid=1112996378`, less than two hours later) restored `Melvin James Kaminsky` and attached *The Independent* as inline proof. As of December 2026 (`revid=1391673823`), the circularly sourced middle name remains live in the article's lead, infobox, and Early life prose.
+Three years later, on December 4, 2015, *The Independent* published a feature profile by Gill Pringle stating: *"He was born Melvin James Kaminsky into a Jewish family in Brooklyn in 1928"* (simultaneously misstating Brooks's 1926 birth year). When a Wikipedia cleanup finally stripped the unsupported middle name in September 2022 (`revid=1112988071`), another edit (`revid=1112996378`, less than two hours later) restored `Melvin James Kaminsky` and attached *The Independent* as inline proof. The December 29 check found Pringle’s reference in Early life. The infobox placement had changed.
 
 ## Chronology (T0 -> T1 -> T2)
 

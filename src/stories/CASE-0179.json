@@ -1,0 +1,76 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The first sentence of a Vintage Everyday feature about double-decker buses takes an unexpected turn just before the full stop."
+    },
+    {
+      "text": "The photographs show buses undergoing a tilt test. The introduction explains that some authorities require new vehicle designs to pass the test “before being allowed on the road or rail track.”"
+    },
+    {
+      "text": "Rail track?"
+    },
+    {
+      "text": "It’s an odd place to put a bus. It makes perfect sense, though, in an article that sets out to explain the test for all sorts of vehicles. And it gives us a way to tell an early version of that article from a later one."
+    },
+    {
+      "heading": "Where the road ended",
+      "text": "On December 10, 2007, a contributor to Wikipedia wrote a short article about tilt tests. In the opening sentence, the last word was “road.”",
+      "links": [
+        {
+          "phrase": "a short article about tilt tests",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Over the first three paragraphs the writer explained what the test could tell you about the vehicle’s centre of gravity, whether it might be carrying passengers or freight and how to tip it sideways on a movable platform. There were no references for any of that."
+    },
+    {
+      "text": "The fourth paragraph got down to British double-deckers. Here there was a footnote, and a good one. A written answer in the House of Commons on June 5, 1990, put the angle for the double-decker test at 28 degrees from the vertical. The figure also turns up in a London Bus Museum newsletter from 1995.",
+      "links": [
+        {
+          "phrase": "London Bus Museum newsletter",
+          "reference": "London Bus Museum archival bulletins"
+        }
+      ]
+    },
+    {
+      "text": "By June 2022, Wikipedia had extended the first sentence to cover rail traffic. The whole article ran to 196 words. Above it sat a request for better references dating back to July 2018.",
+      "links": [
+        {
+          "phrase": "June 2022",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "On June 24, 2023, Vintage Everyday published its collection of bus photographs. Try reading down the page with that 2022 version of Wikipedia open beside it. You can get past the rail track, through the explanation of “laden or unladen” and all the way to the buses without losing your place.",
+      "links": [
+        {
+          "phrase": "Vintage Everyday",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Four paragraphs for four paragraphs. That’s the entire article."
+    },
+    {
+      "heading": "Two stops on the way back",
+      "text": "“Edited text and added source.”"
+    },
+    {
+      "text": "With that short note on November 24, 2025, an editor brought the photo feature onto Wikipedia. Later edits reused the reference.",
+      "links": [
+        {
+          "phrase": "brought the photo feature onto Wikipedia",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A reader checking the angle for a British bus could follow the link to Vintage Everyday. So could a reader checking the opening definition. Starting at either end of the article, you’d arrive at the same place. All four paragraphs, just as they were before the footnote went in."
+    }
+  ]
+}

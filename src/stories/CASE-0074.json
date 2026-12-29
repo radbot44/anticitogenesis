@@ -1,0 +1,79 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "When Panay News reported the death of the Filipino actor Susan Roces, the paper went back several generations to tell readers about a peddler named Wo Sin Lok."
+    },
+    {
+      "text": "He came from Xiamen and emigrated to the Philippines. There, the obituary said, he “firstly settled in Molo, Iloilo City.”"
+    },
+    {
+      "text": "Firstly?"
+    },
+    {
+      "text": "On the afternoon of May 21, 2022, a reader in the Philippines could follow a brand-new footnote on Wikipedia’s biography of Roces to the obituary, published that morning. A few words beyond the footnote on Wikipedia was the same peddler, on the same journey, with a slightly different account of his arrival.",
+      "links": [
+        {
+          "phrase": "the obituary",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "He “first settled” in Molo."
+    },
+    {
+      "heading": "Before the obituary",
+      "text": "To find the extra two letters, open the biography as it stood in January. Wo Sin Lok “firstly settled” there, too. The story comes just after a passage identifying Roces as a member of the Locsin family of Negros Occidental and explaining where the family came from.",
+      "links": [
+        {
+          "phrase": "the biography as it stood in January",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "That paragraph had taken years to assemble. An edit in 2007 described the ancestry of Roces’s parents, including a French connection on her mother’s side. The Locsin family and Wo Sin Lok came into the story in 2010. A further detail about her mother’s Jewish ancestry arrived in 2015.",
+      "links": [
+        {
+          "phrase": "An edit in 2007",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By January 2022 an editor had marked part of the account of her father’s ancestry as doubtful. A separate request for a source, dated March 2019, stood at the end of the sentence about the Locsin family."
+    },
+    {
+      "text": "That’s where the newspaper came in."
+    },
+    {
+      "text": "In the Philippines, the obituary went online at 5:43 in the morning on May 21. By half past two in the afternoon Wikipedia had shortened “firstly” to “first.” At three o’clock an editor replaced the request for a source with Panay News.",
+      "links": [
+        {
+          "phrase": "replaced the request for a source",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The accounts differ in places. What gives away their close relationship is the newspaper’s combination of the family connection and the peddler’s journey, right down to a turn of phrase that Wikipedia had dropped by the time it cited the paper. That makes the obituary a poor independent check on the ancestry it was being asked to confirm."
+    },
+    {
+      "text": "Early on May 23 in the Philippines, the ancestry passage came out. A later attempt to put it back without the disputed citation was quickly reversed.",
+      "links": [
+        {
+          "phrase": "the ancestry passage came out",
+          "reference": "The ancestry passage was removed"
+        },
+        {
+          "phrase": "quickly reversed",
+          "reference": "quickly reversed"
+        }
+      ]
+    },
+    {
+      "text": "There’s still a place for the obituary in this story. When the biography was checked in December 2026, Panay News was doing a much simpler job. It was a source for the day Susan Roces was born."
+    }
+  ]
+}

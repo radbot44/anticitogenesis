@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The Pied Piper is easy to pick out in Hans Dobbertin’s reconstruction of a lost stained-glass window in Hamelin. He’s the one in all the colors. Look for the children following him and you’ll see what gave Wikipedia trouble."
+    },
+    {
+      "text": "They’re dressed in white."
+    },
+    {
+      "text": "In July 2024, someone checking the reference for that detail found that the parish website cited in the article didn’t say anything about the color of the children’s clothes. A warning appeared beside the description. The reference had failed the test."
+    },
+    {
+      "text": "There was a place on the internet where you could find the answer in just the words Wikipedia used. It was an illustration blog called Betty’s Art.",
+      "links": [
+        {
+          "phrase": "Betty’s Art",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "On February 6, 2021, the artist had posted a painting of the Pied Piper, along with some history of the legend. The post dated the church window to about 1300, described its destruction in 1660 and explained how Dobbertin had reconstructed it from surviving accounts. There were the children, down to the phrase “several figures of children dressed in white.”"
+    },
+    {
+      "heading": "One extra letter",
+      "text": "Go back to August 2003, when the description first appeared on Wikipedia. The writer used “figure” twice in one sentence, once for the Piper and again in the plural for the children. The Piper himself was “colorfull,” with an extra l.",
+      "links": [
+        {
+          "phrase": "August 2003",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "In the January 20, 2021 revision, the Piper is “colorful.” The repetition remains. Seventeen days later, the blog post used the same spelling and repeated the same word, all in a stretch of more than a hundred words the two accounts have in common.",
+      "links": [
+        {
+          "phrase": "January 20, 2021 revision",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The artist gave readers a fair idea of where to look for the resemblance. The passage opens with “According to my research from the internet,” and further down the page there’s a link to Wikipedia’s Pied Piper of Hamelin."
+    },
+    {
+      "text": "On April 4, 2025, an edit removed the warning and put in a reference to the blog. There was a small hitch in the formatting. Nineteen seconds later a second edit made it a working footnote. Now you could follow the words about the children from Wikipedia to the artist and back again.",
+      "links": [
+        {
+          "phrase": "working footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A much older source settles the question of their clothes. Dobbertin published his reconstruction in 1970. In 1984 Klaus Zimmer carried out the design in stained glass for Hamelin’s Marktkirche St. Nicolai."
+    },
+    {
+      "text": "In December 2026 the blog gave way to Dobbertin’s book. Readers could finally check the color of the children’s clothes by looking at the picture Wikipedia had been describing all along.",
+      "links": [
+        {
+          "phrase": "gave way to Dobbertin’s book",
+          "reference": "gave way to a monograph"
+        }
+      ]
+    }
+  ]
+}

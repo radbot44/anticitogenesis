@@ -9,10 +9,12 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 10.14
 pubDate: "2026-12-24"
 author: "Anticitogenesis Forensic Pipeline (Wave 21)"
-summary: "In November 2012, an editor added an unsourced childhood sentence to Dakota Fanning claiming that before her 1999 Tide commercial at age five, she acted in small plays 'at the Towne Lake Arts Center in Woodstock, Georgia'—even though Fanning grew up sixty miles southeast in Conyers, Georgia and Woodstock Arts records date the founding of the Towne Lake Arts Center to 2002. Over ten years later, Showbiz Cheat Sheet copied Wikipedia's three-sentence early-career sequence and lead role list in lockstep, and in August 2023 an editor wired that Cheat Sheet post back onto Wikipedia's 2012 sentence."
+summary: "The 2012 edit linked the Towne Lake Arts Center to a 2000 commercial. By revision 1132109135 the commercial was dated 1999. Both years precede the center’s documented founding in 2002. Showbiz Cheat Sheet followed the later sequence and was cited back in 2023."
 ---
 
 ## Forensic Overview
+
+[Woodstock Arts’ account of the center’s founding](https://woodstockarts.org/christopher-brazelton-with-elm-street-cultural-arts-village/) supplies the 2002 date against which both versions can be tested.
 
 Multi-sentence biographical echoes stand out unmistakably when an entertainment outlet copies not only a nine-word institutional phrase (`"at the Towne Lake Arts Center in Woodstock, Georgia"`)—an institution founded in **2002**, three years *after* five-year-old Dakota Fanning had already relocated from Conyers, Georgia to Los Angeles and shot her 1999 Tide commercial—but also the exact two sentences immediately following it and a three-film role list from the same Wikipedia revision.
 

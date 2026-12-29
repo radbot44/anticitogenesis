@@ -52,11 +52,18 @@
     "auditor_role": "Wave 28 Independent Blind Red-Team Auditor 1",
     "reviewed_at": "2026-12-27T20:28:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "2009-03-24",
+    "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "Peggy Stern (dir.), Chuck Jones: Memories of Childhood (Turner Classic Movies premiere March 24, 2009, recording pre-2002 interviews in which Chuck Jones discussed businesses choosing 'Acme' to appear first in telephone directories) and pre-1920s Sears, Roebuck & Co. 'Acme' anvil/hardware catalogs."
+      "Pre-1920s Sears hardware catalogues document the Acme trade name. The earliest exact date is unresolved.",
+      {
+        "date": "1925-11",
+        "title": "Oakland-area telephone directory, alphabetical listings",
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec02782/usteledirec02782.pdf#page=9",
+        "note": "Documents placement in the white pages. The listings do not identify the owners’ motives."
+      },
+      "Chuck Jones discussed telephone listings in interviews recorded before his death in 2002. Peggy Stern’s documentary Chuck Jones: Memories of Childhood premiered March 24, 2009, after the Wikipedia edit."
     ],
     "summary": "HTML inspection of Nicola Quinn's March 25, 2013 Today I Found Out article ('The Origin of the Looney Tune's \"ACME\" Corporation Name') confirmed explicit attribution to Wikipedia: its 'Expand for References' block directly links 'ACME Corporation' -> http://en.wikipedia.org/wiki/Acme_Corporation. Six days before Quinn's post, revid 545519830 (2013-03-19, descending from unsourced T0 revid 276707174 on 2009-03-12) stated: 'The name Acme became popular for businesses by the 1920s, when [[alphabetized]] business telephone directories such as the [[Yellow Pages]] began to be widespread,' with T0 adding 'A name implying that its company was the best was so much the better.' Quinn closely paraphrased every element ('In the 1920s alphabetized phone books – like the Yellow Pages – were growing in popularity... and the definition of the word suggests superiority'). Wikipedia cited Today I Found Out back on 2020-09-21 (revid 979567159) and positioned it directly on the 1920s telephone-directories sentence on 2026-08-27 (revid 1371624522), where it remains live at HEAD (revid 1392556742)."
   },
-  "sha256_fingerprint": "d1c1910efd6cc8f30f6a6301f19556559d1e509b8dda73cdd2e45764ee10c06c"
+  "sha256_fingerprint": "e789d8375fc9a28d2e341ea19154d43ffb3b78e96a64d62b2dcf6eaee4f44ce2"
 }

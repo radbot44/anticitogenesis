@@ -1,6 +1,6 @@
 ---
 title: "Did Fouad Chehab say “no winners and no losers” at his inauguration?"
-subtitle: "A statement that began on Wikipedia as reported speech came back as a direct quotation."
+subtitle: "How the wording and setting of an attributed quotation changed"
 caseId: "CASE-0011"
 citoId: "CITO-10028"
 ledgerSlug: "fouad-chehab-no-winners-no-losers"
@@ -12,9 +12,9 @@ author: "Joshua Callahan"
 summary: "The961 repeated the line and much of its surrounding paragraph. In 2025, Wikipedia used the profile to source the exact words it had attributed to Chehab two decades earlier."
 ---
 
-## How reported speech became a quotation
+## Where the quotation marks moved
 
-[The February 2004 article](https://en.wikipedia.org/w/index.php?oldid=2408791) described Chehab taking office and proclaiming that the revolution had no winners or losers. [In April 2005](https://en.wikipedia.org/w/index.php?oldid=14228780) the statement took the form of a direct quotation. By [October 2019](https://en.wikipedia.org/w/index.php?oldid=923699947), it sat between sentences about Chehab’s selection and his efforts to restore stability. No inline source accompanied the words attributed to him.
+[The February 2004 article](https://en.wikipedia.org/w/index.php?oldid=2408791) already quoted “revolution has no winners and no losers” after the unquoted word “the.” [In April 2005](https://en.wikipedia.org/w/index.php?oldid=14228780) the quotation expanded to include “The” and the declaration was tied to taking office. By [October 2019](https://en.wikipedia.org/w/index.php?oldid=923699947), it sat between sentences about Chehab’s selection and his efforts to restore stability. No inline source accompanied the words attributed to him.
 
 ## A familiar paragraph
 

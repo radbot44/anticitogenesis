@@ -1,0 +1,59 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "When Louder announced that Korn would play their first album straight through, it gave readers two reasons to remember the record. The album had given the world a new kind of music, the announcement suggested. And the world, it said, had bought more than ten million copies."
+    },
+    {
+      "text": "Those two ideas fit neatly on either side of a comma. Eleven days before the concert story appeared, they shared a comma on Wikipedia, too."
+    },
+    {
+      "text": "The number has a longer history there. On July 11, 2011, someone added a sentence to the article on Korn, the band’s self-titled debut from 1994.",
+      "links": [
+        {
+          "phrase": "added a sentence",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“The album has sold in excess of 10 million worldwide.”"
+    },
+    {
+      "text": "There was no source for the figure. By September 11, 2014, the sentence had picked up a few words. Sales were “over 10 million copies worldwide,” and the album was “considered to have popularized the nu metal genre.”",
+      "links": [
+        {
+          "phrase": "September 11, 2014",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Now read Louder’s concert announcement from September 22. The music comes first. The album “is considered to have established the nu metal genre,” and sales are “more than 10 million copies worldwide to date.”",
+      "links": [
+        {
+          "phrase": "Louder’s concert announcement",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "It’s quite a promotion for a record, from making a kind of music popular to establishing it in the first place. The number stays put. Even Wikipedia’s little word “now” has a counterpart at the other end of Louder’s sentence, “to date.”"
+    },
+    {
+      "text": "That’s close enough to make you wonder whether the writer had the album page open. There’s no way to tell from the two sentences alone."
+    },
+    {
+      "text": "There’s a catch in “to date.” Even if we knew the album had sold ten million copies by September 2014, it could have been well short of that figure when the number went into Wikipedia in July 2011."
+    },
+    {
+      "text": "A later footnote on the album page offers a promising lead. It takes you to Billboard. Before you try to reconcile its figure with the one in the concert announcement, check the territory. Billboard’s number covers the United States."
+    },
+    {
+      "text": "The search turned up no edit citing Louder for the worldwide figure. That leaves us with a question neither version of the sentence can settle."
+    },
+    {
+      "text": "Did the album ever pass ten million worldwide, and if so, when?"
+    }
+  ]
+}

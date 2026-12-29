@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Follow the footnote that a Wikipedia editor added to the account of Joachim Hänsler’s wartime proposal in 2015 and you arrive in a university faculty directory. A little further along the address, the words “Students Reports” give a better idea of what’s inside.",
+      "links": [
+        {
+          "phrase": "footnote that a Wikipedia editor added",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The Rail Gun was a research project for a course called EE 340 at King Fahd University of Petroleum and Minerals. Turn to the references in Muad Al Khaldi’s report and count down two places.",
+      "links": [
+        {
+          "phrase": "Muad Al Khaldi’s report",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "There’s the English Wikipedia article on railguns."
+    },
+    {
+      "text": "An acknowledgment like that is handy. It tells us the student knew the article. To see what he might have found there about Hänsler, a German scientist who proposed an electric anti-aircraft gun, we’d like to know when to look."
+    },
+    {
+      "text": "On October 16, 2008, an editor added a sentence to Wikipedia beginning “During World War II the idea was revived by” and ending “an electric anti-aircraft gun was proposed.” In between came the name of Joachim Hänsler and his affiliation with Germany’s Ordnance Office.",
+      "links": [
+        {
+          "phrase": "an editor added a sentence",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The sentence was still there on December 11, without a source. In the report the same opening leads to the same ending. In the middle, “the German scientist” takes the place of the office.",
+      "links": [
+        {
+          "phrase": "December 11",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "A date inside the file",
+      "text": "That December revision looks especially promising when you open the file properties of the university’s copy. The PDF was created on Christmas Eve 2008.",
+      "links": [
+        {
+          "phrase": "university’s copy",
+          "reference": "university"
+        }
+      ]
+    },
+    {
+      "text": "A paper can sit on a computer for quite a while before anyone puts it online. The Internet Archive caught this one on September 12, 2011. The files match down to the last byte, including the passage about Hänsler and reference two."
+    },
+    {
+      "text": "That gives us a firm date by which anyone could have read the paper, nearly four years before Wikipedia cited it on August 22, 2015. We still can’t pick out the last version of the Wikipedia article before the report went public."
+    },
+    {
+      "text": "Fortunately, there’s another route to Hänsler. Ian R. McNab covered the German proposal of 1944 in “Early Electric Gun Research,” published in IEEE Transactions on Magnetics in 1999. We can go back nine years before the first Wikipedia sentence and leave reference two out of it altogether.",
+      "links": [
+        {
+          "phrase": "Early Electric Gun Research",
+          "reference": "“Early Electric Gun Research”"
+        }
+      ]
+    }
+  ]
+}

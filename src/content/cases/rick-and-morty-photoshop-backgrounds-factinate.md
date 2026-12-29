@@ -1,6 +1,6 @@
 ---
 title: "Rick and Morty: The 8-Year Factinate Listicle Loop Still Propping Up the Production Section"
-subtitle: "How a June 2017 trivia listicle copied an unsourced Wikipedia sentence—{{citation needed}} tag and all—and cleared that exact tag 62 days later"
+subtitle: "How a June 2017 trivia listicle copied an unsourced Wikipedia sentence while leaving out the citation request and cleared that exact tag 62 days later"
 caseId: "CASE-0099"
 citoId: "CITO-10189"
 ledgerSlug: "rick-and-morty-photoshop-backgrounds-factinate"

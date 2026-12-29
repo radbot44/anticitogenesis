@@ -1,6 +1,6 @@
 ---
-title: "Karl Wiedergott's Self-Authored 2008 Biography: How a 2020 Net-Worth Listicle Cleared a 12-Year Wikipedia BLP Warning Banner"
-subtitle: "Unsourced March–April 2008 edits sat under a Biography of Living Persons warning tag for twelve years until TheThings paraphrased all four sentences and returned 22 days later as the verifying source"
+title: "Karl Wiedergott’s 2008 biography and a twelve-year warning"
+subtitle: "A profile in TheThings repeated the episode count and named Bill Clinton while leaving out John Travolta"
 caseId: "CASE-0120"
 citoId: "CITO-10249"
 ledgerSlug: "karl-wiedergott-simpsons-200-episodes-thethings"
@@ -17,7 +17,7 @@ summary: "In March and April 2008, unsourced personal/fan edits expanded English
 Wikipedia's Biography of Living Persons (`WP:BLP`) maintenance banners are designed to quarantine unsourced personal claims until independent journalism verifies them. In practice, entertainment net-worth listicles ignore maintenance banners completely—paraphrasing the quarantined Wikipedia lead and handing cleanup editors a fresh URL to strip the twelve-year warning tag (**CASE-0120**).
 
 Prior to March 31, 2008 (`parentid=201984634`), English Wikipedia's `Karl Wiedergott` article was a two-sentence stub. Across two unsourced edits in spring 2008, the biography acquired its enduring four-part structure:
-1. On March 31, 2008 ([diff=202234680](https://en.wikipedia.org/w/index.php?diff=202234680&oldid=201984634), spell-checked seven minutes later in [diff=202235571](https://en.wikipedia.org/w/index.php?diff=202235571&oldid=202234680) via a self-disclosed family edit), an editor added `"supplying 'additional voices' on more than 200 episodes"` and `"A working actor throughout his career—on stage, in film, and on television"`.
+1. On March 31, 2008 ([diff=202234680](https://en.wikipedia.org/w/index.php?diff=202234680&oldid=201984634)), an editor added `supplying “additional voices” on more than 200 epiosdes` and `"A working actor throughout his career—on stage, in film, and on television"`. Seven minutes later [diff=202235571](https://en.wikipedia.org/w/index.php?diff=202235571&oldid=202234680) corrected the spelling and used “various voices.” A personal connection disclosed in the correction does not identify the author of the earlier passage.
 2. On April 29, 2008 ([diff=208928224](https://en.wikipedia.org/w/index.php?diff=208928224&oldid=208882566)), an unsourced edit added `"usually voicing such celebrities as actor [[John Travolta]] and former U.S. President [[Bill Clinton]]"`.
 
 Tagged in October 2008 with `{{BLP IMDb refimprove|only=yes|date=October 2008}}`, the unsourced paragraph stood nearly unchanged through January 27, 2020 (`oldid=937745401`). On March 13, 2020, **TheThings** published `"Here's Every Major Simpsons Voice Actor, Ranked By Net Worth"`, reproducing every clause of Wikipedia's paragraph (`"German actor"`, `"television, film, and on stage"`, `"more than a decade, providing voice work on over 200 episodes"`, `"voiced celebrities such as Bill Clinton"`). Just 22 days later, on April 4, 2020 (`revid=949045127`), an editor cited *TheThings* and deleted the 12-year BLP warning banner; *TheThings* remains cited on the Travolta/Clinton sentence at `HEAD` (`oldid=1384722423`).

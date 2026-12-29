@@ -1,0 +1,63 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "By Wikipedia’s arithmetic on February 27, 2019, the Ogre Battle games were 55,581 copies short of two million. On March 2 they were 81,160 copies over."
+    },
+    {
+      "text": "That would be quite a few games to sell in three days. Fortunately, we can account for the jump without sending a single customer to a shop."
+    },
+    {
+      "text": "Open the March 2 edit to Wikipedia’s article on the series. On one side is a calculation based on nine rows of sales figures. On the other, several numbers have changed and there’s a tenth row. The first total is 1,944,419. The second is 2,081,160.",
+      "links": [
+        {
+          "phrase": "March 2 edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The sentence above the figures kept things simple. Where readers had been told that the series had sold over 1.9 million copies worldwide, they now saw “over 2 million copies worldwide.”"
+    },
+    {
+      "text": "The regional figures came from a forum. The arithmetic that turned them into a worldwide estimate took place on Wikipedia. A search of earlier publisher statements and games coverage in English and Japanese turned up no announcement of that milestone from Quest or Square Enix."
+    },
+    {
+      "text": "Skip ahead to October 19, 2021. There’s the same round number, still without a source for the total. Below it the sales table divides the world into two columns, Japan and the United States, with a third for the total. A glance tells you where most of the copies sold.",
+      "links": [
+        {
+          "phrase": "the sales table",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "The table in a sentence",
+      "text": "A week later Lu-Hai Liang wrote about a different game, Final Fantasy Tactics, for TheGamer. In passing, Liang gave Ogre Battle credit for selling over two million copies. Then came a useful little aside in parentheses.",
+      "links": [
+        {
+          "phrase": "TheGamer",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“although the bulk of those are in Japan, with a smaller number of copies sold in the United States”"
+    },
+    {
+      "text": "The figures for individual games were available for someone else to add up. What makes the resemblance striking is that the report gives the same rounded result and a neat description of the columns underneath it. There’s no breakdown in the story to show how Liang arrived at the figure."
+    },
+    {
+      "text": "On November 23, just 28 days after publication, someone put a link to TheGamer immediately after “worldwide,” on Wikipedia.",
+      "links": [
+        {
+          "phrase": "put a link to TheGamer",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Follow that footnote and you get the two million. To find the 81,160 copies that put Ogre Battle over the line, you have to come back."
+    }
+  ]
+}

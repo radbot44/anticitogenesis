@@ -1,6 +1,6 @@
 ---
-title: "Lovely Muco and the Akita Prefecture vs. Akita Dog Translation Scar"
-subtitle: "How an English Wikipedia stub confused a Shiba Inu living in Akita Prefecture with an Akita dog, echoed via Italian anime press to clear a [citation needed] tag"
+title: "Lovely Muco and the two meanings of Akita"
+subtitle: "The English entry gave a breed where the original reporting also gave a place"
 caseId: "CASE-0092"
 citoId: "CITO-10176"
 ledgerSlug: "lovely-muco-akita-dog-breed-mistranslation"
@@ -9,12 +9,12 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 0.21
 pubDate: "2026-12-19"
 author: "Anticitogenesis Forensic Pipeline (Wave 13)"
-summary: "A June 2015 cross-wiki translation error at the creation of Lovely Muco misidentifying glassblower Komatsu's Shiba Inu (from Akita Prefecture) as an 'Akita dog' was echoed by Italian outlet AnimeClick in September 2015, wired back in October 2015 to clear a [citation needed] tag, and corrected the next day."
+summary: "The Akita Keizai Shimbun described the real dog as a Shiba mix in 2011. Japanese revision 55823043 describes a character resembling a Shiba. English Wikipedia called Muco an Akita, as did AnimeClick, then changed the breed to Shiba Inu in October 2015. Geography may explain the confusion."
 ---
 
 ## Forensic Overview
 
-Takayuki Mizushina's slice-of-life manga *Itoshi no Mūko* (**Lovely Muco**) is modeled on a real-life **Shiba Inu** owned by a glassblowing studio in **Akita Prefecture** (`秋田県`), Japan—a distinction clearly documented in Japanese Wikipedia (`ja:いとしのムーコ`, `revid=55823043`, June 10, 2015) and *Akita Keizai Shimbun* (`2011-04-07`). However, when the English Wikipedia stub **Lovely Muco** was created on June 27, 2015 (`revid=668862203`), the toponym was misread as the dog's breed:
+Takayuki Mizushina’s *Lovely Muco* draws on a real dog in Akita Prefecture. [The April 2011 account](https://akita.keizai.biz/headline/1161/) calls that dog 柴犬の雑種, a Shiba mix. [Japanese Wikipedia](https://ja.wikipedia.org/w/index.php?oldid=55823043) describes the fictional dog’s appearance as Shiba-like. The English stub on June 27, 2015 used different wording:
 
 > *"It tells the story of Muco, the [[Akita (dog)|Akita dog]] of glassblower Komatsu-san."*
 
@@ -30,4 +30,4 @@ Eleven weeks later, on September 13, 2015, Italian anime news portal **AnimeClic
 
 ## Blind Red-Team Verification
 
-- **Cross-Wiki Baseline Check**: Pre-`T0` Japanese press and Kodansha synopses consistently identify Muco as a Shiba Inu (`柴犬`) residing in Akita Prefecture, confirming the breed swap originated at English Wikipedia `T0`.
+- **Cross-Wiki Baseline Check**: The real dog’s ancestry, the fictional character’s appearance and the breed label used in the October correction are three different propositions. The name of the prefecture offers one possible explanation for the English wording.

@@ -5,25 +5,29 @@
   "wikipedia_article": "Pittsburgh Steelers",
   "pageid": 23338,
   "cohort": "S8_LISTICLE_LAUNDER",
-  "claim_text": "The January 11, 1975, episode of the Mary Tyler Moore Show featured Super Bowl IX (featuring the Steelers) as a plot device.",
-  "core_anchor": "episode of the ''[[Mary Tyler Moore Show]]'' used the",
+  "claim_text": "The Mary Tyler Moore Show used Super Bowl IX as a plot device in the episode aired the night before the game.",
+  "core_anchor": "Mary Tyler Moore",
   "timeline": {
     "t0_origin": {
-      "revid": 409213500,
-      "parentid": 409020796,
-      "timestamp": "2011-01-21T19:22:02Z",
-      "diff_url": "https://en.wikipedia.org/w/index.php?diff=409213500&oldid=409020796",
-      "edit_comment": "/* Fictional portrayals */",
+      "revid": 84752844,
+      "parentid": 83787012,
+      "timestamp": "2006-10-31T02:10:21Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=84752844&oldid=83787012",
+      "edit_comment": "/* Television and entertainment */",
       "created_with_article": false,
       "unsourced_at_birth": true,
-      "verbatim_clause": "*The January 11, 1975 episode of the ''[[Mary Tyler Moore Show]]'' used the teams first Super Bowl as the plot device."
+      "verbatim_clause": "The Mary Tyler Moore used this game as a plotline on the Saturday night before the Sunday game.",
+      "wikipedia_article": "Super Bowl IX",
+      "pageid": 29135
     },
     "t1_minus_1d_snapshot": {
-      "revid": 822035075,
-      "timestamp": "2018-01-24T01:06:48Z",
+      "revid": 815070742,
+      "timestamp": "2017-12-12T16:03:26Z",
       "had_citation_needed_tag": false,
       "unsourced": true,
-      "verbatim_clause": "*The January 11, 1975 episode of the ''[[Mary Tyler Moore Show]]'' used the team's first Super Bowl as the plot device."
+      "verbatim_clause": "''[[The Mary Tyler Moore Show]]'' on [[CBS]] (which was set in Minneapolis) used this game as a plotline on the episode aired the night before the game. [[Lou Grant (fictional character)|Lou Grant]] was teaching [[Ted Baxter]] how to bet on football games, and used Ted's money, as well as some of his own to bet on the hometown Vikings winning the Super Bowl. The Vikings won the Super Bowl in this episode but Ted's hopes were dashed when it was revealed that Lou actually bet all the money on the Steelers. At the end of the show, [[Mary Tyler Moore]] announced the following over the credits: \"If the [[Pittsburgh Steelers]] win the actual Super Bowl tomorrow, we want to apologize to the Pittsburgh team and their fans for this purely fictional story. If on the other hand, they lose, remember, you heard it here first.\" And, as it turned out, her apology did go into effect.",
+      "wikipedia_article": "Super Bowl IX",
+      "pageid": 29135
     },
     "t1_external_source": {
       "stated_pub_date_iso": "2025-02-09",
@@ -40,10 +44,26 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1086950966&oldid=1086950828",
       "edit_comment": "/* Usage in popular culture */",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Cleared {{citation needed|date=May 2018}} (applied at revid 841885849 when the 2008 Wikipedia-mirror link died) using a Bing search text-fragment URL pointing to Yardbarker (which does not even contain the 'January 11, 1975' airdate); still live at 2026-12-16 HEAD (revid 1382403068)."
+      "secondary_propagation_note": "The team page replaced its travel link with a citation request in revision 841885849. Revision 1086950966 cleared that request with a Yardbarker text fragment. The slide gives the relative timing only."
     },
-    "lag_years_t0_to_t1": 7.03,
-    "launder_delay_days_t1_to_t2": 1559
+    "lag_years_t0_to_t1": 11.25,
+    "launder_delay_days_t1_to_t2": 1559,
+    "intermediate_bridges": [
+      {
+        "date": "2011-01-21",
+        "source": "First Steelers mention",
+        "url": "https://en.wikipedia.org/w/index.php?diff=409213500&oldid=409020796",
+        "verbatim_quote": "*The January 11, 1975 episode of the ''[[Mary Tyler Moore Show]]'' used the teams first Super Bowl as the plot device. [http://www.superbowlconcierge.com/Super_Bowl_IX.html]",
+        "note": "The original bullet already linked to Super Bowl Concierge."
+      },
+      {
+        "date": "2018-01-24",
+        "source": "Pittsburgh Steelers before Yardbarker",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=822035075",
+        "verbatim_quote": "*The January 11, 1975 episode of the ''[[Mary Tyler Moore Show]]'' used the team's first Super Bowl as the plot device.<ref>http://www.superbowlconcierge.com/Super_Bowl_IX.html</ref>",
+        "note": "The travel link was still present as an inline reference."
+      }
+    ]
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -56,7 +76,7 @@
     "prior_art_citations": [
       "The Mary Tyler Moore Show, Season 5, Episode 17 ('Systematically Speaking'), CBS broadcast Saturday, January 11, 1975 (documented on T. Buck's episode guide 'The Ted Baxter System', https://www.t2buck.com/baxsys.htm, 2002-12-31): depicts a fictional Vikings win in Super Bowl IX and Mary Tyler Moore's closing-credits voiceover apology to Pittsburgh Steelers fans."
     ],
-    "summary": "Confirmed double-laundered CIRCULAR_TEXTUAL_ECHO across Super Bowl IX and Pittsburgh Steelers (passing Trap C1 via JSON-LD datePublished 2018-01-31T19:16:06-05:00 beneath Yardbarker's 2025-02-09 annual Super Bowl refresh). At T0 (revid 409213500, 2011-01-21), Pittsburgh Steelers added the bullet citing superbowlconcierge.com—already a verbatim 2008 scraper mirror of Wikipedia's own unsourced Super Bowl IX paragraph (revid 84752844, 2006-10-31). Yardbarker (2018-01-31) condensed Wikipedia's unsourced Super Bowl IX paragraph clause-for-clause in exact order ('used Super Bowl IX as part of the plot of an episode that aired the night before the game', verbatim 'which was set in Minneapolis', 'the Vikings won the game', Moore's end-credits apology, and 'the apology... was successful' echoing 'her apology did go into effect') while omitting both the episode title ('Systematically Speaking') and the January 11, 1975 airdate. When superbowlconcierge.com died, Pittsburgh Steelers received {{citation needed|date=May 2018}} (revid 841885849), which T2 (revid 1086950966, 2022-05-09) cleared by pasting a Bing #:~:text= search hit to Yardbarker."
+    "summary": "Super Bowl IX introduced the unsourced plot account in October 2006. The Steelers page linked to Super Bowl Concierge from its first mention in 2011. Yardbarker followed the longer game account down to the closing joke in January 2018. Its 2022 citation on the team page supports the plot but omits the exact airdate."
   },
-  "sha256_fingerprint": "9b6a45f5256f9248b92ab4c7daef587a5d2263d147a68a41db71e56c652169c4"
+  "sha256_fingerprint": "e2e58757f6ae63437c7471425a64cabf96174e35289a343518f9f7ec27a976cd"
 }

@@ -1,6 +1,6 @@
 ---
 title: "'Sources: Wikipedia, Various Articles, Pulled 2/28/13': How Wikipedia Ended Up Citing a Blog That Explicitly Credits Wikipedia"
-subtitle: "Six years after Historic Mysteries pulled English Wikipedia's Andrew Carnegie Whitfield article on February 28, 2013, Wikipedia wired that very blog post back as an inline reference"
+subtitle: "Historic Mysteries dates its consultation of “various articles” to February 28, 2013. The footer leaves the titles open."
 caseId: "CASE-0125"
 citoId: "CITO-10280"
 ledgerSlug: "andrew-carnegie-whitfield-plane-wreckage-historicmysteries"

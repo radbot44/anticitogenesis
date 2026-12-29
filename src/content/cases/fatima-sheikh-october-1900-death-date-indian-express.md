@@ -1,5 +1,5 @@
 ---
-title: "Fatima Sheikh and the Fabricated 'October 9, 1900' Death-Date Loop"
+title: "Fatima Sheikh and the Unverified 'October 9, 1900' Death-Date Loop"
 subtitle: "How an unsourced 2022 infobox date mirroring '9 January' into '9 October 1900' entered The Indian Express and came back with a 'do not remove' warning"
 caseId: "CASE-0091"
 citoId: "CITO-10175"

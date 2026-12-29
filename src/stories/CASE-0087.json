@@ -1,0 +1,70 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "At 11:44 on the morning of January 24, 2017, by Wikipedia’s clock, an editor added a footnote to a story about what Phil LaMarr couldn’t say. By half past nine that evening the whole story was gone."
+    },
+    {
+      "text": "LaMarr was the voice of Samurai Jack. With a fifth season on the way, fans had a reason to be interested in what he said at AwesomeCon in Washington, D.C., in 2016. Would he be coming back as Jack?"
+    },
+    {
+      "text": "According to an account added to Wikipedia that June, he declined to confirm it. There was a lovely twist to the reply. LaMarr supposedly drew attention to the very fact that he wasn’t allowed to give an answer either way.",
+      "links": [
+        {
+          "phrase": "an account added to Wikipedia",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The less he could say, the more you might think he’d told you."
+    },
+    {
+      "text": "A request for a source dated July 2016 was still there on January 22, 2017. The following day Megan Peters reported the new season’s premiere date for ComicBook. Along the way she mentioned the convention.",
+      "links": [
+        {
+          "phrase": "A request for a source",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "reported the new season’s premiere date",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The next morning an editor replaced the request with a link to Peters’s story. Read the two accounts starting at the name of the convention and work backward.",
+      "links": [
+        {
+          "phrase": "replaced the request",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Wikipedia has LaMarr declining to confirm his return “at AwesomeCon 2016.”"
+    },
+    {
+      "text": "Peters says the actor was initially unable to comment. Later he could, “following an appearance at AwesomeCon 2016.”"
+    },
+    {
+      "text": "In Peters’s account, the convention helps date the moment LaMarr was free to comment. In Wikipedia’s, it’s the setting for an exchange with an audience. We could take every word of the premiere announcement on trust and still have no idea what LaMarr said to the people in the room."
+    },
+    {
+      "text": "Later that same day an editor flagged a possible case of circular reporting. At 21:26 that evening another edit removed the passage. The footnote had lasted nine hours, forty-one minutes and twenty-five seconds.",
+      "links": [
+        {
+          "phrase": "flagged a possible case",
+          "reference": "flagged circular reporting"
+        },
+        {
+          "phrase": "removed the passage",
+          "reference": "removed the disputed passage"
+        }
+      ]
+    },
+    {
+      "text": "There’s too little of the anecdote in Peters’s report to say she got it from Wikipedia. Both accounts could be true. The way to hear the part that made the story worth telling would be to find a recording of the panel and listen for a question about Jack."
+    }
+  ]
+}

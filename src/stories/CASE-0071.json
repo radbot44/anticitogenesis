@@ -1,0 +1,58 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In September 2015 a Wikipedia editor went to work on two neighboring sentences about Gex, the video game gecko. One got a footnote. The other got a little notice asking for a citation."
+    },
+    {
+      "text": "If you were looking for a number you could safely quote, the first sentence looked like an excellent bet."
+    },
+    {
+      "text": "It gave the sales of the whole Gex series, counting all three games on every platform. The editor had put the footnote right beside the claim that the games had sold more than fifteen million copies.",
+      "links": [
+        {
+          "phrase": "put the footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Follow it to PlayStation Universe and you’ll find Michael Harradence looking back on the first Gex and the two sequels that appeared on what he called Sony’s “grey box of tricks.” He gave the whole series credit for “over 15 million sales worldwide.”",
+      "links": [
+        {
+          "phrase": "PlayStation Universe",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The piece ran on June 23, 2011. The archived copy dates from September 2015, three days before the Wikipedia edit. On either date a reader looking up the series on Wikipedia could already have found the total there."
+    },
+    {
+      "text": "An edit on January 26, 2010 had introduced it all at once. The writer specified a “combined total” and added “for all platforms.” There was no reference. The June 11, 2011 version, twelve days before the PlayStation Universe piece, still gives the same figure without a source.",
+      "links": [
+        {
+          "phrase": "edit on January 26, 2010",
+          "step": "origin"
+        },
+        {
+          "phrase": "June 11, 2011 version",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "What went into the sum?",
+      "text": "Reports from the time put sales of the first Gex at around a million copies. It’s tempting to subtract that from fifteen million and ask how the sequels managed to sell the other fourteen."
+    },
+    {
+      "text": "There’s a catch. You’d need to know how many copies of the first game sold across every platform by the time somebody did the addition. A sales report from earlier in the game’s life can’t tell you that."
+    },
+    {
+      "text": "The search for a figure from Crystal Dynamics or Eidos turned up no announcement of fifteen million sales before the Wikipedia edit. The later feature gives the same unusually high total without a breakdown by game. There’s no way to do the addition a second time."
+    },
+    {
+      "text": "In February 2024, after a discussion about where the number had come from, Wikipedia editors removed the sales claim along with its reference. The first sentence had a citation. What it still needed was a count."
+    }
+  ]
+}

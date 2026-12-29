@@ -1,6 +1,6 @@
 ---
 title: "The Parenthetical Borderland: How CBR Copied Wikipedia's Unsourced 'Northeast of Chechnya' Gloss Into a Marvel Geography Citation"
-subtitle: "Coined unsourced across Druig and Features of the Marvel Universe in 2006, an 18-word parenthetical description of Vorozheika returned via Comic Book Resources 17 years later"
+subtitle: "The direction from Chechnya stayed in the comics profile. The Soviet qualification dropped out."
 caseId: "CASE-0130"
 citoId: "CITO-10296"
 ledgerSlug: "features-marvel-universe-vorozheika-northeast-chechnya-cbr"
@@ -9,14 +9,14 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 12.88
 pubDate: "2026-12-24"
 author: "Anticitogenesis Forensic Pipeline (Wave 20)"
-summary: "Neil Gaiman and John Romita Jr.'s 2006 Eternals miniseries introduced Vorozheika as a fictional former Soviet republic where the Eternal Druig serves as deputy Prime Minister under the name 'Ivan Druig'. In August and October 2006, Wikipedia editors added an unsourced geographic gloss across Druig and Features of the Marvel Universe describing Vorozheika as '(a fictional country to the northeast of Chechnya)'. Thirteen years later, Comic Book Resources copied that exact parenthetical clause word-for-word, and in February 2024 an editor attached the CBR article back onto Features of the Marvel Universe to source 'A country to the northeast of Chechnya.'"
+summary: "Druig revision 912325356 places Vorozheika northeast of Chechnya and adds “formerly part of the USSR.” CBR closes the parenthesis after Chechnya. In 2024 the profile became a citation on Features of the Marvel Universe, which also carried the direction."
 ---
 
 ## Forensic Overview
 
-Cross-article citogenesis often operates like a two-node relay: an unsourced phrase coined on a character biography propagates to a shared universe index page, gets scraped verbatim from the character biography by an external entertainment site (`T1`), and is then cited back onto the index page (`T2`) during a reference-cleanup drive.
+The direction appears on two Wikipedia pages. The character biography gives more detail than the index, which later acquired the citation.
 
-In Marvel Comics' *Eternals* Vol. 3 (`2006`, written by Neil Gaiman and illustrated by John Romita Jr.), the Eternal **Druig** resurfaces as `"Ivan Druig"`, deputy Prime Minister of the fictional former Soviet republic of **Vorozheika**. In late summer 2006, Wikipedia editors added an unsourced geographic gloss across `Druig` and `Features of the Marvel Universe` (`pageid=4483267`) placing Vorozheika `"to the northeast of Chechnya"` (a real-world compass vector pointing into northern Dagestan and Kalmykia inside the Russian Federation). Nearly thirteen years later, on August 25, 2019, *Comic Book Resources* (*CBR*) lifted Wikipedia's exact 18-word clause—parentheses, capitalization, and quotation marks intact—and on February 1, 2024, an editor attached that *CBR* profile onto `Features of the Marvel Universe` (**CASE-0130**), where both the geographic gloss and its circular *CBR* footnote remain live at `HEAD` ([oldid=1391605511](https://en.wikipedia.org/w/index.php?oldid=1391605511)).
+In Marvel Comics' *Eternals* Vol. 3 (`2006`, written by Neil Gaiman and illustrated by John Romita Jr.), the Eternal **Druig** resurfaces as `"Ivan Druig"`, deputy Prime Minister of the fictional former Soviet republic of **Vorozheika**. In late summer 2006, Wikipedia editors added an unsourced geographic gloss across `Druig` and `Features of the Marvel Universe` (`pageid=4483267`) placing Vorozheika `"to the northeast of Chechnya"` (a real-world compass vector pointing into northern Dagestan and Kalmykia inside the Russian Federation). Nearly thirteen years later, on August 25, 2019, *Comic Book Resources* (*CBR*) repeated the direction but closed the parenthesis after “Chechnya,” omitting “formerly part of the USSR”—and on February 1, 2024, an editor attached that *CBR* profile onto `Features of the Marvel Universe` (**CASE-0130**), where both the geographic gloss and its circular *CBR* footnote remain live at `HEAD` ([oldid=1391605511](https://en.wikipedia.org/w/index.php?oldid=1391605511)).
 
 ## Cross-Article Unsourced Propagation (`2006`–`2019`)
 
@@ -29,7 +29,7 @@ MediaWiki revision bisection across both `Druig` (`pageid=5644891`) and `Feature
 3. **August 20–24, 2019 (`T1-1d` snapshots)**: Five days before `T1`, `Features of the Marvel Universe` ([oldid=911617909](https://en.wikipedia.org/w/index.php?oldid=911617909)) still carried `* Vorozheika – a country to the northeast of [[Chechnya]]...` without a single inline reference, while less than seventeen hours before `T1`, `Druig` ([oldid=912325356](https://en.wikipedia.org/w/index.php?oldid=912325356), August 24, 2019) read unsourced:
    > *"Much later, Druig is now deputy Prime Minister of Vorozheika (a [[fictional country]] to the northeast of [[Chechnya]], formerly part of the [[USSR]]) and is currently using the name '''Ivan Druig'''."*
 
-## Verbatim Parenthetical Copy in *CBR* (`T1`) and Attachment (`T2`)
+## The shortened parenthesis in *CBR* (`T1`) and Attachment (`T2`)
 
 On August 25, 2019 (`datePublished: 2019-08-25T11:45:26Z`), Jackson Hayes published [Eternals: Who is Druig, the MCU Film's Villain?](https://www.cbr.com/eternals-villain-druig-explained/) on *CBR*. Comparing Wikipedia's August 24, 2019 text against *CBR*'s sentence reveals an unmistakable parenthetical lift:
 

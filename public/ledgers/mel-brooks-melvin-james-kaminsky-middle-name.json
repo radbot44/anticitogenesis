@@ -40,7 +40,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1112996378&oldid=1112988071",
       "edit_comment": "Expanding article",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Echoed in CNN Fast Facts and biographical aggregators; remains live across the lead, infobox, and Early life prose of Mel Brooks as of revid 1391673823 (2026-12-15)."
+      "secondary_propagation_note": "Echoed in CNN Fast Facts and biographical aggregators; appears in Early life of Mel Brooks as of revid 1391673823 (2026-12-15)."
     },
     "lag_years_t0_to_t1": 3.19,
     "launder_delay_days_t1_to_t2": 2491,
@@ -57,7 +57,7 @@
     "prior_art_citations": [],
     "summary": "Annual English Wikipedia snapshots from 2002-02-27 (revid 170649) through 2012-09-22 (revid 513962739) contain zero instances of 'Melvin James Kaminsky'. Pre-2012 biographical dictionaries (including the Dictionary of International Biography cited nearby on the page) record only 'Melvin Kaminsky'. The Independent's December 4, 2015 profile copied 'Melvin James Kaminsky' (while also misstating his birth year as 1928 instead of 1926) and was wired back at revid 1112996378 to overturn a cleanup edit."
   },
-  "sha256_fingerprint": "106eeeb34b73d2a3b85021f6e461f07519d394dcd769a35c264eee77b562f7f5",
+  "sha256_fingerprint": "63d78333cdebc547dc3a06bbf8879914dc510c2802ee4f736905156fbcc47401",
   "review_history": [
     {
       "date": "2026-12-29",

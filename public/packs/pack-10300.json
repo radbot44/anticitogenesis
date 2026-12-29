@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10300",
   "block_start": 10300,
-  "updated_at": "2026-12-29T18:45:00Z",
+  "updated_at": "2026-12-29T23:03:07Z",
   "entries": [
     {
       "cito_id": "CITO-10300",
@@ -316,8 +316,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "A December 11, 2006 rewrite on Whoopi Goldberg replaced 'In 1986' with the chronologically distorted opener 'As the 1980s concluded' and coined 'with fellow comedians Robin Williams and Billy Crystal'; tagged {{citation needed|date=September 2015}}, both the late-1980s distortion ('Toward the end of the '80s') and the exact 7-word tail were echoed by Showbiz Cheat Sheet on April 8, 2019 and cited back 36 days later to clear the [citation needed] tag.",
-      "sha256_fingerprint": "672b07a98576890c767ba7f50134beb36bc6799edc18dbdd04e840e049ee9941"
+      "summary": "A December 11, 2006 rewrite on Whoopi Goldberg replaced 'In 1986' with the chronologically distorted opener 'As the 1980s concluded' and coined 'with fellow comedians Robin Williams and Billy Crystal'; tagged {{citation needed|date=September 2015}}, both the late-1980s distortion ('Toward the end of the '80s') and the exact eight-word tail were echoed by Showbiz Cheat Sheet on April 8, 2019 and cited back 36 days later to clear the [citation needed] tag.",
+      "sha256_fingerprint": "f105c4459c2052b41d7ca9cf1d72f1eaa55d84525119625f0d959e5374eef33e"
     },
     {
       "cito_id": "CITO-10313",
@@ -339,8 +339,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Added unsourced to Dakota Fanning on November 19, 2012, a childhood-career passage claiming she acted in small plays 'at the Towne Lake Arts Center in Woodstock, Georgia' before her 1999 Tide commercial at age five and NBC ER guest role (despite Woodstock Arts records showing Towne Lake Arts Center was founded in 2002) was echoed sentence-for-sentence by Showbiz Cheat Sheet on January 9, 2023 and cited back onto Dakota Fanning on August 15, 2023.",
-      "sha256_fingerprint": "fd481f5e8404fbb731aeed62960944119c0118373efa681368631e8806cd5845"
+      "summary": "The 2012 edit linked the Towne Lake Arts Center to a 2000 commercial. By revision 1132109135 the commercial was dated 1999. Both years precede the center’s documented founding in 2002. Showbiz Cheat Sheet followed the later sequence and was cited back in 2023.",
+      "sha256_fingerprint": "cb24dffe0deb75381cfdc84bc2eba9a4606b9dae924e76cf2f536fc27e04f6ad"
     },
     {
       "cito_id": "CITO-10314",
@@ -2195,8 +2195,8 @@
       "lexical_echo_level": "HIGH",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Thirteen years after an editor added the unsourced sentence 'His cousin, [[Marvin Benard]], plays professional baseball' to Maurice Benard (revid 39306386, February 12, 2006), TVOvermind clicked that wikilink on May 12, 2019 and misread Marvin Benard's three Wikipedia section headings (San Francisco Giants plus minor-league/spring-training stints with the Chicago White Sox and Toronto Blue Jays) as 'played major league baseball for three teams: the Blue Jays, the White Sox, and the Giants'; forty-four days later (revid 903370926, June 25, 2019), Wikipedia cited TVOvermind back onto Maurice Benard, where it remains live at HEAD.",
-      "sha256_fingerprint": "cd9b489de56ac003807463d1841f6f368a272a1f6d7b2c2e9273092e21c5c86b",
+      "summary": "The San Francisco Chronicle identified the cousins in 2003. TVOvermind’s three-team claim parallels the headings in Marvin Benard’s biography, which include minor league and spring training appearances. The headings offer a possible explanation for the error. They cannot establish what the writer read.",
+      "sha256_fingerprint": "aa79ae944d37630a2e22ece63faf58c302e5cb7fe60b5f194d51cee040e15c70",
       "lexical_echo_detail": "NEAR_VERBATIM"
     },
     {

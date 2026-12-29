@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In Willi Freeden’s tribute to the mathematician Zuhair Nashed, the university where Nashed worked in Orlando goes by two names in as many sentences.",
+      "links": [
+        {
+          "phrase": "Willi Freeden’s tribute",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "First comes the University of Central Florida."
+    },
+    {
+      "text": "Then comes the University Central Florida."
+    },
+    {
+      "text": "An easy word to miss, especially the second time around. What makes this particular slip so interesting is that on Wikipedia somebody had already gone to the trouble of putting the missing word back."
+    },
+    {
+      "text": "On September 4, 2016, a contributor to Nashed’s biography added a few lines about his career in Florida. He’d moved there in 2002, served as professor and chair through 2006 and continued as a professor from 2007. The writer gave the name of the university in full for each appointment.",
+      "links": [
+        {
+          "phrase": "added a few lines",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Both times it came out a word short."
+    },
+    {
+      "text": "Someone reading the entry in those days could have checked Nashed’s appointments in an earlier tribute. In 2008 Atkinson and Groetsch had written about him in the Journal of Integral Equations and Applications. His years at the university were on the record eight years before the two sentences appeared on Wikipedia."
+    },
+    {
+      "heading": "What a link fixed",
+      "text": "Look at the January 2026 version of the biography and you can pick out the correction even before you start reading. The first mention of the university is a link. It takes you to the article on the University of Central Florida, and the name now matches, right down to the “of.”",
+      "links": [
+        {
+          "phrase": "January 2026 version",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The second mention is plain text. Here’s how that sentence reads."
+    },
+    {
+      "text": "“Since 2007 he is a professor at the University Central Florida, Orlando.”"
+    },
+    {
+      "text": "On May 13, 2026, GEM – International Journal on Geomathematics published Freeden’s tribute. He put the date of the move to Orlando at the front of the first sentence. In the second, the words above appear in exactly that order, right down to the curious present tense of “Since 2007 he is.”"
+    },
+    {
+      "text": "In November a Wikipedia editor cited Freeden for the passage about Nashed’s time in Florida. Two hours later another edit flagged a possible circle in the reporting.",
+      "links": [
+        {
+          "phrase": "cited Freeden",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A stray typo on its own would be easy to shrug off. Here the two accounts agree on which typo to keep."
+    }
+  ]
+}

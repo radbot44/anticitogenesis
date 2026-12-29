@@ -12,7 +12,7 @@ author: "Anticitogenesis Forensic Pipeline (Wave 15)"
 summary: "A History Collection caption identified a carving at Gloucester Cathedral as medieval football. Wikipedia quoted the caption and left its final credit behind."
 ---
 
-In [2007](https://en.wikipedia.org/w/index.php?diff=108044725), the Gloucester Cathedral article described people playing a ball game on a carved seat. Some saw it as one of the earliest depictions of medieval football.
+In [2007](https://en.wikipedia.org/w/index.php?diff=108044725), the Gloucester Cathedral article described people playing a ball game on a carved seat. The ranking referred to “football.” By the 2019 comparison it had become “medieval football.”
 
 In 2019 [History Collection](https://historycollection.com/40-unusual-laws-in-history/18/) reproduced an image of the misericord. The caption identified the game, dated the carving to about 1350 and ended with a credit to Wikimedia Commons.
 

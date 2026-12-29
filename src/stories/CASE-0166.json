@@ -1,0 +1,60 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On October 7, 2025, a Wikipedia editor changed the order of two names for the same dance. The note on the edit explained why.",
+      "links": [
+        {
+          "phrase": "note on the edit",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "“Inverting first statement to be generic first and UK specific second.”"
+    },
+    {
+      "text": "The dance was the Hokey Cokey, or, if you learned it in the United States, the Hokey Pokey. Whichever name you’d put first, it’s worth watching the little number beside it. There was already a perfectly good reason for it to be there."
+    },
+    {
+      "text": "When the article began in November 2003, the US had the floor to itself. The opening sentence described the Hokey Pokey as a novelty dance popular in America in the 1950s. No source came with it.",
+      "links": [
+        {
+          "phrase": "the article began",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By January 7, 2014, it took quite a while to get to the word “dance.” First came the British name. Then came the American one, with Canada, Ireland, Australia and New Zealand keeping the United States company in parentheses. The reader also had to get past “okey cokey” and “cokey cokey.”",
+      "links": [
+        {
+          "phrase": "the British name",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "From Britain to Scranton",
+      "text": "Three days later Kathy Padden published “The Origin of the Hokey Pokey” on Today I Found Out. Her account had the British and American names and several possible histories to go with them.",
+      "links": [
+        {
+          "phrase": "Today I Found Out",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Follow the names through the two accounts. They take you from Hinkum-Booby through Al Tabor and Jimmy Kennedy and across the Atlantic to two musicians in Scranton, Pennsylvania. At the bottom of Padden’s piece, open “Expand for References.” One link takes you straight to Wikipedia’s article on the dance."
+    },
+    {
+      "text": "There’s a good paper trail for the names long before either website. Jimmy Kennedy’s British sheet music for “The Cokey Cokey” dates to 1942. In the United States, Robert Degen and Joseph P. Brier registered “The Hokey Pokey Dance” for copyright in 1944."
+    },
+    {
+      "text": "By the time of the 2025 edit, the opening of the Wikipedia article had a reference to a 2012 BBC America piece by Fraser McAlpine. The editor who rearranged the sentence also took out McAlpine’s article and put Padden’s in its place."
+    },
+    {
+      "text": "Part of the rewrite was undone. The change of partners stuck. You could now start at the first sentence on Wikipedia, follow the footnote to the end of Padden’s story and come right back to the question of which name to put first."
+    }
+  ]
+}

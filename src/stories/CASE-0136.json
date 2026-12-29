@@ -1,0 +1,65 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "At five, Dakota Fanning appeared in a commercial for Tide. The year was 1999. If you wanted to catch her onstage before she went professional, Wikipedia could tell you where to go, right down to the town in Georgia."
+    },
+    {
+      "text": "The Towne Lake Arts Center in Woodstock."
+    },
+    {
+      "text": "There’s a difficulty with getting there in time. According to Woodstock Arts, the center wouldn’t be founded until 2002."
+    },
+    {
+      "text": "The dates were a little closer together when the theater first appeared in Fanning’s Wikipedia biography in November 2012. In a single long sentence, an editor had her starring in small plays at the arts center, then beginning her acting career in 2000 after appearing in a Tide commercial.",
+      "links": [
+        {
+          "phrase": "the theater first appeared",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Even that was early for a place founded in 2002. But the combination of actress and arts center had a history of its own. A short Fandango biography dated July 2011 already placed Fanning at Towne Lake in Woodstock. There’s no byline to tell us whom to ask about the dates."
+    },
+    {
+      "text": "By January 7, 2023, Wikipedia had tidied up the long sentence. The plays got a sentence of their own. The next one gave the commercial its 1999 date and called it the start of Fanning’s professional career. Then came her first significant acting job, a guest role on the NBC drama ER.",
+      "links": [
+        {
+          "phrase": "tidied up the long sentence",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "A few days later Showbiz Cheat Sheet ran a story about the pressures of growing up a star. Its account of Fanning’s career opens with the plays “at the Towne Lake Arts Center in Woodstock, Georgia.” Next she’s five, making her professional debut in the 1999 Tide commercial. Her first major role is a guest spot on ER.",
+      "links": [
+        {
+          "phrase": "Showbiz Cheat Sheet",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Two writers telling a life story are likely to put the events in the same order. Try a second comparison. Which three parts would you pick to introduce readers to Fanning’s later work?"
+    },
+    {
+      "text": "Both the feature and the opening of her Wikipedia biography pick Lily in The Secret Life of Bees, Cherie Currie in The Runaways and Jane in The Twilight Saga. Even the order holds up."
+    },
+    {
+      "text": "In August 2023 Wikipedia cited the feature. Look where the editor put the reference. Right after “starring in small plays.”",
+      "links": [
+        {
+          "phrase": "where the editor put the reference",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The earliest profiles in the investigation, from 2001 and 2002, give us a different lead. At four, Fanning attended a playhouse camp near her hometown of Conyers, Georgia. That’s where we’d start looking for a program with her name on it."
+    },
+    {
+      "text": "She was five by the time she advertised Tide. The theater in her footnote was still three years away."
+    }
+  ]
+}

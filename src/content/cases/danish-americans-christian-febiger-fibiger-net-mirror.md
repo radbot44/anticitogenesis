@@ -9,7 +9,7 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 0.32
 pubDate: "2026-12-20"
 author: "Anticitogenesis Forensic Pipeline (Wave 14)"
-summary: "On July 26, 2007, an unsourced expansion of English Wikipedia's Christian Febiger biography composed a new two-sentence lead ('Known by the moniker \"Old Denmark,\" Febiger also served as Treasurer of Pennsylvania from November 13, 1789 until his death nearly seven years later') and a body clause naming him 'Treasurer for the Commonwealth of Philadelphia.' Four months later, fibiger.net copied the Wikipedia text verbatim—explicitly listing 'References: Wikipedia'—and on January 21, 2011, an editor pasted that exact lead onto Danish Americans citing fibiger.net."
+summary: "Christian Febiger’s July 2007 biography combined the state treasurer title with “Commonwealth of Philadelphia.” A genealogy page marked updated November 19, 2007 and preserved in May 2008 repeats the error and credits Wikipedia. The page became a source on Danish Americans in 2011."
 ---
 
 ## Forensic Overview
@@ -25,7 +25,7 @@ Three years later, on January 21, 2011 (`revid=409248351`), an editor adding Rev
   Forty-one minutes later, [diff=147281528](https://en.wikipedia.org/w/index.php?diff=147281528&oldid=147277480) added the diagnostic body typo:
   > `he eventually came to hold the post of [[Treasurer]] for the Commonwealth of Philadelphia, and was appointed to that post for every successive year until he died in 1796 (the cause of death is not quite clear).`
 - **`T1 - 1d` — Pre-Mirror Snapshot (`2007-09-26T21:41:39Z`)**: Verified in [oldid=160560581](https://en.wikipedia.org/w/index.php?title=Christian_Febiger&oldid=160560581), carrying both passages unsourced prior to `fibiger.net`'s November 2007 update.
-- **`T1` — Genealogy Site Mirror (`2007-11-19`)**: Preserved in [Wayback Machine capture 20080515063906](https://web.archive.org/web/20080515063906/http://www.fibiger.net/e-christianfebiger.html), stamped `"Updated 19 November 2007"`, listing `"References: Wikipedia"`, and repeating `"Treasurer for the Commonwealth of Philadelphia"` verbatim.
+- **`T1` — Genealogy site update (`2007-11-19`, text confirmed by the May 2008 capture)**: Preserved in [Wayback Machine capture 20080515063906](https://web.archive.org/web/20080515063906/http://www.fibiger.net/e-christianfebiger.html), stamped `"Updated 19 November 2007"`, listing `"References: Wikipedia"`, and repeating `"Treasurer for the Commonwealth of Philadelphia"` verbatim.
 - **`T2` — Cross-Article Laundering onto `Danish Americans` (`2011-01-21T22:40:49Z`)**: Inserted in [diff=409248351](https://en.wikipedia.org/w/index.php?diff=409248351&oldid=409247972) (`edit_comment: "/* Military */ added one"`), pasting the `Christian Febiger` lead and citing `fibiger.net`. Confirmed still live at `HEAD` ([oldid=1390332010](https://en.wikipedia.org/w/index.php?title=Danish_Americans&oldid=1390332010)).
 
 ## Blind Red-Team Falsification & Talk-Page Remediation Slip

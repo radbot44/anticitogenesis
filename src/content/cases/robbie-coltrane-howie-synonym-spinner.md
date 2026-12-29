@@ -14,7 +14,7 @@ summary: "An uncited 2006/2014 Wikipedia claim linking Robbie Coltrane to Scotti
 
 ## Forensic Overview
 
-On November 28, 2006 (`revid=90658723`, refined 89 seconds later in `revid=90658946`), an uncited bullet on **Robbie Coltrane** claimed he was the great-grandson of Scottish businessman Thomas W. Howie (joined in `revid=625108854` on September 11, 2014 by an uncited clause naming Forbes Howie as his uncle). Fifteen years later, an SEO clickbait post titled *"How Tall Is Hagrid In The Harry Potter Movies?"* scraped and synonym-spun Wikipedia's entire Early Life section—and was cited back onto Wikipedia the day Coltrane died.
+On November 28, 2006 (`revid=90658723`, initially “grandson”, changed to “great-grandson” 89 seconds later in `revid=90658946`), an uncited bullet on **Robbie Coltrane** claimed he was the great-grandson of Scottish businessman Thomas W. Howie (joined in `revid=625108854` on September 11, 2014 by an uncited clause naming Forbes Howie as his uncle). Fifteen years later, an SEO clickbait post titled *"How Tall Is Hagrid In The Harry Potter Movies?"* scraped and synonym-spun Wikipedia's entire Early Life section—and was cited back onto Wikipedia the day Coltrane died.
 
 ## Chronology (T0 -> T1 -> T2)
 

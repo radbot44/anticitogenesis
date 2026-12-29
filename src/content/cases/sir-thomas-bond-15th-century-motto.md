@@ -14,7 +14,7 @@ summary: "Ian Fleming's 1963 novel On Her Majesty's Secret Service genuinely gav
 
 ## Forensic Overview
 
-Even when a cultural connection is historically real, external pop-culture explainers frequently betray their reliance on Wikipedia through **off-by-one century arithmetic** (reading `1620–1685` and writing `"15th-century"` instead of `"17th-century"`) alongside exact Wikipedia page-title strings absent from the primary works. **CASE-0010 (`Sir Thomas Bond, 1st Baronet`)** captures both fingerprints inside a 2022 *Far Out Magazine* blurb now cited on Sir Thomas Bond's Wikipedia biography.
+Even when a cultural connection is historically real, external pop-culture explainers frequently betray their reliance on Wikipedia through **a two-century discrepancy** (reading `1620–1685` and writing `"15th-century"` instead of `"17th-century"`) alongside exact Wikipedia page-title strings absent from the primary works. **CASE-0010 (`Sir Thomas Bond, 1st Baronet`)** captures both fingerprints inside a 2022 *Far Out Magazine* blurb now cited on Sir Thomas Bond's Wikipedia biography.
 
 ## Step-by-Step Chain of Custody
 

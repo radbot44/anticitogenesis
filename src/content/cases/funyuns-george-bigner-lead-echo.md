@@ -1,6 +1,6 @@
 ---
 title: "Funyuns: The 'Invented by Frito-Lay Employee' Slot-Swap Echo"
-subtitle: "How an unsourced name swap in Wikipedia's lead paragraph was copied verbatim by The Daily Meal and cited back to clear an {{Unreferenced}} banner"
+subtitle: "How an unsourced name swap in Wikipedia's lead paragraph was recast by The Daily Meal with the invention and launch clauses reversed and cited back to clear an {{Unreferenced}} banner"
 caseId: "CASE-0054"
 citoId: "CITO-10093"
 ledgerSlug: "funyuns-george-bigner-lead-echo"

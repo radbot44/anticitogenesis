@@ -56,9 +56,9 @@
     "prior_art_citations": [
       "2000s Rio de Janeiro travel journalism documenting Chilean-born artist Jorge Selarón tiling the Lapa steps in blue, green, and yellow Brazilian national colors beginning in 1990; pre-2008 searches returned zero hits for Wikipedia's 28-word 'neighbours mocked him for his choice of colours' sentence."
     ],
-    "summary": "Revision diffing verified that revid 227487112 (2008-07-23, parent 227468980) introduced the unsourced 28-word UK-spelled sentence 'At first, neighbours mocked him for his choice of colours as he covered the steps in fragments of blue, green and yellow tiles – the colours of the Brazilian flag.' Nearly eight years later, with the sentence completely unchanged and unsourced at T1-1d (revid 719586287, 2016-05-10), Kaushik Patowary's Amusing Planet post (2016-06-27, HTTP 200) copied all 28 words in lockstep—merely converting UK 'neighbours'/'colours' to US 'neighbors'/'colors' while keeping the exact en-dash clause—and explicitly hyperlinked Escadaria_Selarón on English Wikipedia in its 'Sources: Wikipedia / The Guardian' footer. Ten years after T1 (and 18 years after T0), revid 1368888447 (2026-08-11, 'added missing citation') attached Amusing Planet directly onto that sentence, where it remains live at HEAD (oldid=1385001627)."
+    "summary": "The August 2008 wording and Amusing Planet share the neighbors’ mockery and the sequence blue, green and yellow. The punctuation differs and the later passage continues beyond the flag. Its footer names Wikipedia and The Guardian. Revision 1368888447 added Amusing Planet to the sentence in August 2026."
   },
-  "sha256_fingerprint": "d7e5063c647694333d239528cdd75e318590d113d8926a9dedb6a73af89ae4f3",
+  "sha256_fingerprint": "cff6685b204c4cb438993a193c2bab5ee908003f193576d45a24e6e6bc4db90a",
   "review_history": [
     {
       "date": "2026-12-29",

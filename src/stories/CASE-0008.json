@@ -1,0 +1,59 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Hermann von Teschenberg wears a gown in one photograph and a suit in the other. Set the pictures side by side and you have an illustration for a sentence in his Wikipedia biography. Almost all the way to the end."
+    },
+    {
+      "text": "The pictures appear together in a May 2019 feature by Francky Knapp in Messy Nessy Chic. The caption identifies the sitter and draws attention to the change of clothes. The credit is a link. It takes you to Teschenberg’s biography on English Wikipedia.",
+      "links": [
+        {
+          "phrase": "a May 2019 feature",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Make that trip in the other direction and you can see the difficulty. On May 2, 2024, an editor put a footnote in the biography that sends readers straight to Knapp’s feature.",
+      "links": [
+        {
+          "phrase": "put a footnote in the biography",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Here’s where the footnote went."
+    },
+    {
+      "text": "According to the biography, Teschenberg was photographed several times wearing women’s clothing “for the Committee magazine.”"
+    },
+    {
+      "text": "Those last four words go all the way back to the day the article opened, January 19, 2013. It came with portraits and a bibliography. Among the books a curious reader might have tried was Bernd-Ulrich Hergemöller’s biographical dictionary Mann für Mann. There was no note to say which work, if any, supplied the detail about the magazine.",
+      "links": [
+        {
+          "phrase": "the day the article opened",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "In the May 2018 version the sentence still stood on its own. A year later there was a new place to see the photographs. Five years after that, it became the first place the sentence directed readers to look.",
+      "links": [
+        {
+          "phrase": "May 2018 version",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "You can read the two links as a little exchange of information. Where did Knapp point her readers for the portraits? To Wikipedia. Where did Wikipedia point its readers for the story behind them? To Knapp. The picture credit gives us no way of knowing whether Knapp also drew on the biography for her writing."
+    },
+    {
+      "text": "And look what happens if you try to follow the magazine detail in the same way. There’s no mention of the Committee magazine in the feature. Only one portrait shows him in women’s clothing."
+    },
+    {
+      "text": "An issue of the journal with Teschenberg’s portrait in it would tell us where that picture appeared. To get all the way to “for,” we’d like to know who arranged for it to be taken."
+    }
+  ]
+}

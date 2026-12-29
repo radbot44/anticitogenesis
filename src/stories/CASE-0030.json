@@ -1,0 +1,62 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Give Billy Mitchell and Mickey Stevenson credit for suggesting the name The Temptations and you’ll find a footnote on Wikipedia to back you up. Give Otis Williams and Paul Williams credit too and you’ll find exactly the same footnote."
+    },
+    {
+      "text": "All four men share a sentence. In June 2023, an editor supplied it with a single reference to a three-day-old article in American Songwriter.",
+      "links": [
+        {
+          "phrase": "a single reference",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The feature is about the very thing we want to know. How did the group come by its famous name?"
+    },
+    {
+      "text": "In American Songwriter’s telling, the suggestion came from a few people close to the group, “including Miracle Records employee Billy Mitchell and songwriter Mickey Stevenson.”",
+      "links": [
+        {
+          "phrase": "American Songwriter’s telling",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "That’s the end of the sentence. There’s room in “including” for any number of other people. Where did Wikipedia get two more?"
+    },
+    {
+      "text": "As it happens, one of them was there the first time the story went in. In January 2005, Wikipedia put Otis Williams and “Miracle employee Billy Mitchell” on the steps of Hitsville U.S.A., Motown’s headquarters. Between them, the two men came up with the name.",
+      "links": [
+        {
+          "phrase": "on the steps of Hitsville U.S.A.",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By May, Mitchell’s employer had acquired the extra word “Records.” By the last day of 2008 Wikipedia’s list had grown to four, with the two members of the group bringing up the rear."
+    },
+    {
+      "text": "Read the introductions in the June 11, 2023 version, three days before the feature appeared. First comes “Miracle Records employee Billy Mitchell,” then “songwriter Mickey Stevenson.” Even the choice of job for Stevenson is interesting. In the story of the group signing with Motown, he had another title available to him. He was the label’s director of artists and repertoire.",
+      "links": [
+        {
+          "phrase": "June 11, 2023 version",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Try following the earlier groups through both accounts, too. Cavaliers, Primes, Siberians, El Domingoes, Distants, Elgins. Six names in the same order, then two men introduced in exactly the same terms. There’s good reason to suspect the feature drew on the page it would soon be helping to document."
+    },
+    {
+      "text": "One person missing from the magazine’s sentence had already told the story in a book. In Temptations, his 1988 memoir with Patricia Romanowski, Otis Williams recalled trading ideas with Mitchell and fellow group members outside Hitsville in 1961."
+    },
+    {
+      "text": "For a first-hand account of who was in on the conversation, start with the third man on Wikipedia’s list."
+    }
+  ]
+}

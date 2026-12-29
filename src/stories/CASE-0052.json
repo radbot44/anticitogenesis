@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Black Potts Ait is a little island in the Thames. Suppose you could put another one a short way downstream, and another below that. How many would you need before you’d turned the Thames into a braided river?"
+    },
+    {
+      "text": "For a long time Wikipedia offered a wonderfully economical answer."
+    },
+    {
+      "text": "“A channel with numerous aits is called a braided channel.”"
+    },
+    {
+      "text": "In March 2006 the whole entry for “Ait” ran to two sentences. It told readers about islands in the Thames and where the word came from. On May 31 an editor explained where the islands came from, too. The rule about braided channels came at the end of that explanation.",
+      "links": [
+        {
+          "phrase": "where the islands came from",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "You can follow the fortunes of a single island through the paragraph. Sediment builds up in the water. A long, narrow island takes shape. Plants may take root and hold it in place. Or the river may wear it away."
+    },
+    {
+      "heading": "Where does the island go?",
+      "text": "By New Year’s Day 2019, the entry allowed for a rather nice possibility. The river could carry the remains of one island downstream and use them to make another. Then came the sentence about “numerous aits,” still without a source.",
+      "links": [
+        {
+          "phrase": "the remains of one island",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "That April, the geography site WorldAtlas took up the question of what an ait is. It opened on the Thames, with the alternative spelling “eyot,” and worked its way through the same series of events. Long and narrow became “narrow and elongated.” The plants were now “fast-growing.” The sediment made the trip downstream again.",
+      "links": [
+        {
+          "phrase": "WorldAtlas",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "At the end, the two halves of Wikipedia’s definition traded places."
+    },
+    {
+      "text": "“Certain channels known as braided channels are channels with numerous aits.”"
+    },
+    {
+      "text": "On April 30, 2020, a Wikipedia editor used the WorldAtlas article twice, once for the opening definition of an ait and again for that last sentence about braiding.",
+      "links": [
+        {
+          "phrase": "used the WorldAtlas article twice",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The first definition is easy to check in a dictionary. A search of the Oxford English Dictionary and older books on rivers turned up no sign of the second. For that one, the new footnote took readers through the very same lesson they’d just finished."
+    },
+    {
+      "text": "Try the experiment on the Thames again, this time tracing the water with a pencil. A braided river divides into interlacing streams around bars of sediment that can shift with the current. You could draw a hundred islands in a row. To tell whether you’ve drawn a braid, you have to look at the lines between them."
+    }
+  ]
+}

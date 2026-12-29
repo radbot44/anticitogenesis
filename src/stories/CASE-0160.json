@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For nine seasons, from 1995 through 2003, Marvin Benard played major league baseball for the San Francisco Giants. To find him playing for the Chicago White Sox and the Toronto Blue Jays in the majors, you have to leave the baseball records and go looking for a soap opera."
+    },
+    {
+      "text": "His cousin Maurice Benard played Sonny Corinthos on General Hospital."
+    },
+    {
+      "text": "On May 12, 2019, Tiffany Raiford wrote up five facts about the actor for TVOvermind. One was the family connection to baseball. Marvin, she wrote, had played in the majors for “the Blue Jays, the White Sox, and the Giants.”",
+      "links": [
+        {
+          "phrase": "five facts about the actor for TVOvermind",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Here’s a way to come up with exactly those three teams. It takes one click from Maurice Benard’s Wikipedia page and a little care about where to stop reading."
+    },
+    {
+      "text": "On February 12, 2006, a sentence appeared in the section about the actor’s personal life. “His cousin, Marvin Benard, plays professional baseball.” By May 7, 2019, five days before the TVOvermind piece, “plays” had become “played.” There was still no reference.",
+      "links": [
+        {
+          "phrase": "February 12, 2006",
+          "step": "origin"
+        },
+        {
+          "phrase": "May 7, 2019",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "There was a link on Marvin’s name."
+    },
+    {
+      "text": "In the ballplayer’s biography as it stood that May, “Professional career” had three headings. San Francisco Giants. Chicago White Sox. Toronto Blue Jays.",
+      "links": [
+        {
+          "phrase": "three headings",
+          "reference": "Marvin Benard’s career headings"
+        }
+      ]
+    },
+    {
+      "text": "Stop there and you have the TVOvermind list in reverse order."
+    },
+    {
+      "text": "Read on and two clubs drop out of his major league career. Chicago released Benard in spring training. His stint in the Toronto organization took him to Syracuse, a Triple-A club. Both belonged under professional baseball. Only the Giants belonged under major league baseball."
+    },
+    {
+      "text": "We can’t tell whether Raiford followed that link. The curious thing is how well the headings explain the error. On June 25, 44 days after publication, the profile became Wikipedia’s source for the cousins. The extra teams stayed on the far side of the footnote.",
+      "links": [
+        {
+          "phrase": "became Wikipedia’s source",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "For the family connection itself there’s a delightful earlier source. In November 2003 the San Francisco Chronicle reported that shortstop Rich Aurilia had landed a cameo on General Hospital. In explaining who played Sonny Corinthos, Henry Schulman identified the actor as the cousin of Aurilia’s former teammate Marvin."
+    },
+    {
+      "text": "The cousins were in print together more than two years before the Wikipedia sentence. The Giant who brought them together in the sports pages was the one who got a part on the soap."
+    }
+  ]
+}

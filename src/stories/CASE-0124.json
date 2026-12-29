@@ -1,0 +1,75 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "One way to find out how the first Oasis single fared on the British charts is to follow a Wikipedia footnote to a story about the drummer in Metallica."
+    },
+    {
+      "text": "Lars Ulrich had told Forbes about a song that gets his friends excited. The song was “Supersonic.” In January 2019 Rafael Polcaro ran an excerpt from the interview on Rock and Roll Garage and added a little background on the record."
+    },
+    {
+      "text": "Read the part after Ulrich finishes speaking. We learn that Noel Gallagher wrote the song, that “it was released on 11 April 1994” and that it appeared on the album Definitely Maybe that August.",
+      "links": [
+        {
+          "phrase": "the part after Ulrich finishes speaking",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Now for the next sentence."
+    },
+    {
+      "text": "“The song was released on 11 April 1994” and reached number 31."
+    },
+    {
+      "text": "There’s a good reason to give the release date twice if you’re writing an encyclopedia article. You want it up top for anyone in a hurry. You might also want it farther down, for someone who skips straight to a section called Release and rankings."
+    },
+    {
+      "text": "Open the Wikipedia page from January 9, 2019, and that’s exactly where you’ll find the two versions. Bring those sections together and you get the curious little encore in the Metallica story.",
+      "links": [
+        {
+          "phrase": "the Wikipedia page from January 9",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Still at number 31",
+      "text": "In 2009 a Wikipedia editor had called “Supersonic” the band’s lowest peaking single. Then, in November 2015, “Half the World Away” peaked at number 56.",
+      "links": [
+        {
+          "phrase": "the band’s lowest peaking single",
+          "reference": "diff=300121734"
+        }
+      ]
+    },
+    {
+      "text": "In September 2017 an editor added “second” in front of “lowest-peaking single.” The Official Charts Company records both peaks. What makes the account on Wikipedia distinctive is where it goes next.",
+      "links": [
+        {
+          "phrase": "an editor added “second”",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Despite that low chart position, the article said, “Supersonic” had sold over 215,000 copies in the UK. Wikipedia ranked it thirteenth by sales, ahead of three number ones. It named them in turn, “The Hindu Times,” “Lyla” and “The Importance of Being Idle.”"
+    },
+    {
+      "text": "Neither comparison came with a source. All of that follows the second April 11 in Rock and Roll Garage, down to the order of the three songs."
+    },
+    {
+      "text": "On June 9, 2022, the story about Ulrich became the reference for the chart comparison. By December 2026 the sales comparison carried the same footnote.",
+      "links": [
+        {
+          "phrase": "became the reference for the chart comparison",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The chart archive can tell us how high a record climbed in any one week. To check those 215,000 sales we’d like a second tally. What we got was a second April 11."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Suppose your library buys a machine that lets you check out a stack of books yourself. Soon there are fewer people behind the desk. Did the machine cost somebody a job? Or did the library buy it because there were fewer people to do the work?"
+    },
+    {
+      "text": "In February 2007 Wikipedia had a remarkably confident answer. Its article on radio-frequency identification, the technology behind the little tags inside library books, reported a finding about North America.",
+      "links": [
+        {
+          "phrase": "a remarkably confident answer",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“recent surveys have not returned a single library that cut staff because of adding RFID.”"
+    },
+    {
+      "text": "The next sentence explained how the order of events could run the other way. Libraries had less money for people and more for equipment. They needed automation “to makeup for the reduced staff size.”"
+    },
+    {
+      "text": "There’s a small repair you could make there with the space bar. By September 2013 someone had gone a little further. Now the machines were there “to compensate for the reduced staff size.”",
+      "links": [
+        {
+          "phrase": "By September 2013",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Six and a half years had passed. Wikipedia still called the surveys “recent.”"
+    },
+    {
+      "text": "In the October 2013 issue of the Shanlax International Journal of Arts, Science & Humanities, P. Chellappandi and S. Sivankalai published a paper on using RFID in libraries. All fifteen words of the survey finding turn up together in the paper. Read on and you’ll find the newer wording, “to compensate for,” too.",
+      "links": [
+        {
+          "phrase": "a paper on using RFID",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "At the back of the paper there’s a promising lead. The bibliography lists a Wikipedia article."
+    },
+    {
+      "text": "“Library.”"
+    },
+    {
+      "text": "That takes us to a different page from the one where we can follow the change in wording. The bibliography doesn’t tell us where this particular passage came from. Nor does the paper give us the names of the surveys. The search for an earlier report of that sweeping result came up empty."
+    },
+    {
+      "text": "In March 2021 a Wikipedia editor added the journal paper to the article on radio-frequency identification. The request for a citation stayed put. Readers could see it sitting right beside the new reference.",
+      "links": [
+        {
+          "phrase": "added the journal paper",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The reference came off the page in July 2026. It had been there for more than five years.",
+      "links": [
+        {
+          "phrase": "came off the page",
+          "reference": "A July 2026 edit"
+        }
+      ]
+    },
+    {
+      "text": "Fourteen years separated the first mention of the surveys on Wikipedia from the footnote that was supposed to help us find them. We still don’t know which libraries answered, or when."
+    }
+  ]
+}

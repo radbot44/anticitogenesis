@@ -1,6 +1,6 @@
 ---
 title: "Anti-Tank Dog: How History of Yesterday Echoed Wikipedia's Seven-Item 1924 Soviet Task List and Became Its Sole Footnote"
-subtitle: "An unsourced 2009 English translation list—and an expanded Wikipedia wikilink title—reappeared verbatim in a 2020 Medium blog post before being wired back onto Wikipedia in 2022"
+subtitle: "An unsourced 2009 English translation list—and an expanded Wikipedia wikilink title—reappeared in edited form in a 2020 Medium blog post before being wired back onto Wikipedia in 2022"
 caseId: "CASE-0104"
 citoId: "CITO-10202"
 ledgerSlug: "anti-tank-dog-1924-task-list-history-of-yesterday"
@@ -9,7 +9,7 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 10.62
 pubDate: "2026-12-20"
 author: "Anticitogenesis Forensic Pipeline (Wave 14)"
-summary: "On August 28, 2009, an editor expanded English Wikipedia's Anti-tank dog article with an unsourced sentence enumerating seven military dog tasks approved by the Soviet Revolutionary Military Council in 1924. Over a decade later, on April 10, 2020, History of Yesterday copied both Wikipedia's expanded wikilink wording ('Revolutionary Military Council of the Union of Soviet Socialist Republics') and the seven-item task sequence, and on March 2, 2022, Wikipedia cited History of Yesterday back as the sentence's sole reference."
+summary: "History of Yesterday preserves the council name but omits rescue, reverses tracking and communication, and separates the transport duties. The evidence supports reuse of a related list with changes."
 ---
 
 ## Forensic Overview

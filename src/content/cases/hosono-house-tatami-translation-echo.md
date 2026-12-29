@@ -14,7 +14,7 @@ summary: "When Hosono House was translated from Japanese Wikipedia in March 2014
 
 ## Forensic Overview
 
-Cross-lingual Wikipedia translations often strip inline foreign-language footnotes while introducing idiosyncratic unit conversions and syntax errors. When an English-language magazine later repeats those exact translation errors, it proves beyond doubt that the journalist scraped `en.wikipedia` rather than consulting the Japanese primary source. **CASE-0009 (`Hosono House`)** exhibits **three independent English-Wikipedia translation scars** echoed inside a single 2025 *Far Out Magazine* retrospective.
+Cross-lingual Wikipedia translations often strip inline foreign-language footnotes while introducing idiosyncratic unit conversions and syntax errors. When an English-language magazine later repeats those exact translation errors, the combination suggests reliance on English Wikipedia without documenting the journalist’s route. **CASE-0009 (`Hosono House`)** exhibits **three independent English-Wikipedia translation scars** echoed inside a single 2025 *Far Out Magazine* retrospective.
 
 ## Step-by-Step Chain of Custody
 

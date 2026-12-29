@@ -1,0 +1,74 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "At the end of Wikipedia’s November 2026 list of tenants at 165 University Avenue, three words in parentheses tell you what became of Yummly.",
+      "links": [
+        {
+          "phrase": "November 2026 list of tenants",
+          "reference": "November 2026 tenant list"
+        }
+      ]
+    },
+    {
+      "text": "“(bought by Whirlpool)”"
+    },
+    {
+      "text": "Whirlpool bought Yummly in May 2017. The footnote that follows those parentheses takes you to a story from May 2011."
+    },
+    {
+      "text": "There’s an easy way to get this puzzle half wrong. Yummly itself was already at the tail end of Wikipedia’s list seven weeks before the story appeared."
+    },
+    {
+      "text": "The address is in Palo Alto. Enough successful startups had passed through the building for a CNET reporter to write about its good fortune in 2002. The New York Times took up the subject in 2007 and the BBC in 2010."
+    },
+    {
+      "text": "Wikipedia’s first account of the building, in August 2004, named four companies that had spent their early years there. Logitech, Google, PayPal and Danger.",
+      "links": [
+        {
+          "phrase": "first account of the building",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By March 16, 2011, the four had become seven. After Danger came the shopping service Milo.com, then eye IO and Yummly. The sentence began “Located near Stanford University” and ran all the way to Yummly without a single footnote.",
+      "links": [
+        {
+          "phrase": "March 16, 2011",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "On May 5, Today I Found Out featured what it called the “Luckiest” building in Silicon Valley. Its second sentence opened with the same four words about Stanford. The story named Logitech as the first famous tenant, followed by Google, PayPal, Danger and Milo.com.",
+      "links": [
+        {
+          "phrase": "Today I Found Out",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Five for five, in order. For a particularly good view of the connection between the two lists, go to the bottom of the story and expand the references."
+    },
+    {
+      "text": "The very first link is to Wikipedia’s article on 165 University Avenue. The fourth and fifth take you to Wikipedia pages about Danger and about companies acquired by eBay."
+    },
+    {
+      "text": "On December 2, 2014, an editor added a footnote to the list on Wikipedia. With it came two little updates on the fortunes of the tenants. Microsoft had bought Danger. eBay had bought Milo.com. Both deals appear in the Today I Found Out story, now the source at the end of the sentence.",
+      "links": [
+        {
+          "phrase": "an editor added a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "There was room for quite a few more companies before that full stop. BetterWorks joined the list. So did BridgeBio Pharma, a company that didn’t exist until 2015."
+    },
+    {
+      "text": "And Yummly got a pair of parentheses of its own. The note inside looks just like the ones for Danger and Milo.com. It’s the only one of those three deals that was still six years in the future when the story ran."
+    }
+  ]
+}

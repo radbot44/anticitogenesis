@@ -1,0 +1,75 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "When the music producer Sidney “Omen” Brown died in September 2025, AllHipHop and Pitchfork both put his age in their headlines. He was 49."
+    },
+    {
+      "text": "That leaves room for both of the birthdays Wikipedia had given him."
+    },
+    {
+      "text": "The first version of Brown’s Wikipedia biography, published on June 2, 2010, said he was born on August 26, 1976. It also told readers where to listen for his early work. Look among the artists recording for Roc-A-Fella Records, starting with Memphis Bleek and Amil.",
+      "links": [
+        {
+          "phrase": "first version of Brown’s Wikipedia biography",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "On October 23, 2010, the day changed. An editor went into the little box of facts about Brown and changed 26 to 21. The opening line got the same treatment. Anyone comparing the two places would have found them in perfect agreement, just as they’d been the day before.",
+      "links": [
+        {
+          "phrase": "the day changed",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Neither version supplied a source for the birthday."
+    },
+    {
+      "text": "There’s a coincidence in the page history. The last revision before the AllHipHop obituary bears the date August 21, 2025. According to the opening line, it was Brown’s 49th birthday.",
+      "links": [
+        {
+          "phrase": "last revision before the AllHipHop obituary",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Three days in September",
+      "text": "On September 15, AllHipHop’s obituary gave a reader looking for the date more than just the age in the headline. A paragraph began “Born August 21, 1976” and went straight into Brown’s work on early Roc-A-Fella releases.",
+      "links": [
+        {
+          "phrase": "AllHipHop’s obituary",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "There was Memphis Bleek, for whom Brown produced “Everybody” on Coming of Age. Then Amil, with “No 1 Can Compare” on All Money Is Legal. The day that had won out on Wikipedia turned up in company with the same artists in the same order."
+    },
+    {
+      "text": "On September 16, the obituary became a footnote to the day of birth in the body of Brown’s Wikipedia article. The reference came with a warning about circular reporting. The source might have taken the date from the page it was being used to check.",
+      "links": [
+        {
+          "phrase": "became a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "On September 17, Pitchfork published its account. Again, a sentence about Brown’s birth led into his work with artists around Roc-A-Fella. This time it began “Born in Harlem in 1976.”",
+      "links": [
+        {
+          "phrase": "Pitchfork published its account",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "text": "That’s as close as Pitchfork gets. A record credit can take us to a particular track on a particular album. For the five days between August 21 and August 26, we still need someone who knew when to wish Brown a happy birthday."
+    }
+  ]
+}

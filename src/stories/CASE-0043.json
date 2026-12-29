@@ -1,0 +1,65 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On Wikipedia’s page about the Nintendo e-Reader, the word “Early” traveled four years back in time. The number it left behind eventually got a month of its own."
+    },
+    {
+      "text": "In March 2015 an editor filled in the space marked “discontinued” in the table of facts about the device. The entry read “Early 2008.” There was no source. The editor left a brief note explaining the change.",
+      "links": [
+        {
+          "phrase": "March 2015",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“This product was discontinued.”"
+    },
+    {
+      "text": "By the summer of 2021 the table had two lines for the end of the e-Reader. One covered North America, the other Japan. The word “Early” had gone to North America and acquired a different year, 2004. Japan kept 2008, with a considerable change of season.",
+      "links": [
+        {
+          "phrase": "two lines for the end of the e-Reader",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "September."
+    },
+    {
+      "text": "Each line carried a request for a citation. Farther down the page a third request followed a possible explanation for the difference between the dates. The card reader for the Game Boy Advance had sold much better in Japan, the article said, and production there had lasted until the end of the Game Boy hardware line."
+    },
+    {
+      "text": "On July 19, 2021, Game Rant ran a story about a prize card handed out at the E3 trade show. Someone was asking thousands of dollars for it. To explain what might make the card so rare, the writer pointed to the limited audience at the event and the short life of the machine that read it.",
+      "links": [
+        {
+          "phrase": "Game Rant ran a story about a prize card",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Game Rant’s account of the e-Reader’s retirement fit into eleven words."
+    },
+    {
+      "text": "“discontinued in 2004 in the US and in 2008 in Japan”"
+    },
+    {
+      "text": "On January 8, 2022, a Wikipedia editor replaced both requests in the table with links to that story.",
+      "links": [
+        {
+          "phrase": "replaced both requests in the table",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Try filling in the table from Game Rant alone. You get a year for the United States, a little less territory than the entry covers. You get a year for Japan. You have nothing to put in front of either number."
+    },
+    {
+      "text": "And what happened in September? Even a receipt for a brand-new e-Reader sold that month would leave a question open. A shop can go on selling stock long after a factory stops making it. To tie the last e-Reader to the last Game Boy, we’d need Nintendo’s production dates for both."
+    }
+  ]
+}

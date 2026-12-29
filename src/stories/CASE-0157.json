@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On August 20, 2016, a Wikipedia editor reported what looked like the end of Lake Karachay. In recent satellite pictures, the lake appeared to have been completely filled in.",
+      "links": [
+        {
+          "phrase": "a Wikipedia editor reported",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The explanation was already partly there, in the lines just above the new sentence. A drought had exposed contaminated sediment. Wind had picked up radioactive dust and carried it away. To keep the sediment in place, the account said, workers had put almost 10,000 hollow concrete blocks into the lake between 1978 and 1986."
+    },
+    {
+      "text": "By November the observation at the end was a little more precise. In some recent images, the editor’s account now said, there was “no visible water remaining.” For evidence you could follow a pin on Google Maps.",
+      "links": [
+        {
+          "phrase": "no visible water remaining",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "A view from above might give you a good idea of what happened to the water. For a count of the blocks underneath, you’d do better to ask the engineers."
+    },
+    {
+      "text": "On November 21 a website called Unbelievable Facts described the drought, the dust and the blocks. It agreed with Wikipedia on the years the blocks went in. The same round number appeared, with one small word changed.",
+      "links": [
+        {
+          "phrase": "Unbelievable Facts",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“over 10,000 hollow concrete blocks”"
+    },
+    {
+      "text": "At the end came a familiar observation. The lake “now looks completely filled in.” Just below that, the site named its sources. Wikipedia and the Daily Mail."
+    },
+    {
+      "heading": "A year worth checking",
+      "text": "The accounts have something more telling in common than the round number. Both put the episode with the windblown dust in 1968. Earlier work on the history of the site puts it in the spring of 1967.",
+      "links": [
+        {
+          "phrase": "Earlier work",
+          "reference": "Plutonium: Deadly Gold of the Nuclear Age"
+        }
+      ]
+    },
+    {
+      "text": "Engineering reports also give us a way to date the disappearance of the lake. The work of covering it took decades and finished in November 2015, nine months before the observation on Wikipedia."
+    },
+    {
+      "text": "Now try to find the footnote that takes us back to Unbelievable Facts. You have to leave the article called Lake Karachay. In June 2019 an editor added a sentence to another page, Pollution of Lake Karachay.",
+      "links": [
+        {
+          "phrase": "added a sentence",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The new sentence passed over the disputed year and left out the number of blocks altogether. It traced the decision to fill the lake to the drought and the wind that carried the contaminated silt away."
+    },
+    {
+      "text": "That decision is quite a distance from what an editor could make out in a satellite picture. The only source the second page offered for it was the story that credited Wikipedia."
+    }
+  ]
+}

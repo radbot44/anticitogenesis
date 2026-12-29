@@ -1,6 +1,6 @@
 ---
 title: "Zuhair Nashed and the Peer-Reviewed 'University Central Florida' Typo Loop"
-subtitle: "How a 2016 missing-'of' typo on Wikipedia survived for nearly a decade, entered a 2026 Springer mathematics journal verbatim, and returned as an inline citation"
+subtitle: "Where a missing “of” survived the move from a biography to a journal and back"
 caseId: "CASE-0081"
 citoId: "CITO-10160"
 ledgerSlug: "zuhair-nashed-university-central-florida-springer-typo-echo"
@@ -9,7 +9,7 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 9.69
 pubDate: "2026-12-19"
 author: "Anticitogenesis Forensic Pipeline (Wave 12)"
-summary: "A 2016 unsourced Wikipedia sentence containing the missing-'of' typo 'Since 2007 he is a Professor at the University Central Florida, Orlando' was copied verbatim—typo included—into a May 2026 Springer mathematics journal tribute and cited back onto Wikipedia in November 2026."
+summary: "Freeden moves “in 2002” from after Orlando to the opening of the first sentence in revision 1334536443. The second sentence matches after spacing is normalized, including the missing “of” in the university name. The journal tribute was cited back in November 2026."
 ---
 
 ## Forensic Overview

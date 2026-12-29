@@ -38,4 +38,4 @@ On June 5, 2012 ([diff=496169146](https://en.wikipedia.org/w/index.php?diff=4961
 
 ## Blind Red-Team Audit & Remediation
 
-While individual medical and lexical components—such as dialectal *gound* in Halliwell's *Dictionary of Archaic and Provincial Words* and tear-film mucin/meibum composition in ophthalmology textbooks—predate 2009 (`CIRCULAR_TEXTUAL_ECHO`), Hiskey's post explicitly cites `en.wikipedia.org/wiki/Rheum` as its source and mirrors Wikipedia's composite phrasing. Editors on `Rheum` should remove `<ref name="hiskey">` and replace it with peer-reviewed ophthalmology or medical-dictionary references.
+While individual medical and lexical components—such as dialectal *gound* in [James Orchard Halliwell’s dictionary, p. 412](https://archive.org/details/dictionaryofarch01hall/page/n423/mode/1up) and tear-film mucin/meibum composition in ophthalmology textbooks—predate 2009 (`CIRCULAR_TEXTUAL_ECHO`), Hiskey's post explicitly cites `en.wikipedia.org/wiki/Rheum` as its source and mirrors Wikipedia's composite phrasing. Editors on `Rheum` should remove `<ref name="hiskey">` and replace it with peer-reviewed ophthalmology or medical-dictionary references.

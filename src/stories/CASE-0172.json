@@ -1,0 +1,81 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "There are two good places to look for Joan Crawford in A Woman’s Face. One is the 1941 film. The other is the sleeve of a Rolling Stones record released thirty-one years later."
+    },
+    {
+      "text": "Start with a photograph by Robert Frank in the collection of the Art Institute of Chicago. Its title, Tattoo Parlor, gives little hint of what a Crawford fan might find in it. Among the images Frank caught on New York’s Eighth Avenue is advertising for the film.",
+      "links": [
+        {
+          "phrase": "a photograph by Robert Frank",
+          "reference": "Art Institute of Chicago"
+        }
+      ]
+    },
+    {
+      "text": "Now try the artwork for Exile on Main St. in the Museum of Modern Art’s collection. Frank’s photograph became part of the collage on the 1972 album sleeve. A movie advertisement got a second career as a very small part of a record cover.",
+      "links": [
+        {
+          "phrase": "the artwork for Exile on Main St.",
+          "reference": "Museum of Modern Art"
+        }
+      ]
+    },
+    {
+      "text": "That’s one way to check the story. The footnote on Wikipedia’s page about the film offered another. It took readers to thirty photographs of Joan Crawford during filming."
+    },
+    {
+      "heading": "A word changes places",
+      "text": "On November 14, 2018, two sentences about the Stones went into the introduction to A Woman’s Face on Wikipedia. The first mentioned the advertising in Frank’s photograph. The second began “The image was used” and went on to name the album. Neither had a source.",
+      "links": [
+        {
+          "phrase": "two sentences about the Stones",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Six days later the second sentence got more specific about what made it onto the sleeve. One of the images of Crawford used to advertise the film “was later included in the album artwork.”",
+      "links": [
+        {
+          "phrase": "Six days later",
+          "reference": "diff=869861597"
+        }
+      ]
+    },
+    {
+      "text": "By January 2025 two words had traded places. The image “later was included in the album artwork.”",
+      "links": [
+        {
+          "phrase": "two words had traded places",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "In May, Vintage Everyday published its gallery of Crawford photographs. Before you get to the pictures, there’s a synopsis of the film, a little about the screenwriters and the Swedish film En kvinnas ansikte, and the story of the album sleeve.",
+      "links": [
+        {
+          "phrase": "its gallery of Crawford photographs",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "All three paragraphs match the introduction on Wikipedia word for word. You can even tell which version of the last sentence you’re reading. The giveaway is “later was included.”"
+    },
+    {
+      "text": "On August 15, 2026, the two sentences about the Stones moved out of the introduction into a section called Marketing. Two weeks later the gallery followed them there as a footnote.",
+      "links": [
+        {
+          "phrase": "the gallery followed them there",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "To find Crawford on the album, it helps to know which photograph to look for. To find Wikipedia in the gallery, you can stop before the first picture."
+    }
+  ]
+}

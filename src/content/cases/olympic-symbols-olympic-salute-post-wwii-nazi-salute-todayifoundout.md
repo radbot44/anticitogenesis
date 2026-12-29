@@ -9,7 +9,7 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 4.76
 pubDate: "2026-12-27"
 author: "Anticitogenesis Forensic Pipeline (Wave 29)"
-summary: "On November 3, 2007, an editor added an unsourced claim to Olympic symbols stating that the Olympic salute ceased after World War II due to its Nazi reference despite no official IOC statement. By August 7, 2012, the sentence carried {{Citation needed|date=July 2011}} ('Since the Second World War the greeting has fallen out of use because of the possibility of it being mistaken for the Nazi salute, although no official stance has been taken on the matter by the IOC'). Twenty-six hours later (August 8, 2012), Today I Found Out published a post built directly around that tagged claim while linking en.wikipedia.org/wiki/Olympic_symbols in 'Expand for References'. After editors deleted the uncited claim on Wikipedia, revid 800670556 (September 14, 2017) resurrected it citing Today I Found Out, where it remains live at HEAD."
+summary: "The Wikipedia comparison describes a salute that had “fallen out of use” and says the IOC took no official stance. Today I Found Out says it “fell out of favor” and had not been replaced. Hiskey’s references link to Olympic symbols, which later cited his article."
 ---
 
 ## Forensic Overview
@@ -29,7 +29,7 @@ MediaWiki revision diffs capture the exact state of `Olympic symbols` twenty-six
 
 ## Five Wikipedia Links in *Today I Found Out* (`T1`) and 2017 Resurrection (`T2`)
 
-On August 8, 2012 (`article:published_time: 2012-08-08T07:01:06+00:00`), Daven Hiskey published [The Official Olympic Salute Stopped Being Popularly Used After WWII Due to Strongly Resembling the "Heil Hitler" Salute](https://www.todayifoundout.com/index.php/2012/08/the-official-olympic-salute-stopped-being-popularly-used-after-wwii-due-to-strongly-resembling-the-heil-hitler-salute/), reproducing both the `"fallen out of use"` wording and the IOC non-replacement caveat:
+On August 8, 2012 (`article:published_time: 2012-08-08T07:01:06+00:00`), Daven Hiskey published [The Official Olympic Salute Stopped Being Popularly Used After WWII Due to Strongly Resembling the "Heil Hitler" Salute](https://www.todayifoundout.com/index.php/2012/08/the-official-olympic-salute-stopped-being-popularly-used-after-wwii-due-to-strongly-resembling-the-heil-hitler-salute/), using “fell out of favor” where Wikipedia says “fallen out of use.” Wikipedia mentions no official stance and Hiskey mentions no replacement:
 
 > *"As you might imagine, the Olympic salute fell out of favor after WWII. Despite this, the International Olympic Committee hasn't yet replaced it with a different salute,"*
 

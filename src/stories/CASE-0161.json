@@ -1,0 +1,79 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For about four hours in September 2006, the first Smashing Pumpkins gig was ten years late."
+    },
+    {
+      "text": "An editor working on the early history of the band had given Wikipedia a date, a venue and a very short list of performers. According to the new entry, Billy Corgan and James Iha played with a drum machine at a Polish bar called Chicago 21 on July 9, 1998.",
+      "links": [
+        {
+          "phrase": "a date, a venue",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Later that day a single digit changed and the show went back where it belonged, in 1988. Getting a footnote for the bar would take considerably longer.",
+      "links": [
+        {
+          "phrase": "a single digit changed",
+          "reference": "diff=75338412"
+        }
+      ]
+    },
+    {
+      "text": "By February 20, 2018, the account of the show ran to two sentences. The first gave the date and named “the Polish bar Chicago 21.” The second put Corgan on bass and Iha on guitar, with the drum machine bringing up the rear.",
+      "links": [
+        {
+          "phrase": "two sentences",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The second sentence had an excellent source. On the 25th anniversary of the show, the band had posted a recollection of who played what. The message didn’t say where they played."
+    },
+    {
+      "text": "Two days after that February revision, Ella Braidwood published “50 incredibly geeky facts about Smashing Pumpkins” in NME. One item neatly combined the two sentences. The date came first, then “a Polish bar called Chicago 21,” then Corgan on bass, Iha on guitar and the drum machine.",
+      "links": [
+        {
+          "phrase": "NME",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "heading": "The company they kept",
+      "text": "There are only so many ways of listing two musicians and a machine. For a sense of how closely the magazine follows Wikipedia, it helps to look at the other bands in the story."
+    },
+    {
+      "text": "Both accounts describe The Marked as a gothic rock band. Both pair The Cure with New Order as heavy influences. And both find room for a show by the Dan Reed Network and a disagreement between Corgan and D’arcy Wretzky over the band’s merits."
+    },
+    {
+      "text": "It’s quite a collection of shared details, though it can’t tell us exactly what Braidwood read. In April 2019 NME got the vacant spot at the end of the first sentence, just after “Chicago 21.”",
+      "links": [
+        {
+          "phrase": "the vacant spot",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "For the gig itself, we can get all the way to a street address without going through either account. The discography for the band’s Mashed Potatoes box set lists a recording from Chicago 21 Club on July 9, 1988. A report in Nadig Newspapers on efforts to save the building’s facade supplies the rest.",
+      "links": [
+        {
+          "phrase": "discography",
+          "reference": "MusicBrainz"
+        },
+        {
+          "phrase": "Nadig Newspapers",
+          "reference": "Nadig Newspapers"
+        }
+      ]
+    },
+    {
+      "text": "6020 West Belmont Avenue, Chicago."
+    }
+  ]
+}

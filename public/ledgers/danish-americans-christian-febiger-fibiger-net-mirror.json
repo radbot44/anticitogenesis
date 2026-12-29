@@ -65,12 +65,18 @@
     "review_id": "RT-WAVE14-20261220-06",
     "auditor_role": "Blind Red-Team Auditor 4",
     "reviewed_at": "2026-12-20T11:45:00Z",
-    "pre_t0_prior_art_found": false,
+    "pre_t0_prior_art_found": true,
     "earliest_prior_art_date": null,
-    "prior_art_citations": [],
+    "prior_art_citations": [
+      {
+        "title": "Appletons’ Cyclopædia of American Biography, Christian Febiger",
+        "url": "https://en.wikisource.org/wiki/Appletons%27_Cyclop%C3%A6dia_of_American_Biography/Febiger%2C_Christian",
+        "note": "The entry records his nickname and tenure as treasurer of Pennsylvania. It gives no basis for the city title."
+      }
+    ],
     "summary": "Cross-article revision bisection confirmed that the two-sentence Christian Febiger summary entered Christian Febiger unsourced on 2007-07-26 (revid=147273865), alongside a companion body sentence (revid=147281528) containing the geographical malapropism 'Treasurer for the Commonwealth of Philadelphia'. The archived fibiger.net page (Wayback 20080515063906, HTTP 200, stamped 'Updated 19 November 2007') explicitly lists 'References: Wikipedia' and reproduces 'Commonwealth of Philadelphia' verbatim. On 2011-01-21 (revid=409248351), an editor pasted Christian Febiger's 2007 lead onto Danish Americans while citing fibiger.net as its external source. Remains live at HEAD (oldid=1390332010)."
   },
-  "sha256_fingerprint": "e3553e9d3c74d75ab652b6a962f640803f9574c1fa08e8f96b4517645d71bc64",
+  "sha256_fingerprint": "dcc87649d3d7f91d22afe377ca981c7e4d64b352e3ae7827fdf2281da4246b34",
   "review_history": [
     {
       "date": "2026-12-29",

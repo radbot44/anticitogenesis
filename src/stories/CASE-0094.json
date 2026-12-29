@@ -1,0 +1,82 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "King Hrólf Kraki had twelve champions and a sword called Skofnung. One of the more remarkable things you could once learn about the sword on Wikipedia was how much of the king’s company he could carry with him in one hand."
+    },
+    {
+      "text": "All twelve."
+    },
+    {
+      "text": "They were there from the day the article began in June 2006. Skofnung, according to the new entry, was famous for its supernatural sharpness and hardness. It also held the spirits of the king’s twelve faithful berserker bodyguards.",
+      "links": [
+        {
+          "phrase": "the day the article began",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The sword has a long history in legend. So do the king’s champions. The difficulty comes in finding a passage in the sagas that puts the men inside the blade. The search through those accounts turned up none, and the writer of the Wikipedia entry supplied no directions."
+    },
+    {
+      "text": "For nearly nineteen years the description went without a footnote. By the time an editor found one, there were two books in English worth consulting."
+    },
+    {
+      "heading": "Start with the newer book",
+      "text": "On June 3, 2025, a Wikipedia editor replaced a request for a citation with a reference to Theresa Bane’s Encyclopedia of Mythological Objects, published in 2020.",
+      "links": [
+        {
+          "phrase": "replaced a request for a citation",
+          "step": "return"
+        },
+        {
+          "phrase": "Encyclopedia of Mythological Objects",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Here’s the part of Bane’s Skofnung entry that matters, as it appears in a searchable transcription. The book preview confirms the edition but doesn’t let us check the page number.",
+      "links": [
+        {
+          "phrase": "searchable transcription",
+          "reference": "searchable transcription"
+        }
+      ]
+    },
+    {
+      "text": "“imbued with the souls of the king’s 12 faithful berserker bodyguards.”"
+    },
+    {
+      "text": "Put that alongside Wikipedia in November 2018. Change “souls” to “spirits” and you can read straight through to the end without changing another word. Even the choice to write the number in figures is the same.",
+      "links": [
+        {
+          "phrase": "Wikipedia in November 2018",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Among the sources Bane lists is a book by Rocky Pendergrass called Mythological Swords. It appeared in 2015, nine years after Wikipedia’s entry. On page 64 the bodyguards are there again, this time with Wikipedia’s “spirits.”",
+      "links": [
+        {
+          "phrase": "Mythological Swords",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "That gives the story a possible route from one encyclopedia to the other. Bane lists other sources too, and the list can’t tell us which one supplied those particular words."
+    },
+    {
+      "text": "In September 2026 an editor removed the passage and its reference. We can follow the twelve men into two modern books and back to the first day of a Wikipedia article. We’re still looking for the moment in an old account of Skofnung when the sword acquires its company.",
+      "links": [
+        {
+          "phrase": "an editor removed the passage",
+          "reference": "In September 2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "You can change the credits on one of Roger Corman’s awards without disturbing the name of the prize, the year he won it or even the name of the film festival."
+    },
+    {
+      "text": "It takes two letters. Try giving him an award at Cannes. Now have it given to him by Cannes."
+    },
+    {
+      "text": "The second version is the one you’ll find in Variety’s obituary of the independent producer, published on May 12, 2024. Richard Natale and Tim Gray wrote that in 1998 Corman “received the first Producers Award ever presented by the Cannes Film Festival.”",
+      "links": [
+        {
+          "phrase": "Variety’s obituary",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "In Variety’s telling, the festival itself had given Corman a prize it had never awarded before."
+    },
+    {
+      "text": "A week before the obituary, Wikipedia’s biography had much the same news. Corman “won the first Producer’s Award ever given by the Cannes Film Festival.” Allow for an apostrophe and the difference between winning something and receiving it, and the accounts are very close. They even go on to list later honors in the same order.",
+      "links": [
+        {
+          "phrase": "Wikipedia’s biography",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Where Variety got the story is still an open question. The Wikipedia sentence had been there since April 30, 2011, without a reference. On May 15, 2024, an editor replaced a request for a citation with the Variety obituary and a question about whether the reporting might be circular.",
+      "links": [
+        {
+          "phrase": "since April 30, 2011",
+          "step": "origin"
+        },
+        {
+          "phrase": "replaced a request for a citation",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "heading": "An earlier byline",
+      "text": "There’s another place to look for this particular honor. It’s an essay by Pablo Kjolseth for Turner Classic Movies about The Fast and the Furious.",
+      "links": [
+        {
+          "phrase": "essay by Pablo Kjolseth",
+          "reference": "Turner Classic Movies essay"
+        }
+      ]
+    },
+    {
+      "text": "The date on it is October 22, 2007."
+    },
+    {
+      "text": "That puts the byline more than three years ahead of the Wikipedia edit. The text that turns up in the search index already has Corman getting a first producer’s award in 1998. It places the occasion at Cannes."
+    },
+    {
+      "text": "There are two reasons to be careful with that find. A date on a page can outlast any number of changes to the writing beneath it. We’re missing a copy saved before April 2011 that would let us see whether the award was in the essay then."
+    },
+    {
+      "text": "And even if we found those words in a copy from 2007, we’d still have to account for the extra job Wikipedia and Variety gave the festival. For that we could use a different piece of paper, the original announcement of the prize. We know whose name to look for after “presented to.” Who comes after “presented by”?"
+    }
+  ]
+}

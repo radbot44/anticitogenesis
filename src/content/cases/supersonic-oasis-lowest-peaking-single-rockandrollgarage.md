@@ -1,5 +1,5 @@
 ---
-title: "Why Is a Lars Ulrich Interview Cited for Oasis's UK Chart Rankings? A 92-Word Verbatim Paste with a Duplicated-Date Stitch"
+title: "Why a Lars Ulrich interview became a source for Oasis chart rankings"
 subtitle: "To pad a brief Metallica blurb in January 2019, Rock and Roll Garage pasted two unsourced paragraphs from Wikipedia's 'Supersonic' article—and is now cited twice on that very article"
 caseId: "CASE-0124"
 citoId: "CITO-10265"
@@ -9,12 +9,12 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 1.34
 pubDate: "2026-12-22"
 author: "Anticitogenesis Forensic Pipeline (Wave 18)"
-summary: "In September 2017, an unsourced edit to English Wikipedia's Supersonic (Oasis song) article updated an older 2009 fan ranking to call the track Oasis's 'second lowest-peaking single, after Half The World Away which peaked at 56,' followed by an unsourced comparison against three 2000s UK No. 1 singles. On January 18, 2019, Rock and Roll Garage appended two whole paragraphs (92 consecutive words) from Wikipedia's Supersonic article onto a short blurb about Metallica drummer Lars Ulrich—preserving a telltale back-to-back 'released on 11 April 1994' stitch—and in June 2022, Wikipedia cited that Lars Ulrich post back onto Supersonic, where it now supports two separate chart claims."
+summary: "The comparison from “Written” through “Idle” spans 105 words, including 76 from “The song was released” onward. The repeated April 11, 1994 release date marks the join in Rock and Roll Garage’s post about Lars Ulrich. In 2022 that post became a source for the chart comparison."
 ---
 
 ## Forensic Overview
 
-A classic diagnostic signature of circular reporting is **topical mismatch**: why would a heavy-metal blog post titled *"Lars Ulrich reveals which song makes all his friends get excited"* serve as English Wikipedia's inline authority for comparative UK Singles Chart rankings and cumulative sales milestones on `Supersonic (Oasis song)` (`pageid=1745206`)? Forensic inspection reveals that after quoting three sentences from a *Forbes* interview with Metallica's drummer, *Rock and Roll Garage* padded its word count by pasting two entire paragraphs—**92 consecutive words**—straight from English Wikipedia's `Supersonic (Oasis song)` article. Three and a half years later, a Wikipedia editor searching for the article's exact phrasing found the *Rock and Roll Garage* mirror and wired it back onto `Supersonic (Oasis song)` (**CASE-0124**), where `<ref name="Rock and Roll Garage">` currently anchors **two** separate sentences in live `HEAD` ([oldid=1390410584](https://en.wikipedia.org/w/index.php?oldid=1390410584)).
+A classic diagnostic signature of circular reporting is **topical mismatch**: why would a heavy-metal blog post titled *"Lars Ulrich reveals which song makes all his friends get excited"* serve as English Wikipedia's inline authority for comparative UK Singles Chart rankings and cumulative sales milestones on `Supersonic (Oasis song)` (`pageid=1745206`)? Forensic inspection reveals that after quoting three sentences from a *Forbes* interview with Metallica's drummer, *Rock and Roll Garage* followed the interview with material closely matching English Wikipedia's `Supersonic (Oasis song)` article. Three and a half years later, a Wikipedia editor cited the *Rock and Roll Garage* mirror on `Supersonic (Oasis song)` (**CASE-0124**), where `<ref name="Rock and Roll Garage">` currently anchors **two** separate sentences in live `HEAD` ([oldid=1390410584](https://en.wikipedia.org/w/index.php?oldid=1390410584)).
 
 ## Unsourced Genesis on Wikipedia (`2009`–`2017`)
 
@@ -27,7 +27,7 @@ Nine days before `T1`, at `T1-1d` ([oldid=877589774](https://en.wikipedia.org/w/
 
 > *"The song was released on 11 April 1994 and peaked at number 31 on the [[UK Singles Chart]], the band's second lowest-peaking single, after [[Half The World Away]] which peaked at 56. However, over time it has amassed sales of over 215,000, making it their 13th biggest selling single ever in the UK, even outselling their 2002 number one "[[The Hindu Times]]", and both of their 2005 number ones, "[[Lyla (song)|Lyla]]" and "[[The Importance of Being Idle]]"."*
 
-## The 92-Word Paste and Stitch Artifact (`T1`)
+## The repeated release date (`T1`)
 
 On January 18, 2019 UTC (`datePublished: 2019-01-18T00:37:31+00:00`, displayed on-page as `01/17/2019` local time), Rafael Polcaro published [Lars Ulrich reveals which song makes all his friends get excited](https://rockandrollgarage.com/lars-ulrich-reveals-which-song-makes-all-his-friends-get-excited/) on *Rock and Roll Garage*. Immediately below Ulrich's quote praising `"Supersonic"`, Polcaro concatenated Wikipedia's lead paragraph directly onto Wikipedia's *Release and rankings* paragraph without editing out the duplicated opening clause:
 

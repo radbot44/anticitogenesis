@@ -1,0 +1,67 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "January 9 comes up twice in a single sentence of Devanshi Srivastava’s account of Fatima Sheikh in The Indian Express. It’s the day people celebrate the educator’s birthday. It’s also there in parentheses after her name, paired with another ninth."
+    },
+    {
+      "text": "October 9, 1900."
+    },
+    {
+      "text": "That’s an unusually precise date of death to find in the middle of a sentence about how seldom Sheikh turns up in the written record. She worked alongside Savitribai Phule in the early years of education for girls in Pune. Historians trying to piece together her life have had very little to go on, even for the dates that usually come right after a person’s name."
+    },
+    {
+      "text": "For the first appearance of that October date on Wikipedia we have a day, an hour and even a minute."
+    },
+    {
+      "text": "At 03:08 UTC on September 22, 2022, someone filled in a blank in the box of biographical details on Sheikh’s page.",
+      "links": [
+        {
+          "phrase": "a blank in the box of biographical details",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“1900/10/09”"
+    },
+    {
+      "text": "The writer supplied no source. In the 207 earlier versions of the page, the search for that date came up empty. So did a search through historical studies, published correspondence of the Phules and earlier press accounts."
+    },
+    {
+      "heading": "The dates travel together",
+      "text": "By January 7, 2024, the opening line of the biography gave Sheikh’s lifespan as “9 January 1831 – 9 October 1900.” A few days later The Indian Express printed the same pair, putting the months first.",
+      "links": [
+        {
+          "phrase": "January 7, 2024",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "The Indian Express",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "January has an explanation in the newspaper itself. It’s an anniversary people observe. That tells us why a story about Sheikh might appear in January even with so little surviving evidence of when she was born. For October, the article identifies no contemporary notice of her death."
+    },
+    {
+      "text": "Editors removed both dates from Wikipedia. On January 12, 2025, a contributor put them both back, this time with a reference to Srivastava’s feature. The note accompanying the edit asked other contributors to leave the dates in place unless they reached agreement on the discussion page.",
+      "links": [
+        {
+          "phrase": "put them both back",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Two days later the dates and the citation came out again. This time the note ran to three words."
+    },
+    {
+      "text": "“Removing questionable dates.”"
+    },
+    {
+      "text": "The date we can be sure of is September 22, 2022. For October 9, 1900, we’re still looking for a death notice from Sheikh’s own time."
+    }
+  ]
+}

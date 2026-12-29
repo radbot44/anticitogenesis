@@ -1,0 +1,84 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For twelve days in 2010, there were two ways to fix the arithmetic in Wikipedia’s history of the World of Coca-Cola. You could move the Atlanta museum’s opening back a year. Or you could knock a year off its life."
+    },
+    {
+      "text": "Start with the company’s own history. The original museum opened in 1990. Its successor at Pemberton Place opened in 2007. Seventeen years apart, just as Wikipedia had it in 2009.",
+      "links": [
+        {
+          "phrase": "company’s own history",
+          "reference": "Coca-Cola Company’s historical timeline"
+        }
+      ]
+    },
+    {
+      "text": "On January 21, 2010, someone changed the opening year to 1991. The article still said the museum had stayed open for seventeen years until its replacement came along. That would take us to 2008.",
+      "links": [
+        {
+          "phrase": "changed the opening year",
+          "reference": "On January 21, 2010"
+        }
+      ]
+    },
+    {
+      "text": "On February 2 a second edit brought the arithmetic back into line. The opening year stayed at 1991. The seventeen became a sixteen. Neither change came with a source.",
+      "links": [
+        {
+          "phrase": "a second edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "In August 2012 Wikipedia summed up the original museum’s run in three short sentences. The first took you downtown to 55 Martin Luther King Jr Drive. The second gave you 1991 and sixteen years. The third counted the visitors, around nine million.",
+      "links": [
+        {
+          "phrase": "three short sentences",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "On August 28, Kaushik Patowary took readers on much the same tour for Amusing Planet. The middle sentence matches word for word. “It opened in 1991, and remained open for 16 years until it was replaced by the current location.”",
+      "links": [
+        {
+          "phrase": "Amusing Planet",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "A street address is going to look much the same wherever you find it. The paired mistakes are a much better clue to where that sentence came from. The travel blog lists Wikipedia among its sources."
+    },
+    {
+      "heading": "One address, two dates",
+      "text": "On February 7, 2017, Amusing Planet made its first appearance as a footnote on the museum’s Wikipedia page. It went right after the address. The next sentence already had 1990 back in place, with a reference to The New York Times.",
+      "links": [
+        {
+          "phrase": "first appearance as a footnote",
+          "reference": "the blog first appeared as a reference on February 7, 2017"
+        }
+      ]
+    },
+    {
+      "text": "Twenty-six minutes later an editor replaced the duration with an end year, 2007, and used the blog a second time, right after the sentence giving the dates.",
+      "links": [
+        {
+          "phrase": "used the blog a second time",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The two uses still sit close together in the November 2026 version. Follow the first to check the street and you’ll arrive at the right address. Follow the second to check the opening and you’ll arrive a year late.",
+      "links": [
+        {
+          "phrase": "November 2026 version",
+          "reference": "A later revision"
+        }
+      ]
+    }
+  ]
+}

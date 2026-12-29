@@ -1,0 +1,76 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On March 11, 2023, a Wikipedia editor found an unusually good match for a sentence that needed a source. So good that the editor added the reference and a warning about the possibility of circular reporting in the very same edit.",
+      "links": [
+        {
+          "phrase": "added the reference and a warning",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The sentence concerned the collapse of the Austrian bank Creditanstalt in 1931. The new source was a guide to the Vienna banking house from the Rothschild Archive."
+    },
+    {
+      "text": "If you were looking for a history of the banking crisis, you might well have been satisfied with the old source, a column from Buy and Hold. By 2023 the link was broken, but a copy survives. The difficulty comes at the point where the story turns from banking to antisemitism."
+    },
+    {
+      "text": "In March 2014 a contributor had described the crisis as “the ultimate propaganda victory” for Adolf Hitler and the Nazis. They used it, the entry said, to blame Jews for economic and social troubles in Germany and around the world. The Buy and Hold link accompanied the paragraph. The column says nothing about that use of the crisis.",
+      "links": [
+        {
+          "phrase": "March 2014",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "On Christmas Day that year, a rewrite of the passage turned the victory into an opportunity.",
+      "links": [
+        {
+          "phrase": "rewrite of the passage",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "heading": "Two uses of “major”",
+      "text": "Read the new sentence aloud and you may stumble a little on the repetition. A “major global banking crisis” provided a “major propaganda opportunity.” After the name of the Nazi Party comes a colon. The rest of the sentence begins “it allowed them” and ends with “German and international economic and social troubles.”"
+    },
+    {
+      "text": "Now look at the guide to the Rothschild Archive. The opening words differ. Both uses of “major” are there, and you can follow the sentence all the way from the colon to “troubles” without changing a word.",
+      "links": [
+        {
+          "phrase": "the guide to the Rothschild Archive",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "There’s a limit to how closely we can date that resemblance. On October 4, 2022, the Internet Archive saved a copy of the guide without the passage. In the copy it saved on February 2, 2023, the passage is there.",
+      "links": [
+        {
+          "phrase": "October 4, 2022",
+          "reference": "October 2022 capture"
+        },
+        {
+          "phrase": "February 2, 2023",
+          "reference": "by February 2023"
+        }
+      ]
+    },
+    {
+      "text": "We have a Wikipedia revision dated December 20, conveniently between those two dates. Inconveniently, we can’t say which side of December 20 the guide changed on.",
+      "links": [
+        {
+          "phrase": "Wikipedia revision dated December 20",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "By then Wikipedia had traded the colon and “it allowed them” for a comma and “allowing them.” The Christmas 2014 version is a closer match to the guide. That’s a good reason to take the editor’s warning seriously. Where the writer of the guide found those words is still an open question."
+    }
+  ]
+}

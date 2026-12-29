@@ -26,7 +26,7 @@ The claim that the NSA eventually lifted or withdrew the Furby ban originated un
 2. **September 2017 – April 17, 2020 (`T1-1d`, `oldid=951551988`)**: Editors flagged the trailing sentence with `{{Citation needed|date=September 2017}}`, where it remained unsourced for more than thirty-two months immediately preceding `T1`.
 3. **June 4, 2020 (`T1`, 5.08 years after `T0`)**: *Grunge* published `"The Real Reason The NSA Once Banned Furbies"`, fusing Wikipedia's unsourced Tiger Electronics assurances with the unsourced withdrawal sentence:
    > *"After several months and repeated assurances by Tiger Electronics that their product wasn't working for the Kremlin, the ban was lifted."*
-4. **October 21, 2022 (`T2`, `oldid=1117469694`, +870 days)**: A Wikipedia editor deleted `{{Citation needed|date=September 2017}}` and attached *Grunge* as the sole reference verifying `"The ban was eventually withdrawn."`
+4. **October 21, 2022 (`T2`, `oldid=1117469694`, +869 days)**: A Wikipedia editor deleted `{{Citation needed|date=September 2017}}` and attached *Grunge* as the sole reference verifying `"The ban was eventually withdrawn."`
 
 ## Red-Team Prior-Art Verification
 

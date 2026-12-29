@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "All That’s Interesting offers two ways to find out how long it took to build the Hohenzollern Castle you can visit today. You can read a photo caption in its illustrated tour of the German castle. Or you can follow a link in the feature to the castle’s own history.",
+      "links": [
+        {
+          "phrase": "illustrated tour",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Allow yourself an extra four years if you go by the caption."
+    },
+    {
+      "text": "Both accounts end in 1867. The castle dates construction to 1850, the year the cornerstone was laid. The caption starts in 1846."
+    },
+    {
+      "text": "That’s a good year to know if you’re interested in how a Prussian king came to build a third castle on the site of two earlier ones. The agreement to rebuild dates to 1846. So do the plans of the architect, Friedrich August Stüler. The caption counts the years between the plans and the cornerstone as time spent building the castle."
+    },
+    {
+      "text": "There’s a place where you can find precisely that way of counting the years, followed by an explanation of why the king went to the trouble."
+    },
+    {
+      "heading": "A request in the middle of a sentence",
+      "text": "On June 28, 2015, a Wikipedia editor joined two sentences in the introduction to Hohenzollern Castle. A description that had appeared further down the article as early as 2007 now did a lot of work up front. The castle “was built between 1846 and 1867 as a family memorial.”",
+      "links": [
+        {
+          "phrase": "joined two sentences",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The editor who put those words together also asked for a citation. The request went immediately after “memorial,” just before the name of King Frederick William IV of Prussia."
+    },
+    {
+      "text": "By January 2021 the king had acquired an introduction of his own, “Hohenzollern scion.” The request was still there.",
+      "links": [
+        {
+          "phrase": "January 2021",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Two months later All That’s Interesting ran its feature. Read the caption from “was built” to “family memorial” and you have Wikipedia’s words in order, early start and all. In the accompanying account of the king, there’s “Hohenzollern scion” again."
+    },
+    {
+      "text": "The castle’s history calls the place the family’s ancestral seat. It offers neither of those turns of phrase. German guidebooks do have an excellent word for what the king built, though. Familiendenkmal translates neatly as “family memorial.”"
+    },
+    {
+      "text": "Herbert Gers’s guide to the castle was already in its fifth edition in 1984. The older accounts make a good case for the memorial. They date the building work to 1850."
+    },
+    {
+      "text": "On August 8, 2022, a contributor replaced the request with a link to the illustrated tour. Of the two histories available to a reader of that feature, Wikipedia had acquired a reference to the one that sounded just like itself, right down to those four years.",
+      "links": [
+        {
+          "phrase": "replaced the request",
+          "step": "return"
+        }
+      ]
+    }
+  ]
+}

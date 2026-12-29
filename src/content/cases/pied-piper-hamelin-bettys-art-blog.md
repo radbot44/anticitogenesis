@@ -14,7 +14,7 @@ summary: "Written unsourced in August 2003 ('It features the colorfull figure of
 
 ## Forensic Overview
 
-Spanning **17.44 years** from unsourced insertion (`T0`) to external echo (`T1`) and **21.60 years** from `T0` to circular attachment (`T2`), **CASE-0013 (`Pied Piper of Hamelin`)** demonstrates what happens when an editor searches Google in quotes to clear a `{{Failed verification}}` banner without reading two sentences above the match.
+Spanning **17.44 years** from unsourced insertion (`T0`) to external echo (`T1`) and **21.60 years** from `T0` to circular attachment (`T2`), **CASE-0013 (`Pied Piper of Hamelin`)** documents the citation of a blog that explicitly relied on internet research.
 
 ## Step-by-Step Chain of Custody
 
@@ -23,8 +23,8 @@ Spanning **17.44 years** from unsourced insertion (`T0`) to external echo (`T1`)
    Years later, a German Marktkirche parish URL was retrofitted onto the paragraph—until a July 2024 verification audit noticed the parish webpage never mentioned `"children dressed in white"` and tagged the sentence `{{Failed verification|date=July 2024}}`.
 2. **February 6, 2021 (`T1`, 17.44 years after `T0`)**: On the personal illustration portfolio *Betty's Art* (`guobetty.com`), an artist posted a Pied Piper painting accompanied by **123 consecutive words** copied virtually character-for-character from `oldid=1001659032` (preserving the American spelling `"colorful"` then active on Wikipedia and hyperlinking `en.wikipedia.org/wiki/Pied_Piper_of_Hamelin` further down the page), candidly prefaced by:
    > *"According to my research from the internet, the earliest mention of the story seems to have been on a stained-glass window placed in the Church of Hamelin c. 1300. The window was destroyed in 1660 but based on the surviving descriptions, a modern reconstruction of the window has been created by historian Hans Dobbertin. It features the colorful figure of the Pied Piper and several figures of children dressed in white."*
-3. **April 4, 2025 (`T2`, `oldid=1283856885`, +1,518 days)**: To clear `{{Failed verification|date=July 2024}}`, an editor replaced the German church link and warning banner with `guobetty.com/blog/2021/2/6/pied-piper-of-hamelin`, which [gave way to a monograph](https://en.wikipedia.org/w/index.php?diff=1391540060) in December 2026.
+3. **April 4, 2025 (`T2`, `oldid=1283856885`, +1,518 days)**: [The preceding revision](https://en.wikipedia.org/w/index.php?diff=1283856848&oldid=prev) removed the failed-verification warning and inserted a malformed blog reference. Nineteen seconds later revision 1283856885 repaired the footnote, which [gave way to a monograph](https://en.wikipedia.org/w/index.php?diff=1391540060) in December 2026.
 
 ## Red-Team Prior-Art Verification
 
-Dobbertin's 1970 graphic reconstruction (*Quellensammlung zur Hamelner Rattenfängersage*, Göttingen, 1970—executed in stained glass for Hamelin's Marktkirche St. Nicolai by Klaus Zimmer in 1984) genuinely depicts a colorful Piper and small white-clad figures, making the underlying visual description true (`CIRCULAR_TEXTUAL_ECHO`) while its current Wikipedia footnote is 100% circular. Replacing `guobetty.com` with Dobbertin (1970) resolves the loop cleanly.
+Dobbertin's 1970 graphic reconstruction (*Quellensammlung zur Hamelner Rattenfängersage*, Göttingen, 1970—executed in stained glass for Hamelin's Marktkirche St. Nicolai by Klaus Zimmer in 1984) genuinely depicts a colorful Piper and small white-clad figures, making the underlying visual description true (`CIRCULAR_TEXTUAL_ECHO`). The December 2026 replacement directs readers to Dobbertin’s reconstruction.

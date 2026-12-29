@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Buddy Holly and the Crickets played their last shows in the same room, more than half a century apart."
+    },
+    {
+      "text": "For the Crickets it was the finale of the Winter Dance Party on February 6, 2016, at the Surf Ballroom in Clear Lake, Iowa. The billing that night was The Crickets & Buddies."
+    },
+    {
+      "text": "A week later somebody made a change to the band’s Wikipedia article and left a two-word note about the edit."
+    },
+    {
+      "text": "“band finishes”"
+    },
+    {
+      "text": "The new paragraph gave the date and venue, listed Sonny Curtis, Glen D. Hardin and Albert Lee among the returning musicians and ended with a piece of news about the drummer, Jerry Allison.",
+      "links": [
+        {
+          "phrase": "new paragraph",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“After the show J.I. Allison announced that it was the group's final performance.”"
+    },
+    {
+      "text": "There was no reference for the announcement. A search of newspapers for the week between the show and the edit came up empty. The group never played together again, so it’s easy enough now to call Clear Lake their last show. Did Allison announce it that night?"
+    },
+    {
+      "heading": "Two last shows in one sentence",
+      "text": "By May 29, 2021, someone had added a few words to the paragraph. The Surf Ballroom, readers learned, was also “the site of Holly’s last performance.” The news about Allison still stood at the end, still without a source.",
+      "links": [
+        {
+          "phrase": "May 29, 2021",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Two days later Chris Littlechild published a story in Grunge about what the Beatles owed to Buddy Holly’s band. In a single sentence he got in the February date, the Iowa town, the detail about Holly’s last show, the billing as The Crickets & Buddies and the account of what happened afterward.",
+      "links": [
+        {
+          "phrase": "Grunge",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The sentence has two sets of parentheses. The first fits Holly’s last show into the story of the Crickets’ own. The second comes just after the words “Allison confirmed afterward.”"
+    },
+    {
+      "text": "“(via Live About).”"
+    },
+    {
+      "text": "There’s no firm date for that intermediate account. We can see the resemblance to the expanded Wikipedia paragraph, right down to the aside about Holly. We can’t tell from the credit when LiveAbout got the story or from whom."
+    },
+    {
+      "text": "Allison died in August 2022. The following month an editor added Littlechild’s story to the band’s page. The footnote went just after “final performance.”",
+      "links": [
+        {
+          "phrase": "added Littlechild’s story",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A concert listing will take us as far as the show. For the few words about what happened after it, we’re still looking for a recording of the drummer or an account from someone who heard him."
+    }
+  ]
+}

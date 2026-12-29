@@ -1,0 +1,73 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In a list of ten movie-set tragedies, the heading for the eighth entry reads a little oddly."
+    },
+    {
+      "text": "“8. Top Gun Wikipedia”"
+    },
+    {
+      "text": "The entry names the pilot, Art Scholl. Scholl was 53, an aerobatic flier hired to do camera work in the air for Top Gun. He died on September 16, 1985, when his plane went into the Pacific off the California coast."
+    },
+    {
+      "text": "The list appeared on Listverse on December 7, 2007. That extra word beside the film’s title is a link. Try to guess where it goes."
+    },
+    {
+      "text": "The obvious destination would be an article about the movie. Instead, the link beside Top Gun takes readers to Wikipedia’s biography of Art Scholl.",
+      "links": [
+        {
+          "phrase": "the link beside Top Gun",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "heading": "One word about the spin",
+      "text": "When the biography began in July 2005, it described how Scholl’s camera plane, a Pitts S-2, failed to recover from an “inverted spin.” The page gave no source for the description.",
+      "links": [
+        {
+          "phrase": "the biography began",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By November 14, 2007, the spin had acquired another word. It was now an “inverted flat spin.” The entry went on to say that the exact cause of the crash remained unknown. There were still no references for either statement.",
+      "links": [
+        {
+          "phrase": "November 14, 2007",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Twenty-three days later, Listverse described a flat spin that Scholl was to film with an onboard camera. The account follows his Pitts S-2 into the Pacific and ends its description of the crash on the same note of uncertainty about the cause."
+    },
+    {
+      "text": "Seven years later a Wikipedia editor drew attention to how few sources the pilot’s biography offered. Within hours, on January 8, 2015, another editor added Listverse to the account of the crash. Later edits brought the footnote up to the opening sentence.",
+      "links": [
+        {
+          "phrase": "added Listverse to the account of the crash",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A reader wanting to know what happened to Scholl could now make the round trip without ever visiting the page for the movie."
+    },
+    {
+      "heading": "Two days after the flight",
+      "text": "There’s another way to read about the accident. The Los Angeles Times of September 18, 1985, carried the news of Scholl’s death. Contemporary reports put the crash off Carlsbad and identify the aircraft as a Pitts S-2A.",
+      "links": [
+        {
+          "phrase": "Los Angeles Times of September 18, 1985",
+          "reference": "Los Angeles Times"
+        }
+      ]
+    },
+    {
+      "text": "That reporting gives us a place, a plane and a film shoot nearly twenty years before the Wikipedia biography began. For the details of the spin, the biography and the list still have a problem. Each offers the other as a place to look."
+    }
+  ]
+}

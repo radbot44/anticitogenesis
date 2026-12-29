@@ -1,7 +1,7 @@
 {
   "CASE-0001": {
     "headline": "Who coined “vegan straight edge”? Ask the man who read it on Wikipedia",
-    "teaser": "Patrick “Rat” Poole remembered seeing his name beside the phrase online. Wikipedia later cited his interview for a date he never gave.",
+    "teaser": "Patrick “Rat” Poole asked Sean Muttaqi several times who came up with “vegan straight edge.” Wikipedia cited Poole’s answer for a date he never gave.",
     "subject": "Music",
     "pattern": "Origins",
     "collections": [
@@ -9,20 +9,20 @@
     ]
   },
   "CASE-0002": {
-    "headline": "The Lebanese village with two origin stories",
-    "teaser": "The961 already knew Kfar Hounah meant “village of young siblings.” Then a spelling from Wikipedia appeared in a second article, and the village entry cited it.",
+    "headline": "The two spellings behind Kfar Hounah’s young brothers",
+    "teaser": "The961 explained the name of a Lebanese village twice. Between its two stories, a new Wikipedia page gave the young brothers of Kfar Hounah a Phoenician connection.",
     "subject": "Places",
     "pattern": "Translation"
   },
   "CASE-0003": {
     "headline": "How a spelling fix turned a city into a group of hunters",
-    "teaser": "A Wikipedia edit changed “Gow” to “Gao,” the name of the Songhai capital. Two years later, Historic Mysteries described the “Gao” hunting on the Niger. That story became the footnote.",
+    "teaser": "Gao belongs on a map of the Songhai Empire. How did it get into a sentence about hunting hippos? The first clue is a pair of much easier spelling mistakes.",
     "subject": "History",
     "pattern": "Names & identities"
   },
   "CASE-0004": {
     "headline": "When did the McChicken lose its kick?",
-    "teaser": "Wikipedia dated a milder patty to the year McDonald’s dropped “Cajun” from the name. Chowhound gave 2001 for the name change. The recipe is another question.",
+    "teaser": "A single digit moved two events in Wikipedia’s account of the McChicken forward a year. To see how much of the story Chowhound could settle, try stopping at the comma.",
     "subject": "Food",
     "pattern": "Dates",
     "collections": [
@@ -31,19 +31,19 @@
   },
   "CASE-0005": {
     "headline": "Did Tim Burton quit Stay Tuned to make Batman Returns?",
-    "teaser": "To leave a movie, first you have to take the job. The retrospective cited on Wikipedia describes an invitation that went nowhere.",
+    "teaser": "To leave a movie, first you have to take the job. Den of Geek describes what Tim Burton said when Morgan Creek invited him to direct Stay Tuned.",
     "subject": "Film & TV",
     "pattern": "Attribution"
   },
   "CASE-0006": {
     "headline": "How a book about witchcraft moved back 36 years",
-    "teaser": "Wikipedia dated the Malleus Maleficarum to 1486. The story later cited for that passage gave 1450 for both the book and the idea of an organized witch cult.",
+    "teaser": "Look up the Malleus Maleficarum in Wikipedia’s history of the witch-cult hypothesis. The footnote offers a different year for the book, and a surprising use for the same date.",
     "subject": "History",
     "pattern": "Dates"
   },
   "CASE-0007": {
     "headline": "How many theaters showed films made for Black audiences?",
-    "teaser": "The estimate of 1,100 theaters is plausible. The bigger clue is a 17-word sentence that traveled intact from Wikipedia to a film feature and back.",
+    "teaser": "An ad for The Homesteader gives us one theater. Wikipedia put the figure as high as 1,100 for race films at their peak. Messy Nessy Chic agreed, right down to the comma.",
     "subject": "Film & TV",
     "pattern": "Numbers",
     "collections": [
@@ -51,8 +51,8 @@
     ]
   },
   "CASE-0008": {
-    "headline": "The portrait credit that became a magazine citation",
-    "teaser": "A photograph of Hermann von Teschenberg led readers back to Wikipedia. Five years later his biography cited the feature for a detail its caption never mentioned.",
+    "headline": "Two portraits of Hermann von Teschenberg and a missing magazine",
+    "teaser": "A gown in one portrait, a suit in the other. Follow the picture credit in Messy Nessy Chic to Wikipedia, then follow the biography’s footnote back. Watch what happens to the last four words of a sentence.",
     "subject": "People",
     "pattern": "Attribution",
     "collections": [
@@ -61,13 +61,13 @@
   },
   "CASE-0009": {
     "headline": "Eight tatami mats went in. Out came 144 square feet.",
-    "teaser": "A translation of the Hosono House recording story left three clues, from the room’s dimensions to a lowercase letter. Eleven years later, all three turned up in Far Out.",
+    "teaser": "A translation of the Hosono House recording story left three clues, from the size of the bedroom to a lowercase letter. Eleven years later, all three turned up in Far Out.",
     "subject": "Music",
     "pattern": "Translation"
   },
   "CASE-0010": {
     "headline": "The Bond who slipped two centuries into the past",
-    "teaser": "James Bond really did share a motto with Sir Thomas Bond. The 17th-century baronet ended up with a footnote that placed him in the 15th century.",
+    "teaser": "Far Out went looking for the source of a James Bond film title. Its answer gives Sir Thomas Bond a familiar job description and a very surprising date.",
     "subject": "Film & TV",
     "pattern": "Dates",
     "collections": [
@@ -75,8 +75,8 @@
     ]
   },
   "CASE-0011": {
-    "headline": "Who put quotation marks around Fouad Chehab’s words?",
-    "teaser": "A summary of the Lebanese president’s remarks became a direct quote in 2005. A profile repeated much of the paragraph and eventually became Wikipedia’s source for his exact words.",
+    "headline": "The extra word inside Fouad Chehab’s quotation marks",
+    "teaser": "In a sentence about Lebanon’s new president, one small word moved inside the quotation. Years later, The961 gave readers the whole declaration. Where was the speech?",
     "subject": "History",
     "pattern": "Quotation",
     "collections": [
@@ -84,8 +84,8 @@
     ]
   },
   "CASE-0012": {
-    "headline": "Did Tom Selleck turn down Baywatch to escape his sex symbol image?",
-    "teaser": "Mental Floss says Selleck passed on the role that went to David Hasselhoff. The footnote landed after a sentence that also explained why.",
+    "headline": "Why did Tom Selleck reportedly pass on Baywatch?",
+    "teaser": "Mental Floss tells the Baywatch casting story in fourteen words. Compare them with the two sentences that shared a footnote in Tom Selleck’s biography.",
     "subject": "Film & TV",
     "pattern": "Attribution",
     "collections": [
@@ -93,14 +93,14 @@
     ]
   },
   "CASE-0013": {
-    "headline": "The Pied Piper led readers all the way back to Wikipedia",
-    "teaser": "An artist’s blog described a lost stained-glass window in words that had appeared on Wikipedia years earlier. The blog eventually became the reference for that very description.",
+    "headline": "The Pied Piper and the children dressed in white",
+    "teaser": "A church website couldn’t tell Wikipedia what the children wore in a reconstruction of Hamelin’s lost window. An artist’s blog could, down to the last word.",
     "subject": "Culture",
     "pattern": "Wording"
   },
   "CASE-0014": {
     "headline": "The runaway train with an “operating handle”",
-    "teaser": "A literal translation from Japanese left a clue in the story of the 1949 Mitaka crash. Tokyo Weekender repeated 19 words in a row before Wikipedia cited the magazine.",
+    "teaser": "A peculiar turn of English links two accounts of the 1949 crash at Mitaka Station. Tokyo Weekender and Wikipedia also squeezed five years of court decisions into one.",
     "subject": "History",
     "pattern": "Translation",
     "collections": [
@@ -109,19 +109,19 @@
   },
   "CASE-0015": {
     "headline": "Did ten million people vote for one Japanese song?",
-    "teaser": "Hibari Misora’s song won with 437,518 votes. The larger number came from a TV title. In a later retelling, the giveaway was the very same YouTube link.",
+    "teaser": "Hibari Misora won an NHK poll by just 5,173 votes. Wikipedia called her single “the greatest Japanese song of all time.” A clue to that honor lies in a YouTube link.",
     "subject": "Music",
     "pattern": "Numbers"
   },
   "CASE-0016": {
-    "headline": "The castle that got a four-year head start",
-    "teaser": "Plans for Hohenzollern Castle date to 1846. Construction began in 1850. A feature that linked to the castle’s own website followed Wikipedia in starting the clock early.",
+    "headline": "Hohenzollern Castle’s four-year head start",
+    "teaser": "An illustrated tour of Hohenzollern Castle links to the castle’s own history. Compare the date in the photo caption with the one the castle gives for the start of construction.",
     "subject": "Places",
     "pattern": "Dates"
   },
   "CASE-0017": {
-    "headline": "A stray link followed Lou Gramm to the Highlander sequel",
-    "teaser": "The Foreigner singer really did record “One Dream.” What gives the source trail away is a Las Vegas Sun link that belonged to the sentence next door.",
+    "headline": "The stray newspaper link in Lou Gramm’s biography",
+    "teaser": "Track two on the Highlander II soundtrack settles Lou Gramm’s credit. To see how Grunge came to vouch for it on Wikipedia, skip ahead to a different album.",
     "subject": "Music",
     "pattern": "Attribution",
     "collections": [
@@ -129,14 +129,14 @@
     ]
   },
   "CASE-0018": {
-    "headline": "An SNL host, Elvis Costello and a sentence missing a few words",
-    "teaser": "Miskel Spillman won a contest to host Saturday Night Live. The way Wikipedia introduced her resurfaced in a recap of “Radio Radio,” alongside an awkward gap in the prose.",
+    "headline": "The two words missing from a story about “Radio Radio”",
+    "teaser": "Elvis Costello played Saturday Night Live on the night a contest winner hosted. The A.V. Club and Wikipedia introduced her almost exactly alike. Then the grammar gave way.",
     "subject": "Music",
     "pattern": "Wording"
   },
   "CASE-0019": {
-    "headline": "Did Jack White play the saw on an Upholsterers record?",
-    "teaser": "A Wikipedia edit swapped the musicians’ roles. A second edit put their names back but left Jack White holding a worm gear saw. The record sleeve credits Brian Muldoon.",
+    "headline": "How a Wikipedia edit gave Jack White a worm gear saw",
+    "teaser": "On an Upholsterers single, a power tool gets a credit of its own. Try fixing a mix-up in the band’s lineup and see if you give it to the same musician Far Out did.",
     "subject": "Music",
     "pattern": "Attribution",
     "collections": [
@@ -146,7 +146,7 @@
   },
   "CASE-0020": {
     "headline": "Did Steve Vai record a whole Ozzy Osbourne album?",
-    "teaser": "Vai helped write one song on Ozzmosis. Follow the story of some supposedly replaced guitar parts as it grows into a claim about the entire album.",
+    "teaser": "On Ozzmosis, Steve Vai has a writing credit and Zakk Wylde plays guitar. One eight-word sentence on Wikipedia offered a story about what happened in the studio.",
     "subject": "Music",
     "pattern": "Attribution",
     "collections": [
@@ -155,7 +155,7 @@
   },
   "CASE-0021": {
     "headline": "Who called Andy Fletcher Depeche Mode’s “tiebreaker”?",
-    "teaser": "An obituary repeated a pair of descriptions that had sat in quotation marks for years. When someone asked for a source on Wikipedia, the obituary filled the gap in 81 seconds.",
+    "teaser": "For years, two descriptions of Andy Fletcher sat inside quotation marks on Wikipedia. When someone finally asked for a source, the answer took 81 seconds.",
     "subject": "Music",
     "pattern": "Quotation",
     "collections": [
@@ -163,8 +163,8 @@
     ]
   },
   "CASE-0022": {
-    "headline": "Where did John Mellencamp’s 12,000 sales come from?",
-    "teaser": "An oddly precise figure for his debut album traveled with a story about his German surname. Sixteen years after the number appeared on Wikipedia, it acquired a footnote.",
+    "headline": "Did John Mellencamp’s debut sell 12,000 copies?",
+    "teaser": "A clue to the sales of Chestnut Street Incident turns up a few words before the number. For twelve days on Wikipedia, Mellencamp had a “bumpy Dutch name.”",
     "subject": "Music",
     "pattern": "Numbers",
     "collections": [
@@ -173,19 +173,19 @@
   },
   "CASE-0023": {
     "headline": "Which bun leaves more crumbs?",
-    "teaser": "Wikipedia compared Japanese melonpan with Hong Kong pineapple buns. Fifteen years later a food writer covered the same ground, right down to how the crust flakes.",
+    "teaser": "A Wikipedia editor offered some advice on handling a Hong Kong pineapple bun. Fifteen years later, Tasting Table compared it with Japanese melonpan. Follow the crumbs from crust to center.",
     "subject": "Food",
     "pattern": "Wording"
   },
   "CASE-0024": {
     "headline": "The Wikipedia editor who saw a circular citation coming",
-    "teaser": "A warning on the history of Esperanto in Fascist Italy asked for a printed source to prevent a loop. Three years later, a link to an online article took its place.",
+    "teaser": "A warning on the history of Esperanto in Fascist Italy asked for a printed source. Three years later, two references took its place. What did either say about the sound of Italian?",
     "subject": "History",
     "pattern": "Attribution"
   },
   "CASE-0025": {
     "headline": "Was the red cross at Burning Man a memorial?",
-    "teaser": "A festivalgoer photographed a cross in the Nevada desert. By the time the story returned to Wikipedia, the festival itself had put it there to honor Zdzisław Beksiński.",
+    "teaser": "Wikipedia said a cross was installed for Burning Man. In TheCollector’s account of the artist Zdzisław Beksiński, the festival itself put it there.",
     "subject": "Culture",
     "pattern": "Attribution",
     "collections": [
@@ -194,7 +194,7 @@
   },
   "CASE-0026": {
     "headline": "The mechanical writer with 80 missing cams",
-    "teaser": "An 18th-century writing machine has three sets of 40 cams. A simpler count of 40 traveled from a hobbyist’s page to Wikipedia and on to a magazine.",
+    "teaser": "A mechanical boy from 1774 writes with a quill and real ink. To trace a curious count of the parts that guided his pen, look for the missing letter in Charles Babbage’s name.",
     "subject": "Technology",
     "pattern": "Numbers",
     "collections": [
@@ -202,20 +202,20 @@
     ]
   },
   "CASE-0027": {
-    "headline": "The two Wikipedia entries behind a paragraph about Japan’s crown prince",
-    "teaser": "A story about the 1923 attack on Hirohito echoes a description of the incident and a passage from the attacker’s biography. Wikipedia later cited the story on its page about the attack.",
+    "headline": "The six words that followed Daisuke Nanba through three spellings",
+    "teaser": "Tokyo Weekender spelled the name of Hirohito’s attacker two ways in one paragraph. A phrase about his trial had survived intact since Wikipedia called him Namba.",
     "subject": "History",
     "pattern": "Wording"
   },
   "CASE-0028": {
     "headline": "Why do Japanese fare dodgers “ride the pipe”?",
-    "teaser": "A metal tip at each end of a pipe made a good joke about paying only at the ends of a train ride. As the story circulated in English, the Japanese wordplay got harder to hear.",
+    "teaser": "A metal tip at each end of a pipe made a good joke about paying only at the ends of a train ride. In English, the punch line got smaller with each telling.",
     "subject": "Culture",
     "pattern": "Translation"
   },
   "CASE-0029": {
     "headline": "Why did Walt Disney stop voicing Mickey Mouse?",
-    "teaser": "An old DVD commentary discusses Disney’s falsetto. The footnote on Wikipedia leads through two websites and back to a familiar account of what happened to his voice.",
+    "teaser": "An old DVD commentary discusses Disney’s falsetto. The footnote on Wikipedia leads through two websites and past a curious detour in a list of the men who voiced Mickey.",
     "subject": "Film & TV",
     "pattern": "Attribution",
     "collections": [
@@ -224,7 +224,7 @@
   },
   "CASE-0030": {
     "headline": "Who suggested the name The Temptations?",
-    "teaser": "Otis Williams remembered the conversation outside Motown. Two job titles in a later account lead back to Wikipedia, which cited that account just three days after publication.",
+    "teaser": "Otis Williams remembered the conversation outside Motown. In two later accounts, the introductions to Billy Mitchell and Mickey Stevenson match word for word. Then the guest lists part company.",
     "subject": "Music",
     "pattern": "Origins",
     "collections": [
@@ -233,7 +233,7 @@
   },
   "CASE-0031": {
     "headline": "Before the bunny, a box called Mr. Nesquik",
-    "teaser": "A cartoon box sold cocoa in Italy. After Wikipedia gave the mascot two different names, a story echoing its tour of four countries helped settle the spelling.",
+    "teaser": "An Italian cocoa mascot spent seven years with one name in a Wikipedia heading and another in the very next line. Mashed offered a third.",
     "subject": "Food",
     "pattern": "Names & identities",
     "collections": [
@@ -242,7 +242,7 @@
   },
   "CASE-0032": {
     "headline": "Did the NSA ever let Furbies back in?",
-    "teaser": "A 1999 warning told staff to keep the talkative toys out of secure spaces. Wikipedia later said the ban was lifted. The story it cited offered no notice lifting it.",
+    "teaser": "A 1999 warning told staff to keep the talkative toys out of secure spaces. Sixteen years later, five words on Wikipedia gave the ban an ending.",
     "subject": "Technology",
     "pattern": "Dates",
     "collections": [
@@ -251,7 +251,7 @@
   },
   "CASE-0033": {
     "headline": "How a coffeehouse changed hands in Bowling for Soup’s biography",
-    "teaser": "Wikipedia first gave guitarist Chris Burney a coffeehouse in Wichita Falls. An edit transferred it to his family. A magazine repeated that version, right down to the name of his old band.",
+    "teaser": "American Songwriter called The Refuge a family coffee shop. The earliest explanation for giving it to guitarist Chris Burney’s family is a guess about his age.",
     "subject": "Music",
     "pattern": "Attribution",
     "collections": [
@@ -259,8 +259,8 @@
     ]
   },
   "CASE-0034": {
-    "headline": "When did Go-Tarts disappear from the breakfast aisle?",
-    "teaser": "Kellogg’s turned Pop-Tarts into narrow, individually wrapped bars in 2006. A Wikipedia edit gave them just two years on the market. Nearly 16 years later, that date resurfaced on Mashed.",
+    "headline": "The missing ingredient in the story of Go-Tarts",
+    "teaser": "Mashed and Wikipedia agreed on the year Kellogg’s pulled Go-Tarts. A Wikipedia editor looking for the reason ran into trouble four words beyond the date.",
     "subject": "Food",
     "pattern": "Dates",
     "collections": [
@@ -268,20 +268,20 @@
     ]
   },
   "CASE-0035": {
-    "headline": "How a food technician became an engineer in the YOGTZE mystery",
-    "teaser": "German accounts give Günther Stoll’s trade as Lebensmitteltechniker. One English translation followed him from Wikipedia into a feature on the case and back again.",
+    "headline": "The other word puzzle in the YOGTZE case",
+    "teaser": "Historic Mysteries looked for a clue to six mysterious letters in Günther Stoll’s occupation. The puzzle in Wikipedia’s account of the case begins with the German word for his trade.",
     "subject": "People",
     "pattern": "Translation"
   },
   "CASE-0036": {
-    "headline": "Was Carver Langston once two neighborhoods too small to stand alone?",
-    "teaser": "Two housing complexes face each other across Maryland Avenue in Washington, DC. A story about why the areas share a name traveled from Wikipedia to Mental Floss and back.",
+    "headline": "Were Carver and Langston too small to have names of their own?",
+    "teaser": "Look for a stray word in Wikipedia’s history of a Washington, DC, neighborhood. Mental Floss leaves it out. On Maryland Avenue, you can find it on both sides of the street.",
     "subject": "Places",
     "pattern": "Origins"
   },
   "CASE-0037": {
-    "headline": "A trail of mummies leads from Venezuela to Wikipedia and back",
-    "teaser": "A feature on Dr. Gottfried Knoche followed his English biography through seven passages in order. Even the credit for a picture came along for the ride.",
+    "headline": "How a portrait led back to Dr. Knoche’s mummies",
+    "teaser": "Historic Mysteries followed a German doctor in Venezuela from a cholera epidemic to a mausoleum guarded by dogs. One clue to the route lies in the credit for his portrait.",
     "subject": "History",
     "pattern": "Wording",
     "collections": [
@@ -290,7 +290,7 @@
   },
   "CASE-0038": {
     "headline": "Who called a Japanese warlord the “Beggar Prince”?",
-    "teaser": "The nickname appeared in historical fiction and on Wikipedia. When a reader asked who used it, the answer came from a magazine that had put the name in its headline.",
+    "teaser": "Mōri Motonari acquired an English nickname in two edits 49 seconds apart. Eight years later it was in a Tokyo Weekender headline. Finding someone who used it in his lifetime proved harder.",
     "subject": "History",
     "pattern": "Names & identities",
     "collections": [
@@ -299,7 +299,7 @@
   },
   "CASE-0039": {
     "headline": "Did a casting rumor explain the budget for Deep Rising?",
-    "teaser": "An IMDb trivia item tied a budget cut to Harrison Ford turning down the lead. A feature that followed Wikipedia’s version of the story later replaced IMDb as the source.",
+    "teaser": "An IMDb rumor linked a smaller budget to Harrison Ford turning down the lead. Two details missing from the trivia item turn up together on Wikipedia and in a Collider feature.",
     "subject": "Film & TV",
     "pattern": "Attribution",
     "collections": [
@@ -308,13 +308,13 @@
   },
   "CASE-0040": {
     "headline": "Where did Utena’s “Nirvanic Beauty” come from?",
-    "teaser": "Two stage adaptations of Revolutionary Girl Utena picked up elaborate English titles on Wikipedia. Thirteen years later, a comics site printed both translations word for word.",
+    "teaser": "Two Japanese stage shows acquired elaborate English titles on Wikipedia. Comic Book Resources agreed on every word, down to an unusual spelling of “Choros.”",
     "subject": "Film & TV",
     "pattern": "Translation"
   },
   "CASE-0041": {
-    "headline": "Whose voice did viewers hear in the first broadcast of Frosty the Snowman?",
-    "teaser": "June Foray recorded lines for Karen. Whether CBS aired them in 1969 is another question. A Mental Floss story echoed Wikipedia’s account of when the voice changed.",
+    "headline": "Which voice did Karen have when Frosty the Snowman first aired?",
+    "teaser": "You can hear June Foray play Karen on a 1970 record. Mental Floss puts a different voice on television that year. The mystery goes back one Christmas.",
     "subject": "Film & TV",
     "pattern": "Attribution",
     "collections": [
@@ -323,13 +323,13 @@
   },
   "CASE-0042": {
     "headline": "Who counted Mina’s 100,000 air-conditioned tents?",
-    "teaser": "In six minutes, the count on Wikipedia went from 100,000 to “more than” 100,000. A travel site that listed Wikipedia as a source later supplied the footnote.",
+    "teaser": "In six minutes, Wikipedia’s count of the tents for Hajj pilgrims gained two words. Amusing Planet repeated the count, the qualifier and even the area of the valley.",
     "subject": "Places",
     "pattern": "Numbers"
   },
   "CASE-0043": {
     "headline": "Did Nintendo retire its e-Reader in September?",
-    "teaser": "Wikipedia pinned the Japanese end date to September 2008. The reference gave the year and left the month and the tie to Game Boy production unexplained.",
+    "teaser": "A rare prize card offered for thousands of dollars made news on Game Rant. Six months later that story did double duty in Wikipedia’s table of Nintendo e-Reader dates.",
     "subject": "Games",
     "pattern": "Dates",
     "collections": [
@@ -337,8 +337,8 @@
     ]
   },
   "CASE-0044": {
-    "headline": "Was Winona Ryder too young for Pretty Woman?",
-    "teaser": "First came the names of Ryder and Jennifer Connelly. Later, Wikipedia supplied a reason Garry Marshall supposedly turned them down. Both details resurfaced together in Collider.",
+    "headline": "Who said Winona Ryder was “too young” for Pretty Woman?",
+    "teaser": "An awkward sentence on Wikipedia paired Winona Ryder with Jennifer Connelly. By the time the story reached Collider, it offered a reason Garry Marshall supposedly turned them down.",
     "subject": "Film & TV",
     "pattern": "Attribution",
     "collections": [
@@ -346,38 +346,38 @@
     ]
   },
   "CASE-0045": {
-    "headline": "A spoonful of sugar and a familiar line about corn flakes",
-    "teaser": "The Kellogg brothers’ feud is older than Wikipedia. The phrase about making the flakes “more palatable” took a more recent trip through Mental Floss.",
+    "headline": "The copyedit that made corn flakes more palatable",
+    "teaser": "The Kellogg brothers fell out over sugar. On Wikipedia, a small change to a sentence about corn flakes left a clue in a Mental Floss article. Watch what happens to “more generally acceptable.”",
     "subject": "Food",
     "pattern": "Wording"
   },
   "CASE-0046": {
     "headline": "How Little Wizards acquired a creator named “Check”",
-    "teaser": "The spelling “Renvick” traveled from a Polish account of Little Wizards into English. A comics site repeated it and sent a new typo back to Wikipedia in the creator’s name.",
+    "teaser": "Comic Book Resources kept the Polish spelling “Renvick” for the villain of Little Wizards. Watch what happened to Chuck Menville’s name on the trip back to Wikipedia.",
     "subject": "Film & TV",
     "pattern": "Names & identities"
   },
   "CASE-0047": {
-    "headline": "The Doctor Who story that swapped cyborgs for androids",
-    "teaser": "Robert Holmes’s unmade anniversary special had a twist involving a fake Doctor. Wikipedia’s version gained “android impostors,” a detail that resurfaced in Den of Geek.",
+    "headline": "How Doctor Who’s two cyborgs became “android impostors”",
+    "teaser": "An unmade anniversary special had five Doctors, a sixth in the title and a trick to explain the arithmetic. Wikipedia and Den of Geek even agreed on where to put the parentheses.",
     "subject": "Film & TV",
     "pattern": "Wording"
   },
   "CASE-0048": {
     "headline": "Who said “You guessed right!” on the Seinfeld set?",
-    "teaser": "A joke about the name Dolores changed as a DVD extra became a Wikipedia anecdote. A story that sent readers to a fan site repeated Wikipedia’s version of who overheard whom.",
+    "teaser": "A woman in the audience suggested the name Dolores. Showbiz Cheat Sheet sent readers to a fan site for the rest of the story. Try finding her husband there.",
     "subject": "Film & TV",
     "pattern": "Quotation"
   },
   "CASE-0049": {
-    "headline": "The missing period in a Blue Öyster Cult song",
-    "teaser": "The final dot fell off “E.T.I.” on a page about men in black. Years later, a music magazine repeated the spelling and paired the track with the same song by the Stranglers.",
+    "headline": "The third period in Blue Öyster Cult’s “E.T.I.”",
+    "teaser": "Far Out printed two spellings of a Blue Öyster Cult song in an article about men in black. Where a dot goes missing, the Stranglers come in.",
     "subject": "Music",
     "pattern": "Wording"
   },
   "CASE-0050": {
-    "headline": "Two letters, two gases and a footnote four years too late",
-    "teaser": "An edit to the account of Osaka’s Sennichi fire expanded CO to carbon dioxide. A news feature repeated the error. By the time it became a reference, Wikipedia already said carbon monoxide.",
+    "headline": "The two letters that changed an account of the Sennichi fire",
+    "teaser": "Wikipedia and SoraNews24 agree on how many people died of poisoning in the Osaka fire. To see why they disagree about the gas, look at what happened to the letters CO.",
     "subject": "History",
     "pattern": "Wording",
     "collections": [
@@ -386,7 +386,7 @@
   },
   "CASE-0051": {
     "headline": "Did Hear ’n Aid’s charity record arrive on New Year’s Day?",
-    "teaser": "One footnote has accompanied two release dates, January 1 and May 26. Its source gives only a month for the album. Trade papers add another wrinkle with dates for the single.",
+    "teaser": "The same footnote has sat beside January 1 and May 26. Two trade reports from 1986 offer two more dates, both in April. It helps to know which record you wanted to buy.",
     "subject": "Music",
     "pattern": "Dates",
     "collections": [
@@ -395,19 +395,19 @@
   },
   "CASE-0052": {
     "headline": "How many islands make a braided river?",
-    "teaser": "A Wikipedia definition hinged on the number of little islands called aits. A geography site followed the same explanation, down to what happens to the sediment downstream.",
+    "teaser": "Wikipedia and WorldAtlas offered a way to recognize a braided river by its little islands, or aits. The best clue to where it came from lies one sentence upstream.",
     "subject": "Science & nature",
     "pattern": "Wording"
   },
   "CASE-0053": {
     "headline": "Did McDonald’s launch Monopoly in countries with no McDonald’s?",
-    "teaser": "A list of places that eventually played the game became a list of places playing in 1987. Several countries on it were still waiting for their first restaurant.",
+    "teaser": "The Daily Meal put Russia on the opening roster for McDonald’s Monopoly. How did Russia make the list three years before its first McDonald’s opened?",
     "subject": "Games",
     "pattern": "Dates"
   },
   "CASE-0054": {
-    "headline": "A family obituary and the man credited with inventing Funyuns",
-    "teaser": "George Bigner’s name appeared on Wikipedia a week after his obituary ran. The food site later cited for his invention repeated the wording of the entry.",
+    "headline": "Two names, one sentence and a bag of Funyuns",
+    "teaser": "A family obituary credited George Wade Bigner with creating Funyuns. A week later two of his three names appeared on Wikipedia, in a sentence that already had an inventor.",
     "subject": "Food",
     "pattern": "Attribution",
     "collections": [
@@ -415,14 +415,14 @@
     ]
   },
   "CASE-0055": {
-    "headline": "How Hannah Tailford’s family moved across England on paper",
-    "teaser": "An account of the Hammersmith murders placed her family in England’s northeast. In Wikipedia’s telling it became the northwest. A later article went further and named Lancashire.",
+    "headline": "The wrong county in Hannah Tailford’s story",
+    "teaser": "Wikipedia had already corrected a compass error when Historic Mysteries placed Hannah Tailford’s family in Lancashire. A London paper helps explain the delay.",
     "subject": "People",
     "pattern": "Wording"
   },
   "CASE-0056": {
-    "headline": "How a Doctor Who actor’s joke became a verdict on a record",
-    "teaser": "Frazer Hines joked that he was the songwriters’ only flop. In Wikipedia’s retelling, the flop was the song. A feature repeated ten words of that version.",
+    "headline": "The Doctor Who actor who called himself a flop",
+    "teaser": "Frazer Hines told the BBC a joke about working with two hit songwriters. By the time it reached WhatCulture, a single letter had turned the joke around.",
     "subject": "Music",
     "pattern": "Quotation",
     "collections": [
@@ -430,8 +430,8 @@
     ]
   },
   "CASE-0057": {
-    "headline": "What was Mary Tyler Moore doing on the Steelers’ page?",
-    "teaser": "A sitcom aired a Super Bowl story the night before the game. A bit of trivia from the Super Bowl IX entry followed the team to a sports site and back to Wikipedia.",
+    "headline": "Why Mary Tyler Moore apologized to Steelers fans a day early",
+    "teaser": "Minnesota won the Super Bowl on Mary Tyler Moore’s sitcom. Pittsburgh won the next day. Wikipedia tried two different footnotes for the airdate. One led to a site selling Super Bowl travel packages.",
     "subject": "Sport",
     "pattern": "Attribution",
     "collections": [
@@ -439,26 +439,26 @@
     ]
   },
   "CASE-0058": {
-    "headline": "Why did MTV put Road Rules on hold?",
-    "teaser": "Wikipedia linked a three-year break to co-creator Mary-Ellis Bunim’s death. A whole season aired after she died, and the site cited for the story links to a copy of Wikipedia.",
+    "headline": "The season missing from the story of the Road Rules hiatus",
+    "teaser": "Wikipedia put a three-year break in the same sentence as the death of Road Rules co-creator Mary-Ellis Bunim. Looper made that sequence a subheading. Where did the summer of 2004 go?",
     "subject": "Film & TV",
     "pattern": "Dates"
   },
   "CASE-0059": {
-    "headline": "How ten rows of numbers became two million copies of Ogre Battle",
-    "teaser": "A Wikipedia editor added up figures from a forum. A gaming site repeated the total, and 28 days later Wikipedia cited it for the same number.",
+    "headline": "The day Ogre Battle passed two million copies on Wikipedia",
+    "teaser": "A few days separate two sales estimates for the game series. The difference is 136,741 copies. To see where they came from, open the table below the headline figure.",
     "subject": "Games",
     "pattern": "Numbers"
   },
   "CASE-0060": {
-    "headline": "The missing drama CD in Seira Ryū’s biography",
-    "teaser": "A 2004 recording helped document the voice actor’s early work as “kkryu.” Its citation disappeared in translation. A comics site later returned as the source for her high school projects.",
+    "headline": "The missing footnote for Seira Ryū’s drama CD",
+    "teaser": "Five lowercase letters survived the trip from Japanese Wikipedia to English and into a CBR profile. A clue to the voice actor’s early recordings got lost along the way.",
     "subject": "People",
     "pattern": "Translation"
   },
   "CASE-0061": {
     "headline": "Is a Cheez-It really square?",
-    "teaser": "Wikipedia measured the cracker at 26 by 24 millimeters, then changed both sides to 26. Mashed kept the rectangle. One link in its article points to a snack ranking.",
+    "teaser": "Mashed called the cracker a rectangle. Wikipedia had the same figures years earlier, until somebody gave it two equal sides. A snack ranking offers a way back to the missing millimeters.",
     "subject": "Food",
     "pattern": "Numbers",
     "collections": [

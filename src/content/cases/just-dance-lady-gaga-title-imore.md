@@ -9,10 +9,12 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 6.63
 pubDate: "2026-12-18"
 author: "Anticitogenesis Forensic Pipeline (Wave 11)"
-summary: "An uncited March 2012 Wikipedia sentence claiming Ubisoft's Just Dance took its name from Lady Gaga's 2008 single was echoed verbatim—including its 'playable in the fifth game' tail clause—by iMore in October 2018 and cited back in February 2019 to clear {{Citation needed}}."
+summary: "An uncited March 2012 Wikipedia sentence claiming Ubisoft's Just Dance took its name from Lady Gaga's 2008 single was echoed—including its 'playable in the fifth game' tail clause—by iMore in October 2018 and cited back in February 2019 to clear {{Citation needed}}."
 ---
 
 ## Forensic Overview
+
+Revision 856619471 says “also appears” where iMore says “is playable.” The distinction matters when comparing how each describes the fifth game.
 
 On March 2, 2012 (`revid=479764369` on **Just Dance (video game)**, split to **Just Dance (video game series)** in `revid=523004260` on November 14, 2012), an unsourced edit asserted: *"The title is derived from the 2008 Lady Gaga song of the same name."* Later expanded with the observation that Lady Gaga's track *"also appears in the fifth game"* (*Just Dance 2014*) and tagged `{{Citation needed|date=December 2017}}`, both clauses were lifted together by *iMore* in October 2018 and wired back onto Wikipedia four months later.
 

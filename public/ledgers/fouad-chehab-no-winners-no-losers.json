@@ -13,7 +13,7 @@
       "parentid": 0,
       "timestamp": "2004-02-16T04:03:26Z",
       "diff_url": "https://en.wikipedia.org/w/index.php?oldid=2408791",
-      "edit_comment": "initial creation of Fouad Chehab article (recast into direct inaugural quote in oldid=14228780 on 2005-04-14)",
+      "edit_comment": "Article creation. The 2005 revision (14228780) changed the quotation boundary and context.",
       "created_with_article": true,
       "unsourced_at_birth": true,
       "verbatim_clause": "Chehab was widely hailed as a force for stability and healing between pro and anti-government forces when he was elected president after resignation of Kamil Chamoun, famously proclaiming that the \"revolution has no winners and no losers\"."
@@ -67,7 +67,7 @@
     ],
     "summary": "Zero pre-2004 historical sources attribute 'The revolution has no winners and no losers' to Fouad Chehab's September 23, 1958 inaugural address: the famous Arabic formula 'la ghalib wa-la maghlub' ('no victor and no vanquished') was coined weeks later in mid-October 1958 by opposition leader Saeb Salam to end the Kataeb counter-strike. The961 (2019-11-07) copied 71 of 75 consecutive words directly from English Wikipedia (revid=923699947) and was cited back on 2025-08-27 (oldid=1308086015)."
   },
-  "sha256_fingerprint": "e2bc5303dc77f44ecf7dceb989bf8156e4524f1a3004ff594e07198050571272",
+  "sha256_fingerprint": "d61667fc8a7e848597f4df3df1870f2d6e2c3201741ae30ea965cf3252a00ac6",
   "review_history": [
     {
       "date": "2026-12-29",

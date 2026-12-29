@@ -27,9 +27,9 @@ Twenty-one hours before `T1`, at `T1-1d` ([oldid=978276529](https://en.wikipedia
 
 > *"He grew up at Sunny Heights at [[St George's Hill]] in Surrey and [[Tittenhurst Park]] at [[Sunninghill, Berkshire]] and attended [[Highgate School]] in London until 1981.{{cn|date=February 2018}}"*
 
-## Verbatim Listicle Scrape (`T1`) and Tag Removal (`T2`)
+## Listicle comparison (`T1`) and Tag Removal (`T2`)
 
-On September 14, 2020 (`datePublished: 2020-09-14T20:59:15+00:00`), Rafael Polcaro published [Who are the 10 Beatles sons and daughters that look exactly like them](https://rockandrollgarage.com/who-are-the-10-beatles-sons-and-daughters-that-look-exactly-like-them/) on *Rock and Roll Garage*. Under the entry for Zak Starkey, the listicle lifted the entire flagged Wikipedia sentence verbatim, merely breaking `"and attended"` into a period and sentence fragment:
+On September 14, 2020 (`datePublished: 2020-09-14T20:59:15+00:00`), Rafael Polcaro published [Who are the 10 Beatles sons and daughters that look exactly like them](https://rockandrollgarage.com/who-are-the-10-beatles-sons-and-daughters-that-look-exactly-like-them/) on *Rock and Roll Garage*. Under the entry for Zak Starkey, the listicle lifted the flagged Wikipedia passage closely, merely breaking `"and attended"` into a period and sentence fragment:
 
 > *"He grew up at Sunny Heights at St George’s Hill in Surrey and Tittenhurst Park at Sunninghill, Berkshire. Also attended Highgate School in London until 1981."*
 

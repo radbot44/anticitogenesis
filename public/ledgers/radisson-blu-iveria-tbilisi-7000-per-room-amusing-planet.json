@@ -52,19 +52,19 @@
     "auditor_role": "Wave 32 Independent Blind Red-Team Auditor 1",
     "reviewed_at": "2026-12-29T11:30:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "2009-09-03",
+    "earliest_prior_art_date": "2004-09-08",
     "prior_art_citations": [
-      "Civil Georgia, 'Saakashvili: Chance to Make Economic Breakthrough' (September 3, 2009), reporting: 'IDP families vacated the building in 2004 after investors paid compensation USD 7,000 to each family.'",
       {
         "date": "2004-09-08",
         "title": "Civil Georgia, contemporary account of the Iveria payments",
         "url": "https://civil.ge/archives/115972",
         "note": "Reports compensation per family."
-      }
+      },
+      "Civil Georgia, 'Saakashvili: Chance to Make Economic Breakthrough' (September 3, 2009), reporting: 'IDP families vacated the building in 2004 after investors paid compensation USD 7,000 to each family.'"
     ],
     "summary": "The reference repeats the payment per room. A 2004 report instead describes payment per family. The comparison concerns the unit of compensation. The source does not cover every construction detail in the same passage."
   },
-  "sha256_fingerprint": "2332db52b1d232a5ce8296d4aad4e16fc257c90c2d250363e10a42679a972348",
+  "sha256_fingerprint": "46b532f2960f2c06ee8b011bcabf4d6dd088a379263dd00809061f6b21bfeaae",
   "review_history": [
     {
       "date": "2026-12-29",

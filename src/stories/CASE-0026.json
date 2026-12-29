@@ -1,0 +1,68 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "An account of an eighteenth-century writing machine has a spelling mistake in it. Given the right instructions, the machine could have done better."
+    },
+    {
+      "text": "“Charles Babage.”"
+    },
+    {
+      "text": "The Writer, a mechanical boy made by Pierre Jaquet-Droz, can put a quill to paper and write in real ink. You can choose the letters he writes by setting a wheel with forty slots. Set two slots in a row for b and the boy can give Charles Babbage the spelling he deserves."
+    },
+    {
+      "text": "In a description of the boy on Julie S. Porter’s hobby page, the name of the computing pioneer is short a letter. An archived copy from October 2000 preserves the spelling. So does the very first version of Wikipedia’s article on Pierre Jaquet-Droz, from January 2004.",
+      "links": [
+        {
+          "phrase": "Julie S. Porter’s hobby page",
+          "reference": "2000 hobbyist fan page"
+        },
+        {
+          "phrase": "very first version",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The two accounts agree on something else. Porter compared a stack of forty cams to a computer’s “read only program.” Wikipedia gave the boy forty cams and made the same comparison. The quill, in this way of looking at things, is the output device."
+    },
+    {
+      "heading": "How to write a letter",
+      "text": "Try tracing a letter with a pen. Your hand moves across the paper and up and down the page. You also have to be able to lift the pen off the sheet."
+    },
+    {
+      "text": "The Writer needs all three motions. In their 1958 study of automata, Alfred Chapuis and Edmond Droz describe the mechanism behind them. The contours of rotating steel parts called cams guide the pen. For forty characters there are three sets of forty cams. Count the pieces in all three sets and you get 120."
+    },
+    {
+      "text": "By January 2018 Wikipedia still gave the count as forty and still compared the cams to a read-only program. The following month Messy Nessy Chic published The Boy Robot of 1774. One sentence in it takes us from “40 rotating cams” all the way to the uses of read-only memory in modern computers.",
+      "links": [
+        {
+          "phrase": "January 2018",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "The Boy Robot of 1774",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The first half sounds like the biography. For the second, try another Wikipedia article. The introduction to “Read-only memory” explained that it was mainly used to store firmware or application software. The magazine gave readers the same pair of examples in the same order."
+    },
+    {
+      "text": "In October 2022 a Wikipedia editor added the magazine article to the paragraph about the boy. The position of the little reference number leaves a puzzle of its own. It comes one sentence after the count of forty cams, making it hard to tell just how much of the paragraph it’s meant to cover.",
+      "links": [
+        {
+          "phrase": "added the magazine article",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The sentence it sits beside is about someone the magazine never mentions."
+    },
+    {
+      "text": "Charles Babbage."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On Wikipedia’s list of jobs for Soviet army dogs, one entry covers the transport of food, medicine and injured soldiers. In History of Yesterday, the wounded get an entry of their own."
+    },
+    {
+      "text": "It’s a small difference between two lists of seven jobs. It helps explain a peculiar piece of arithmetic. Somewhere between the two accounts, the dogs lose a job. How do they still end up with seven?"
+    },
+    {
+      "text": "On August 23, 1924, the Soviet Revolutionary Military Council issued an order establishing military dog training schools. The English list of duties is considerably harder to trace."
+    },
+    {
+      "text": "In August 2009, a contributor expanded Wikipedia’s article on anti-tank dogs. The new history began in 1924 with the council approving a range of tasks. Rescue came first. Then came the delivery of first aid, communication, “tracking mines and people” and assistance in combat. Transport came sixth. The last job was the “detonation of enemy targets.”",
+      "links": [
+        {
+          "phrase": "August 2009",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The sentence had no footnote. It did have two links, one for the Revolutionary Military Council and one for the Soviet Union."
+    },
+    {
+      "heading": "Eleven words before the verb",
+      "text": "Over the next decade, a few things changed. The “sledges” of 2009 became “sleds.” Detonation gave way to destruction. And the country’s name grew."
+    },
+    {
+      "text": "By April 1, 2020, the two links, with a couple of words between them, gave the reader “the Revolutionary Military Council of the Union of Soviet Socialist Republics.”",
+      "links": [
+        {
+          "phrase": "April 1, 2020",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Nine days later History of Yesterday ran a piece on Soviet anti-tank dogs. You can check the publication date in the archived edition from Medium, before the story moved to a new address.",
+      "links": [
+        {
+          "phrase": "History of Yesterday",
+          "step": "source"
+        },
+        {
+          "phrase": "archived edition",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "There’s the council, all eleven words of it. And there’s the list, starting with first aid. Rescue has dropped out. The phrase “tracking mines and people” now comes just ahead of communication. The dogs still assist in combat. Then come two separate duties, carrying supplies and dragging injured soldiers on sleds. That makes six again."
+    },
+    {
+      "text": "The seventh is “the destruction of enemy targets.”"
+    },
+    {
+      "text": "On March 2, 2022, a Wikipedia editor put a footnote on the list. For evidence of what the council approved in 1924, the only link in that footnote led to History of Yesterday.",
+      "links": [
+        {
+          "phrase": "put a footnote on the list",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Of the two versions of the list on Wikipedia, the one the history feature most closely resembles is easy to pick out. It’s the one with the shorter sleds and the longer name for the country."
+    }
+  ]
+}

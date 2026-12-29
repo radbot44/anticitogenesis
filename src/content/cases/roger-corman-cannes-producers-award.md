@@ -18,6 +18,6 @@ A [Turner Classic Movies essay](https://www.tcm.com/articles/185014/in-the-know-
 
 ## What the obituary can tell us
 
-[Variety’s obituary](https://web.archive.org/web/20240512020254/https://variety.com/2024/film/news/roger-corman-dead-producer-independent-b-movie-1235999591/) repeats the Wikipedia sentence and follows the same sequence of later honors. On [May 15, 2024](https://en.wikipedia.org/w/index.php?diff=1223891607&oldid=1223890943), the entry cited the obituary for the award alongside a warning about circular reporting.
+[Variety’s obituary](https://web.archive.org/web/20240512020254/https://variety.com/2024/film/news/roger-corman-dead-producer-independent-b-movie-1235999591/) uses “received” and “presented” in place of “won” and “given” and follows the same sequence of later honors. On [May 15, 2024](https://en.wikipedia.org/w/index.php?diff=1223891607&oldid=1223890943), the entry cited the obituary for the award alongside a warning about circular reporting.
 
 The close wording deserves attention. But the TCM byline predates the Wikipedia edit by more than three years. A preserved copy of that essay from before April 2011 would help date the passage. A contemporary announcement could identify the organization that actually gave Corman the award.

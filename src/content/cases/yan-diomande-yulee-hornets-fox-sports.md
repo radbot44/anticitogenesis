@@ -14,7 +14,7 @@ summary: "An unsourced July 2025 edit claiming Ivorian footballer Yan Diomande p
 
 ## Forensic Overview
 
-Modern sports prospect profiles operate on rapid feedback cycles. On July 14, 2025 (`revid=1300488514`), a single-edit temporary account modified **Yan Diomande** to claim—both in `youthclubs1` and in prose—that before joining Daytona Beach's DME Academy in 2022, the Abidjan-born winger had played `"Boys High School Soccer for [[Yulee High School|Yulee Hornets]]"` (nearly 120 miles north in Nassau County, Florida). Neither DME Academy's contemporaneous 2023 player spotlight nor Yulee High School's MaxPreps rosters contained any trace of Diomande.
+Modern sports prospect profiles operate on rapid feedback cycles. On July 14, 2025 (`revid=1300488514`), a single-edit temporary account modified **Yan Diomande** to claim—both in `youthclubs1` and in prose—that before joining Daytona Beach's DME Academy in 2022, the Abidjan-born winger had played `"Boys High School Soccer for [[Yulee High School|Yulee Hornets]]"` (nearly 120 miles north in Nassau County, Florida). [DME Academy’s December 2023 profile](https://dmeacademy.com/diomande-as-frenzi-title/) describes Diomande at DME and AS Frenzi. It makes no mention of Yulee.
 
 Five months later, on December 19, 2025, a syndicated prospect feature on **FOX Sports** echoed Wikipedia's exact sequence and mascot wording: *"After playing high-school soccer for Yulee Hornets in Florida, Diomande joined the DME Academy down the road in Daytona Beach when he was 14."* When an editor attempted to remove the unverified Yulee High School claim in June 2026 (`revid=1361645877`), another editor reverted the removal (`revid=1361874831`, June 30, 2026) with the summary *"Referenced now."* and attached the FOX Sports URL directly to the sentence.
 
@@ -28,4 +28,4 @@ Five months later, on December 19, 2025, a syndicated prospect feature on **FOX 
 
 ## Blind Red-Team Verification
 
-- **Pre-T0 Archival Sweep**: Exhaustive check of pre-July 2025 youth soccer databases (DME Academy, TopDrawerSoccer, UPSL / AS Frenzi records, and MaxPreps) confirmed zero association with Yulee High School.
+- **Pre-T0 Archival Sweep**: The available player profiles and MaxPreps rosters did not corroborate a Yulee connection. Roster gaps are possible.

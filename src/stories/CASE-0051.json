@@ -1,0 +1,81 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "When a Wikipedia editor found a reference for the release date of Hear ’n Aid’s charity record, the day on the page was May 26, 1986.",
+      "links": [
+        {
+          "phrase": "found a reference",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The month in the reference was January.",
+      "links": [
+        {
+          "phrase": "January",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Look again at the sentence about the delay. It starts with two things for sale and ends with one release date."
+    },
+    {
+      "text": "In November 2007 an editor explained that Ronnie James Dio wanted to get both the song and the album out soon after recording. Contracts with the musicians’ different record labels held things up. According to the new paragraph, the wait lasted until January 1, 1986, and cost the project some of its impact.",
+      "links": [
+        {
+          "phrase": "an editor explained",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "That account was still there without a source in May 2015. Four days after the Wikipedia version we have for comparison, Ultimate Classic Rock ran a piece about the heavy metal musicians who came together for famine relief.",
+      "links": [
+        {
+          "phrase": "still there without a source",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The writer agreed there had been legal delays. As for the effect, the piece entertained an appealing possibility. Perhaps the extra months had kept people thinking about famine relief a little longer."
+    },
+    {
+      "text": "The record that “finally arrived in stores in January 1986” was the compilation LP, with contributions from Kiss, Rush, the Scorpions and others. There’s no day of the month in that account."
+    },
+    {
+      "heading": "Ask for “Stars”",
+      "text": "If you wanted the single in Britain, you could have looked in the March 29 issue of Music Week in 1986. On page three the paper announced a release date of April 1.",
+      "links": [
+        {
+          "phrase": "March 29 issue of Music Week",
+          "reference": "Music Week, March 29"
+        }
+      ]
+    },
+    {
+      "text": "On April 4, FMQB carried news from London giving April 11 for the single. An album was still to come. “Stars” did make the British singles chart in April. A chart entry can’t tell us which announcement matched the day the single reached the shops.",
+      "links": [
+        {
+          "phrase": "news from London",
+          "reference": "FMQB, April 4"
+        }
+      ]
+    },
+    {
+      "text": "By the time Wikipedia acquired the Ultimate Classic Rock footnote in July 2024, January 1 had given way to May 26. A later edit put New Year’s Day back and left the reference in place.",
+      "links": [
+        {
+          "phrase": "put New Year’s Day back",
+          "reference": "A later edit"
+        }
+      ]
+    },
+    {
+      "text": "That brings the months into agreement. For the LP, January is as close as the footnote gets. For anyone trying to buy “Stars” on New Year’s Day, even that much of the date belongs to the other record."
+    }
+  ]
+}

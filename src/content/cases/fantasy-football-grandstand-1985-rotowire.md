@@ -1,6 +1,6 @@
 ---
 title: "Fantasy football (gridiron): The Grandstand 1985 RotoWire Loop"
-subtitle: "How an unsourced 2017 self-claim carried a Citation needed tag for five years, was lifted verbatim by RotoWire, and returned with a Circular reporting tag"
+subtitle: "How an unsourced 2017 self-claim carried a Citation needed tag for five years, was echoed by RotoWire, and returned with a Circular reporting tag"
 caseId: "CASE-0067"
 citoId: "CITO-10135"
 ledgerSlug: "fantasy-football-grandstand-1985-rotowire"
@@ -9,10 +9,12 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 7.98
 pubDate: 2026-12-17
 author: "Anticitogenesis Forensic Desk (Wave 9)"
-summary: "Absent in its parent revision, an August 2017 edit inserted the claim that Grandstand Sports Services launched the first nationally available online fantasy football leagues in 1985. Tagged Citation needed in 2020, it was lifted verbatim by RotoWire on August 23, 2025 and cited back on September 30, 2026."
+summary: "Absent in its parent revision, an August 2017 edit inserted the claim that Grandstand Sports Services launched the first nationally available online fantasy football leagues in 1985. Tagged Citation needed in 2020, it was echoed by RotoWire on August 23, 2025 and cited back on September 30, 2026."
 ---
 
 ## Forensic Overview
+
+RotoWire moves the year 1985 and omits Q-Link. The distinctive phrasing and the order of the magazines survive those changes.
 
 On **August 30, 2017** (`T0`, `revid=798055310`), an edit completely absent from `parentid=797656750` added this sentence to Wikipedia's [Fantasy football (gridiron)](https://en.wikipedia.org/w/index.php?diff=798055310&oldid=797656750) article, backed only by a bare self-attribution (`<ref>Founder of The Grandstand, Ken Schoenberg</ref>`):
 

@@ -9,7 +9,7 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 2.31
 pubDate: "2026-12-20"
 author: "Anticitogenesis Forensic Pipeline (Wave 14)"
-summary: "Unsourced 2006–2008 English and German Wikipedia childhood lines stating Sandra Bullock spent 12 years in Nuremberg, Salzburg, and Vienna were syndicated word-for-word by German daily Die Welt on April 30, 2008—with a footer explicitly stating the article was copied from Wikipedia under the GNU FDL—before an English Wikipedia editor cited Die Welt back in December 2016."
+summary: "English revision 208203810 mentions Nuremberg. German revision 45357631 also names Salzburg and Vienna. Die Welt credited Wikipedia in April 2008. In December 2016 the newspaper became the English page’s source for the three cities."
 ---
 
 ## Forensic Overview

@@ -52,11 +52,16 @@
     "auditor_role": "Wave 30 Independent Blind Red-Team Auditor 1 + Self Verification",
     "reviewed_at": "2026-12-28T21:40:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "1847-01-01",
+    "earliest_prior_art_date": null,
     "prior_art_citations": [
-      "John Orchard Halliwell, A Dictionary of Archaic and Provincial Words (1847; reprinted 2006, p. 412, defining Old English/dialectal 'gound' as ocular matter) and standard ophthalmic physiology texts on tear-film mucin and meibomian secretions."
+      {
+        "date": "1852",
+        "title": "James Orchard Halliwell, A Dictionary of Archaic and Provincial Words, volume I, p. 412",
+        "url": "https://archive.org/details/dictionaryofarch01hall/page/n423/mode/1up",
+        "note": "The entry for gound supplies a lexical precedent. The first edition dates to 1847."
+      }
     ],
     "summary": "Direct HTML and MediaWiki diff verification established an explicit closed-loop backlink between Wikipedia's Rheum article and Daven Hiskey's February 2011 Today I Found Out explainer. On August 21, 2009 (revid 309301253), an editor replaced a tag-ridden eye-only stub (parent 309296336) with an unsourced multi-sentence definition grouping 'eyes, nose, or mouth during sleep', crusting 'in the corners of the eyes or mouth, on the eyelids, or under the nose', 'mucin discharged from the cornea or conjunctiva', 'blood cells, skin cells, or dust', 'gound', and daytime blinking clearance via tears—all still tagged {{Unreferenced|date=January 2010}} at T1-1d (revid 412118831, 2011-02-05). Nineteen days later (article:published_time 2011-02-24T07:00:49+00:00; byline Feb 23, 2011), Hiskey's Today I Found Out article paraphrased that exact sequence clause-for-clause and explicitly linked en.wikipedia.org/wiki/Rheum (plus Mucin, Allergic_conjunctivitis, Meibomian_gland, and Sebaceous_gland) inside its collapsed 'Expand for References' block. On June 5, 2012 (revid 496169146, edit summary 'added some sources'), an editor attached Hiskey's post onto three clauses in Rheum's opening paragraph; two uses of <ref name='hiskey'> remain live in the lead at HEAD (oldid=1380716773)."
   },
-  "sha256_fingerprint": "7192b6877d5e5d52edefd5096bf56586793124ab23b50cf3c67a3064d507a895"
+  "sha256_fingerprint": "62be51192f1971e7b4288c9641b3e8d14ab55b6f170d663a522e96e15635cce4"
 }

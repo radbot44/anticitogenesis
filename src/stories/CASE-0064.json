@@ -1,0 +1,74 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On the last day of 2010, Wikipedia put sales of Korn’s Follow the Leader at “over five million albums.” For a source, it sent readers to a book by the band’s bassist, Fieldy. Page 118.",
+      "links": [
+        {
+          "phrase": "over five million albums",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "Two weeks later the figure was twelve million.",
+      "links": [
+        {
+          "phrase": "twelve million",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "text": "Page 118."
+    },
+    {
+      "text": "On July 16, 2011, another edit put the album at “over 14 million copies worldwide.”",
+      "links": [
+        {
+          "phrase": "another edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Still page 118."
+    },
+    {
+      "text": "Album sales can go up, of course. What’s harder to arrange is for the new figures to appear in a book published in 2009. Fieldy’s page supports the five million figure. In a little over six months his footnote had picked up another nine million copies."
+    },
+    {
+      "text": "By October 2016, the sentence had grown long enough to give the impression of a proper accounting. First came a figure for the United States, over seven million copies. It had a date, January 4, 2013, and the name of a firm that tracked sales, Nielsen SoundScan. Then came the worldwide figure. Over fourteen million.",
+      "links": [
+        {
+          "phrase": "the sentence had grown",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Seven and fourteen make an inviting pair. Suppose you doubled the US total. You’d be giving the rest of the world precisely as many sales as the United States. Where are the figures for all those other countries? Look again at the little word in front of each number. Two figures qualified with “over” needn’t be in that neat proportion at all."
+    },
+    {
+      "text": "There’s a wrinkle in the dates, too. The fourteen million was already on Wikipedia a year and a half before the date attached to the seven."
+    },
+    {
+      "text": "On October 14, 2016, Louder published The A–Z of Korn. There was Follow the Leader at the top of the US Billboard 200, with sales of “over 14 million copies worldwide.”",
+      "links": [
+        {
+          "phrase": "The A–Z of Korn",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "A chart position tells you how the album did against the competition. A US platinum award tells you it cleared a sales threshold in one country. Neither gets us to a worldwide total."
+    },
+    {
+      "text": "The search turned up no footnote sending Wikipedia readers to Louder for those fourteen million copies. We can’t tell where the guide got its figure. We can tell where Wikipedia was still sending readers six days before the guide appeared."
+    },
+    {
+      "text": "Page 118."
+    }
+  ]
+}

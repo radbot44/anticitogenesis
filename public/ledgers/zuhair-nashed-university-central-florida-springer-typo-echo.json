@@ -57,7 +57,7 @@
     "prior_art_citations": [
       "Atkinson, K. & Groetsch, C. (2008). 'M. Zuhair Nashed: A Biographical Tribute.' Journal of Integral Equations and Applications, 20(2): 153-160."
     ],
-    "summary": "While Nashed's real-world UCF Mathematics chairship (2002-2006) and professorship are genuine (attested in Atkinson & Groetsch 2008), the May 13, 2026 Springer tribute by Willi Freeden lifted Wikipedia's January 2026 snapshot (revid 1334536443) verbatim—preserving the asymmetric wikilink fix where the first sentence read 'University of Central Florida' while the second sentence retained the 2016 missing-preposition typo 'at the University Central Florida, Orlando'."
+    "summary": "Freeden moves “in 2002” from after Orlando to the opening of the first sentence in revision 1334536443. The second sentence matches after spacing is normalized, including the missing “of” in the university name. The journal tribute was cited back in November 2026."
   },
-  "sha256_fingerprint": "c372a21c4ed2afd6570d3c085333bdaf910575f9b7c382e4f0ab139fb1001773"
+  "sha256_fingerprint": "655a3526aaaa0120ede039d6e09c6f78bc31d2c4cc40aeb37248380c66a4d46c"
 }

@@ -14,7 +14,7 @@ summary: "Precise-looking sales numbers on Wikipedia rarely draw scrutiny once a
 
 ## Forensic Overview
 
-Unsourced round numbers enjoy extraordinary survival rates on Wikipedia—and once a retrospective site paraphrases the surrounding paragraph, even a live CMS date refresh (`2026-01-08` on a `2016-10-03` article) hides the loop unless both Wayback snapshots and intermediate Wikipedia mutations are sequenced together. Here, a two-step 2010 Wikipedia mutation (`"bumpy Dutch name"` -> `"bumpy German name"`) acts as a textual tracer proving *Ultimate Classic Rock* read Wikipedia's exact unreferenced paragraph when repeating `"12,000 copies"`.
+Unsourced round numbers enjoy extraordinary survival rates on Wikipedia—and once a retrospective site paraphrases the surrounding paragraph, even a live CMS date refresh (`2026-01-08` on a `2016-10-03` article) hides the loop unless both Wayback snapshots and intermediate Wikipedia mutations are sequenced together. Here, a two-step 2010 Wikipedia mutation (`"bumpy Dutch name"` -> `"bumpy German name"`) provides a clue to possible reuse in *Ultimate Classic Rock*. The parallel cannot tell us which page the writer read or independently verify the figure of 12,000 copies.
 
 ## Step-by-Step Chain of Custody
 

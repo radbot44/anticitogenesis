@@ -1,6 +1,6 @@
 ---
 title: "Andy Fletcher: The Breaking-Obituary 'Tiebreaker' Pseudo-Quote Loop"
-subtitle: "How unattributed quotation marks added on Wikipedia in 2013–2015 were echoed in a rushed May 26, 2022 obituary and wired back 17 hours later"
+subtitle: "The obituary appeared on May 26. The next day a citation request lasted 81 seconds."
 caseId: "CASE-0021"
 citoId: "CITO-10045"
 ledgerSlug: "andy-fletcher-depeche-mode-tiebreaker"
@@ -9,12 +9,12 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 8.88
 pubDate: 2026-12-14
 author: "Joshua Callahan"
-summary: "Breaking-news obituaries are one of the fastest engines of citogenesis. For nearly nine years, Andy Fletcher's Wikipedia biography carried an unsourced sentence calling him 'the tiebreaker' and the member who 'brings the band together'—wrapped in unattributed quotation marks. Minutes after his death was announced on May 26, 2022, Far Out Magazine paraphrased five consecutive beats of that section, and an editor cited the obituary back 17 hours later to clear a [citation needed] tag."
+summary: "Far Out Magazine repeated the unattributed “tiebreaker” and “brings the band together” descriptions on May 26, 2022. The next day revision 1090108259 cited it 81 seconds after the request. The publication date establishes no exact elapsed time to the citation."
 ---
 
 ## Forensic Overview
 
-High-traffic celebrity deaths trigger an immediate feedback loop: newsrooms race to file background obituaries from the subject's Wikipedia page at the exact moment Wikipedia editors descend on the biography to tag or source every unreferenced claim. Within 24 hours of Depeche Mode co-founder Andy Fletcher's death in May 2022, two unattributed Wikipedia pseudo-quotes were echoed by *Far Out Magazine* and laundered back into the article.
+Two unattributed phrases in Andy Fletcher’s biography appear in the *Far Out Magazine* obituary. Only the Wikipedia edits have the precision needed to measure the interval in seconds.
 
 ## Step-by-Step Chain of Custody
 
@@ -23,7 +23,7 @@ High-traffic celebrity deaths trigger an immediate feedback loop: newsrooms race
 2. **March 22, 2015 (`oldid=653039559`, Pseudo-Quote Formatting)**: A copyedit trimmed the sentence and wrapped `"brings the band together"` in quotation marks alongside `"the tiebreaker"`, making unsourced Wikipedia prose look like two published quotes while retaining the passive `"is also said to be"` hedge.
 3. **May 26, 2022 (`T1`, 8.88 years after `T0`)**: Following Depeche Mode's death announcement (`19:31:18 UTC`), *Far Out Magazine* published `"Andy Fletcher, Depeche Mode founding member, has died aged 60"`, marching through five consecutive clauses of Wikipedia's `Role` section in exact order—including the passive `"was... said to"` hedge and the quoted word `"tiebreaker"`:
    > *"Without their own permanent manager for much of the group's career, Fletcher became the group's de facto spokesperson in recent years and was always said to have relished his role in bringing the band together, often acting as the 'tiebreaker' during tense situations."*
-4. **May 27, 2022 (`T2`, `oldid=1090108259`, +17 hours)**: At `12:43:29 UTC` (`oldid=1090108126`), a Wikipedia editor tagged the unsourced sentence `{{cn|date=May 2022}}`. Just **81 seconds later** (`12:44:50 UTC`), another edit deleted the tag and cited *Far Out Magazine*'s obituary, the sole footnote in that revision (`oldid=1390880808`).
+4. **May 27, 2022 (`T2`, `oldid=1090108259`)**: At `12:43:29 UTC` (`oldid=1090108126`), a Wikipedia editor tagged the unsourced sentence `{{cn|date=May 2022}}`. Just **81 seconds later** (`12:44:50 UTC`), another edit deleted the tag and cited *Far Out Magazine*'s obituary. The citation remained in revision 1390880808 before [the December 2026 removal](https://en.wikipedia.org/w/index.php?diff=1391578390&oldid=1390880808).
 
 ## Red-Team Prior-Art Verification
 

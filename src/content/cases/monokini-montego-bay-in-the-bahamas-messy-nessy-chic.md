@@ -9,7 +9,7 @@ verdict: "CERTIFIED_CITOGENESIS"
 lagYears: 1.14
 pubDate: "2026-12-29"
 author: "Anticitogenesis Forensic Pipeline (Wave 31)"
-summary: "On January 14, 2013, a Wikipedia editor merging two conflicting accounts of Rudi Gernreich's 1963 Look magazine shoot—Suzy Kalter's 1981 People report placing the shoot in Montego Bay (Jamaica) with 'an adventurous local' and Rachel Shteir's 2004 book placing it in 'the Bahamas' with 'a prostitute'—fabricated the geographically impossible chimera 'on Montego Bay in the Bahamas.' On March 5, 2014, Messy Nessy Chic copied that exact sentence verbatim. On September 5, 2021, an editor wired Messy Nessy Chic directly onto 'on [[Montego Bay]] in the Bahamas' on Monokini, where both the geographic error and its circular citation remain live at HEAD."
+summary: "On January 14, 2013, a Wikipedia editor merging two conflicting accounts of Rudi Gernreich's 1963 Look magazine shoot—Suzy Kalter's 1981 People report placing the shoot in Montego Bay (Jamaica) with 'an adventurous local' and Rachel Shteir's 2004 book placing it in 'the Bahamas' with 'a prostitute'—fabricated the geographically impossible chimera 'on Montego Bay in the Bahamas.' On March 5, 2014, Messy Nessy Chic retained the exact geographic error but added “for his topless swimsuit” and “outright” and omitted “hired”. On September 5, 2021, an editor wired Messy Nessy Chic directly onto 'on [[Montego Bay]] in the Bahamas' on Monokini, where both the geographic error and its circular citation remain live at HEAD."
 ---
 
 ## Forensic Overview

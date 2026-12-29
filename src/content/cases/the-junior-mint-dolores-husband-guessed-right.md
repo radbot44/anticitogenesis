@@ -28,7 +28,7 @@ Although *Showbiz Cheat Sheet* claims `'WikiSein reported'`, archival snapshots 
 
 ## Blind Red-Team Archival Falsification
 
-On the primary 2005 *Seinfeld: Season 4* DVD featurette (*'The Junior Mint: Inside Look'*, Sony Pictures Home Entertainment), Castle Rock executive Glenn Padnick recounts sitting in the bleachers while the warm-up comic polled the crowd, carrying `'Dolores'` down to the stage to replace `'Chloris'`, and watching the **warm-up comic** tell the woman `'Hey, you guessed the right name'`—no husband was overheard by a producer.
+On the primary 2005 *Seinfeld: Season 4* DVD featurette (*'The Junior Mint: Inside Look'*, Sony Pictures Home Entertainment), Castle Rock executive Glenn Padnick recounts sitting in the bleachers while the warm-up comic polled the crowd, carrying `'Dolores'` down to the stage to replace `'Cloris'`, and watching the **warm-up comic** tell the woman `'Hey, you guessed the right name'`—no husband was overheard by a producer.
 
 ## Wikipedia Remediation Note
 

@@ -1,0 +1,89 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In March 2011, the English Wikipedia article about the Sennichi Department Store Building fire used two letters to identify the gas that killed 93 people.",
+      "links": [
+        {
+          "phrase": "two letters",
+          "reference": "The March 2011 article"
+        }
+      ]
+    },
+    {
+      "text": "CO."
+    },
+    {
+      "text": "On June 6 an editor spelled out the name and made it a link. Anyone following it would have arrived at the article on carbon dioxide.",
+      "links": [
+        {
+          "phrase": "spelled out the name",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Carbon dioxide is CO₂. The two letters on their own had been right all along."
+    },
+    {
+      "text": "Of the 118 people who died in the Osaka fire on May 13, 1972, 93 died of carbon monoxide poisoning, according to Ken-ichi Horikawa’s account in the Failure Knowledge Database. Three suffered fatal compression injuries. Twenty-two died jumping from the building.",
+      "links": [
+        {
+          "phrase": "Ken-ichi Horikawa’s account",
+          "reference": "Ken-ichi Horikawa’s account in the Failure Knowledge Database"
+        }
+      ]
+    },
+    {
+      "text": "By March 2013, English Wikipedia had added an interpretation of the injuries. The three victims had probably been trampled, the article suggested. It also gave a figure for the people who jumped from windows in an attempt to escape. Twenty-four had jumped, and 22 had died.",
+      "links": [
+        {
+          "phrase": "March 2013",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "That August, SoraNews24 ran a feature about reports of a haunting at an Osaka electronics store. In recounting the fire, it gave the figures for the people who jumped the other way round. Of the 24, two survived.",
+      "links": [
+        {
+          "phrase": "SoraNews24",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The story also mentioned three deaths from trampling. And for the other 93, it gave the cause as “carbon dioxide poisoning.”"
+    },
+    {
+      "text": "The figures alone could have come from any number of accounts of the fire. Seeing the same inference about trampling alongside the same chemical error makes the resemblance to the English article much harder to dismiss."
+    },
+    {
+      "text": "There’s a gap of nearly nine years between the appearance of the feature and the day it became a footnote on Wikipedia. In that interval, on November 19, 2017, someone corrected the gas.",
+      "links": [
+        {
+          "phrase": "on November 19, 2017",
+          "reference": "An edit on November 19, 2017"
+        }
+      ]
+    },
+    {
+      "text": "The correction stood for more than four years without a reference on that clause. Then, on March 25, 2022, an editor cited SoraNews24 near the beginning of the article and used the same source again, directly after the statement about the 93 deaths.",
+      "links": [
+        {
+          "phrase": "cited SoraNews24",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "That’s where the footnote still sat in the December 2026 revision. It leads to the right number and the wrong gas. To find a match for both in Wikipedia’s account of those 93 deaths, you have to go back to the mistake.",
+      "links": [
+        {
+          "phrase": "December 2026 revision",
+          "reference": "The later revision examined here"
+        }
+      ]
+    }
+  ]
+}

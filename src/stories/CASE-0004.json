@@ -1,0 +1,63 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "A menu from McDonald’s in 2001 might help us settle half a sentence on Wikipedia. For the other half it would be handy to have the instructions that went to the kitchen."
+    },
+    {
+      "text": "“The name was changed back to just McChicken around 2001, alongside the change to a milder, softer chicken patty.”"
+    },
+    {
+      "text": "Read it again, this time stopping at the comma. Two menu boards, one from either side of the change, could show you what happened to the name. After the comma we’re down to how the chicken tasted and felt between your teeth."
+    },
+    {
+      "text": "It’s easy to see why those two events might go together. The word that disappeared from the name was “Cajun.”"
+    },
+    {
+      "text": "On November 14, 2018, somebody changed the last digit of the year on Wikipedia. Where the article had said “around 2000” it now said “around 2001.” The name change moved forward a year and the recipe went with it. The request for a citation at the end of the sentence kept its old date of August 2012.",
+      "links": [
+        {
+          "phrase": "changed the last digit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Nearly six years later, the request was still there. Then along came a food story about how to tell two McDonald’s sandwiches apart.",
+      "links": [
+        {
+          "phrase": "the request was still there",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "What was the original called?",
+      "text": "In January 2025, Chowhound published a comparison of the McChicken and the McCrispy. In a parenthesis about the McChicken’s comings and goings from the menu, Chowhound put the name change squarely in 2001. It even gave the sandwich’s “original title” as the Cajun-style McChicken.",
+      "links": [
+        {
+          "phrase": "a comparison of the McChicken and the McCrispy",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "That makes a puzzle of one small word on Wikipedia. Why would McDonald’s have changed the name “back” to McChicken?"
+    },
+    {
+      "text": "The answer is in the previous sentence. In Wikipedia’s account, the sandwich that got the Cajun name was a smaller version that McDonald’s brought back in 1997. The first McChicken had already had a turn on the national menu in 1980, under the plain old name McChicken."
+    },
+    {
+      "text": "On September 20, 2025, an editor replaced the request for evidence with a link to Chowhound. The two accounts agree on a year for dropping “Cajun,” even if they disagree about when it first went on.",
+      "links": [
+        {
+          "phrase": "replaced the request for evidence",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Chowhound gives no date for a change in texture or seasoning. Follow the little number after “patty” and the answer takes you just as far as the comma."
+    }
+  ]
+}

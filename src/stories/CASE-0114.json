@@ -1,0 +1,87 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The first request for a source for the world’s flounder population on Wikipedia appears to be older than the estimate itself."
+    },
+    {
+      "text": "The request bears the date December 2007. The estimate arrived on January 2, 2008."
+    },
+    {
+      "text": "Open the January edit and the mystery of the dates clears up. One person added both the figure and the request, giving the request the previous month’s date. In a section on threats to flounder, the new sentence began “Current estimates suggest” and ended “alive in the world today.”",
+      "links": [
+        {
+          "phrase": "the January edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "In between came a count of approximately 30 million fish, with a small instruction about which ones to leave out. Sole didn’t count."
+    },
+    {
+      "text": "Try looking for that number in older fisheries records and you can get remarkably close. In the United States alone, annual catches of a single species, summer flounder, have come to around 30 million."
+    },
+    {
+      "text": "Pounds."
+    },
+    {
+      "text": "A year’s catch by weight can’t tell you how many fish of several species are swimming in all the oceans on a given day. The search through earlier stock assessments, international catch records and scientific papers turned up no estimate of that worldwide population at 30 million."
+    },
+    {
+      "heading": "The answer appears twice",
+      "text": "The wildlife site A-Z Animals has had a page about flounder for years. In a copy saved in February 2010 there’s no population figure at all.",
+      "links": [
+        {
+          "phrase": "copy saved in February 2010",
+          "reference": "Wayback 20100211235216"
+        }
+      ]
+    },
+    {
+      "text": "Back on Wikipedia in October 2019, the request for a source now bore a February 2017 date. The parenthesis had shrunk from “not including sole” to “excluding sole.” The estimate hadn’t budged.",
+      "links": [
+        {
+          "phrase": "October 2019",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The expanded A-Z Animals profile dated November 8, 2019, put some 30 million flounders in the world’s oceans. Farther down, under frequently asked questions, it gave a second answer to anyone who’d missed the first.",
+      "links": [
+        {
+          "phrase": "A-Z Animals profile",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“There are around 30 million Flounders left in the world.”"
+    },
+    {
+      "text": "No survey, list of species or calculation accompanied the figure. On June 22, 2021, a Wikipedia editor replaced the request for a source with a link to the profile. The estimate had come back as an answer to the question attached to it thirteen years before.",
+      "links": [
+        {
+          "phrase": "replaced the request for a source",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A later question beside “Current estimates” bears the date October 2024.",
+      "links": [
+        {
+          "phrase": "October 2024",
+          "reference": "oldid=1391917595"
+        }
+      ]
+    },
+    {
+      "text": "When?"
+    },
+    {
+      "text": "We can date the estimate on Wikipedia down to the second. We still don’t have a year for the count."
+    }
+  ]
+}

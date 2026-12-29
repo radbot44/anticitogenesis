@@ -1,0 +1,78 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The difference between a square Cheez-It and what Mashed calls a rectangle, “albeit a subtle one,” is two millimeters. Small enough to miss with the naked eye. Big enough to make a very good clue.",
+      "links": [
+        {
+          "phrase": "Mashed",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "In June 2005 a Wikipedia editor traded a tidy description of a one-inch square cracker for something more precise, roughly 2.6 by 2.4 centimeters. No source came with the change. In August someone converted the measurements to millimeters. Now the numbers to watch for are 26 and 24.",
+      "links": [
+        {
+          "phrase": "a Wikipedia editor",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "They turn up in a surprising place. In 2016 a commenter on BugGuide, a site about insects and their relatives, gave those dimensions for a Cheez-It and credited Wikipedia. We know at least one reader went away with a rectangle.",
+      "links": [
+        {
+          "phrase": "a commenter on BugGuide",
+          "reference": "2016 BugGuide comment"
+        }
+      ]
+    },
+    {
+      "text": "In June 2019 Mashed gave its readers exactly the same pair of numbers in a story about the cracker. There’s just one problem with tracing them straight back to Wikipedia. Look at the last version of the entry before the story appeared.",
+      "links": [
+        {
+          "phrase": "the last version",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "26 by 26. Square."
+    },
+    {
+      "heading": "Two chances to check",
+      "text": "An archived copy of the Mashed story has a link tucked into the word “size.” It goes to Wil Fulton’s ranking of Cheez-It flavors for Thrillist. If you’re in a hurry, you can stop at number 19.",
+      "links": [
+        {
+          "phrase": "An archived copy",
+          "reference": "the archived Mashed article"
+        }
+      ]
+    },
+    {
+      "text": "There, in a comparison with a larger cracker, Fulton gives the original’s dimensions as “approximately 26 by 24 millimeters.” Keep going to number one and he gives them again. Both measurements are there in a copy saved in December 2018, six months before the Mashed story.",
+      "links": [
+        {
+          "phrase": "a copy saved in December 2018",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "text": "In February 2021 Wikipedia went back to 26 by 24 and acquired a reference to Mashed. The little number appeared one sentence further along, after a line about marketing the crackers as made with real cheese. It’s hard to tell how much of the paragraph it was meant to cover.",
+      "links": [
+        {
+          "phrase": "went back to 26 by 24",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "By the December 2026 check, Quartz had the spot beside the measurements. Mashed still followed the cheese."
+    },
+    {
+      "text": "A ruler could settle the proportions of the next Cheez-It out of the box. What we’d like to know is whether Fulton used one. He gave us the dimensions twice and never said where he got them."
+    }
+  ]
+}

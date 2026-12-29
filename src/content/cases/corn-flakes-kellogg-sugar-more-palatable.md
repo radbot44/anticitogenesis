@@ -1,5 +1,5 @@
 ---
-title: "Corn Flakes and the Eight-Word 'Make Them More Palatable' Copyedit Loop"
+title: "The nine shared words in the Corn Flakes story"
 subtitle: "An unsourced 2007 Wikipedia copyedit echoed verbatim by Mental Floss in 2012 and cited back in 2023 to clear [citation needed]"
 caseId: "CASE-0045"
 citoId: "CITO-10078"
@@ -9,12 +9,12 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 5.25
 pubDate: 2026-12-15
 author: "Joshua Callahan"
-summary: "An 8-word clause forged by an unsourced 2007 Wikipedia copyedit on Corn flakes ('added sugar to the flakes to make them more palatable') was echoed verbatim by Mental Floss in December 2012 (re-dated 2018 in CMS metadata) and cited back in June 2023 to delete a June 2021 [citation needed] tag."
+summary: "Kellogg’s decision to sweeten the flakes predates the Wikipedia edit. Mental Floss shares the nine consecutive words from “sugar” through “palatable” with the 2007 wording, changing the verb immediately before them."
 ---
 
 ## Forensic Overview
 
-While Will Keith Kellogg's 1906 decision to sweeten Battle Creek Toasted Corn Flakes over the objections of his brother Dr. John Harvey Kellogg is well-established food history, English Wikipedia's `Corn flakes` article cites *Mental Floss* for a sentence whose exact eight-word phrasing—`'added sugar to the flakes to make them more palatable'`—was coined in-place during an unsourced 2007 Wikipedia copyedit.
+While Will Keith Kellogg's 1906 decision to sweeten Battle Creek Toasted Corn Flakes over the objections of his brother Dr. John Harvey Kellogg is well-established food history, English Wikipedia's `Corn flakes` article cites *Mental Floss* for a sentence whose nine-word sequence “sugar to the flakes to make them more palatable” appears in an unsourced 2007 copyedit. The accounts differ on “added” and “add.”
 
 ## Chronological Bisection (`T0 -> T1 -> T2`)
 
@@ -24,7 +24,7 @@ While Will Keith Kellogg's 1906 decision to sweeten Battle Creek Toasted Corn Fl
 
 ## Smoking-Gun Circular Tracer
 
-Revision bisection captures the exact two-step lexical birth inside Wikipedia (`make their taste more generally acceptable` in 2005 -> `make them more palatable` in 2007), followed by an exact seven-word verbatim match (`sugar to the flakes to make them more palatable`) in *Mental Floss*.
+Revision bisection captures the exact two-step lexical birth inside Wikipedia (`make their taste more generally acceptable` in 2005 -> `make them more palatable` in 2007), followed by an exact nine-word verbatim match (`sugar to the flakes to make them more palatable`) in *Mental Floss*.
 
 ## Blind Red-Team Archival Falsification
 

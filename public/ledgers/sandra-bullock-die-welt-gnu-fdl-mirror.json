@@ -62,9 +62,16 @@
     "auditor_role": "Independent Blind Red-Team Auditor 2",
     "reviewed_at": "2026-12-20T07:57:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "2000-04-09",
-    "prior_art_citations": [],
-    "summary": "While Sandra Bullock's childhood years accompanying her opera-singer mother Helga Meyer in Nuremberg and Austria have genuine pre-2006 biographical roots (putting this in CIRCULAR_TEXTUAL_ECHO rather than a fabricated hoax), the archived April 30, 2008 Die Welt article wired onto English Wikipedia at revid 753497292 (2016-12-07) is a literal word-for-word mirror of German Wikipedia (oldid=45357631, 2008-04-27) that explicitly prints a GNU Free Documentation License notice crediting Wikipedia at the bottom of the page. Both the sentence and the circular Die Welt footnote remain live on Sandra Bullock at HEAD (oldid=1388092045)."
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      {
+        "date": "1995-09",
+        "title": "Vanity Fair, America’s Sweetheart",
+        "url": "https://www.vanityfair.com/hollywood/1995/09/sandra-bullock-americas-sweetheart",
+        "note": "Describes school and family life in Nuremberg. Does not establish the full three-city itinerary."
+      }
+    ],
+    "summary": "English revision 208203810 mentions Nuremberg. German revision 45357631 also names Salzburg and Vienna. Die Welt credited Wikipedia in April 2008. In December 2016 the newspaper became the English page’s source for the three cities."
   },
-  "sha256_fingerprint": "d93a3b6e3addcf5ff25c20a5c0a1d98375227b9246923fca0787fbc059fa78c9"
+  "sha256_fingerprint": "9669254287ffe33c4c7ad2e53e830689bd8b8068099e5adc1cadc6440041bee0"
 }

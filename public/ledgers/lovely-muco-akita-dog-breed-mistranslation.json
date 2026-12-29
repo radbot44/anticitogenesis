@@ -5,7 +5,7 @@
   "wikipedia_article": "Lovely Muco",
   "pageid": 47090660,
   "cohort": "Wave 13 — Vector B: Cross-Wiki Prefecture-vs-Breed Translation Scar",
-  "claim_text": "Muco, the titular dog of the manga and anime Lovely Muco, is an Akita dog (rather than a Shiba Inu living in Akita Prefecture).",
+  "claim_text": "Muco, the dog in Lovely Muco, is an Akita.",
   "core_anchor": "Akita dog",
   "timeline": {
     "t0_origin": {
@@ -62,9 +62,9 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Pre-T0 Japanese Wikipedia (ja:いとしのムーコ, revid 55823043, 2015-06-10) explicitly described Muco as '[[柴犬]]らしき外見の雌犬' (a female dog resembling a Shiba Inu) modeled on glassblower Seiji Komatsu's dog in Akita Prefecture (秋田県), citing Akita Keizai Shimbun (2011-04-07). The English stub creator on 2015-06-27 conflated Akita Prefecture with an Akita dog without citing any breed source, which Italian anime outlet AnimeClick translated into 'un cane di razza Akita' on 2015-09-13."
+    "summary": "The Akita Keizai Shimbun described the real dog as a Shiba mix in 2011. Japanese revision 55823043 describes a character resembling a Shiba. English Wikipedia called Muco an Akita, as did AnimeClick, then changed the breed to Shiba Inu in October 2015. Geography may explain the confusion."
   },
-  "sha256_fingerprint": "920717fb47e64ec4d1369996cf74fdc086f43c85c89e2a886f6775c22921c765",
+  "sha256_fingerprint": "446266e69fc4b79e597f7c0e946732f469b068d609f375ff96f15896db9e597b",
   "review_history": [
     {
       "date": "2026-12-29",

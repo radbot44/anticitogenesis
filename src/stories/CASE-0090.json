@@ -1,0 +1,70 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Give yourself a point if you picked B."
+    },
+    {
+      "text": "In his March 4, 2011, trivia column in The Mercury News, Paul Paquet asked readers to choose the state toy of Kansas. When they turned to the answers they got a little extra information.",
+      "links": [
+        {
+          "phrase": "trivia column",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“5. B. Kansas made the Etch-a-Sketch its state toy in 1960.”"
+    },
+    {
+      "text": "You can get a fair distance checking that answer. The Ohio Art Company did bring the Etch A Sketch to the American market in July 1960. The year fits the toy beautifully. What does it have to do with Kansas?"
+    },
+    {
+      "text": "Nearly three years before the quiz, somebody had filled in a row on Wikipedia’s list of U.S. state toys. Reading across the table on April 18, 2008, you’d have found Kansas, Etch a Sketch and, in parentheses, 1960. There was nothing to tell you who in Kansas had made it official.",
+      "links": [
+        {
+          "phrase": "filled in a row",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "All three were still there in the version saved on February 28, 2011, four days before the column appeared. By the end of March, the newspaper was the better place to look for the answer. On March 31 the entire row disappeared.",
+      "links": [
+        {
+          "phrase": "the version saved on February 28",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "the entire row disappeared",
+          "reference": "On March 31, 2011"
+        }
+      ]
+    },
+    {
+      "heading": "An empty space for a reference",
+      "text": "In January 2016, Kansas returned to the table with the same toy and the same year. Once again there was no source. This time anyone looking for one had an advantage over the person who’d put Kansas on the list in 2008. The answer was in print."
+    },
+    {
+      "text": "On April 9, 2017, an editor filled the reference cell with a link to Paquet’s quiz.",
+      "links": [
+        {
+          "phrase": "filled the reference cell",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "State, toy and year make quite a distinctive combination. We can’t tell from the match alone where Paquet got his answer. We can tell exactly how far the footnote takes us. The answer key gives no law, resolution or proclamation. The only event we can put in 1960 with any confidence is the toy’s debut. The Kansas statutes and the Historical Society’s records of state symbols turned up no such designation either."
+    },
+    {
+      "text": "The row stayed up for another eight years, until August 2025. If you’re marking the quiz, B will get you the point. To get Kansas back on the list, we’d like to see the state’s answer.",
+      "links": [
+        {
+          "phrase": "until August 2025",
+          "reference": "The row was removed in August 2025"
+        }
+      ]
+    }
+  ]
+}

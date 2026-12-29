@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "To find a place called Buford that dates to the Fourth of July, 1866, go about three miles south of Laramie, Wyoming."
+    },
+    {
+      "text": "If you’re looking for the Buford that TIME profiled in 2011, you’re now more than twenty miles too far west."
+    },
+    {
+      "text": "The first place was a military post. It kept the name Fort John Buford for only a few months before becoming Fort Sanders that September. The second was a railroad settlement up at Sherman Summit. The Union Pacific tracks reached the summit in 1868."
+    },
+    {
+      "text": "On May 20, 2007, the two places acquired a common history on Wikipedia. An editor wrote that the railroad town began as Fort Sanders in 1866. At the time, the next sentence said, it had a population of “2000 itinerant workers.”",
+      "links": [
+        {
+          "phrase": "An editor wrote that the railroad town began",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "No source accompanied either statement. The records of the fort can account for the year in that passage. They can’t tell us when the town began or how many people lived there."
+    },
+    {
+      "heading": "The day before TIME",
+      "text": "On July 20, 2011, TIME NewsFeed invited readers to meet the only resident of America’s smallest town. Everett Rosenfeld gave a sense of just how far the population had fallen.",
+      "links": [
+        {
+          "phrase": "meet the only resident",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“Founded in 1866, Buford at one time hosted a population of 2,000 — mostly railroad workers.”"
+    },
+    {
+      "text": "There’s the year and there are the two thousand people. It looks remarkably like the pair of sentences on Wikipedia, right up until you check the version a reader would have seen on July 19.",
+      "links": [
+        {
+          "phrase": "July 19",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The workers were still there. The town still owed its existence to the railroad. But Fort Sanders had vanished from the account and taken 1866 with it."
+    },
+    {
+      "text": "Older versions of the page and copies elsewhere preserved the date. We don’t know whether Rosenfeld saw one of those or had another source for the year."
+    },
+    {
+      "text": "On April 6, 2012, a Wikipedia editor cited TIME for both figures. In the version checked in December 2026, the founding date still carried that footnote, alongside a warning about circular reporting.",
+      "links": [
+        {
+          "phrase": "cited TIME for both figures",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "There’s one more place to look for the date. In a photograph taken in Buford in 2020, just above the population sign, a brown sign reads “EST 1866.” That tells us the year made it all the way to the roadside. It still leaves us looking for a record of the town in 1866."
+    }
+  ]
+}

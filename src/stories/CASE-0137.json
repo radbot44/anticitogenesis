@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On July 27, 2022, two insects disappeared from the diet of the eastern racer. The snake was young, the crickets and moths were examples in a sentence on Wikipedia, and the occasion was the arrival of a footnote.",
+      "links": [
+        {
+          "phrase": "arrival of a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The pair had been there for sixteen years. The very first version of the article, in April 2006, said that juvenile racers often ate “soft bodied insects, such as crickets and moths.” In May an editor added a hyphen between “soft” and “bodied.”",
+      "links": [
+        {
+          "phrase": "very first version",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The request for a citation bears the date April 2011. Eleven years later the request was still sitting right after the moths.",
+      "links": [
+        {
+          "phrase": "the request",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Then along came a promising source. A-Z Animals published a profile of the eastern racer in May 2022. Down at the bottom it listed Wikipedia among its sources and even gave the date of the visit, May 3.",
+      "links": [
+        {
+          "phrase": "A-Z Animals",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "That gives us a reference in each direction. But what went around with it? Here’s the sentence from A-Z Animals."
+    },
+    {
+      "text": "“Juvenile racers eat insects and other smaller invertebrates.”"
+    },
+    {
+      "text": "Now look at the July edit. Out went the crickets and moths, in came “other small invertebrates,” and off came the request for a citation. The new footnote supports the broad outline of the meal. Two details from the old description survived, though. The young snakes still ate those insects “often,” and the insects were still “soft-bodied.” The profile says neither."
+    },
+    {
+      "heading": "One moth at a time",
+      "text": "There was somewhere else to look, right at the foot of the original 2006 page. The entry listed two promising general references. The original Iowa Herpetology page proved elusive, but the other reference led to the University of Michigan’s Animal Diversity Web. An account by A. Hastings, dated 2002, names insects and spiders among the prey of young racers.",
+      "links": [
+        {
+          "phrase": "An account by A. Hastings",
+          "reference": "Hastings’s 2002 account"
+        }
+      ]
+    },
+    {
+      "text": "Henry Fitch’s field study gets us closer. Fitch discusses soft-bodied prey for smaller racers. And there in the record of occasional prey are the moths.",
+      "links": [
+        {
+          "phrase": "Henry Fitch’s field study",
+          "reference": "Henry Fitch’s earlier field study"
+        }
+      ]
+    },
+    {
+      "text": "There’s a difference between finding a moth in a snake and knowing how often young snakes eat moths. For the second question we’d need a count of the juvenile racers examined, including the ones that had eaten something else."
+    }
+  ]
+}

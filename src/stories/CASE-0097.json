@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Vienna made its way into an English account of Sandra Bullock’s childhood under the name it goes by at home."
+    },
+    {
+      "text": "Wien."
+    },
+    {
+      "text": "You can see the German spelling in the link a contributor put into English Wikipedia on December 7, 2016. The edit filled in some of the geography of Bullock’s early life, adding two Austrian cities to an account of her years in Germany. It came with a reference to a profile in the German daily Die Welt.",
+      "links": [
+        {
+          "phrase": "English Wikipedia on December 7, 2016",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Where would a German newspaper have gone for the details of Bullock’s childhood? To judge by the end of its profile, we ought to start by opening two versions of Wikipedia."
+    },
+    {
+      "heading": "The view from each language",
+      "text": "In January 2006 a contributor to the English biography wrote that Bullock’s mother took her along on musical tours. As a result, the entry said, Bullock spent twelve years in Germany and other parts of Europe. Eighteen days later a German Wikipedia entry paired Nuremberg and Salzburg.",
+      "links": [
+        {
+          "phrase": "January 2006",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Over the next two years the two accounts took rather different shapes. On April 25, 2008, the English version had Bullock living in Nuremberg until she was twelve and singing in the children’s choir at the opera.",
+      "links": [
+        {
+          "phrase": "April 25, 2008",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Read the German biography two days later and you get a little itinerary. In her first twelve years she lived mostly in Nürnberg, where she attended a Waldorf school, in Salzburg and in Wien. The sentence goes on to describe the slight Franconian accent in her German. The entry gave no source for that itinerary.",
+      "links": [
+        {
+          "phrase": "German biography two days later",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "On April 30, Die Welt printed the passage word for word. The three cities are there in order, with the same little detour to school in the middle of the list.",
+      "links": [
+        {
+          "phrase": "Die Welt",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Scroll to the bottom of the newspaper profile and you’ll find a credit under the GNU Free Documentation License. Even if you don’t read German, three words stand out in the line explaining the basis for the article. “Sandra Bullock” and “Wikipedia.”"
+    },
+    {
+      "text": "Interviews and obituaries from before 2006 already place Bullock with her mother, the opera singer Helga Meyer, in Nuremberg and Austria. There’s good reason to look in the German press for accounts of those years."
+    },
+    {
+      "text": "A warning about a circular reference beside the newspaper footnote on English Wikipedia bears the date July 2019. This particular clipping lets us follow the route with unusual certainty. Start with Vienna on English Wikipedia, go to Die Welt and follow its credit. You’re back at Wien, in the other edition of the encyclopedia."
+    }
+  ]
+}

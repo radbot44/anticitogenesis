@@ -1,0 +1,67 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Wikipedia appears to have pulled off a small feat of literary prophecy. On December 18, 2010, it cited a piece on Today I Found Out. The piece carries a December 30 date."
+    },
+    {
+      "text": "The subject was a British way of turning an innocent remark into a double entendre. Just add “said the actress to the bishop.”"
+    },
+    {
+      "text": "The piece offered a remarkably precise place to look for the first appearance of the joke in print. Leslie Charteris had introduced the Saint in a novel called Meet the Tiger in 1928. That, according to Today I Found Out, was where the actress and the bishop came in."
+    },
+    {
+      "text": "Wikipedia had named the same book in November 2006. As late as May 16, 2010, the sentence about the first appearance still had no inline reference.",
+      "links": [
+        {
+          "phrase": "named the same book",
+          "step": "origin"
+        },
+        {
+          "phrase": "May 16, 2010",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "A Christmas present from the Internet Archive",
+      "text": "Look at the link added on December 18. Right in the middle of the address, where you might expect a twelve for December, is a five.",
+      "links": [
+        {
+          "phrase": "the link added on December 18",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The Internet Archive saved the May edition of the article on Christmas Day. That copy has several dates to choose from. May 23 belongs to a reader’s comment. The publication date up top is May 21. And down among the references is a link to Wikipedia’s article on the expression.",
+      "links": [
+        {
+          "phrase": "the May edition of the article",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The December 30 edition was a reissue. A later change to the address on Wikipedia made a perfectly ordinary sequence of events look impossible. It also made it easier to miss that the two articles had been referring readers to each other.",
+      "links": [
+        {
+          "phrase": "December 30 edition",
+          "reference": "December edition"
+        }
+      ]
+    },
+    {
+      "text": "That leaves a second puzzle about dates, this one two years wide."
+    },
+    {
+      "text": "The passages identified in Meet the Tiger include “as the actress said on an auspicious occasion” and, separately, “as the bishop said.” A reader who already knew the joke might supply the rest. How much can we ask a reader to supply before we stop calling it the first appearance in print?"
+    },
+    {
+      "text": "By the December 2026 check, Wikipedia distinguished those allusions in 1928 from the full expression in Enter the Saint in 1930. The December reissue sat beside the narrower claim about allusions."
+    },
+    {
+      "text": "For the web article, the old address was enough to find the earlier edition. For the joke, the most convincing answer would be a page in the 1928 edition where the actress and the bishop finally get to finish the line together."
+    }
+  ]
+}

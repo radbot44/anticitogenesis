@@ -24,7 +24,7 @@ MediaWiki revision snapshots confirm that paragraphs 1–3 originated unsourced 
 
 1. **December 10, 2007 (`T0`)** ([oldid=176980272](https://en.wikipedia.org/w/index.php?oldid=176980272), edit summary: `new article`): Created with zero footnotes on its first three paragraphs:
    > *"The '''Tilt test''' is a type of safety test that certain government vehicle certification bodies require new vehicle designs to pass before being allowed on the road. The test is an assessment of the [[weight distribution]] and hence the position of the [[centre of gravity]] of the vehicle, and can be carried out in a laden or unladen state, i.e. with or without passengers or freight."*
-2. **June 21, 2022 (`T1-1d`)** ([oldid=1094295023](https://en.wikipedia.org/w/index.php?oldid=1094295023)): Tagged `{refimprove|date=July 2018}`, reading `"before being allowed on the road or rail track"`—an exact two-word addition (`"or rail track"`) later reproduced verbatim by *Vintage Everyday*.
+2. **June 21, 2022 (`T1-1d`)** ([oldid=1094295023](https://en.wikipedia.org/w/index.php?oldid=1094295023)): Tagged `{refimprove|date=July 2018}`, reading `"before being allowed on the road or rail track"`—an exact three-word addition (`"or rail track"`) later reproduced verbatim by *Vintage Everyday*.
 
 ## 153-Six-Gram Verbatim Copy on *Vintage Everyday* (`T1`) and Dual Footnote Reuse (`T2`)
 

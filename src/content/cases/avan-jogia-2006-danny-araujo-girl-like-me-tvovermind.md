@@ -24,7 +24,7 @@ MediaWiki revision diffs trace the unsourced debut credit across nine years:
 
 1. **September 6, 2008 (`T0`)** ([diff=236603062](https://en.wikipedia.org/w/index.php?diff=236603062&oldid=236602219)): Added without any citation:
    > *"'''Avan Jogia''' (born February 9, 1992) in [[w:Vancouver, British Columbia|Vancouver, British Columbia]],is a [[Canadian]] [[actor]] who first began acting in 2006, as Danny Araujo in [[A Girl Like Me:The Gwen Araujo Story]] Directed by Oscar nominated  [[Agieszka Holland]]."*
-2. **July 13, 2017 (`T1-1d`)** ([oldid=790329277](https://en.wikipedia.org/w/index.php?oldid=790329277)): Seventy-two hours before `T1`, both the lead summary and the body debut sentence stood completely unsourced.
+2. **July 13, 2017 (`T1-1d`)** ([oldid=790329277](https://en.wikipedia.org/w/index.php?oldid=790329277)): About 92 hours before `T1`, both the lead summary and the body debut sentence stood completely unsourced.
 
 ## Lockstep Paraphrase in *TVOvermind* (`T1`) and Return Attachment (`T2`)
 

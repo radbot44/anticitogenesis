@@ -9,7 +9,7 @@ verdict: "CIRCULAR_TEXTUAL_ECHO"
 lagYears: 2.43
 pubDate: "2026-12-26"
 author: "Anticitogenesis Forensic Pipeline (Wave 25)"
-summary: "Art Scholl's English Wikipedia biography was created unsourced on July 1, 2005 stating that he died during filming of Top Gun when his Pitts S-2 camera plane failed to recover from an inverted flat spin and plunged into the Pacific Ocean. On December 7, 2007, Listverse published 'Top 10 Tragic Movie Set Deaths,' literally embedding an outbound link labeled 'Wikipedia' to en.wikipedia.org/wiki/Art_Scholl inside Item #8's subheading ('8. Top Gun Wikipedia Death: Art Scholl') while paraphrasing the unsourced article. Seven years later, on January 8, 2015, an editor cited that Listverse item back onto Art Scholl, where it still anchors the crash sentence at HEAD."
+summary: "Art Scholl's English Wikipedia biography was created unsourced on July 1, 2005 stating that he died during filming of Top Gun when his Pitts S-2 camera plane failed to recover from an inverted spin and plunged into the Pacific Ocean. On December 7, 2007, Listverse published 'Top 10 Tragic Movie Set Deaths,' literally embedding an outbound link labeled 'Wikipedia' to en.wikipedia.org/wiki/Art_Scholl inside Item #8's subheading ('8. Top Gun Wikipedia Death: Art Scholl') while paraphrasing the unsourced article. Seven years later, on January 8, 2015, an editor cited that Listverse item back onto Art Scholl, where it still anchors the crash sentence at HEAD."
 ---
 
 ## Forensic Overview

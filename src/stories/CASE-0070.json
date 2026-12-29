@@ -1,0 +1,67 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "An empty box in a line of directions is often a sign that your computer has run out of options. It knows which character belongs there. It can’t find a picture of it."
+    },
+    {
+      "text": "Suppose the missing character is an arrow. The typeface you chose has a fine set of letters and numbers, but no arrow. Your computer can try another font for that one character, then another. With luck, you’ll never notice the change of type."
+    },
+    {
+      "text": "In September 2020, Marcin Wichary described one way to improve the odds. In his Figma essay “When fonts fall,” he suggested putting “a catch-all font at the very end of a fallback chain.”",
+      "links": [
+        {
+          "phrase": "When fonts fall",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“Such fonts are called, well, fallback fonts.”"
+    },
+    {
+      "text": "There’s a link on those last two words. An archived copy of the essay from January 28, 2021, lets us follow it to Wikipedia. Go there a little over a week later and the trip gets longer.",
+      "links": [
+        {
+          "phrase": "archived copy of the essay",
+          "reference": "January 2021 capture"
+        }
+      ]
+    },
+    {
+      "text": "On February 5 an editor gave Wikipedia’s opening sentence a footnote. Anyone wanting a second opinion on the definition of a fallback font could now consult Marcin Wichary at Figma.",
+      "links": [
+        {
+          "phrase": "gave Wikipedia’s opening sentence a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "That looks like an exceptionally easy case to settle. We can follow the links in both directions. We even know which one came first. Then we get to the word “all.”"
+    },
+    {
+      "heading": "How many arrows?",
+      "text": "Wikipedia’s 2005 definition went quite a way out on a limb. A fallback font was supposed to contain symbols for “all Unicode characters.” That would take care of our arrow, along with every other arrow in the standard."
+    },
+    {
+      "text": "In August 2008 an editor scaled back the promise to “as many Unicode characters as possible.” That was the wording a reader would have found in July 2020, still without a citation, shortly before Wichary’s essay appeared.",
+      "links": [
+        {
+          "phrase": "scaled back the promise",
+          "step": "origin"
+        },
+        {
+          "phrase": "in July 2020",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "A catch-all sounds much the same. Suppose that last font in line does have the arrow your other fonts lack. It can point you in the right direction. You still know next to nothing about how much of the rest of Unicode its designer set out to cover."
+    },
+    {
+      "text": "Wichary tells us where to put that last font. To find the ambition to draw as many characters as possible, you have to take his link back to Wikipedia."
+    }
+  ]
+}

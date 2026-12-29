@@ -1,0 +1,71 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Two figures face a ball on a carved wooden seat at Gloucester Cathedral. Give the photograph to someone writing a caption and you might get a fairly confident answer about the game they’re playing."
+    },
+    {
+      "text": "Ask where the picture belongs in the history of football and you’ll need more pictures."
+    },
+    {
+      "text": "In February 2007 a contributor to Wikipedia’s article on the cathedral described the carving cautiously. The people were playing “a ball game.” Some believed it to be “one of the earliest images of football.” The article left readers to guess who had suggested it.",
+      "links": [
+        {
+          "phrase": "Wikipedia’s article on the cathedral",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By October 2019 the sport had become “medieval football.” The question of how early an example this was still had no reference.",
+      "links": [
+        {
+          "phrase": "October 2019",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The following month History Collection ran a feature called 40 Unusual Laws in History. One of the illustrations was Dominic Strange’s 2012 photograph of the carved seat, a misericord. The entire caption ran to a sentence and a credit.",
+      "links": [
+        {
+          "phrase": "40 Unusual Laws in History",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“A game of medieval football was depicted on a misericord at Gloucester Cathedral, England, c.1350. Wikimedia Commons”"
+    },
+    {
+      "text": "On July 8, 2021, an editor quoted the caption in a footnote on the cathedral page. The quotation ended at the date.",
+      "links": [
+        {
+          "phrase": "quoted the caption in a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Those two missing words look like a lead. Wikipedia had described the game years before History Collection did. Now a footnote was sending readers to a picture credited to Wikimedia Commons, the site that hosts images for Wikipedia."
+    },
+    {
+      "text": "The credit helps us trace the photograph. It leaves open who first looked at the two figures and decided they were playing football. The caption writer could have got that idea from Wikipedia or somewhere else entirely."
+    },
+    {
+      "text": "There’s a more revealing omission in the other direction. Look for “one of the earliest” in the caption."
+    },
+    {
+      "text": "History Collection identifies the game and puts the carving at about 1350. It offers no other images to compare it with. Even if we accept both the sport and the date, we still have only one entry in the competition."
+    },
+    {
+      "text": "On December 23, 2026, an editor removed the passage and the footnote together. Restoring the last two words of the caption would have told readers where to find the photograph. To put the carving among the earliest, we’d need to know what else was in the running.",
+      "links": [
+        {
+          "phrase": "removed the passage and the footnote",
+          "reference": "Revision 1392994632"
+        }
+      ]
+    }
+  ]
+}

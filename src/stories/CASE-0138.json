@@ -1,0 +1,66 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Put a picture of a scarlet kingsnake beside one of an eastern coral snake and you can see why the two often turn up in the same sentence. For the last two words of one such sentence on Wikipedia, put away the pictures and get out a map."
+    },
+    {
+      "text": "“partly sympatric”"
+    },
+    {
+      "text": "On January 30, 2014, a Wikipedia editor added a description of the scarlet kingsnake that made two observations about its relationship to the venomous coral snake. One was that the kingsnake resembles it. The other was that the two species share some of the territory in which they live.",
+      "links": [
+        {
+          "phrase": "a description of the scarlet kingsnake",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "That’s what those last two words tell you. Lay one map of the snakes’ ranges over the other and you’d expect to see a patch where they overlap and a patch where they don’t."
+    },
+    {
+      "text": "In the January 15, 2022 version the sentence still had no reference. By then the coral snake had gained an “eastern” in front of its name. The scientific name in parentheses had stayed the same, Micrurus fulvius.",
+      "links": [
+        {
+          "phrase": "the sentence still had no reference",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Ten days after that version of the page, A-Z Animals published a profile of the scarlet kingsnake. “Its colors mimic those of the coral snake, which is venomous.”",
+      "links": [
+        {
+          "phrase": "profile of the scarlet kingsnake",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "At the foot of the profile is a list of sources. One is Wikipedia. Look at the end of the address and you’ll recognize the Latin name from the parentheses."
+    },
+    {
+      "text": "Micrurus fulvius. The link takes you to the other snake."
+    },
+    {
+      "heading": "Back to the kingsnake",
+      "text": "On June 11, 2023, someone working on Wikipedia’s scarlet kingsnake article left an exuberant note. “citations people, CITATIONS! I added a few!”",
+      "links": [
+        {
+          "phrase": "left an exuberant note",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "One addition answered a request for a source on a neighboring sentence about range. The A-Z Animals reference went right after “partly sympatric.” The profile describes the match in colors. It doesn’t establish the extent to which the two snakes share territory."
+    },
+    {
+      "text": "There’s good evidence for both observations. Conant and Collins’s 1998 field guide and a 2008 study by Harper and Pfennig document the mimicry and the partial overlap. Both accounts predate the Wikipedia sentence."
+    },
+    {
+      "text": "Follow that particular footnote and you can travel from one species to the other in two clicks. You still need the map to see where they meet."
+    }
+  ]
+}

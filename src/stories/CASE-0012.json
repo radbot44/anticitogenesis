@@ -1,0 +1,65 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Tom Selleck’s Wikipedia biography once gave a remarkably tidy account of how David Hasselhoff got the lead in Baywatch. It took just one sentence to offer Selleck the part of Mitch Buchannon, turn it down for him, explain his reasons and give the job to Hasselhoff."
+    },
+    {
+      "text": "The sentence could have used a period."
+    },
+    {
+      "text": "Read the original entry from February 2011 and you’ll see where. Just after the words “sex symbol” there’s a comma. On the far side of it the casting takes a peculiar turn. According to the new entry, “the role was eventually cast as David Hasselhoff.”",
+      "links": [
+        {
+          "phrase": "original entry from February 2011",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "By January 2020, someone had sorted that out. Hasselhoff got a sentence of his own. “The role eventually went to David Hasselhoff.”",
+      "links": [
+        {
+          "phrase": "sentence of his own",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "That left the part about Selleck easy to read, too. Wikipedia said he had turned down the offer “because he did not want to be seen as a sex symbol.” Neither sentence had a source."
+    },
+    {
+      "text": "Six days after that January revision, Mental Floss published 8 Facts About Tom Selleck. Here’s the line to compare with Wikipedia’s two.",
+      "links": [
+        {
+          "phrase": "8 Facts About Tom Selleck",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“Selleck passed on the role of Mitch Buchannon, which eventually went to David Hasselhoff.”"
+    },
+    {
+      "text": "There’s Hasselhoff, right down to the “eventually.” There’s Selleck passing up the chance to play Mitch. Try to find a reason in the profile and you come up empty."
+    },
+    {
+      "text": "In December 2021 an editor put the Mental Floss footnote just after Hasselhoff’s name. Read the anecdote straight through and it’s easy to come away with the impression that the magazine had heard the whole story.",
+      "links": [
+        {
+          "phrase": "put the Mental Floss footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "A search of both men’s memoirs turned up no mention of an offer to Selleck. Earlier reports about the show’s development around Hasselhoff still leave room for a conversation with somebody else. An interview with Selleck about the part could tell us whether he got the offer and, if so, why he passed."
+    },
+    {
+      "text": "In December 2026 an editor removed both sentences and the footnote. If you wanted to put back just what Mental Floss reported, you could do it with one small cut to the old passage."
+    },
+    {
+      "text": "Stop at “turned down the role.” Pick up again at “The role eventually went to David Hasselhoff.”"
+    }
+  ]
+}

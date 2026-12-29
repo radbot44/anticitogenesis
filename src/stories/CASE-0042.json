@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "For about six minutes on June 2, 2012, English Wikipedia had a remarkably tidy answer to the question of how many air-conditioned tents stood in Mina, the valley near Mecca where pilgrims stay during the Hajj."
+    },
+    {
+      "text": "100,000.",
+      "links": [
+        {
+          "phrase": "100,000",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Six minutes later, that round number had become a lower limit. “More than 100,000,” the article now said. The valley had acquired a measurement too, approximately 20 square kilometers.",
+      "links": [
+        {
+          "phrase": "Six minutes later",
+          "reference": "Six minutes later"
+        }
+      ]
+    },
+    {
+      "text": "Neither edit told readers who counted the tents. To find somebody who had actually worked on them, you could turn to the engineering firm SL Rasch. Its description of the 1997–98 project even gives the dimensions of a tent. Eight meters by eight meters."
+    },
+    {
+      "text": "The firm gives a count, too. Forty thousand."
+    },
+    {
+      "text": "Reports in 2003 and 2004 put the number of white, fireproof tents at about 44,000. That’s a long way from the figure on Wikipedia. It’s also a long way from 2012. An inventory of what a contractor built and an estimate of all the tents in use during a particular pilgrimage could easily answer different questions."
+    },
+    {
+      "heading": "A capital H and a small c",
+      "text": "By March 2014, the description of Mina still offered no source for the six-figure estimate. A little way up the page it placed the valley to the east of the “Holy city of Mecca.”",
+      "links": [
+        {
+          "phrase": "the description of Mina",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "In August the travel site Amusing Planet published Mina, The City of Tents. There’s the same curious choice of capitals in “Holy city of Mecca.” There’s the area of approximately 20 square kilometers. And there are “more than 100,000 air-conditioned tents,” once again providing “temporary accommodation” to pilgrims.",
+      "links": [
+        {
+          "phrase": "Mina, The City of Tents",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The feature offers something the Wikipedia passage lacked. It names its sources. Alongside Arab News and Sunni Forum sits Wikipedia itself. There’s no way to tell from the list which source supplied which figure."
+    },
+    {
+      "text": "On August 7, 2020, a Wikipedia editor removed a request for evidence beside the tent count. Readers could now check the number by following a link to Amusing Planet.",
+      "links": [
+        {
+          "phrase": "removed a request for evidence",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "That gets us to an article that lists Wikipedia among its sources and repeats the same two figures. A useful count would come with a year, a boundary on a map and some indication of what counted as a tent. For the two words that put the total over a hundred thousand, we have a much finer measurement. We can date them to within minutes."
+    }
+  ]
+}

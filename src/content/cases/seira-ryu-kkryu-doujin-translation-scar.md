@@ -14,7 +14,7 @@ summary: "English Wikipedia translated ja.wikipedia's biography of Seira Ryū in
 
 ## Forensic Overview
 
-On **September 15, 2018** (`T0`, revision `859672003`), English Wikipedia's biography of Chinese-born Japanese voice actress Seira Ryū absorbed an unsourced literal translation from Japanese Wikipedia (`劉セイラ`, revision `69175815`): *"Born in Beijing, she longed to become a voice actor from a young age, and in high school she participated in the creation of doujin games, original drama CD, etc. and participated in voice actress/singer-related activities under the name of 'kkryu'."* Although Japanese Wikipedia cited a 2004 drama CD website, English Wikipedia dropped the reference entirely.
+On **September 15, 2018** (`T0`, revision `859672003`), English Wikipedia's biography of Chinese-born Japanese voice actress Seira Ryū absorbed an unsourced literal translation from Japanese Wikipedia (`劉セイラ`, [revision 69175815](https://ja.wikipedia.org/w/index.php?oldid=69175815)): *"Born in Beijing, she longed to become a voice actor from a young age, and in high school she participated in the creation of doujin games, original drama CD, etc. and participated in voice actress/singer-related activities under the name of 'kkryu'."* Although Japanese Wikipedia cited a 2004 drama CD website, English Wikipedia dropped the reference entirely.
 
 ## Timeline Reconstruction
 

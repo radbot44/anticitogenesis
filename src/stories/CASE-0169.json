@@ -1,0 +1,83 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The most definite sentence in item seven of NME’s anniversary tribute to New Order’s “World in Motion” is also one of the shortest."
+    },
+    {
+      "text": "“The FA vetoed the decision.”"
+    },
+    {
+      "text": "The decision in question was what to call England’s 1990 World Cup song. Co-writer Keith Allen had wanted “E for England.” And here, immediately after NME’s account of the veto, was Allen himself, looking back in 1993."
+    },
+    {
+      "text": "He thought the drug associations had put people off. The two parties he mentioned were Top of the Pops and the record company."
+    },
+    {
+      "text": "Where had the FA come in?"
+    },
+    {
+      "text": "Nine years before NME published its list in June 2015, a Wikipedia editor had given the FA the deciding vote. The proposed title could be taken as a reference to ecstasy, the entry said, and the association had vetoed it. In January 2015 the sentence still lacked a source.",
+      "links": [
+        {
+          "phrase": "NME published its list",
+          "step": "source"
+        },
+        {
+          "phrase": "a Wikipedia editor",
+          "step": "origin"
+        },
+        {
+          "phrase": "January 2015",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "“Vetoed” is an obvious word for two writers to reach for. There’s too little shared language here to tell whether NME drew on Wikipedia. The trip the magazine article took in the other direction is unusually well documented."
+    },
+    {
+      "heading": "Seven years in the next sentence",
+      "text": "On October 2, 2015, an editor cited the anniversary piece for a remark by New Order’s Bernard Sumner. A second edit that day used it again, this time for a sentence about Allen’s draft lyrics.",
+      "links": [
+        {
+          "phrase": "A second edit that day",
+          "reference": "A second edit that day"
+        }
+      ]
+    },
+    {
+      "text": "The account of the proposed title and the FA’s veto stood apart. You can still see the two sentences in the version just before December 2, 2022.",
+      "links": [
+        {
+          "phrase": "the two sentences",
+          "reference": "The two sentences remained distinct"
+        }
+      ]
+    },
+    {
+      "text": "That day an editor joined them, leaving a note that it “makes sense to combine these two lines.” The draft lyrics went into the account of the rejected title. The little number for NME now came straight after the veto.",
+      "links": [
+        {
+          "phrase": "joined them",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The magazine does say the FA vetoed the idea. There’s even evidence from Allen himself that someone at the FA objected. In a later account in FourFourTwo, he recalled a protest from David Bloomfield, the association’s press officer.",
+      "links": [
+        {
+          "phrase": "a later account in FourFourTwo",
+          "reference": "later account reported by *FourFourTwo*"
+        }
+      ]
+    },
+    {
+      "text": "What Bloomfield objected to, in Allen’s telling, was the proposed chorus."
+    },
+    {
+      "text": "For the movement of a footnote we have a date and even a few words from the person who moved it. For a formal veto of the title by the FA, we’re still looking for either."
+    }
+  ]
+}

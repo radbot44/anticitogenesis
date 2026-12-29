@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On July 7, 2026, at 00:57:18 UTC, a Wikipedia sentence about the nineteenth-century circus performer Ella Harper acquired a footnote. It had waited sixteen years for one.",
+      "links": [
+        {
+          "phrase": "a footnote",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "At 00:58:48, ninety seconds later, it got a second.",
+      "links": [
+        {
+          "phrase": "a second",
+          "reference": "diff=1362925497"
+        }
+      ]
+    },
+    {
+      "text": "The sentence gave a medical name to a feature of Harper’s appearance familiar to anyone who had seen her photograph on a card from W. H. Harris’s Nickel Plate Circus. The circus billed her in 1886 as the “Camel Girl.” In the picture her knees bend backward."
+    },
+    {
+      "text": "The first version of her Wikipedia biography, in April 2010, quoted Harper’s circus card and drew on a 2006 account in The Human Marvels for her birth year. Alongside that material came a description of what the writer called “congenital genu recurvatum.” No reference said who had given Harper that diagnosis.",
+      "links": [
+        {
+          "phrase": "first version of her Wikipedia biography",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "A little farther along came an observation about how she liked to get around. The writer attributed her stage name to her “preference to walk on all fours.”"
+    },
+    {
+      "heading": "Read the footnotes in reverse",
+      "text": "The second reference takes us to the earlier story. In September 2021 Bipin Dimri wrote about Harper for Historic Mysteries. The name of the condition comes first in his account, followed by an explanation of what it meant for her knees. Wikipedia had done it the other way round.",
+      "links": [
+        {
+          "phrase": "Historic Mysteries",
+          "reference": "Who Was The Camel Girl? Ella Harper, The Tragic Teen Sensation"
+        }
+      ]
+    },
+    {
+      "text": "By March 2022 the opening on Wikipedia put the medical description and the observation about Harper’s preference in consecutive sentences. The first footnote takes us to All That’s Interesting. On October 24, 2022, the site fitted both observations into one sentence.",
+      "links": [
+        {
+          "phrase": "the opening on Wikipedia",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Its entry for December 19 describes a “rare orthopedic condition” and goes on to mention “her preference for walking on all fours.” The occasion for including Harper in a calendar of historical events was the anniversary of her death.",
+      "links": [
+        {
+          "phrase": "entry for December 19",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The calendar has the right day and month. The heading puts her death in 1932. Her death certificate puts it on December 19, 1921, eleven years earlier."
+    },
+    {
+      "text": "The two references arrived in the opposite order from the stories, both just after the medical term. Follow either one and you’ll find a familiar description of Harper’s knees. What’s still missing is an account from someone who examined her."
+    }
+  ]
+}
