@@ -42,7 +42,9 @@ A case opens directly on the monograph until a separate story exists. A reader s
 }
 ```
 
-Use plain text. A paragraph can include a `heading` and a list of `links` in reading order. Each phrase matches the exact words in that paragraph. Supply at least one link in the story. The build resolves `origin`, `snapshot`, `source`, `return` when present, and numbered bridges such as `bridge-0` from the ledger. To reference a merged page, supply its `slug` on the link. No external URL, raw markup or case number belongs in the prose. Both ingestion and the site build reject unresolvable links.
+Use plain text. A paragraph can include a `heading` and a list of `links` in reading order. Each phrase matches the exact words in that paragraph. Include at least one evidence step in the story. The build resolves `origin`, `snapshot`, `source`, `return` when present, and numbered bridges such as `bridge-0` from the ledger. To reference a merged page, supply its `slug` on the link. No external URL, raw markup or case number belongs in the prose. Both ingestion and the site build reject unresolvable links.
+
+For a supporting source outside the timeline, use the unique label of a simple inline HTTPS link already in the case monograph. For example, `{"phrase":"page 84","reference":"Paul Grein reported the plan in *Billboard*"}` links directly to the same report. A missing or repeated label fails validation. Timeline links retain evidence previews.
 
 ### Investigation artwork
 

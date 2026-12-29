@@ -1,0 +1,88 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Imagine trying to check a reference for a polar bear."
+    },
+    {
+      "text": "The applicant is Carlton, mascot of the Toronto Maple Leafs. The line on his résumé that interests us is a leadership position. In 2000, according to Wikipedia, Carlton chaired the first annual Mascot Summit."
+    },
+    {
+      "text": "It sounds like the sort of honor a team might mention in a souvenir program. The entry was admirably specific about where to look. The summit took place in Toronto at the 50th NHL All-Star Game."
+    },
+    {
+      "text": "That detail came into Wikipedia’s list of NHL mascots in April 2008, when an editor was gathering up short articles and putting them together. No reference came with it.",
+      "links": [
+        {
+          "phrase": "list of NHL mascots",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "A request for a citation bears the date April 2012. By February 2024, Toronto was hosting the All-Star Game again, and the little request was still there.",
+      "links": [
+        {
+          "phrase": "little request",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Two clocks",
+      "text": "On June 15, 2024, at 22:07:15 UTC by Wikipedia’s clock, an editor took down the request and put a link to a Sportskeeda profile in its place.",
+      "links": [
+        {
+          "phrase": "took down the request",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "At 22:07:21 UTC, six seconds later, the Internet Archive saved a copy of the profile.",
+      "links": [
+        {
+          "phrase": "saved a copy",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "That tiny gap is a piece of good luck. Try following an old footnote and you can easily land on a perfectly good article that no longer contains the one sentence you came to check. By October 2025 the summit passage had disappeared from this very profile.",
+      "links": [
+        {
+          "phrase": "October 2025",
+          "reference": "October 2025 version"
+        }
+      ]
+    },
+    {
+      "text": "The June copy gives Carlton the chairmanship twice, once in the article and again in the frequently asked questions. It agrees with Wikipedia on the city and the year. It even supplies the number of the game."
+    },
+    {
+      "text": "The 69th."
+    },
+    {
+      "text": "The league keeps excellent records of this sort of thing. Its statistics put the 50th game in Toronto in 2000, the occasion when the NHL retired Wayne Gretzky’s number 99. Even the game Toronto hosted twenty-four years later was only the 68th.",
+      "links": [
+        {
+          "phrase": "50th game",
+          "reference": "50th game in 2000"
+        },
+        {
+          "phrase": "68th",
+          "reference": "68th in 2024"
+        }
+      ]
+    },
+    {
+      "text": "So Wikipedia had the better number. Did it have the better information about the bear?"
+    },
+    {
+      "text": "Those six seconds are on the wrong side of the edit to tell us what the editor saw. Sportskeeda displays a February update date, but that date can’t tell us when the sentence about the summit first appeared. We can’t reconstruct who got the story from whom."
+    },
+    {
+      "text": "For that, we’d trade our two impressively precise timestamps for one scrap of paper from Toronto in 2000. A program for the summit would do nicely, especially if someone had thought to print the name of the chair."
+    }
+  ]
+}

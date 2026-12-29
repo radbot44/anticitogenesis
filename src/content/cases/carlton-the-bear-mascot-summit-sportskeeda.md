@@ -16,7 +16,7 @@ summary: "The archive preserves Sportskeeda’s conflicting date and game number
 
 [An April 2008 edit](https://en.wikipedia.org/w/index.php?oldid=203184932) credited Carlton the Bear with chairing the first annual Mascot Summit at the 50th NHL All-Star Game in Toronto in 2000. [The February 5, 2024 revision](https://en.wikipedia.org/w/index.php?oldid=1203759418) still carried a request for a citation dated April 2012.
 
-Sportskeeda’s profile also credits Carlton with chairing the summit. Its main text and FAQ both couple the **69th** All-Star Game with **2000**. Toronto hosted the 50th game in 2000 and the 69th in 2024. The mismatch makes the profile a questionable source for the occasion.
+Sportskeeda’s profile also credits Carlton with chairing the summit. Its main text and FAQ both couple the **69th** All-Star Game with **2000**. The NHL identifies the Toronto games as the [50th game in 2000](https://media.nhl.com/site/vasset/public/attachments/2024/02/17569/NHLStatsPack-2024NHLAll-StarGame_FINAL.pdf#page=6) and the [68th in 2024](https://www.nhl.com/news/nhl-all-star-game-in-toronto-through-the-decades). The mismatch makes the profile a questionable source for the occasion.
 
 ## What six seconds can tell us
 

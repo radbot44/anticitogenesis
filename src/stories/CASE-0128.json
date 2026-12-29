@@ -1,0 +1,83 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The Soviet Union, Canada, Japan, Yugoslavia, Austria, Australia and West Germany."
+    },
+    {
+      "text": "Try writing that list down from memory. Even if you remember all seven countries, will you remember to put Canada between the Soviet Union and Japan? Two accounts of the Live Aid broadcast put every country in exactly the same place."
+    },
+    {
+      "text": "One account was on Wikipedia. The other appeared in Far Out magazine. A handful of figures about the size of the audience matched, too."
+    },
+    {
+      "text": "We thought we had a good lead on a story about a duet."
+    },
+    {
+      "heading": "An ocean between them",
+      "text": "In March 2004, a contributor to Wikipedia’s Live Aid article described an ambitious plan for the 1985 benefit concert. David Bowie would sing in London. Mick Jagger would sing in the United States. A link across the Atlantic would let them perform “Dancing in the Street” together.",
+      "links": [
+        {
+          "phrase": "described an ambitious plan",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Technical trouble got in the way, the entry said, and the pair made a video instead. A later edit put Jagger in Philadelphia. By June 2020, a reader could find both singers in their proper cities but no footnote for the arrangement.",
+      "links": [
+        {
+          "phrase": "A later edit",
+          "reference": "A 2008 edit"
+        },
+        {
+          "phrase": "both singers",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "On June 24, 2020, two days after that Wikipedia revision, Joe Taysom published a piece in Far Out about Bowie singing “Heroes” at Live Aid. Along the way he told the story of the abandoned duet. He put Jagger at JFK Stadium in Philadelphia and blamed a delay in the video signal.",
+      "links": [
+        {
+          "phrase": "piece in Far Out",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "In July 2021 Wikipedia cited Taysom. If he’d picked up the story from Wikipedia, the encyclopedia had just found a way to quote itself.",
+      "links": [
+        {
+          "phrase": "cited Taysom",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "This is where the seven countries let us down."
+    },
+    {
+      "text": "They belong to the background on the international broadcast. The footnote belongs to the passage about the singers. Read the two accounts of the duet side by side and the striking resemblance fades. Even if we could prove where Taysom got his list, we’d still have to ask where he got his story."
+    },
+    {
+      "heading": "The first column on page 84",
+      "text": "In the July 6, 1985 issue of Billboard, Paul Grein had a report on the growing scale of Live Aid. It started on the front page. The part we wanted was buried in the first column of the continuation on page 84.",
+      "links": [
+        {
+          "phrase": "page 84",
+          "reference": "Paul Grein reported the plan in *Billboard*"
+        }
+      ]
+    },
+    {
+      "text": "Michael Mitchell, whose company was producing the broadcast, described the proposed link. Jagger in Philadelphia. Bowie in London. And a signal delay of four seconds."
+    },
+    {
+      "text": "We still don’t know where Taysom learned about the duet. We do know that a fan could have read about it nearly nineteen years before it turned up on Wikipedia."
+    },
+    {
+      "text": "In fact, anyone buying that issue of Billboard still had a week to wait for the concert."
+    }
+  ]
+}

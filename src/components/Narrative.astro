@@ -4,5 +4,7 @@ const {narrative}=Astro.props;
 ---
 {narrative.paragraphs.map(p=><>
   {p.heading&&<h2>{p.heading}</h2>}
-  <p>{p.parts.map(part=>part.event?<Evidence event={part.event}>{part.text}</Evidence>:part.text)}</p>
+  <p>{p.parts.map(part=>part.event
+    ? <Evidence event={part.event}>{part.text}</Evidence>
+    : part.href ? <a href={part.href}>{part.text}</a> : part.text)}</p>
 </>)}

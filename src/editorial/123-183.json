@@ -42,8 +42,8 @@
     ]
   },
   "CASE-0128": {
-    "headline": "What can seven countries tell us about a Bowie and Jagger duet?",
-    "teaser": "Wikipedia and Far Out list seven countries in the same order. But the footnote is about a duet, and a producer described that plan to Billboard before Live Aid even began.",
+    "headline": "What kept Bowie and Jagger four seconds apart?",
+    "teaser": "A list of countries made a story about David Bowie and Mick Jagger look suspiciously familiar. Then we turned to page 84 of a magazine from 1985.",
     "subject": "Music",
     "pattern": "Attribution",
     "collections": [
@@ -53,7 +53,7 @@
   "CASE-0129": {
     "headline": "How a manga title became the name of a police unit",
     "explanation": "The original audit below describes “Mobile Armored Riot Police” as a cover subtitle. The official gallery’s first volume shows only “The Ghost in the Shell” in English. The evidence for the longer agency name comes from the Wikipedia edit.",
-    "teaser": "“Mobile Armored Riot Police” is one translation of the Japanese title of Ghost in the Shell. Wikipedia gave the phrase to Section 9. A comics article repeated the new name, then became the source for it.",
+    "teaser": "A comics site gave fans an obscure name for Section 9 in Ghost in the Shell. The clue to where it came from was hiding one sentence away.",
     "subject": "Culture",
     "pattern": "Translation"
   },
@@ -215,8 +215,8 @@
     ]
   },
   "CASE-0150": {
-    "headline": "The river that grew a thousand times longer in one evening",
-    "teaser": "On Wikipedia, someone changed the length of Biel Water from 4.5 meters to 4.5 kilometers. Years later, a source about a bridge appeared at the end of the same sentence.",
+    "headline": "The river that grew a thousand times longer in a day",
+    "teaser": "Biel Water had quite a journey to make in four and a half metres. An editor changed the unit. Eight years later, someone finally supplied a footnote for the bridge.",
     "subject": "Places",
     "pattern": "Numbers"
   },
@@ -392,14 +392,14 @@
     "pattern": "Wording"
   },
   "CASE-0174": {
-    "headline": "Who answered the phone with “ahoy-hoy”?",
-    "teaser": "A footnote about Alexander Graham Bell named an etymology dictionary as publisher. The link led to a trivia article that listed Wikipedia as a source. Mr. Burns makes an appearance too.",
+    "headline": "Did Alexander Graham Bell answer the phone like Mr. Burns?",
+    "teaser": "A dictionary appeared to back up a bit of telephone trivia. But click the footnote and you’d find a writer who’d been reading Wikipedia.",
     "subject": "Technology",
     "pattern": "Attribution"
   },
   "CASE-0175": {
-    "headline": "How a Paul McCartney footnote came full circle",
-    "teaser": "In 2026, a footnote appeared on the Wikipedia page for Driving Rain. Its access date was seven years old. The trail leads through a second page and the story of an unlisted song.",
+    "headline": "The seven-year journey of a Paul McCartney footnote",
+    "teaser": "Why was “Freedom” missing from the sleeve of Driving Rain? Someone finally supplied a source on Wikipedia in 2026. The footnote looked like it had been sitting there since 2018.",
     "subject": "Music",
     "pattern": "Wording",
     "collections": [

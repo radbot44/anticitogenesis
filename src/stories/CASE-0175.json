@@ -1,0 +1,102 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Take a copy of Paul McCartney’s 2001 album Driving Rain, turn it over and look for “Freedom.” On the original CD sleeve, you’ll run out of songs before you find it.",
+      "links": [
+        {
+          "phrase": "original CD sleeve",
+          "reference": "original CD packaging"
+        }
+      ]
+    },
+    {
+      "text": "Put the disc in a player and skip to track 16. There it is."
+    },
+    {
+      "text": "Some musicians like to leave a surprise at the end of a record. In McCartney’s case, the story goes, the surprise was an accident. By the time he decided to include the song, the artwork had already gone to print."
+    },
+    {
+      "text": "On January 27, 2026, a Wikipedia editor left a brief note about a change to the album’s page. “Added source for hidden track.”",
+      "links": [
+        {
+          "phrase": "Added source for hidden track",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The source was a rock retrospective from 2016. The curious part was the date the editor gave for having looked it up."
+    },
+    {
+      "text": "December 19, 2018."
+    },
+    {
+      "text": "An access date is usually the dullest thing in a footnote. This one was precise enough to take us to the day the very same reference appeared on a different Wikipedia page."
+    },
+    {
+      "heading": "An explanation in parentheses",
+      "text": "To see what made that trip worth following, go back to August 2005. An editor on the Driving Rain page had McCartney interrupting the pressing of the album to make room for “Freedom.” The sentence ended with a little aside, enclosed in parentheses.",
+      "links": [
+        {
+          "phrase": "An editor on the Driving Rain page",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "“(since the artwork had already been printed)”"
+    },
+    {
+      "text": "That was the whole explanation. Eleven years later, on the eve of the album’s fifteenth anniversary, it was still sitting there without a source.",
+      "links": [
+        {
+          "phrase": "still sitting there",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The next day Bryan Wawzenek revisited the album for Ultimate Classic Rock. His account takes the same three steps. McCartney holds up the pressing. “Freedom” goes on as a hidden track. The artwork explains why, and once again the explanation comes in parentheses.",
+      "links": [
+        {
+          "phrase": "Ultimate Classic Rock",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "“(because the artwork had already been produced)”"
+    },
+    {
+      "text": "The resemblance suggests a place Wawzenek might have picked up the story. The parentheses alone can’t tell us what he read. What happened to his article afterward is easier to follow."
+    },
+    {
+      "heading": "The other page",
+      "text": "Wikipedia keeps a page called “Hidden track,” with examples of songs you might miss if you went by the packaging. In March 2015, “Freedom” joined the list. Here the aside got a sentence of its own. “The artwork was already done, so it was a hidden track.”",
+      "links": [
+        {
+          "phrase": "“Freedom” joined the list",
+          "step": "origin",
+          "slug": "hidden-track-paul-mccartney-freedom-artwork-ucr"
+        }
+      ]
+    },
+    {
+      "text": "An editor tidying up the list found a source for that sentence in Wawzenek’s anniversary piece. The day of that edit was December 19, 2018.",
+      "links": [
+        {
+          "phrase": "tidying up the list",
+          "step": "return",
+          "slug": "hidden-track-paul-mccartney-freedom-artwork-ucr"
+        }
+      ]
+    },
+    {
+      "text": "Seven years later the same citation, down to the old access date, appeared on Driving Rain. It looks very much as though the footnote came over from the list. The album page had finally acquired a reference for an explanation it had carried for twenty years."
+    },
+    {
+      "text": "The sleeve can settle whether the song was missing from the track list. For the story about the printers, what we’d love to find is a second account from someone who was there. Two Wikipedia pages have led us to the same writer."
+    }
+  ]
+}

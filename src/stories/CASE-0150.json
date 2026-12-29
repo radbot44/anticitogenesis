@@ -1,0 +1,84 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Start where the Luggate Burn meets the Whittinghame Water. Go by Stenton, past Biel House, on through West Barns and down to the sea at Belhaven Bay."
+    },
+    {
+      "text": "According to Wikipedia on the afternoon of June 15, 2010, you could have laid a dining table long enough to cover the route."
+    },
+    {
+      "text": "Biel Water, a Scottish river, ran for 4.5 metres.",
+      "links": [
+        {
+          "phrase": "4.5 metres",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Later that day an editor changed “metres” to “kilometres.” The river grew a thousand times longer without anybody having to touch the number.",
+      "links": [
+        {
+          "phrase": "Later that day",
+          "reference": "Later that day"
+        }
+      ]
+    },
+    {
+      "text": "It’s hard to resist making a correction like that. You can rule out the first distance just by reading the rest of the sentence. The trouble is that once the unit looks sensible, the number starts to look measured."
+    },
+    {
+      "text": "Where did the four and a half come from? Neither edit says."
+    },
+    {
+      "heading": "A small mystery at the far end",
+      "text": "For years the sentence ended by drawing attention to something at the mouth of the river. There, the reader learned, was a “rather unusual bridge.” Wikipedia left it at that.",
+      "links": [
+        {
+          "phrase": "rather unusual bridge",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "The answer depends on when you visit. At high tide the water covers the approaches. The middle of the bridge stands clear, with no dry way to get to either end."
+    },
+    {
+      "text": "In April 2015, Amusing Planet ran a feature about the submerged bridge. By way of introduction it gave readers a quick tour down the river. There were the two streams at the beginning, in the same order. There was Belhaven Bay at the end. And there again was that oddly precise distance, now spelled “4.5 kilometers.”",
+      "links": [
+        {
+          "phrase": "Amusing Planet",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The travel site listed Wikipedia among its sources. Anyone trying to check the length now had a second place to find the figure and a good reason to wonder whether it came from the first."
+    },
+    {
+      "text": "On May 7, 2018, an editor finally put a reference at the end of Wikipedia’s sentence. It led to the travel feature. The editor had even left a note explaining precisely what needed a source.",
+      "links": [
+        {
+          "phrase": "put a reference",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "“add reference to explain why the bridge is unusual.”"
+    },
+    {
+      "text": "The footnote does that job beautifully. For the distance, you’d still have to decide where to start measuring, where to stop and how closely to follow the bends. You could make a start with a map of the named watercourse.",
+      "links": [
+        {
+          "phrase": "map of the named watercourse",
+          "reference": "map of the named watercourse"
+        }
+      ]
+    },
+    {
+      "text": "Or try a quicker experiment. Cover up the part of the sentence about the bridge. The footnote now looks like an answer to a question the editor never set out to ask."
+    }
+  ]
+}

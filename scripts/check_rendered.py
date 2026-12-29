@@ -82,6 +82,13 @@ def check():
                 raise ValueError(f"{key}: missing primary reading text before evidence")
             if html.count('id="investigation"') != 1 or ('id="story"' in first) != has_story:
                 raise ValueError(f"{key}: missing or duplicated investigation or reader story")
+            if has_story:
+                story = json.loads((ROOT / "src/stories" / (key + ".json")).read_bytes())
+                prose = first.split("data-primary-text", 1)[1]
+                prose = re.sub(r"<template\b[^>]*>.*?</template>", "", prose, flags=re.S).split("</div>", 1)[0]
+                rendered = [unescape(re.sub(r"<[^>]+>", "", p)) for p in re.findall(r"<p\b[^>]*>(.*?)</p>", prose, re.S)]
+                if rendered != [p["text"] for p in story["paragraphs"]]:
+                    raise ValueError(f"{key}: inline evidence changed the reader text")
             if has_story and ('data-preview' not in first.split('data-primary-text')[1]
                               or 'id="investigation"' in first):
                 raise ValueError(f"{key}: check reader citations and full investigation placement")

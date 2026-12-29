@@ -45,6 +45,21 @@ test('relationships point to canonical articles and take precedence over broad s
   assert.equal(first('CASE-0129').reason,'Anime in translation');
   for(const s of all)assert.ok(recommend(s,all).slice(0,3).every(r=>r.score>0 && r.other!==s));
 });
+test('a story can reuse a unique monograph link alongside timeline evidence',()=>{
+  const ledger=JSON.parse(fs.readFileSync('public/ledgers/kfar-hounah.json','utf8'));
+  const ref={phrase:'report',reference:'the report'};
+  const source='[the report](https://example.org/report.pdf#page=6)';
+  const edit={phrase:'edit',step:'origin'};
+  const check=(markdown,links=[edit,ref])=>prepareNarrative({
+    byline:'Test',paragraphs:[{text:'An edit and a report.',links}]
+  },[{ledger,markdown}]);
+  assert.equal(check(source).paragraphs[0].parts[3].href,'https://example.org/report.pdf#page=6');
+  for(const bad of ['',source+' '+source,source.replace('https','javascript')])
+    assert.throws(()=>check(bad),/Unknown or ambiguous/);
+  assert.throws(()=>check(source,[ref]),/Link the story/);
+  assert.throws(()=>check(source,[{...ref,step:'snapshot'}]),/Choose one/);
+});
+
 test('reader prose can reference only events from its own investigation',()=>{
   const ledger=JSON.parse(fs.readFileSync('public/ledgers/kfar-hounah.json','utf8'));
   const check=(link)=>prepareNarrative({byline:'Test',paragraphs:[{text:'Open the edit.',links:[link]}]},[{ledger}]);
