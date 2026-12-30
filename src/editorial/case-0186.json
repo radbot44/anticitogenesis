@@ -1,9 +1,9 @@
 {
   "CASE-0186": {
-    "headline": "Two Bering Strait islands and a footnote that credited Wikipedia",
-    "teaser": "An Amusing Planet post about the Diomede Islands openly listed Wikipedia among its sources. Six years later, the post came back twice to clear two citation-needed tags—with Wikipedia’s odd wording intact.",
+    "headline": "Two islands, two missing citations and a link back to Wikipedia",
+    "teaser": "Amusing Planet credited Wikipedia for a story about two islands. One Wikipedia page got the link. A different one had the very same sentence about the border.",
     "subject": "Places",
     "pattern": "Wording",
-    "explanation": "The historical events are genuine and well documented: Semyon Dezhnyov’s 1648 voyage, Vitus Bering naming the islands on August 16, 1728, and the 1867 Alaska Purchase boundary. The circular trail covers two 2008 Wikipedia paragraphs whose phrasing—including 'the Little Diomede' and 'the Big Diomede'—moved into Amusing Planet and returned as the sole reference for both."
+    "explanation": "The naming and the border have histories independent of Wikipedia. Amusing Planet credits the island pair’s page, while its wording matches the town’s page more closely. The return citations are documented. The precise route between the two accounts remains uncertain."
   }
 }

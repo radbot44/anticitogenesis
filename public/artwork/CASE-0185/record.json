@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "caseId": "CASE-0185",
+  "copy": {
+    "authentic": true,
+    "alt": "The 1936 Absalom, Absalom! dust jacket next to two counts, 1,288 on Wikipedia and 1,300 on page 228 of Guinness.",
+    "caption": "The first US dust jacket of Faulkner’s novel. The figures compare Wikipedia’s January 2012 edit with the 1983 Bantam printing of Guinness.",
+    "sources": [
+      {
+        "file": "jacket.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Absalom,_Absalom!_%281936_1st_ed_cover%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Absalom%2C_Absalom%21_%281936_1st_ed_cover%29.jpg",
+        "credit": "Random House, 1936 / Wikimedia Commons",
+        "rights": "Public domain in the United States. The dust jacket was published without a copyright notice.",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The 2012 change to 1,288",
+        "url": "https://en.wikipedia.org/w/index.php?diff=470543719&oldid=468673374"
+      },
+      {
+        "label": "Guinness, Bantam edition, page 228",
+        "url": "https://archive.org/details/guinness1983book00mcwh/page/228/mode/1up?q=Absalom"
+      }
+    ]
+  },
+  "originals": {
+    "jacket.jpg": "5e8ac35902eb6ad59d522fca8013e98fe141705b7c5ed3bf7006a8ec4ce18789"
+  },
+  "outputs": {
+    "small": "ec907b0ecd8d9d743bdd9932525b6d81056ee28cb54730e74ac651e58a18f263",
+    "card": "e266019141fa781932c0543ee4bac767dd9d393152a83b66b086b9a6ab448693",
+    "large": "93ef318a88dbdf5ad5380217e7157dba8548732cef4548d646094e2815064f35"
+  }
+}

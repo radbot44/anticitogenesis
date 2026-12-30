@@ -45,7 +45,7 @@ export function editorial(root, ids) {
 // Each slot names the finding that justified inclusion. A new verdict retires it.
 export const features = [
   'CASE-0003','CASE-0075','CASE-0019','CASE-0072','CASE-0090',
-  'CASE-0094','CASE-0032','CASE-0146','CASE-0182','CASE-0114'
+  'CASE-0094','CASE-0032','CASE-0146','CASE-0182','CASE-0114','CASE-0184'
 ];
 export function eligible(stories) {
   return features.map(id => stories.find(s => s.ledger.case_id === id))

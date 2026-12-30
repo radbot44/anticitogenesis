@@ -2117,6 +2117,33 @@
       },
       "state": "LIVE",
       "review_note": "Amusing Planet is cited at the end of the paragraph that mentions $7,000 per room, after the hotel reopening."
+    },
+    "CASE-0184": {
+      "fingerprint": "cc125d98896ed370849da26a140c9fdb5802ca090687808cc88d34f5eeeb6d60",
+      "head": {
+        "revid": 1393601918,
+        "parentid": 1364587041,
+        "timestamp": "2026-12-27T22:27:25Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0185": {
+      "fingerprint": "d117ab7097520ba76950a021e320171a57a2b92f99850affee8dd82edb835259",
+      "head": {
+        "revid": 1389733843,
+        "parentid": 1384224276,
+        "timestamp": "2026-12-05T09:15:58Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0186": {
+      "fingerprint": "b6c47fc738017cc88dc350d065281fe2465a33c4989b6df41ab51ecd776693d4",
+      "head": {
+        "revid": 1388829208,
+        "parentid": 1383464197,
+        "timestamp": "2026-11-30T09:00:41Z"
+      },
+      "state": "LIVE"
     }
   }
 }

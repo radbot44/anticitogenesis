@@ -4,7 +4,7 @@
   "slug": "faina-melnik-miss-trunchbull-ranker",
   "wikipedia_article": "Faina Melnik",
   "pageid": 3055109,
-  "cohort": "Wave 32 — Vector C: Unified Dual-Article Loop with '11 World Records' -> '11 Gold Medals' Ranker Mutation",
+  "cohort": "Wave 32 — Vector C: Melnik and Trunchbull cite the same Ranker article",
   "claim_text": "Soviet Olympic discus thrower Faina Melnik became an inspiration for Miss Trunchbull in the Roald Dahl children's book Matilda.",
   "core_anchor": "inspiration for [[Miss Trunchbull]]",
   "timeline": {
@@ -41,7 +41,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=1129679689&oldid=1129679444",
       "edit_comment": "",
       "cleared_citation_needed_tag": false,
-      "secondary_propagation_note": "Reciprocal unsourced claim added 61 minutes after T0 on sister article Miss Trunchbull (pageid 3085200, revid 1096724402, 2022-07-06T07:31:19Z); same bare Ranker URL attached to Miss Trunchbull 30 seconds after primary T2 (revid 1129679791, 2022-12-26T16:43:04Z). Both citations remain live at HEAD (Faina Melnik revid 1393601918; Miss Trunchbull revid 1379583358)."
+      "secondary_propagation_note": "Reciprocal unsourced claim added 61 minutes after T0 on sister article Miss Trunchbull (pageid 3085200, revid 1096724402, 2022-07-06T07:31:19Z); same bare Ranker URL attached to Miss Trunchbull 30 seconds after primary T2 (revid 1129679791, 2022-12-26T16:43:04Z). Both references appear in the audited revisions (Faina Melnik revid 1393601918; Miss Trunchbull revid 1379583358)."
     },
     "lag_years_t0_to_t1": 0.37,
     "launder_delay_days_t1_to_t2": 38,
@@ -56,7 +56,7 @@
     "pre_t0_prior_art_found": false,
     "earliest_prior_art_date": null,
     "prior_art_citations": [],
-    "summary": "Unified dual-article CERTIFIED_CITOGENESIS across Faina Melnik (pageid 3055109) and Miss Trunchbull (pageid 3085200). On July 6, 2022 at 06:30:37Z (revid 1096717422), an editor added an unsourced claim to Faina Melnik asserting that the Soviet discus thrower inspired Miss Trunchbull in Roald Dahl's Matilda; 61 minutes later (07:31:19Z, revid 1096724402), the reciprocal unsourced claim was added to Miss Trunchbull. Exhaustive pre-2022 archival sweeps find zero connection between Melnik and Dahl, Quentin Blake, Matilda (1988), or Pam Ferris's 1996 film portrayal (Ferris told Radio Times in 2016 her inspiration was her 80-year-old gardener, while Dahl documented sweet-shop owner Mrs. Pratchett and a prep-school matron). Four months later, on November 18, 2022 (createdOn 2022-11-07T21:50:59Z, JSON-LD datePublished 2022-11-18T15:40:53Z, later editorialModifiedOn 2024-07-10T09:18:17Z), Ranker published Jay Newman's listicle repeating the claim while misreading Faina Melnik's Wikipedia lead ('During her career she set 11 world records') as 'who won 11 Gold Medals for the Soviet Union in the 1970s' (Melnik won 1 Olympic gold medal, at Munich 1972). On December 26, 2022, bare Ranker URLs were attached 30 seconds apart to Faina Melnik (revid 1129679689, 16:42:34Z) and Miss Trunchbull (revid 1129679791, 16:43:04Z), formatted via reFill 2 minutes later, and both remain live at HEAD."
+    "summary": "The audit found no independent source before July 6, 2022 for the claim that Dahl based Miss Trunchbull on Melnik. Two uncited additions appeared about an hour apart. Ranker later repeated the association. Its reference to 11 gold medals echoes a number in Melnik’s lead, where it counts world records. Ranker does not specify Olympic medals. The match is suggestive, and the writer’s sources are unknown. On December 26 both articles acquired the same Ranker reference thirty seconds apart. The citation history does not establish Dahl’s inspiration."
   },
-  "sha256_fingerprint": "3618a5fbe5d6adbd198d202caaf72ba32f452a9304789edc33de0f819b4eeb17"
+  "sha256_fingerprint": "cc125d98896ed370849da26a140c9fdb5802ca090687808cc88d34f5eeeb6d60"
 }

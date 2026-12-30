@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "caseId": "CASE-0186",
+  "copy": {
+    "authentic": true,
+    "alt": "Little Diomede on the left and Big Diomede on the right, seen from the north, with Wikipedia highlighted in Amusing Planet’s source list.",
+    "caption": "The Diomedes seen from the north in July 2006. Amusing Planet’s first source links to the islands article. Its boundary sentence also appears in the town article.",
+    "sources": [
+      {
+        "file": "islands.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Diomede_Islands_Bering_Sea_Jul_2006.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Diomede_Islands_Bering_Sea_Jul_2006.jpg",
+        "credit": "Dave Cohoe / Wikimedia Commons",
+        "rights": "CC BY 3.0. Cropped and annotated photograph.",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "The post and its source links",
+        "url": "https://www.amusingplanet.com/2014/02/diomede-islands-two-islands-split-by-us.html"
+      },
+      {
+        "label": "The town’s history before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=596556232"
+      }
+    ]
+  },
+  "originals": {
+    "islands.jpg": "10411c40f09ebffcfeca03ac0d6616094e4d19a9fdced565f5219bb326e8f6cb"
+  },
+  "outputs": {
+    "small": "39ef0f445e5f035d474838a7dc78d28f47618f6bdb4bd6cde42475aba520cae1",
+    "card": "e330a019cf56983c9bdeb46fc8156e0287c9dc5bdb38bad425ecc9b8c1b17e15",
+    "large": "f10baa52890c20c9161eaea3d718e51eb0a5e36e20ab12c17f387150b1989201"
+  }
+}

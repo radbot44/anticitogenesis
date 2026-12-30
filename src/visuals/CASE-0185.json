@@ -1,12 +1,12 @@
 {
-  "clue": "Three uncited Wikipedia edits shifted the attributed 1983 Guinness Book of World Records figure from 1,287 words to 1,300 words to 1,288 words before Open Culture echoed 'a 1983 Guinness Book of Records... at 1,288 words' and became Wikipedia's citation for the 1983 book.",
+  "clue": "Wikipedia’s January 2012 edit gives 1,288 words. The 1983 Bantam edition of Guinness gives 1,300 on page 228.",
   "candidates": [
     {
       "page": "https://commons.wikimedia.org/wiki/File:Absalom,_Absalom!_%281936_1st_ed_cover%29.jpg",
       "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Absalom%2C_Absalom%21_%281936_1st_ed_cover%29.jpg",
       "description": "First-edition 1936 Random House dust jacket cover of William Faulkner's novel Absalom, Absalom! (783x1142 JPEG).",
       "credit": "Random House / Wikimedia Commons",
-      "rights": "Public domain (published 1936 in the United States without copyright renewal on jacket design)",
+      "rights": "Public domain in the United States (dust jacket published without a copyright notice)",
       "relevance": "Authentic 1936 first-edition cover of the novel whose Chapter 6 sentence is the subject of the circular 1983 Guinness / Open Culture citation (illustrative literary artifact, not documentary proof of the 1983 Guinness text)."
     },
     {

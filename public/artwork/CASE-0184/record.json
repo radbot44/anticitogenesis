@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "caseId": "CASE-0184",
+  "copy": {
+    "authentic": true,
+    "alt": "Faina Melnik beside the times the same Ranker link reached two Wikipedia pages, thirty seconds apart.",
+    "caption": "Faina Melnik in Moscow in the 1970s. The labels show the December 26, 2022 edits in UTC. The photograph identifies the athlete and offers no evidence of Dahl’s inspiration.",
+    "sources": [
+      {
+        "file": "melnik.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:FMelnik.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/FMelnik.jpg",
+        "credit": "Leo Medvedev (Лев Леонидович Медведев) / Wikimedia Commons",
+        "rights": "CC BY-SA 4.0. Cropped portrait and annotated composition shared under CC BY-SA 4.0.",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "role": "subject"
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Melnik at 16:42:34 UTC",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1129679689&oldid=1129679444"
+      },
+      {
+        "label": "Trunchbull at 16:43:04 UTC",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1129679791&oldid=1128844660"
+      }
+    ]
+  },
+  "originals": {
+    "melnik.jpg": "cab24c1e271a4e14ec3688d0b2c40071640a4ff738b22d91f5370db7aa0391f1"
+  },
+  "outputs": {
+    "small": "53724a858ce51e3cdc284032c0c0df8bf1961f6072544bee15038b0f5a1b34fb",
+    "card": "931b357a136f394a9a50bab0a070e992d7d6175fa51ce07962762d34bab96686",
+    "large": "787e16ea6214723e4d7408fdd59b87aa39ac1e65f9c462da4fd76295e966de22"
+  }
+}

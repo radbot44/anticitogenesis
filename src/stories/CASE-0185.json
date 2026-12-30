@@ -2,83 +2,91 @@
   "byline": "Anticitogenesis",
   "paragraphs": [
     {
-      "text": "Count the words in the famous multi-page sentence inside chapter six of William Faulkner’s Absalom, Absalom!, and you will quickly realize why literary trivia loves a tidy number. Depending on when you checked Wikipedia, that sentence held 1,287 words, 1,300 words, or 1,288."
+      "text": "In 2012 an editor took twelve words out of a William Faulkner sentence without touching a line of his prose. On Wikipedia, the longest sentence in Absalom, Absalom! went from 1,300 words to 1,288."
     },
     {
-      "text": "For years now, the article has settled on a wonderfully specific citation: the 1983 Guinness Book of World Records, it says, calls the passage the “Longest Sentence in Literature” at 1,288 words."
-    },
-    {
-      "text": "Click the little reference number beside that claim, though, and you will not land on a scanned page from 1983. You will land on a July 2014 blog post from Open Culture."
-    },
-    {
-      "heading": "Three edits, no book",
-      "text": "Wikipedia’s history shows the Guinness sentence coming together piece by piece over six years, without anyone citing the printed volume itself."
-    },
-    {
-      "text": "In November 2006, an unsourced bullet appeared giving the count as 1,287 words, with no edition year. A little over three months later, in March 2007, another unsourced edit added “1983 edition” and the title “Longest Sentence in Literature,” while changing the count to 1,300 words. That rounded figure matched a companion Wikipedia list, Longest English sentence, where Faulkner had sat alongside Jonathan Coe’s 13,955-word sentence in The Rotters’ Club since 2004."
-    },
-    {
-      "text": "Then came January 10, 2012. An editor changed “1,300” to “1,288” inside the 1983 Guinness sentence, leaving a brief note: “I found that the # is supposed to be 1288 words instead of 1300 words.” No source was added. By June 2014, that exact unsourced blend of 1983 edition and 1,288 words was still sitting on the page, linking straight to Longest English sentence.",
+      "text": "“I found that the # is supposed to be 1288 words instead of 1300 words,” the editor explained. Left untouched was the first half of the sentence, which told readers exactly where to check the number. It was supposed to come from the 1983 Guinness Book of World Records.",
       "links": [
         {
-          "phrase": "changed “1,300” to “1,288”",
+          "phrase": "the editor explained",
           "step": "origin"
-        },
-        {
-          "phrase": "exact unsourced blend",
-          "step": "snapshot"
         }
       ]
     },
     {
-      "heading": "The footnote that skipped the library",
-      "text": "Four weeks later, on July 16, 2014, Josh Jones published a roundup of five very long literary sentences on Open Culture. Describing Faulkner’s passage, he cited a 1983 Guinness Book of Records, gave the exact count as 1,288 words, and immediately contrasted it with Jonathan Coe’s 33-page, 13,955-word sentence in The Rotters’ Club.",
+      "heading": "Three counts for one sentence",
+      "text": "The first time someone gave the sentence a Guinness pedigree on the novel’s Wikipedia page, in 2006, the count was 1,287. A few months later another edit supplied the year, the heading “Longest Sentence in Literature” and the figure 1,300.",
       "links": [
         {
-          "phrase": "roundup of five very long literary sentences",
+          "phrase": "the count was 1,287",
+          "reference": "The 2006 edit"
+        },
+        {
+          "phrase": "another edit",
+          "reference": "The 2007 edit"
+        }
+      ]
+    },
+    {
+      "text": "By 2010, readers elsewhere online were already passing around 1,288. It sounds like the work of somebody who took the trouble to count. But once that figure slipped into the encyclopedia in January 2012, it acquired a much more specific meaning. This was what Guinness had printed.",
+      "links": [
+        {
+          "phrase": "readers elsewhere online",
+          "reference": "A 2010 discussion"
+        }
+      ]
+    },
+    {
+      "text": "We know at least one person picked it up there. Reviewing the novel in 2013, Dori Myer quoted the claim and gave her source in four words, “as Wikipedia tells me.”",
+      "links": [
+        {
+          "phrase": "Dori Myer",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "The following July, Josh Jones put Faulkner in a collection of wonderfully long sentences for Open Culture. There again were the year 1983, the record and the 1,288 words. Jones’s route to that combination is unknown.",
+      "links": [
+        {
+          "phrase": "Open Culture",
           "step": "source"
         }
       ]
     },
     {
-      "text": "Nearly three years after that, on April 19, 2017, an editor wired the Open Culture post back onto Absalom, Absalom! as the lone footnote vouching for what the 1983 Guinness volume says.",
+      "text": "In April 2017, Wikipedia finally got a footnote for what Guinness said. Click it and you land on Jones’s article.",
       "links": [
         {
-          "phrase": "wired the Open Culture post back",
+          "phrase": "finally got a footnote",
           "step": "return"
         }
       ]
     },
     {
-      "text": "Things are no tidier on the companion list. Its 1,288-word Faulkner bullet carries a footnote to a 2001 BBC Radio 4 Today report on Jonathan Coe that never mentions Faulkner at all.",
+      "heading": "An unlikely guide to page 228",
+      "text": "The page number turned up in a tax journal. In 2023, while discussing two spectacularly long sentences in the US tax code, Scott St. Amand took a moment to salute Faulkner. Footnote 207 gives the familiar 1,288 and a beautifully specific reference to page 228 of the 1983 Bantam edition.",
       "links": [
         {
-          "phrase": "2001 BBC Radio 4 Today report on Jonathan Coe",
-          "reference": "2001 BBC Radio 4 Today report on Jonathan Coe"
+          "phrase": "Footnote 207",
+          "reference": "The tax journal footnote"
         }
       ]
     },
     {
-      "heading": "What is real—and what is still unopened",
-      "text": "This is not a story about an invented record. Guinness genuinely honored Faulkner’s sentence well before Wikipedia existed. A 1998 McGill Reporter account of a Steven Pinker lecture quotes Pinker referencing the Guinness record for “a contiguous group of 1,300 words by William Faulkner.”",
+      "text": "There it is on the scanned page, right below “Longest Scientific Name.” The heading is exactly the one Wikipedia supplied in 2007. And so is the count. Guinness gives Faulkner 1,300 words.",
       "links": [
         {
-          "phrase": "1998 McGill Reporter account of a Steven Pinker lecture",
-          "reference": "1998 McGill Reporter account of a Steven Pinker lecture"
+          "phrase": "the scanned page",
+          "reference": "Guinness, page 228"
         }
       ]
     },
     {
-      "text": "Nor did the 1,288-word count appear out of thin air in 2012. Digital readers were already citing that exact figure online, including a linguistics discussion on r/linguistics in June 2010.",
-      "links": [
-        {
-          "phrase": "r/linguistics in June 2010",
-          "reference": "r/linguistics in June 2010"
-        }
-      ]
+      "text": "Keep reading. Before the sentence about Faulkner even reaches its own full stop, Guinness has moved on to a sentence of 3,153 words by Sylvester Hassell."
     },
     {
-      "text": "What looped through Open Culture and back into the footnote was the unverified marriage of the two: a claim that the 1983 edition printed 1,288 words. That leaves one simple, unresolved question. Nobody in this entire trail appears to have walked over to a shelf, opened a physical 1983 Guinness Book of World Records, and checked which number is actually on the page."
+      "text": "You could spend a long afternoon deciding what counts as a word in Faulkner. It takes one glance at page 228 to see what happened on Wikipedia. The editor who made the number more precise also made the description of the book less accurate."
     }
   ]
 }

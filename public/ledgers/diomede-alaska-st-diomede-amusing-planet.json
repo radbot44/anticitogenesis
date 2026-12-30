@@ -4,7 +4,7 @@
   "slug": "diomede-alaska-st-diomede-amusing-planet",
   "wikipedia_article": "Diomede, Alaska",
   "pageid": 105561,
-  "cohort": "Wave 32 — Vector A: Explicit 'Sources: Wikipedia' Blog Post Re-Cited Twice to Clear June 2015 Citation-Needed Tags",
+  "cohort": "Wave 32 — Vector A: Diomede, Alaska cites Amusing Planet twice",
   "claim_text": "Vitus Bering re-discovered the Diomede Islands on August 16, 1728, naming them after the martyr St. Diomede celebrated in the Russian Orthodox Church on that date, and after the 1867 Alaska Purchase a new boundary was drawn between the two islands leaving Big Diomede to Russia.",
   "core_anchor": "and the [[Big Diomede]] was left to Russia",
   "timeline": {
@@ -41,7 +41,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=937981725&oldid=927013642",
       "edit_comment": "/* 1648–1867 */",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Cleared {{citation needed|date=June 2015}} on the 1867 boundary paragraph in revid 937981725 (2020-01-28), then was cited a second time in revid 1030032293 (2021-06-23T13:20:28Z) to clear the companion {{citation needed|date=June 2015}} tag on the 1728 St. Diomede paragraph; both Amusing Planet footnotes remain live at HEAD (revid 1388829208), even though Amusing Planet's footer explicitly credits 'Sources: Wikipedia, PBS, Angus Adventures'."
+      "secondary_propagation_note": "The January 28, 2020 edit replaced the June 2015 request on the boundary paragraph. On June 23, 2021 at 13:20:28 UTC, revision 1030032293 supplied the same post for the naming paragraph. Both citations appear in revision 1388829208. Amusing Planet credits Wikipedia with a link to Diomede Islands."
     },
     "lag_years_t0_to_t1": 5.99,
     "launder_delay_days_t1_to_t2": 2160,
@@ -66,10 +66,10 @@
         "title": "Encyclopaedia Britannica — Semyon Ivanov Dezhnyov",
         "url": "https://www.britannica.com/biography/Semyon-Ivanov-Dezhnyov",
         "date": "1998-07-20",
-        "note": "Documents Dezhnyov's 1648 Bering Strait voyage rediscovered in Yakutsk archives by Gerhard Friedrich Muller in 1736."
+        "note": "Background on Dezhnyov’s 1648 voyage through the strait. The identification of the islands he reported is a distinct question."
       }
     ],
-    "summary": "Confirmed CIRCULAR_TEXTUAL_ECHO with an explicit 'Sources: Wikipedia' confession on T1. On March 5, 2008 (revid 195982440), an editor added two unsourced history paragraphs to Diomede, Alaska (pageid 105561)—adapting sister article Diomede Islands (revid 195823523) and appending literal HTML comments '<!-- Missing references-->' to both paragraphs, including the unidiomatic definite articles 'included the Little Diomede' and 'and the Big Diomede was left to Russia'. Both paragraphs remained unsourced at T1-1d (revid 596556232, 2014-02-21). Seven days later, on February 28, 2014, Kaushik Patowary's Amusing Planet post reproduced both paragraphs nearly word-for-word—preserving 'it included the Little Diomede' and 'and the Big Diomede was left to Russia'—while explicitly listing 'Sources: Wikipedia, PBS, Angus Adventures' at the bottom (neither the linked PBS Harriman profile nor Angus Adventures contains Dezhnev, 1648, martyr, Orthodox, 1867, or the boundary sentence). After both paragraphs were tagged {{citation needed|date=June 2015}}, editors cited Amusing Planet twice to clear both tags: first on January 28, 2020 (revid 937981725) on the 1867 boundary paragraph, and again on June 23, 2021 (revid 1030032293) on the 1728 St. Diomede paragraph. Both circular footnotes remain live at HEAD (revid 1388829208)."
+    "summary": "Two paragraphs added to Diomede, Alaska on March 5, 2008 had hidden requests for references. The February 21, 2014 revision retains them. Amusing Planet’s February 28 post rephrases the exploration account and preserves the boundary sentence, including the unusual definite article before Big Diomede. Its footer credits Wikipedia via the Diomede Islands article, whose contemporary wording differs. The hidden comments belong to Wikipedia alone. Two June 2015 citation requests on the town page were cleared with the post in January 2020 and June 2021. The evidence supports a wording echo, strongest for the boundary sentence. It does not identify the exact route of transmission or settle the disputed 1648 landfall."
   },
-  "sha256_fingerprint": "343e7c89b83c2604f4ec3b209bfaacb846e2d07f890d627730422912655bf788"
+  "sha256_fingerprint": "b6c47fc738017cc88dc350d065281fe2465a33c4989b6df41ab51ecd776693d4"
 }

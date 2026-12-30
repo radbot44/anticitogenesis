@@ -2,82 +2,79 @@
   "byline": "Anticitogenesis",
   "paragraphs": [
     {
-      "text": "Scroll to the bottom of a February 2014 blog post about two tiny islands in the Bering Strait and you will find a refreshingly blunt line of credit."
+      "text": "You can stand on Little Diomede in Alaska and look across the water at tomorrow. Big Diomede belongs to Russia, and the international date line runs through the narrow gap between them."
     },
     {
-      "text": "“Sources: Wikipedia, PBS, Angus Adventures.”"
-    },
-    {
-      "text": "Usually, that kind of disclosure acts as a stop sign. Readers know where the summary started. Yet in the case of Diomede, Alaska, that very blog post traveled all the way back to Wikipedia—twice—to serve as the proof for two paragraphs it had borrowed."
-    },
-    {
-      "heading": "Two hidden warnings",
-      "text": "The Diomede Islands sit only a couple of miles apart, divided by both the U.S.–Russian border and the International Date Line. On March 5, 2008, an editor added two history paragraphs to Wikipedia’s article on Diomede, Alaska, drawing on phrasing already sitting on the sister page for the islands. Neither paragraph had a source. In fact, the editor tucked an invisible HTML comment reading “Missing references” onto the end of both.",
+      "text": "That was the attraction of a 2014 story on Amusing Planet. For anyone trying to follow its history of the islands, the tricky crossing comes at the bottom of the page. The first source listed there is Wikipedia.",
       "links": [
         {
-          "phrase": "added two history paragraphs",
-          "step": "origin"
-        }
-      ]
-    },
-    {
-      "text": "Notice a small quirk in the second paragraph, describing the 1867 Alaska Purchase. The wording slips in two unnecessary definite articles: the purchase “included the Little Diomede,” and “the Big Diomede was left to Russia.”"
-    },
-    {
-      "text": "Six years later, in February 2014, both paragraphs were still sitting on Wikipedia without a single citation, carrying those hidden warnings and both extra “the”s intact.",
-      "links": [
-        {
-          "phrase": "still sitting on Wikipedia",
-          "step": "snapshot"
-        }
-      ]
-    },
-    {
-      "text": "Seven days after that revision, on February 28, 2014, Kaushik Patowary published the post on Amusing Planet. It reproduced both paragraphs nearly word for word, including “it included the Little Diomede” and “and the Big Diomede was left to Russia.”",
-      "links": [
-        {
-          "phrase": "published the post on Amusing Planet",
+          "phrase": "a 2014 story",
           "step": "source"
         }
       ]
     },
     {
-      "text": "Could those passages have come from the other two credits in the footer? Checking them rules both out. The PBS Harriman Expedition Diomede profile mentions only “St. Diomede’s Day, August 16, 1728,” leaving out Semyon Dezhnyov, 1648, the Russian Orthodox Church, and the 1867 boundary. The linked Angus Adventures Bering Strait guide contains none of those historical lines at all.",
+      "text": "Click the link and you get an article about the two islands. Look for the most distinctive sentence in the story and you’ll have better luck on a different page, the one about a small Alaskan town."
+    },
+    {
+      "heading": "A note only editors could see",
+      "text": "In March 2008, someone added two paragraphs to the history of Diomede, Alaska. One told how the islands got their name. The other explained how the sale of Alaska in 1867 put an international border between them.",
       "links": [
         {
-          "phrase": "PBS Harriman Expedition Diomede profile",
-          "reference": "PBS Harriman Expedition Diomede profile"
+          "phrase": "added two paragraphs",
+          "step": "origin"
         }
       ]
     },
     {
-      "heading": "Two tags, one blog post",
-      "text": "In June 2015, a Wikipedia editor turned the hidden “Missing references” notes into visible citation-needed banners. The banners waited nearly five years."
+      "text": "At the end of each paragraph the writer left the same two words, “Missing references.” They were tucked inside comments in the page’s code. You could read the entire history without ever seeing them."
     },
     {
-      "text": "On January 28, 2020, an editor replaced the banner on the 1867 boundary paragraph with the bare Amusing Planet link. Then, on June 23, 2021, a second edit attached the same blog post to the 1728 St. Diomede paragraph, clearing the remaining banner. Both references sit live on the page today.",
+      "text": "Six years later the notes were still there. So was a small quirk in the account of the sale. Where you might expect Little Diomede and Big Diomede, the writer had put “the Little Diomede” and “the Big Diomede.”",
       "links": [
         {
-          "phrase": "replaced the banner",
+          "phrase": "the notes were still there",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Two stray occurrences of “the”",
+      "text": "Amusing Planet reworked the account of the explorers. But in the passage about the purchase it kept both little words. The whole next sentence, ending “and the Big Diomede was left to Russia,” matches the town’s page word for word."
+    },
+    {
+      "text": "What about the page Amusing Planet actually linked to? At the time, the article about the islands took a different tack. It quoted the treaty. It even expressed doubt about whether the islands a Russian explorer reported in 1648 were the Diomedes at all.",
+      "links": [
+        {
+          "phrase": "the article about the islands",
+          "reference": "The islands article in February 2014"
+        }
+      ]
+    },
+    {
+      "text": "We can follow the link to one page and the wording to another. We can’t tell which pages the writer had open."
+    },
+    {
+      "heading": "One answer to two requests",
+      "text": "In June 2015 the town page finally acquired two warnings everyone could see. Readers were asked for citations for both paragraphs. In January 2020 an editor answered the request about the border with a link to Amusing Planet.",
+      "links": [
+        {
+          "phrase": "answered the request",
           "step": "return"
-        },
-        {
-          "phrase": "a second edit",
-          "reference": "Diomede, Alaska revision 1030032293"
         }
       ]
     },
     {
-      "text": "None of the underlying history is fabricated. Dezhnyov really did sail through the strait in 1648, Bering named the islands on August 16, 1728—as recorded in Peter Lauridsen's 1889 biography of Vitus Bering—and the 1867 treaty drew the line between them.",
+      "text": "The question about the name stayed open for another seventeen months. In June 2021 that warning disappeared too. The new footnote led to the very same story.",
       "links": [
         {
-          "phrase": "Peter Lauridsen's 1889 biography of Vitus Bering",
-          "reference": "Peter Lauridsen's 1889 biography of Vitus Bering"
+          "phrase": "that warning disappeared",
+          "reference": "The second citation"
         }
       ]
     },
     {
-      "text": "What completed the circle was not an invented fact, just Wikipedia’s own 2008 draft. Even a footer that openly credited Wikipedia could not keep it from answering its own call for sources."
+      "text": "A reader looking for a second account of the border could now follow a footnote off Wikipedia, read the same sentence down to the last stray “the,” and follow the credits back to Wikipedia. They’d arrive one article away from where they started."
     }
   ]
 }

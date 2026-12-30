@@ -2,86 +2,80 @@
   "byline": "Anticitogenesis",
   "paragraphs": [
     {
-      "text": "Eleven Olympic gold medals in the 1970s. That is the kind of career that gets a stadium named after you."
+      "text": "At 16:42:34 on December 26, 2022, a Soviet discus champion got a footnote. At 16:43:04, so did the headmistress who swung a little girl by her pigtails."
     },
     {
-      "text": "So ran a description of the Soviet discus thrower Faina Melnik in a Ranker list of movie villains defeated by kids. Melnik, the post explained, was the inspiration for Miss Trunchbull, the towering headmistress in Roald Dahl’s Matilda."
-    },
-    {
-      "text": "Check the Olympic record books and the medal count collapses right away. According to Encyclopaedia Britannica's biography of Faina Melnik, she won one Olympic gold medal—at the 1972 Munich Games. What she collected eleven of were world records.",
+      "text": "The first edit was on Faina Melnik’s Wikipedia biography. The second was on the page for Miss Trunchbull, the terror of Roald Dahl’s Matilda. Both links led to the same place, a Ranker list of movie villains outwitted by children.",
       "links": [
         {
-          "phrase": "Encyclopaedia Britannica's biography of Faina Melnik",
-          "reference": "Encyclopaedia Britannica's biography of Faina Melnik"
-        }
-      ]
-    },
-    {
-      "text": "That tiny slip turns out to be a fingerprint. It shows where the listicle writer was looking when the story of Melnik and Miss Trunchbull took shape—and how an unsourced claim ended up citing itself on two Wikipedia pages at once."
-    },
-    {
-      "heading": "Sixty-one minutes on a July morning",
-      "text": "Before July 2022, neither Melnik’s biography nor the page for Miss Trunchbull mentioned the other. At 06:30 UTC on July 6, an editor added a single closing line to Faina Melnik’s Wikipedia page, asserting that she later became the inspiration for the villain in Matilda. No reference came with it.",
-      "links": [
-        {
-          "phrase": "added a single closing line",
-          "step": "origin"
-        }
-      ]
-    },
-    {
-      "text": "Three minutes later, the same page received a quick polish, changing “Mrs Trunchbull” to “Miss Trunchbull.” Sixty-one minutes after the first edit, the mirror-image sentence appeared in the Inspiration section of Miss Trunchbull’s own article, also without a source.",
-      "links": [
-        {
-          "phrase": "a quick polish",
-          "step": "snapshot"
+          "phrase": "Faina Melnik’s Wikipedia biography",
+          "step": "return"
         },
         {
-          "phrase": "mirror-image sentence",
-          "reference": "Miss Trunchbull revision 1096724402"
+          "phrase": "the page for Miss Trunchbull",
+          "reference": "Trunchbull’s December edit"
         }
       ]
     },
     {
-      "text": "In the opening paragraph of Melnik’s Wikipedia entry, directly above that new Matilda claim, sat a sentence about her athletic career: “During her career she set 11 world records.” Keep those two sentences side by side in your mind."
+      "text": "The list offered an answer to a lovely piece of literary trivia. Who gave Dahl the idea for Trunchbull? According to Ranker, it was Melnik. The curious part is what you’d have found on those two pages before the list appeared."
     },
     {
-      "heading": "From world records to gold medals",
-      "text": "On November 18, 2022, four months after the twin edits, Ranker published Jay Newman’s listicle of movie villains foiled by children. In the Miss Trunchbull entry, the claim about Melnik made its first external appearance—only now, the world records had been promoted into “11 Gold Medals for the Soviet Union in the 1970s.”",
+      "heading": "Mrs or Miss?",
+      "text": "On July 6, a new sentence at the end of Melnik’s career history called her the inspiration for “Mrs Trunchbull.” Within three minutes an editor had fixed the title. The headmistress was Miss Trunchbull.",
       "links": [
         {
-          "phrase": "Jay Newman’s listicle",
+          "phrase": "a new sentence",
+          "step": "origin"
+        },
+        {
+          "phrase": "fixed the title",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "About an hour after that first edit, Melnik turned up in the Inspiration section of Trunchbull’s own entry. One page now told you what became of a champion after her sporting career. The other told you where a novelist got his villain. Neither gave a source.",
+      "links": [
+        {
+          "phrase": "Melnik turned up",
+          "reference": "Trunchbull’s July edit"
+        }
+      ]
+    },
+    {
+      "text": "In November, Jay Newman’s list described Trunchbull as inspired by Melnik, who it said won “11 Gold Medals for the Soviet Union in the 1970s.” Eleven is an interesting number to find next to her name.",
+      "links": [
+        {
+          "phrase": "Jay Newman’s list",
           "step": "source"
         }
       ]
     },
     {
-      "text": "Thirty-eight days later, the story came home. On December 26, 2022, at 16:42:34 UTC, an editor attached the bare Ranker link to the Matilda sentence on Faina Melnik’s page. Thirty seconds later, the identical link landed on Miss Trunchbull. Automated citation formatting tidied up both references minutes afterward—Miss Trunchbull at 16:45:27 UTC and Faina Melnik at 16:46:17 UTC.",
+      "heading": "Eleven of what?",
+      "text": "Melnik won Olympic gold in Munich in 1972. She also won gold at two European championships. Ranker doesn’t say which competitions it counted. But there’s another eleven in the opening lines of Melnik’s biography, several paragraphs above the bit about Dahl.",
       "links": [
         {
-          "phrase": "attached the bare Ranker link",
-          "step": "return"
+          "phrase": "Olympic gold in Munich",
+          "reference": "Melnik’s competition results"
         }
       ]
     },
     {
-      "text": "Both links are still live today, giving readers the comforting impression that an encyclopedia checked an outside source—when the source had visibly read the encyclopedia."
+      "text": "She set eleven world records. It’s tempting to imagine a reader carrying that number down the page and giving it a new meaning. The number alone can’t tell us how Newman got it."
     },
     {
-      "heading": "Where Trunchbull actually came from",
-      "text": "We searched Roald Dahl’s published letters, Quentin Blake’s commentary, and production interviews for the 1996 film. Across decades of Matilda coverage before July 2022, Faina Melnik never once shows up. In the novel itself, Miss Trunchbull is a former British hammer-throw Olympian, not a Soviet discus champion."
-    },
-    {
-      "text": "Dahl traced his schoolyard tyrants to real figures from his own childhood, including the sweet-shop owner Mrs. Pratchett and a prep-school matron. As for the screen version, actress Pam Ferris explained in a 2016 Radio Times behind-the-scenes interview that she modeled her performance on her 80-year-old gardener.",
+      "text": "There is a firsthand account of how one version of Trunchbull came to life. Pam Ferris, who played her in the 1996 film, told Radio Times about an unlikely influence on her performance. It was her eighty-year-old gardener.",
       "links": [
         {
-          "phrase": "2016 Radio Times behind-the-scenes interview",
-          "reference": "2016 Radio Times behind-the-scenes interview"
+          "phrase": "told Radio Times",
+          "reference": "Pam Ferris on playing Trunchbull"
         }
       ]
     },
     {
-      "text": "A single unsourced line stepped onto Wikipedia one morning, jumped across to a sister page an hour later, traded eleven world records for eleven Olympic golds on a listicle site, and returned thirty seconds apart to vouch for itself."
+      "text": "The interview even mentions a second gardener, said to have inspired Dahl. Ferris could speak firsthand for the woman on screen. For the woman Dahl put on the page, we found no source linking her to Melnik before those July edits. By Boxing Day the two pages had acquired a reference apiece, and anyone following either one would end up reading the same story."
     }
   ]
 }

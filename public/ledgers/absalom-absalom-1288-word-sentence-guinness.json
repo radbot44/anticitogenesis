@@ -4,7 +4,7 @@
   "slug": "absalom-absalom-1288-word-sentence-guinness",
   "wikipedia_article": "Absalom, Absalom!",
   "pageid": 213693,
-  "cohort": "Wave 32 — Vector B: Secondhand Guinness Record Word-Count Synthesis Echoed by Open Culture and Cited Back Inline",
+  "cohort": "Wave 32 — Vector B: Faulkner’s word count and the 1983 Guinness attribution",
   "claim_text": "The 1983 Guinness Book of World Records says the \"Longest Sentence in Literature\" is a sentence from Absalom, Absalom! containing 1,288 words.",
   "core_anchor": "1,288 words",
   "timeline": {
@@ -45,7 +45,16 @@
     },
     "lag_years_t0_to_t1": 2.51,
     "launder_delay_days_t1_to_t2": 1008,
-    "t3_remediation": null
+    "t3_remediation": null,
+    "intermediate_bridges": [
+      {
+        "date": "2013-09-04",
+        "source": "Dori Myer, Finding Dori",
+        "url": "https://findingdori.wordpress.com/2013/09/04/book-review-absalom-absalom-by-william-faulkner/",
+        "verbatim_quote": "as Wikipedia tells me:",
+        "note": "Myer quotes the Wikipedia attribution of 1,288 words to the 1983 Guinness book. This establishes circulation before Open Culture, with no demonstrated connection between the writers."
+      }
+    ]
   },
   "verification_status": "independently_agent_reviewed",
   "verdict": "CIRCULAR_TEXTUAL_ECHO",
@@ -54,22 +63,28 @@
     "auditor_role": "Independent Blind Red-Team Auditor 2",
     "reviewed_at": "2026-12-29T20:50:00Z",
     "pre_t0_prior_art_found": true,
-    "earliest_prior_art_date": "1998-12-10",
+    "earliest_prior_art_date": "1983",
     "prior_art_citations": [
+      {
+        "date": "1983",
+        "title": "Norris McWhirter, Guinness 1983 Book of World Records, Bantam, p. 228",
+        "url": "https://archive.org/details/guinness1983book00mcwh/page/228/mode/1up?q=Absalom",
+        "note": "The scan shows 1,300 words for Faulkner and 3,153 for Hassell in the same entry. It does not award Faulkner sole possession of the record."
+      },
       {
         "title": "McGill Reporter coverage of Steven Pinker lecture citing Guinness Book of World Records' 1,300-word William Faulkner sentence",
         "url": "https://reporter-archive.mcgill.ca/Rep/r3107/pinker.html",
         "date": "1998-12-10",
-        "note": "Confirms Guinness recognized Faulkner's Absalom, Absalom! passage pre-Wikipedia, quoting the rounded 1,300-word figure rather than 1,288."
+        "note": "Reports Guinness giving a Faulkner sentence 1,300 words. It does not identify the novel or the edition."
       },
       {
         "title": "r/linguistics discussion citing 1,288 words for Faulkner's longest sentence",
         "url": "https://www.reddit.com/r/linguistics/comments/cet2a/challenge_the_longest_english_sentence_consisting/",
         "date": "2010-06-14",
-        "note": "Shows the 1,288-word digital count circulated online before the January 2012 edit merged it into Wikipedia's 1983 Guinness sentence."
+        "note": "Documents a circulating 1,288-word count before the 2012 edit. This discussion cannot establish what Guinness printed."
       }
     ],
-    "summary": "Confirmed CIRCULAR_TEXTUAL_ECHO. On Absalom, Absalom! (pageid 213693), an unsourced Guinness reference evolved across three uncited edits: revid 89981727 (2006-11-25, '1,287 words'), revid 113052683 (2007-03-06, adding '1983 edition of the Guinness Book of World Records' and 'Longest Sentence in Literature' at '1,300 words'—matching the rounded 1,300-word Guinness figure cited by Steven Pinker in 1998), and revid 470543719 (2012-01-10, swapping '1,300' to '1,288 words' unsourced while linking to Longest English sentence, which paired Faulkner with Jonathan Coe's 33-page, 13,955-word sentence in The Rotters' Club). That exact unsourced synthesis persisted at T1-1d (revid 613442837, 2014-06-18). On July 16, 2014, Josh Jones's Open Culture post reproduced both the '1983 Guinness Book of Records' + '1,288 words' synthesis and the adjacent Jonathan Coe 33-page / 13,955-word comparison without consulting the printed 1983 Guinness volume. On April 19, 2017 (revid 776221630), an editor cited Open Culture inline on Absalom, Absalom! to verify what the 1983 Guinness Book of World Records says, where it remains live at HEAD (revid 1389733843)."
+    "summary": "Three edits gave Faulkner 1,287 words (2006), 1,300 with the 1983 Guinness attribution (2007) and 1,288 with that attribution intact (2012). A 2013 book review quotes the pairing and credits Wikipedia. The uncited pairing also appears in Open Culture in July 2014 and Wikipedia cites that article in April 2017. The 1983 Bantam edition, p. 228, prints 1,300 and includes longer examples. The match supports a textual echo. It cannot identify which sources Josh Jones consulted or settle the exact count in the novel."
   },
-  "sha256_fingerprint": "4845f7da1ffa00b0f8731444b48e505e671d927332596d0855c9f82cda470d01"
+  "sha256_fingerprint": "d117ab7097520ba76950a021e320171a57a2b92f99850affee8dd82edb835259"
 }

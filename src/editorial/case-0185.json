@@ -1,9 +1,9 @@
 {
   "CASE-0185": {
-    "headline": "Who checked the 1983 Guinness Book for Faulkner’s longest sentence?",
-    "teaser": "A famous sentence in Absalom, Absalom! grew a specific 1983 edition date and a 1,288-word count across three uncited edits. Then a literary blog echoed the pairing and became Wikipedia’s footnote for the book.",
+    "headline": "Wikipedia said 1,288. What did Guinness actually print?",
+    "teaser": "An editor shaved twelve words off a famous Faulkner sentence. Open Culture repeated the count. To find the page both accounts seemed to describe, we followed a footnote in a tax journal.",
     "subject": "Culture",
     "pattern": "Numbers",
-    "explanation": "Guinness recognized a long Faulkner sentence before Wikipedia existed, citing roughly 1,300 words in a 1998 Steven Pinker lecture, and 1,288-word digital counts circulated online by 2010. The trail here concerns the specific claim attributing 1,288 words to the 1983 edition, which moved from uncited Wikipedia edits into Open Culture and back into the footnote without consulting the printed volume."
+    "explanation": "Guinness listed Faulkner before Wikipedia existed. The 1983 Bantam edition prints 1,300 words and lists longer examples under the same heading. The echo concerns the attribution of 1,288 words and the record to that book. The novel’s precise word count is a separate question."
   }
 }
