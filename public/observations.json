@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-29T23:05:31Z",
+  "checked_at": "2026-12-30T14:41:37Z",
   "cases": {
     "CASE-0001": {
       "fingerprint": "da06391f40ff42406796378e423e4a69014c2506a3ce7bd50c08a20d76678b5d",
@@ -42,7 +42,7 @@
         "timestamp": "2026-12-22T15:43:05Z"
       },
       "state": "LIVE",
-      "review_note": "Historic Mysteries remains on the account of Gao’s specialized river hunters. The wording has changed."
+      "review_note": "Historic Mysteries remains on the account of Gao\u2019s specialized river hunters. The wording has changed."
     },
     "CASE-0004": {
       "fingerprint": "bc341a53d862981d91351316bc0fe41d57066d865850685c35a0401c5679ee98",
@@ -135,7 +135,16 @@
         "revid": 1391539935,
         "parentid": 1375974533,
         "timestamp": "2026-12-14T22:20:15Z"
-      }
+      },
+      "events": [
+        {
+          "removed": {
+            "revid": 1391539935,
+            "parentid": 1375974533,
+            "timestamp": "2026-12-14T22:20:15Z"
+          }
+        }
+      ]
     },
     "CASE-0012": {
       "fingerprint": "deaf90ad36065f15c657bc6b9c95871e9254d17b613d6cfa6676bc6dba5c7828",
@@ -290,7 +299,16 @@
         "revid": 1391578390,
         "parentid": 1390880808,
         "timestamp": "2026-12-15T02:45:54Z"
-      }
+      },
+      "events": [
+        {
+          "removed": {
+            "revid": 1391578390,
+            "parentid": 1390880808,
+            "timestamp": "2026-12-15T02:45:54Z"
+          }
+        }
+      ]
     },
     "CASE-0022": {
       "fingerprint": "70d0d83d79b2a562383278fb607919ee5b9d6aaf9fb552cf6678535cc71f8d66",
@@ -450,9 +468,9 @@
     "CASE-0034": {
       "fingerprint": "ea8a88ccc5c747e3d15eac2af4e89b6a1d1421836d910fdcd220ea8781f9a975",
       "head": {
-        "revid": 1390924965,
-        "parentid": 1390924806,
-        "timestamp": "2026-12-11T13:40:11Z"
+        "revid": 1394020682,
+        "parentid": 1390924965,
+        "timestamp": "2026-12-30T08:43:00Z"
       },
       "state": "LIVE"
     },
@@ -586,7 +604,7 @@
         "timestamp": "2026-06-10T10:08:35Z"
       },
       "state": "LIVE",
-      "review_note": "The reference named :0 on the husband’s correct guess points to Cheat Sheet."
+      "review_note": "The reference named :0 on the husband\u2019s correct guess points to Cheat Sheet."
     },
     "CASE-0049": {
       "fingerprint": "7d526271c07c5231b7ad54e1a12f2fcdc5b737d610a4f3b15a25a0f6542c4a77",
@@ -804,7 +822,7 @@
         "timestamp": "2026-12-27T08:52:08Z"
       },
       "state": "TAGGED",
-      "review_note": "The VarietyObit reference on the producer’s award has a Circular reporting? warning."
+      "review_note": "The VarietyObit reference on the producer\u2019s award has a Circular reporting? warning."
     },
     "CASE-0070": {
       "fingerprint": "355b51788f56db83b20247af914e0bfb8a47925ef534711208d2c950e534e6ce",
@@ -846,7 +864,7 @@
         "timestamp": "2026-10-05T09:10:59Z"
       },
       "state": "PRE_FIXED",
-      "review_note": "The birth date in 777778799 has 1950 and La Opinión. Revision 777813017 restored 1959. The source remained for other details.",
+      "review_note": "The birth date in 777778799 has 1950 and La Opini\u00f3n. Revision 777813017 restored 1959. The source remained for other details.",
       "removal": {
         "revid": 777813017,
         "timestamp": "2017-04-29T12:39:18Z",
@@ -982,7 +1000,7 @@
         "timestamp": "2026-12-29T19:54:28Z"
       },
       "state": "LIVE",
-      "review_note": "Early life retains Pringle’s Independent article with the birth name. The infobox also includes James."
+      "review_note": "Early life retains Pringle\u2019s Independent article with the birth name. The infobox also includes James."
     },
     "CASE-0081": {
       "fingerprint": "655a3526aaaa0120ede039d6e09c6f78bc31d2c4cc40aeb37248380c66a4d46c",
@@ -1231,7 +1249,16 @@
         "revid": 687854995,
         "parentid": 687797414,
         "timestamp": "2015-10-28T04:12:22Z"
-      }
+      },
+      "events": [
+        {
+          "removed": {
+            "revid": 687854995,
+            "parentid": 687797414,
+            "timestamp": "2015-10-28T04:12:22Z"
+          }
+        }
+      ]
     },
     "CASE-0093": {
       "fingerprint": "f6e3862891e293c5f121b5c95af9f8bcd75146a21f21234f1da005084a14dbfa",
@@ -1265,7 +1292,7 @@
         "timestamp": "2026-09-21T08:56:54Z"
       },
       "state": "PRE_FIXED",
-      "review_note": "The phrase about the king’s spirits was removed from the cited passage.",
+      "review_note": "The phrase about the king\u2019s spirits was removed from the cited passage.",
       "removal": {
         "revid": 1375990629,
         "timestamp": "2026-09-21T08:56:54Z",
@@ -1302,9 +1329,9 @@
     "CASE-0097": {
       "fingerprint": "9669254287ffe33c4c7ad2e53e830689bd8b8068099e5adc1cadc6440041bee0",
       "head": {
-        "revid": 1392605198,
-        "parentid": 1392585002,
-        "timestamp": "2026-12-21T01:11:44Z"
+        "revid": 1394068249,
+        "parentid": 1393988106,
+        "timestamp": "2026-12-30T14:03:26Z"
       },
       "state": "TAGGED"
     },
@@ -1316,7 +1343,7 @@
         "timestamp": "2026-12-13T09:35:02Z"
       },
       "state": "TAGGED",
-      "review_note": "Revision 1391273695 places the faculty PDF after the Hänsler statement, then a circularity warning dated June 2026."
+      "review_note": "Revision 1391273695 places the faculty PDF after the H\u00e4nsler statement, then a circularity warning dated June 2026."
     },
     "CASE-0099": {
       "fingerprint": "0a7907fddeac8382da2802644ac758d1dda7218f7672683698494a1d06019ae6",
@@ -1595,21 +1622,20 @@
     "CASE-0127": {
       "fingerprint": "a1068680555c358da075a33e605a6eef063d6274e4c7ef667f5712c1361f93d6",
       "head": {
-        "revid": 1393623414,
-        "parentid": 1393623103,
-        "timestamp": "2026-12-28T01:57:04Z"
+        "revid": 1393964922,
+        "parentid": 1393623414,
+        "timestamp": "2026-12-30T02:01:36Z"
       },
       "state": "LIVE"
     },
     "CASE-0128": {
       "fingerprint": "8681244ee34e8d0044b2b3d55b086b18b3c828c5cf757fdf151f4e8c740c3852",
       "head": {
-        "revid": 1392537610,
-        "parentid": 1389224220,
-        "timestamp": "2026-12-20T16:12:31Z"
+        "revid": 1393993611,
+        "parentid": 1393942276,
+        "timestamp": "2026-12-30T05:16:17Z"
       },
-      "state": "LIVE",
-      "review_note": "Far Out follows the sentence naming both performers and both cities in revision 1392537610."
+      "state": "LIVE"
     },
     "CASE-0129": {
       "fingerprint": "48379664db1c31e2fcde2d92db837c53e8e0305a6591c7ebbaa8bd72631ba306",
@@ -1623,9 +1649,9 @@
     "CASE-0130": {
       "fingerprint": "1d9462da93c14523d0501b5d2031320d009533148453cf44174fd4019a16de2a",
       "head": {
-        "revid": 1391605511,
-        "parentid": 1389182321,
-        "timestamp": "2026-12-15T05:44:42Z"
+        "revid": 1394000112,
+        "parentid": 1393999922,
+        "timestamp": "2026-12-30T06:02:47Z"
       },
       "state": "LIVE"
     },
@@ -1847,7 +1873,7 @@
         "timestamp": "2026-09-29T02:01:41Z"
       },
       "state": "LIVE",
-      "review_note": "Game Rant follows the vehicle description in 1377356288. The reference’s scope over the planet name remains unclear."
+      "review_note": "Game Rant follows the vehicle description in 1377356288. The reference\u2019s scope over the planet name remains unclear."
     },
     "CASE-0155": {
       "fingerprint": "82eed82bf8c699a348b4236e65c3e8a778ac2e40cf1ff5bb7df0c223557f32c1",
@@ -1936,9 +1962,9 @@
     "CASE-0164": {
       "fingerprint": "e789d8375fc9a28d2e341ea19154d43ffb3b78e96a64d62b2dcf6eaee4f44ce2",
       "head": {
-        "revid": 1392556742,
-        "parentid": 1392226495,
-        "timestamp": "2026-12-20T19:01:24Z"
+        "revid": 1394059248,
+        "parentid": 1392556742,
+        "timestamp": "2026-12-30T13:00:45Z"
       },
       "state": "LIVE"
     },
@@ -1996,7 +2022,7 @@
         "timestamp": "2026-10-28T00:20:00Z"
       },
       "state": "LIVE",
-      "review_note": "Today I Found Out closes the paragraph on the boy, the kite at Morro and the next day’s recovery."
+      "review_note": "Today I Found Out closes the paragraph on the boy, the kite at Morro and the next day\u2019s recovery."
     },
     "CASE-0171": {
       "fingerprint": "6f14d01c78ad0f5d4a2edfb43d18551fe9828028a615e3d5280875a91f48300f",
