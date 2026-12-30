@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0185",
+  "slug": "absalom-absalom-1288-word-sentence-guinness",
+  "wikipedia_article": "Absalom, Absalom!",
+  "pageid": 213693,
+  "cohort": "Wave 32 — Vector B: Secondhand Guinness Record Word-Count Synthesis Echoed by Open Culture and Cited Back Inline",
+  "claim_text": "The 1983 Guinness Book of World Records says the \"Longest Sentence in Literature\" is a sentence from Absalom, Absalom! containing 1,288 words.",
+  "core_anchor": "1,288 words",
+  "timeline": {
+    "t0_origin": {
+      "revid": 470543719,
+      "parentid": 468673374,
+      "timestamp": "2012-01-10T02:14:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=470543719&oldid=468673374",
+      "edit_comment": "I found that the # is supposed to be 1288 words instead of 1300 words.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "*The 1983 ''[[Guinness Book of World Records]]'' claims the \"[[Longest English sentence|Longest Sentence]] in Literature\" is a sentence from ''Absalom, Absalom!'' containing 1,288 words."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 613442837,
+      "timestamp": "2014-06-18T15:45:13Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The 1983 ''[[Guinness Book of World Records]]'' claims the \"[[Longest English sentence|Longest Sentence]] in Literature\" is a sentence from ''Absalom, Absalom!'' containing 1,288 words."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-07-16",
+      "verified_true_pub_date_iso": "2014-07-16",
+      "url": "https://www.openculture.com/2014/07/5-very-long-literary-sentences.html",
+      "title": "5 Wonderfully Long Literary Sentences by Samuel Beckett, Virginia Woolf, F. Scott Fitzgerald, William Faulkner & James Joyce",
+      "publisher_or_work": "Open Culture",
+      "verbatim_echo_quote": "According to a 1983 Guinness Book of Records, this monster once qualified as literature’s longest at 1,288 words, but that record has long been surpassed, in English at least, by Jonathan Coe’s The Rotter’s Club, which ends with a 33-page-long, 13,955 word sentence.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 776221630,
+      "parentid": 759823181,
+      "timestamp": "2017-04-19T18:06:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=776221630&oldid=759823181",
+      "edit_comment": "/* Influence and significance */ ref",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Precursor unsourced edits on Absalom, Absalom! introduced the Guinness sentence at 1,287 words (revid 89981727, 2006-11-25) and added the 1983 edition + 'Longest Sentence in Literature' framing at 1,300 words (revid 113052683, 2007-03-06), while sister article Longest English sentence paired Faulkner directly with Jonathan Coe's 13,955-word The Rotters' Club sentence from 2004 onward."
+    },
+    "lag_years_t0_to_t1": 2.51,
+    "launder_delay_days_t1_to_t2": 1008,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W32-02",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-29T20:50:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1998-12-10",
+    "prior_art_citations": [
+      {
+        "title": "McGill Reporter coverage of Steven Pinker lecture citing Guinness Book of World Records' 1,300-word William Faulkner sentence",
+        "url": "https://reporter-archive.mcgill.ca/Rep/r3107/pinker.html",
+        "date": "1998-12-10",
+        "note": "Confirms Guinness recognized Faulkner's Absalom, Absalom! passage pre-Wikipedia, quoting the rounded 1,300-word figure rather than 1,288."
+      },
+      {
+        "title": "r/linguistics discussion citing 1,288 words for Faulkner's longest sentence",
+        "url": "https://www.reddit.com/r/linguistics/comments/cet2a/challenge_the_longest_english_sentence_consisting/",
+        "date": "2010-06-14",
+        "note": "Shows the 1,288-word digital count circulated online before the January 2012 edit merged it into Wikipedia's 1983 Guinness sentence."
+      }
+    ],
+    "summary": "Confirmed CIRCULAR_TEXTUAL_ECHO. On Absalom, Absalom! (pageid 213693), an unsourced Guinness reference evolved across three uncited edits: revid 89981727 (2006-11-25, '1,287 words'), revid 113052683 (2007-03-06, adding '1983 edition of the Guinness Book of World Records' and 'Longest Sentence in Literature' at '1,300 words'—matching the rounded 1,300-word Guinness figure cited by Steven Pinker in 1998), and revid 470543719 (2012-01-10, swapping '1,300' to '1,288 words' unsourced while linking to Longest English sentence, which paired Faulkner with Jonathan Coe's 33-page, 13,955-word sentence in The Rotters' Club). That exact unsourced synthesis persisted at T1-1d (revid 613442837, 2014-06-18). On July 16, 2014, Josh Jones's Open Culture post reproduced both the '1983 Guinness Book of Records' + '1,288 words' synthesis and the adjacent Jonathan Coe 33-page / 13,955-word comparison without consulting the printed 1983 Guinness volume. On April 19, 2017 (revid 776221630), an editor cited Open Culture inline on Absalom, Absalom! to verify what the 1983 Guinness Book of World Records says, where it remains live at HEAD (revid 1389733843)."
+  },
+  "sha256_fingerprint": "4845f7da1ffa00b0f8731444b48e505e671d927332596d0855c9f82cda470d01"
+}

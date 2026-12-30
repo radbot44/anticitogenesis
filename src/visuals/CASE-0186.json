@@ -1,0 +1,29 @@
+{
+  "clue": "Wikipedia's 2008 unsourced draft carried hidden 'Missing references' HTML comments and the unidiomatic phrasing 'included the Little Diomede... and the Big Diomede was left to Russia'—both preserved verbatim by Amusing Planet alongside an explicit 'Sources: Wikipedia' footer before being cited back twice.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Little_Diomede_Island_village.jpeg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Little_Diomede_Island_village.jpeg",
+      "description": "United States Coast Guard photograph of the native village of Diomede on Little Diomede Island, Alaska, taken August 25, 2008.",
+      "credit": "United States Coast Guard, Petty Officer Richard Brahm (Wikimedia Commons)",
+      "rights": "Public domain (U.S. federal government work)",
+      "relevance": "Illustrative U.S. Coast Guard photograph of the village of Diomede on Little Diomede Island taken in August 2008 (illustrative geographic context, not documentary evidence of the textual loop)."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:BeringSt-close-VE.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/BeringSt-close-VE.jpg",
+      "description": "NASA satellite image of the Bering Strait showing the Diomede Islands between Siberia and Alaska.",
+      "credit": "NASA (Wikimedia Commons)",
+      "rights": "Public domain (NASA)",
+      "relevance": "Illustrative NASA satellite view showing Big Diomede and Little Diomede flanking the 1867 U.S.-Russia treaty boundary described in the echoed second paragraph."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Diomede_Islands_Bering_Sea_Jul_2006.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Diomede_Islands_Bering_Sea_Jul_2006.jpg",
+      "description": "Photograph from the north showing Little Diomede Island (left) and Big Diomede Island (right) in the Bering Sea, taken July 16, 2006.",
+      "credit": "Dave Cohoe (Wikimedia Commons, CC BY 3.0)",
+      "rights": "CC BY 3.0",
+      "relevance": "Illustrative Bering Sea photograph showing Little Diomede (left) and Big Diomede (right) across the border and International Date Line."
+    }
+  ]
+}

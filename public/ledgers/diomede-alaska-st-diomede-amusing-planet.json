@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0186",
+  "slug": "diomede-alaska-st-diomede-amusing-planet",
+  "wikipedia_article": "Diomede, Alaska",
+  "pageid": 105561,
+  "cohort": "Wave 32 — Vector A: Explicit 'Sources: Wikipedia' Blog Post Re-Cited Twice to Clear June 2015 Citation-Needed Tags",
+  "claim_text": "Vitus Bering re-discovered the Diomede Islands on August 16, 1728, naming them after the martyr St. Diomede celebrated in the Russian Orthodox Church on that date, and after the 1867 Alaska Purchase a new boundary was drawn between the two islands leaving Big Diomede to Russia.",
+  "core_anchor": "and the [[Big Diomede]] was left to Russia",
+  "timeline": {
+    "t0_origin": {
+      "revid": 195982440,
+      "parentid": 195978297,
+      "timestamp": "2008-03-05T06:04:42Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=195982440&oldid=195978297",
+      "edit_comment": "/* History */  added Russian ownership and Alaska purchase",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The first non-native to reach the [[Diomede Islands]] was a Russian explorer [[Semyon Dezhnev]] in [[1648]]. But it was a Danish navigator [[Vitus Bering]] who re-discovered the islands on [[August 16]], [[1728]] and named the islands after martyr [[St. Diomede]] who was celebrated in [[Russian Orthodox Church]] on that date.<!-- Missing references-->\n\n[[United States]] [[Alaska purchase|purchased Alaska]] from [[Russia]] in [[1867]] which included the Little Diomede. The new boundary was drawn between the two Diomede Islands and the [[Big Diomede]] was left to Russia.<!-- Missing references-->"
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 596556232,
+      "timestamp": "2014-02-21T22:45:24Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The first non-native to reach the [[Diomede Islands]] was a Russian explorer [[Semyon Dezhnev]] in 1648. Next was a Danish navigator [[Vitus Bering]] who re-discovered the islands on August 16, 1728, and named the islands after martyr [[St. Diomede]] who was celebrated in [[Russian Orthodox Church]] on that date.<!-- Missing references-->\n\nThe United States [[Alaska purchase|purchased Alaska]] from Russia in 1867 which included the Little Diomede. The new boundary was drawn between the two Diomede Islands and the [[Big Diomede]] was left to Russia.<!-- Missing references-->"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2014-02-28",
+      "verified_true_pub_date_iso": "2014-02-28",
+      "url": "https://www.amusingplanet.com/2014/02/diomede-islands-two-islands-split-by-us.html",
+      "title": "Diomede Islands: Two Islands Split by the US-Russian Border and the International Date Line",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "The first European to reach the islands was the Russian explorer Semyon Dezhnyov in 1648. Eighty years later, it was re-discovered by the Danish navigator Vitus Bering on August 16, 1728, the day on which the Russian Orthodox Church celebrates the memory of the martyr St. Diomede. When the United States purchased Alaska from Russia in 1867, it included the Little Diomede. The new boundary was drawn between the two Diomede Islands and the Big Diomede was left to Russia.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 937981725,
+      "parentid": 927013642,
+      "timestamp": "2020-01-28T12:03:28Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=937981725&oldid=927013642",
+      "edit_comment": "/* 1648–1867 */",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared {{citation needed|date=June 2015}} on the 1867 boundary paragraph in revid 937981725 (2020-01-28), then was cited a second time in revid 1030032293 (2021-06-23T13:20:28Z) to clear the companion {{citation needed|date=June 2015}} tag on the 1728 St. Diomede paragraph; both Amusing Planet footnotes remain live at HEAD (revid 1388829208), even though Amusing Planet's footer explicitly credits 'Sources: Wikipedia, PBS, Angus Adventures'."
+    },
+    "lag_years_t0_to_t1": 5.99,
+    "launder_delay_days_t1_to_t2": 2160,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W32-03",
+    "auditor_role": "Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-29T20:48:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1889",
+    "prior_art_citations": [
+      {
+        "title": "Peter Lauridsen, Vitus Bering: The Discoverer of Bering Strait (1889 English translation, Project Gutenberg #46032)",
+        "url": "https://www.gutenberg.org/files/46032/46032-h/46032-h.htm",
+        "date": "1889",
+        "note": "Documents Bering sighting and naming St. Diomede on August 16, 1728."
+      },
+      {
+        "title": "Encyclopaedia Britannica — Semyon Ivanov Dezhnyov",
+        "url": "https://www.britannica.com/biography/Semyon-Ivanov-Dezhnyov",
+        "date": "1998-07-20",
+        "note": "Documents Dezhnyov's 1648 Bering Strait voyage rediscovered in Yakutsk archives by Gerhard Friedrich Muller in 1736."
+      }
+    ],
+    "summary": "Confirmed CIRCULAR_TEXTUAL_ECHO with an explicit 'Sources: Wikipedia' confession on T1. On March 5, 2008 (revid 195982440), an editor added two unsourced history paragraphs to Diomede, Alaska (pageid 105561)—adapting sister article Diomede Islands (revid 195823523) and appending literal HTML comments '<!-- Missing references-->' to both paragraphs, including the unidiomatic definite articles 'included the Little Diomede' and 'and the Big Diomede was left to Russia'. Both paragraphs remained unsourced at T1-1d (revid 596556232, 2014-02-21). Seven days later, on February 28, 2014, Kaushik Patowary's Amusing Planet post reproduced both paragraphs nearly word-for-word—preserving 'it included the Little Diomede' and 'and the Big Diomede was left to Russia'—while explicitly listing 'Sources: Wikipedia, PBS, Angus Adventures' at the bottom (neither the linked PBS Harriman profile nor Angus Adventures contains Dezhnev, 1648, martyr, Orthodox, 1867, or the boundary sentence). After both paragraphs were tagged {{citation needed|date=June 2015}}, editors cited Amusing Planet twice to clear both tags: first on January 28, 2020 (revid 937981725) on the 1867 boundary paragraph, and again on June 23, 2021 (revid 1030032293) on the 1728 St. Diomede paragraph. Both circular footnotes remain live at HEAD (revid 1388829208)."
+  },
+  "sha256_fingerprint": "343e7c89b83c2604f4ec3b209bfaacb846e2d07f890d627730422912655bf788"
+}

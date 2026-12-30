@@ -1,0 +1,84 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Count the words in the famous multi-page sentence inside chapter six of William Faulkner’s Absalom, Absalom!, and you will quickly realize why literary trivia loves a tidy number. Depending on when you checked Wikipedia, that sentence held 1,287 words, 1,300 words, or 1,288."
+    },
+    {
+      "text": "For years now, the article has settled on a wonderfully specific citation: the 1983 Guinness Book of World Records, it says, calls the passage the “Longest Sentence in Literature” at 1,288 words."
+    },
+    {
+      "text": "Click the little reference number beside that claim, though, and you will not land on a scanned page from 1983. You will land on a July 2014 blog post from Open Culture."
+    },
+    {
+      "heading": "Three edits, no book",
+      "text": "Wikipedia’s history shows the Guinness sentence coming together piece by piece over six years, without anyone citing the printed volume itself."
+    },
+    {
+      "text": "In November 2006, an unsourced bullet appeared giving the count as 1,287 words, with no edition year. A little over three months later, in March 2007, another unsourced edit added “1983 edition” and the title “Longest Sentence in Literature,” while changing the count to 1,300 words. That rounded figure matched a companion Wikipedia list, Longest English sentence, where Faulkner had sat alongside Jonathan Coe’s 13,955-word sentence in The Rotters’ Club since 2004."
+    },
+    {
+      "text": "Then came January 10, 2012. An editor changed “1,300” to “1,288” inside the 1983 Guinness sentence, leaving a brief note: “I found that the # is supposed to be 1288 words instead of 1300 words.” No source was added. By June 2014, that exact unsourced blend of 1983 edition and 1,288 words was still sitting on the page, linking straight to Longest English sentence.",
+      "links": [
+        {
+          "phrase": "changed “1,300” to “1,288”",
+          "step": "origin"
+        },
+        {
+          "phrase": "exact unsourced blend",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "The footnote that skipped the library",
+      "text": "Four weeks later, on July 16, 2014, Josh Jones published a roundup of five very long literary sentences on Open Culture. Describing Faulkner’s passage, he cited a 1983 Guinness Book of Records, gave the exact count as 1,288 words, and immediately contrasted it with Jonathan Coe’s 33-page, 13,955-word sentence in The Rotters’ Club.",
+      "links": [
+        {
+          "phrase": "roundup of five very long literary sentences",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Nearly three years after that, on April 19, 2017, an editor wired the Open Culture post back onto Absalom, Absalom! as the lone footnote vouching for what the 1983 Guinness volume says.",
+      "links": [
+        {
+          "phrase": "wired the Open Culture post back",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Things are no tidier on the companion list. Its 1,288-word Faulkner bullet carries a footnote to a 2001 BBC Radio 4 Today report on Jonathan Coe that never mentions Faulkner at all.",
+      "links": [
+        {
+          "phrase": "2001 BBC Radio 4 Today report on Jonathan Coe",
+          "reference": "2001 BBC Radio 4 Today report on Jonathan Coe"
+        }
+      ]
+    },
+    {
+      "heading": "What is real—and what is still unopened",
+      "text": "This is not a story about an invented record. Guinness genuinely honored Faulkner’s sentence well before Wikipedia existed. A 1998 McGill Reporter account of a Steven Pinker lecture quotes Pinker referencing the Guinness record for “a contiguous group of 1,300 words by William Faulkner.”",
+      "links": [
+        {
+          "phrase": "1998 McGill Reporter account of a Steven Pinker lecture",
+          "reference": "1998 McGill Reporter account of a Steven Pinker lecture"
+        }
+      ]
+    },
+    {
+      "text": "Nor did the 1,288-word count appear out of thin air in 2012. Digital readers were already citing that exact figure online, including a linguistics discussion on r/linguistics in June 2010.",
+      "links": [
+        {
+          "phrase": "r/linguistics in June 2010",
+          "reference": "r/linguistics in June 2010"
+        }
+      ]
+    },
+    {
+      "text": "What looped through Open Culture and back into the footnote was the unverified marriage of the two: a claim that the 1983 edition printed 1,288 words. That leaves one simple, unresolved question. Nobody in this entire trail appears to have walked over to a shelf, opened a physical 1983 Guinness Book of World Records, and checked which number is actually on the page."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "CASE-0185": {
+    "headline": "Who checked the 1983 Guinness Book for Faulkner’s longest sentence?",
+    "teaser": "A famous sentence in Absalom, Absalom! grew a specific 1983 edition date and a 1,288-word count across three uncited edits. Then a literary blog echoed the pairing and became Wikipedia’s footnote for the book.",
+    "subject": "Culture",
+    "pattern": "Numbers",
+    "explanation": "Guinness recognized a long Faulkner sentence before Wikipedia existed, citing roughly 1,300 words in a 1998 Steven Pinker lecture, and 1,288-word digital counts circulated online by 2010. The trail here concerns the specific claim attributing 1,288 words to the 1983 edition, which moved from uncited Wikipedia edits into Open Culture and back into the footnote without consulting the printed volume."
+  }
+}

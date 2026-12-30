@@ -1,0 +1,12 @@
+{
+  "CASE-0184": {
+    "headline": "Eleven Olympic gold medals, one discus thrower, and Miss Trunchbull",
+    "teaser": "Twin edits on Wikipedia linked Soviet champion Faina Melnik to Roald Dahl’s famous headmistress. When a listicle repeated the claim, it turned her 11 world records into 11 gold medals—and came back as proof.",
+    "subject": "Sport",
+    "pattern": "Origins",
+    "collections": [
+      "Public figures"
+    ],
+    "suggestFeature": true
+  }
+}

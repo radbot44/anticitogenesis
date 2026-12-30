@@ -1,0 +1,29 @@
+{
+  "clue": "Three uncited Wikipedia edits shifted the attributed 1983 Guinness Book of World Records figure from 1,287 words to 1,300 words to 1,288 words before Open Culture echoed 'a 1983 Guinness Book of Records... at 1,288 words' and became Wikipedia's citation for the 1983 book.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Absalom,_Absalom!_%281936_1st_ed_cover%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Absalom%2C_Absalom%21_%281936_1st_ed_cover%29.jpg",
+      "description": "First-edition 1936 Random House dust jacket cover of William Faulkner's novel Absalom, Absalom! (783x1142 JPEG).",
+      "credit": "Random House / Wikimedia Commons",
+      "rights": "Public domain (published 1936 in the United States without copyright renewal on jacket design)",
+      "relevance": "Authentic 1936 first-edition cover of the novel whose Chapter 6 sentence is the subject of the circular 1983 Guinness / Open Culture citation (illustrative literary artifact, not documentary proof of the 1983 Guinness text)."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Carl_Van_Vechten_-_William_Faulkner.jpg",
+      "description": "Portrait photograph of novelist William Faulkner taken by Carl Van Vechten on December 11, 1954 (2507x3526 JPEG).",
+      "credit": "Carl Van Vechten / Library of Congress Prints and Photographs Division / Wikimedia Commons",
+      "rights": "Public domain (Van Vechten Collection, Library of Congress)",
+      "relevance": "Authentic archival portrait of author William Faulkner for editorial illustration."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:William_Faulkner_1954_%283%29_%28photo_by_Carl_van_Vechten%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/William_Faulkner_1954_%283%29_%28photo_by_Carl_van_Vechten%29.jpg",
+      "description": "Alternate December 11, 1954 Carl Van Vechten portrait of William Faulkner standing in profile (2757x3734 JPEG).",
+      "credit": "Carl Van Vechten / Library of Congress / Wikimedia Commons",
+      "rights": "Public domain (Van Vechten Collection, Library of Congress)",
+      "relevance": "Secondary archival portrait option of William Faulkner from the Library of Congress collection (illustrative material)."
+    }
+  ]
+}

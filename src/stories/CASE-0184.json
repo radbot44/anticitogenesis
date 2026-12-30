@@ -1,0 +1,87 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Eleven Olympic gold medals in the 1970s. That is the kind of career that gets a stadium named after you."
+    },
+    {
+      "text": "So ran a description of the Soviet discus thrower Faina Melnik in a Ranker list of movie villains defeated by kids. Melnik, the post explained, was the inspiration for Miss Trunchbull, the towering headmistress in Roald Dahl’s Matilda."
+    },
+    {
+      "text": "Check the Olympic record books and the medal count collapses right away. According to Encyclopaedia Britannica's biography of Faina Melnik, she won one Olympic gold medal—at the 1972 Munich Games. What she collected eleven of were world records.",
+      "links": [
+        {
+          "phrase": "Encyclopaedia Britannica's biography of Faina Melnik",
+          "reference": "Encyclopaedia Britannica's biography of Faina Melnik"
+        }
+      ]
+    },
+    {
+      "text": "That tiny slip turns out to be a fingerprint. It shows where the listicle writer was looking when the story of Melnik and Miss Trunchbull took shape—and how an unsourced claim ended up citing itself on two Wikipedia pages at once."
+    },
+    {
+      "heading": "Sixty-one minutes on a July morning",
+      "text": "Before July 2022, neither Melnik’s biography nor the page for Miss Trunchbull mentioned the other. At 06:30 UTC on July 6, an editor added a single closing line to Faina Melnik’s Wikipedia page, asserting that she later became the inspiration for the villain in Matilda. No reference came with it.",
+      "links": [
+        {
+          "phrase": "added a single closing line",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Three minutes later, the same page received a quick polish, changing “Mrs Trunchbull” to “Miss Trunchbull.” Sixty-one minutes after the first edit, the mirror-image sentence appeared in the Inspiration section of Miss Trunchbull’s own article, also without a source.",
+      "links": [
+        {
+          "phrase": "a quick polish",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "mirror-image sentence",
+          "reference": "Miss Trunchbull revision 1096724402"
+        }
+      ]
+    },
+    {
+      "text": "In the opening paragraph of Melnik’s Wikipedia entry, directly above that new Matilda claim, sat a sentence about her athletic career: “During her career she set 11 world records.” Keep those two sentences side by side in your mind."
+    },
+    {
+      "heading": "From world records to gold medals",
+      "text": "On November 18, 2022, four months after the twin edits, Ranker published Jay Newman’s listicle of movie villains foiled by children. In the Miss Trunchbull entry, the claim about Melnik made its first external appearance—only now, the world records had been promoted into “11 Gold Medals for the Soviet Union in the 1970s.”",
+      "links": [
+        {
+          "phrase": "Jay Newman’s listicle",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Thirty-eight days later, the story came home. On December 26, 2022, at 16:42:34 UTC, an editor attached the bare Ranker link to the Matilda sentence on Faina Melnik’s page. Thirty seconds later, the identical link landed on Miss Trunchbull. Automated citation formatting tidied up both references minutes afterward—Miss Trunchbull at 16:45:27 UTC and Faina Melnik at 16:46:17 UTC.",
+      "links": [
+        {
+          "phrase": "attached the bare Ranker link",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Both links are still live today, giving readers the comforting impression that an encyclopedia checked an outside source—when the source had visibly read the encyclopedia."
+    },
+    {
+      "heading": "Where Trunchbull actually came from",
+      "text": "We searched Roald Dahl’s published letters, Quentin Blake’s commentary, and production interviews for the 1996 film. Across decades of Matilda coverage before July 2022, Faina Melnik never once shows up. In the novel itself, Miss Trunchbull is a former British hammer-throw Olympian, not a Soviet discus champion."
+    },
+    {
+      "text": "Dahl traced his schoolyard tyrants to real figures from his own childhood, including the sweet-shop owner Mrs. Pratchett and a prep-school matron. As for the screen version, actress Pam Ferris explained in a 2016 Radio Times behind-the-scenes interview that she modeled her performance on her 80-year-old gardener.",
+      "links": [
+        {
+          "phrase": "2016 Radio Times behind-the-scenes interview",
+          "reference": "2016 Radio Times behind-the-scenes interview"
+        }
+      ]
+    },
+    {
+      "text": "A single unsourced line stepped onto Wikipedia one morning, jumped across to a sister page an hour later, traded eleven world records for eleven Olympic golds on a listicle site, and returned thirty seconds apart to vouch for itself."
+    }
+  ]
+}
