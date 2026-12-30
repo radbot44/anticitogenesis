@@ -1,0 +1,29 @@
+{
+  "clue": "The carved panel on the James Watt stone spells M. SCHEUERMANN. Wikipedia’s 2003 edit and the Lunar Society’s 2016 webpage both spell Michael Scheurmann—and the webpage’s HTML retains 19 links to en.wikipedia.org.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Moonstones_at_Queslett.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Moonstones_at_Queslett.jpg",
+      "description": "Wide photograph of the Lunar Society Moonstones sandstone circle outside the Asda supermarket in Queslett, Great Barr, Birmingham, taken July 31, 2007 (2592x1944 JPEG).",
+      "credit": "Oosoom / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Shows the physical ring of nine carved sandstone memorials arranged between Aldridge Road and Queslett Road."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lunar_Society_Moonstones_13.JPG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Lunar_Society_Moonstones_13.JPG",
+      "description": "Close-up photograph of the carved dedication panel on the rear of the James Watt stone at Queslett, taken September 2, 2013 (2000x3008 JPEG).",
+      "credit": "Andy Mabbett / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Documentary photograph of the primary carved inscription reading CARVED BY M. SCHEUERMANN AND M. SIER and UNVEILED 31ST MARCH 1999."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Lunar_Society_Moonstones_19_Watt.JPG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Lunar_Society_Moonstones_19_Watt.JPG",
+      "description": "Front view of the James Watt sandstone memorial showing his carved portrait, steam engine, and full moon phase, taken September 2, 2013 (2000x3008 JPEG).",
+      "credit": "Andy Mabbett / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Close-up of the central James Watt stone described in the echoed Moonstones sequence."
+    }
+  ]
+}

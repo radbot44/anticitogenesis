@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0188",
+  "slug": "yukon-river-emmonak-communitites-yukoninfo",
+  "wikipedia_article": "Yukon River",
+  "pageid": 34286,
+  "cohort": "Wave 33 — Vector C: Two Yukon Delta misspellings and a February 2026 YukonInfo footnote",
+  "claim_text": "After the Yukon Delta channel division called the 'head of passes,' Emmonak is the largest of four listed delta communities (Nunum Iqua, Alakanuk, Emmonak, and Kotlik) with roughly 760 people in the 2000 census, and Emmonak's gravel airstrip is the regional hub for flights.",
+  "core_anchor": "gravel airstrip is the regional hub for flights",
+  "timeline": {
+    "t0_origin": {
+      "revid": 85731229,
+      "parentid": 84282006,
+      "timestamp": "2006-11-04T22:03:52Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=85731229&oldid=84282006",
+      "edit_comment": "/* Course */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "There are a number of communitites after the \"head of passes,\" as the channel division is called locally: [[Nunum Iqua, Alaska|Nunum Iqua]], [[Alakanuk, Alaska|Alakanuk]], [[Emmonak, Alaska|Emmonak]], and [[Kotlik, Alaska|Kotlik]].  Of those delta communities, [[Emmonak, Alaska|Emmonak]] is the largest with roughly 760 people in the 2000 census.  [[Emmonak, Alaska|Emmonak]]'s gravel airstrip is the  regional hub for flights."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 189922866,
+      "timestamp": "2008-02-08T08:48:32Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "There are a number of communitites after the \"head of passes,\" as the channel division is called locally: [[Nunum Iqua, Alaska|Nunum Iqua]], [[Alakanuk, Alaska|Alakanuk]], [[Emmonak, Alaska|Emmonak]], and [[Kotlik, Alaska|Kotlik]].  Of those delta communities, [[Emmonak, Alaska|Emmonak]] is the largest with roughly 760 people in the 2000 census.  [[Emmonak, Alaska|Emmonak]]'s gravel airstrip is the  regional hub for flights."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2026-07-09",
+      "verified_true_pub_date_iso": "2008-03-30",
+      "url": "https://yukoninfo.com/yukon-river/",
+      "title": "Yukon River",
+      "publisher_or_work": "YukonInfo",
+      "verbatim_echo_quote": "There are a number of communitites after the “head of passes,” as the channel division is called locally: Nunum Iqua, Alakanuk, Emmonak, and Kotlik. Of those delta communities, Emmonak is the largest with roughly 760 people in the 2000 census. Emmonak’s gravel airstrip is the regional hub for flights.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1336990394,
+      "parentid": 1327426546,
+      "timestamp": "2026-02-06T21:23:05Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1336990394&oldid=1327426546",
+      "edit_comment": "Most if not all of the 'course' section appears to copy verbatim from another source [22]. For now, I have added an opening sentence backed by a few additional sources regarding the debate about the source of the river, but in my opinion it would probably be best just to scrap the entire section - much of which includes irrelevant details.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "YukonInfo's December 5, 2006 capture lacked the paragraph; its March 30, 2008 capture (/yukonriver/index.htm) and November 10, 2013 capture (/yukon-river/) reproduced all three sentences including 'communitites' and 'Nunum Iqua', while live WordPress metadata displays a refreshed July 9, 2026 datePublished. On February 17, 2026, revision 1338765743 (edit summary: 'Confirmed a reference backwards copying this page, and marked it as a circular citation.') tagged the citation {{circular reference|date=February 2026}}; both remain live in revision 1393955725."
+    },
+    "lag_years_t0_to_t1": 1.4,
+    "launder_delay_days_t1_to_t2": 6522,
+    "t3_remediation": null,
+    "intermediate_bridges": [
+      {
+        "date": "2008-03-30",
+        "source": "YukonInfo (Wayback capture of /yukonriver/index.htm)",
+        "url": "https://web.archive.org/web/20080330162110/http://www.yukoninfo.com/yukonriver/index.htm",
+        "verbatim_quote": "There are a number of communitites after the “head of passes,” as the channel division is called locally: Nunum Iqua, Alakanuk, Emmonak, and Kotlik.",
+        "note": "Earliest archived YukonInfo snapshot containing the paragraph, preserving both 'communitites' and 'Nunum Iqua' following a December 5, 2006 capture where the passage was absent."
+      }
+    ]
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W33-02",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-30T11:21:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2003",
+    "prior_art_citations": [
+      {
+        "date": "2003-12",
+        "title": "U.S. Census Bureau, Census 2000: Population and Housing Unit Counts, Alaska: 2000 (PHC-3-3)",
+        "url": "https://www2.census.gov/library/publications/2003/dec/phc-3-3.pdf",
+        "note": "Official 2000 Census counts record 767 residents for Emmonak city, 652 for Alakanuk city, 591 for Kotlik city, and 164 for Sheldon Point (Nunam Iqua) city."
+      },
+      {
+        "date": "2003",
+        "title": "U.S. Census Bureau, Incorporated Places Population Estimates Table (2000–2002), Alaska",
+        "url": "https://www2.census.gov/programs-surveys/popest/tables/2000-2002/cities/totals/sub-est2002-10-02.pdf",
+        "note": "Corroborates the Census 2000 base populations for Emmonak (767), Alakanuk (652), and Kotlik (591)."
+      }
+    ],
+    "summary": "The geographic and demographic facts in the paragraph have pre-2006 government records: Census 2000 lists 767 residents in Emmonak (making it the largest of the four named delta municipalities), Head of Passes is an established USGS Yukon Delta toponym, and Emmonak Airport (ENM/PAEM) operates a 4,601-by-100-foot gravel runway. However, the November 4, 2006 Wikipedia edit introduced two distinctive misspellings in one paragraph—'communitites' and 'Nunum Iqua' (for Nunam Iqua). Both errors appear word for word in YukonInfo’s March 30, 2008 and November 10, 2013 captures after being absent from YukonInfo on December 5, 2006. Wikipedia cited YukonInfo on February 6, 2026 under the belief that Wikipedia had copied YukonInfo."
+  },
+  "sha256_fingerprint": "016e964bd63d1651a4afd8446338ab34d752d78c2716a3c61d4f5e4e916610ce"
+}

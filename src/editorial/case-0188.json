@@ -1,0 +1,9 @@
+{
+  "CASE-0188": {
+    "headline": "Two Yukon Delta typos and a footnote added in the wrong direction",
+    "teaser": "In November 2006 a Wikipedia paragraph spelled it “communitites” and “Nunum Iqua.” Both errors turned up on YukonInfo—and nearly twenty years later, Wikipedia cited YukonInfo back.",
+    "subject": "Places",
+    "pattern": "Wording",
+    "explanation": "The geography is grounded in pre-2006 records: the 2000 U.S. Census counts 767 residents in Emmonak (the largest of the four listed delta communities), FAA records document its gravel runway, and USGS maps record Head of Passes. The echo concerns the verbatim wording and shared misspellings between Wikipedia and YukonInfo, plus the February 2026 footnote."
+  }
+}

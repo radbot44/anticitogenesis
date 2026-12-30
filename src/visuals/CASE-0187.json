@@ -1,0 +1,21 @@
+{
+  "clue": "Page 99 of the 2008 dissertation repeats the General Electric mainframe claim with footnote [68]. Page 193 identifies [68] as Wikipedia’s December 2007 Genetic algorithm article.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Building_37,_General_Electric_Research_Laboratory,_Schenectady,_New_York_-_20220615.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Building_37%2C_General_Electric_Research_Laboratory%2C_Schenectady%2C_New_York_-_20220615.jpg",
+      "description": "Building 37 of the General Electric Research Laboratory in Schenectady, New York, photographed June 15, 2022 (1833x1033 JPEG).",
+      "credit": "Andre Carrotflower / Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "relevance": "Illustrative photograph of General Electric’s historic Schenectady research complex associated with GE’s late-1980s engineering optimization research (illustrative architectural context, not documentary proof of a sold mainframe product)."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:General_Electric,_Schenectady,_N._Y.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/General_Electric%2C_Schenectady%2C_N._Y.jpg",
+      "description": "Archival view of the General Electric works in Schenectady, New York, from the Boston Public Library collection (1500x961 JPEG).",
+      "credit": "Boston Public Library / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Public-domain archival view of General Electric’s Schenectady complex for historical illustration."
+    }
+  ]
+}

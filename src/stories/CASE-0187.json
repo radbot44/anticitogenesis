@@ -1,0 +1,77 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On January 27, 2017, someone joined Wikipedia’s annual library citation drive with a helpful footnote and a one-letter typo in the edit summary: #1Lib1Red."
+    },
+    {
+      "text": "The edit answered a year-old request for a source on a sentence about General Electric. According to Wikipedia’s History section for genetic algorithms, the company had begun selling “the world’s first genetic algorithm product, a mainframe-based toolkit designed for industrial processes” in the late 1980s. The new footnote sent readers to a 2008 doctoral dissertation issued in book form through ProQuest, complete with a publisher number and a page reference: page 99.",
+      "links": [
+        {
+          "phrase": "The edit",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Turn to page 99 of Namir Aldawoodi’s unmanned-helicopter dissertation at the University of South Florida and the claim is right there, in the first of two consecutive bullets. Turn ninety-four pages further to the bibliography on page 193, and reference 68 names its source in plain text: Wikimedia Foundation, Inc., “Genetic algorithm,” December 2007.",
+      "links": [
+        {
+          "phrase": "Namir Aldawoodi’s unmanned-helicopter dissertation",
+          "step": "source"
+        },
+        {
+          "phrase": "page 193",
+          "reference": "the dissertation PDF"
+        }
+      ]
+    },
+    {
+      "heading": "Two bullets, one footnote",
+      "text": "To see what the December 2007 article looked like, step back to October 30 of that year. That day an editor expanded the History section with two neighboring sentences. The first introduced General Electric’s supposed mainframe toolkit without a source. The second called Axcelis’s 1989 spreadsheet program Evolver “the world’s second GA product and the first for desktop computers” and linked a 1990 New York Times article by John Markoff.",
+      "links": [
+        {
+          "phrase": "an editor expanded the History section",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Both sentences sat unchanged in Wikipedia’s December 23, 2007 revision and again on March 19, 2008—two days before Aldawoodi’s dissertation was approved. In the dissertation, the very same pair appears in the very same order: General Electric’s mainframe toolkit first, Axcelis’s desktop program second, and reference 68 attached to each.",
+      "links": [
+        {
+          "phrase": "March 19, 2008",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Nearly nine years later, the #1Lib1Red edit swapped out the citation request for a Google Books link to the ProQuest printing of page 99. On January 14, 2021, another editor appended a circular-reference warning beside the footnote. Both the sentence and the warning remain in place, while the sentence about Evolver has been revised to call it the first commercial genetic-algorithm product for desktop computers."
+    },
+    {
+      "heading": "What GE actually presented",
+      "text": "What did the pre-2007 literature say about General Electric? Searches of conference proceedings, books and press archives turned up no independent record of a commercially sold mainframe genetic-algorithm toolkit from GE in the late 1980s."
+    },
+    {
+      "text": "At the Third International Conference on Genetic Algorithms in June 1989, GE Corporate Research and Development engineers David J. Powell, Siu Shing Tong and Michael M. Skolnick did describe a hybrid optimization program called EnGENEous, combining expert systems, numerical optimization and genetic algorithms for turbine design. That paper documents an internal engineering system rather than a product on sale.",
+      "links": [
+        {
+          "phrase": "Third International Conference on Genetic Algorithms",
+          "reference": "*ICGA-89* proceedings record"
+        }
+      ]
+    },
+    {
+      "text": "And John Markoff’s August 29, 1990 New York Times report—preserved online in an archived preview covering only the opening paragraphs—profiles Axcelis’s Evolver for personal-computer spreadsheets without mentioning a General Electric mainframe product.",
+      "links": [
+        {
+          "phrase": "archived preview",
+          "reference": "the archived 1990 *New York Times* preview"
+        }
+      ]
+    },
+    {
+      "text": "A citation drive built to bring library shelves into Wikipedia ended up sending readers to a university dissertation whose own bibliography pointed straight back to the article they had just opened."
+    }
+  ]
+}

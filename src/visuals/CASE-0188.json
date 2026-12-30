@@ -1,0 +1,29 @@
+{
+  "clue": "Wikipedia’s November 2006 edit introduced both communitites and Nunum Iqua. YukonInfo’s March 2008 capture preserves both spellings word for word.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yukon_Delta,_Alaska.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Yukon_Delta%2C_Alaska.jpg",
+      "description": "Natural-color NASA Earth Observatory satellite image of the Yukon River branching across the Yukon Delta into the Bering Sea (4000x4000 JPEG).",
+      "credit": "Jesse Allen and Robert Simmon / NASA Earth Observatory / Wikimedia Commons",
+      "rights": "Public domain (NASA)",
+      "relevance": "Shows the lower Yukon channel division across the Yukon Delta described in the echoed paragraph."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:ENM-e.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/ENM-e.jpg",
+      "description": "Federal Aviation Administration oblique aerial photograph of Emmonak Airport (ENM) and its gravel runway in Emmonak, Alaska (603x433 JPEG).",
+      "credit": "Federal Aviation Administration, Alaskan Region / Wikimedia Commons",
+      "rights": "Public domain (U.S. federal government work)",
+      "relevance": "Authentic FAA aerial view of the gravel airstrip in Emmonak to which the February 2026 YukonInfo footnote is attached."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Yukon_River_Delta,_Alaska.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Yukon_River_Delta%2C_Alaska.jpg",
+      "description": "True-color NASA MODIS satellite image of the snow-covered Yukon River Delta in western Alaska (5600x4000 JPEG).",
+      "credit": "Jeff Schmaltz / NASA / Wikimedia Commons",
+      "rights": "Public domain (NASA)",
+      "relevance": "Alternate wide-angle NASA satellite view of the Yukon Delta distributary network."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "CASE-0189": {
+    "headline": "Nine Moonstones, a missing “e” and nineteen links back to Wikipedia",
+    "teaser": "The Lunar Society’s own Moonstones page kept nineteen Wikipedia links in its HTML and the typo “Michael Scheurmann.” On May 2, 2023, Wikipedia cited that page four hours after proving it came later.",
+    "subject": "Places",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ],
+    "explanation": "The nine sandstone Moonstones at Asda Queslett were unveiled on March 31, 1999—years before Wikipedia existed—and the carved panel on James Watt’s stone records “M. SCHEUERMANN.” The echo concerns the July 2016 Lunar Society webpage’s wording, shared misspelling and 19 embedded Wikipedia hyperlinks, plus the May 2, 2023 return footnote. The 1999 newspaper and 2005 book citations were checked bibliographically only."
+  }
+}

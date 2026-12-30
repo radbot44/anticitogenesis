@@ -1,0 +1,74 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Outside the Asda supermarket in Great Barr, Birmingham, nine carved sandstone memorials stand in a ring. When Wikipedia’s article on the Lunar Society Moonstones began on October 17, 2003, it walked readers around the circle “from Aldridge Road round to Queslet Road” and announced “eight members of the Lunar Society.”",
+      "links": [
+        {
+          "phrase": "article on the Lunar Society Moonstones began",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Immediately below that sentence sat nine bulleted names—Josiah Wedgwood, Erasmus Darwin, Samuel Galton, William Murdock, Matthew Boulton, James Watt, Joseph Priestley, James Keir and William Withering. At the bottom, the uncited entry credited designer Steve Field and two stonemasons: Malcolm Sier and “Michael Scheurmann.”"
+    },
+    {
+      "text": "Over the next decade, three small uncited edits reshaped the lead-in. One fixed “Queslet” to “Queslett” in January 2007. A second added “and attributes connected with their work” in June 2009. A third finally changed “eight members” to “nine members” in September 2013. By April 9, 2016, the article still had no footnotes—and still dropped the first e from Scheuermann’s surname.",
+      "links": [
+        {
+          "phrase": "April 9, 2016",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Inside the HTML",
+      "text": "Three months later, on July 14, 2016, the Lunar Society published a Moonstones heritage page on its own website. The live URL now returns an error, but archived copies preserve the entire page along with its publication date.",
+      "links": [
+        {
+          "phrase": "archived copies",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "To a casual visitor, the text looks like an authoritative local guide. It repeats Wikipedia’s April 2016 phrasing, all nine descriptions, and “Michael Scheurmann” without mentioning Wikipedia anywhere on the page. Look inside the underlying HTML, though, and nineteen inline links still point directly to English Wikipedia—from Josiah Wedgwood and Jasperware to Full moon and Steve Field."
+    },
+    {
+      "heading": "Four hours in May",
+      "text": "On May 2, 2023, during a deletion discussion on Wikipedia, the overlap briefly spun the chronology backward. At 04:07 UTC, an editor flagged the Wikipedia article for close paraphrasing of the Lunar Society webpage. At 08:00 UTC, another editor removed that banner after verifying that Wikipedia’s text was years older.",
+      "links": [
+        {
+          "phrase": "removed that banner",
+          "reference": "the chronology revert"
+        }
+      ]
+    },
+    {
+      "text": "Four hours and fourteen minutes later, at 12:14 UTC, a different edit attached that very Lunar Society webpage as the footnote for “in order from Aldridge Road round to Queslett Road.” Eight days later, on May 10, an editor formatted the footnote, added bibliographic citations to a 1999 Birmingham Evening Mail article and a 2005 sculpture survey, and restored the missing e in Scheuermann. A day later, a circular-reference warning went up beside the Lunar Society link.",
+      "links": [
+        {
+          "phrase": "attached that very Lunar Society webpage",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "heading": "Carved in sandstone",
+      "text": "The 1999 newspaper piece and the 2005 book were verified only through bibliographic records rather than full page scans. Fortunately, the stones themselves keep their own record."
+    },
+    {
+      "text": "On the rear of the James Watt memorial, a carved sandstone panel photographed in 2013 spells out the monument’s origin in capitals: “DESIGNED BY S. FIELD,” “CARVED BY M. SCHEUERMANN AND M. SIER,” and “UNVEILED 31ST MARCH 1999.”",
+      "links": [
+        {
+          "phrase": "photographed in 2013",
+          "reference": "Andy Mabbett’s photograph of the Watt stone’s rear panel"
+        }
+      ]
+    },
+    {
+      "text": "We cannot say who built the 2016 heritage webpage or how its links stayed attached. What survives in stone and code is simpler: the monument predates Wikipedia by more than four years, while the nineteen links in the Society’s HTML lead straight back to the encyclopedia that ended up citing it."
+    }
+  ]
+}

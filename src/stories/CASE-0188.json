@@ -1,0 +1,78 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Look closely at a single paragraph added to Wikipedia’s Yukon River article on November 4, 2006, and two tiny spelling fingerprints jump off the screen. Describing the braided channels below the “head of passes,” the writer introduced a list of Alaskan “communitites”—with an extra t before the final s—and named the smallest of the four “Nunum Iqua.”",
+      "links": [
+        {
+          "phrase": "a single paragraph added",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "The official municipality is spelled Nunam Iqua. The three-sentence addition carried no source, reported that Emmonak was the largest of the four settlements with “roughly 760 people in the 2000 census,” and closed with a practical detail: “Emmonak’s gravel airstrip is the regional hub for flights.”"
+    },
+    {
+      "heading": "Two copies, two clocks",
+      "text": "On December 5, 2006, the Internet Archive saved a copy of YukonInfo’s river overview. It had nothing about the head of passes, Nunam Iqua or Emmonak. By March 30, 2008, YukonInfo carried the entire three-sentence paragraph word for word—including both “communitites” and “Nunum Iqua”—with no mention of Wikipedia.",
+      "links": [
+        {
+          "phrase": "December 5, 2006",
+          "reference": "YukonInfo’s December 5, 2006 capture"
+        },
+        {
+          "phrase": "March 30, 2008",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "Those two captures bracket the paragraph’s arrival on the travel directory between December 2006 and March 2008. On Wikipedia, the exact same lines and both misspellings were still sitting untouched on February 8, 2008. When YukonInfo later moved to a new web address, its November 2013 copy still displayed both errors.",
+      "links": [
+        {
+          "phrase": "February 8, 2008",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the two pages fixed one typo and kept the other. On April 26, 2013, a Wikipedia editor removed the spare t from “communitites.” A month later another editor pointed the link behind “Nunum Iqua” to the properly spelled town article while leaving the visible text alone. On the live YukonInfo page today, “communities” is fixed, “Nunum Iqua” remains, and embedded WordPress metadata displays a refreshed publication date of July 9, 2026.",
+      "links": [
+        {
+          "phrase": "the live YukonInfo page",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "heading": "Eleven days in February",
+      "text": "That matching wording set up a reversal nearly twenty years after the original edit. On February 6, 2026, a Wikipedia editor noticed how closely the Course section resembled YukonInfo, suspected Wikipedia had borrowed the prose, and attached the YukonInfo page as a footnote right after the sentence about Emmonak’s gravel airstrip.",
+      "links": [
+        {
+          "phrase": "attached the YukonInfo page",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Eleven days later, on February 17, another editor noted in an edit summary that the reference copied the Wikipedia page backward, tagged the citation as a circular reference, and left both the footnote and the warning in place."
+    },
+    {
+      "heading": "What the federal records show",
+      "text": "Beneath the tangle of matching typos, the towns and their airstrip are well documented. The 2000 U.S. Census counted 767 residents in Emmonak, making it the largest of the four listed communities ahead of Alakanuk (652), Kotlik (591) and Sheldon Point, now Nunam Iqua (164). That figure squares comfortably with “roughly 760 people in the 2000 census.”",
+      "links": [
+        {
+          "phrase": "2000 U.S. Census",
+          "reference": "the 2000 Alaska Census report"
+        }
+      ]
+    },
+    {
+      "text": "Federal Aviation Administration records likewise list Emmonak Airport’s 4,601-by-100-foot gravel runway, and USGS maps label the Head of Passes split where the delta fans toward the Bering Sea."
+    },
+    {
+      "text": "We cannot tell who pasted the delta paragraph onto YukonInfo or why. What the archives settle cleanly is the order of appearances: “communitites” and “Nunum Iqua” stood on Wikipedia before they appeared on the directory page that now serves as their footnote."
+    }
+  ]
+}
