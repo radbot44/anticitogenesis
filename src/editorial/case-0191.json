@@ -1,9 +1,9 @@
 {
   "CASE-0191": {
-    "headline": "How a holiday-week column became Wikipedia’s football rulebook",
-    "teaser": "In 2006, two uncited edits put the CFL and Arena Football warnings side by side. Twenty-five hours after a 2009 snapshot, Mental Floss paired the same leagues. In 2012 it became the footnote.",
+    "headline": "One minute, two minutes, three. Is that evidence of copying?",
+    "teaser": "Wikipedia and Mental Floss both compared football leagues by the clock. A footnote links the two. The harder question is whether the writer needed Wikipedia to make the comparison.",
     "subject": "Sport",
     "pattern": "Attribution",
-    "explanation": "Both timing rules are real: CFL Official Playing Rules (Rule 1, Section 7, Article 9) mandate a three-minute warning, and Arena Football used a one-minute warning. Uncited 2006 edits placed them side by side on Two-minute warning. One day after a November 25, 2009 snapshot, Ethan Trex's Mental Floss column coupled the same pair with no rulebook named; in March 2012 Wikipedia cited it for both sentences. Which sources Trex consulted remains unknown."
+    "explanation": "Wikipedia and Mental Floss both compared Canadian and arena football. Wikipedia cited the column in 2012. The shared facts and differing wording leave the direction of influence unresolved."
   }
 }

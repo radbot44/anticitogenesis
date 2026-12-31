@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "caseId": "CASE-0189",
+  "copy": {
+    "alt": "Moonstones at Queslett and a close view of the carver’s name Scheuermann. The shorter spelling Scheurmann appears in the Wikipedia text.",
+    "caption": "The park by the supermarket and a detail from the carved credits. The second e in Scheuermann is visible on the stone. The paper label shows the spelling shared by the two sites.",
+    "authentic": true,
+    "evidence": [
+      {
+        "label": "Original spelling",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1786344"
+      },
+      {
+        "label": "Archived Lunar Society page",
+        "url": "https://web.archive.org/web/20230502040122/https://lunarsociety.org.uk/the-moonstones/"
+      }
+    ],
+    "sources": [
+      {
+        "file": "0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moonstones_at_Queslett.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Moonstones_at_Queslett.jpg",
+        "credit": "Oosoom at English Wikipedia / Wikimedia Commons",
+        "rights": "CC BY-SA 3.0. Cropped and annotated composition shared under the same license.",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "role": "subject"
+      },
+      {
+        "file": "1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lunar_Society_Moonstones_13.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Lunar_Society_Moonstones_13.JPG",
+        "credit": "Andy Mabbett / Wikimedia Commons",
+        "rights": "CC BY-SA 3.0. Cropped and annotated composition shared under the same license.",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "0.jpg": "ef9005b56631590ece8e73be3efddcab551732cc2da3d05d909eb48d7fa4349e",
+    "1.jpg": "4c1188c148be4e899e140def4e3cadd1a4b4140f4b474ae3c69f8418841c4893"
+  },
+  "outputs": {
+    "small": "d0dc912eec9bbe10828a71a80c5f7238490f04109d7cf2226fb10e9ec2b01e5d",
+    "card": "3851585f7ba789ae6261aa3a99555ca9828242309e9f3be90a05a028d2abe8ef",
+    "large": "8bcca16b93a16fdfff6fad07ec3c98f33db47cd26f7199e30bd6c72f2c2b1637"
+  }
+}

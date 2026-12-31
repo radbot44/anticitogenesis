@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "caseId": "CASE-0188",
+  "copy": {
+    "alt": "A satellite view of Alaska’s Yukon Delta beside the shared misspellings “communitites” and “Nunum Iqua.”",
+    "caption": "NASA’s view of the delta sets the scene. The labels reproduce two spellings from the old Wikipedia paragraph and the archived travel guide. The town is Nunam Iqua.",
+    "authentic": true,
+    "evidence": [
+      {
+        "label": "Original paragraph",
+        "url": "https://en.wikipedia.org/w/index.php?diff=85731229&oldid=84282006"
+      },
+      {
+        "label": "Travel guide in March 2008",
+        "url": "https://web.archive.org/web/20080330162110/http://www.yukoninfo.com/yukonriver/index.htm"
+      }
+    ],
+    "sources": [
+      {
+        "file": "0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yukon_Delta,_Alaska.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Yukon_Delta%2C_Alaska.jpg",
+        "credit": "Jesse Allen and Robert Simmon / NASA Earth Observatory / Wikimedia Commons",
+        "rights": "Public domain (NASA)",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "0.jpg": "8fa19f03b0a84b74984064de90516a24157870ae991c55520a9d5f5b0edd6ff8"
+  },
+  "outputs": {
+    "small": "8b9210e81c998faae7329c75f95bf3117f598a0687476074e8fda86c247bf8e5",
+    "card": "e413dcc5a66098f51a6b640e460c94858e1e318cd69e94c27a237fc517e07ab1",
+    "large": "3e2629cd817bf2901d5d210cb350b52298d0277f78ff946a17cc9e830755a5de"
+  }
+}

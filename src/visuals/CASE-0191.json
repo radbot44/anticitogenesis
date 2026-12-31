@@ -1,5 +1,5 @@
 {
-  "clue": "On November 25, 2009, Wikipedia's unreferenced Two-minute warning page paired the CFL's three-minute warning right beside Arena Football's one-minute warning; Mental Floss coupled the same two leagues the next day and became Wikipedia's inline footnote in 2012.",
+  "clue": "The CFL and arena football appear in opposite order in the two accounts. Shared timing rules alone cannot establish copying.",
   "candidates": [
     {
       "page": "https://commons.wikimedia.org/wiki/File:2018_Canadian_Football_League_week_5_-_Toronto_Argonauts_at_Edmonton_Eskimos_-_02.jpg",
@@ -7,15 +7,15 @@
       "description": "Canadian Football League regular-season game action between the Toronto Argonauts and Edmonton at Commonwealth Stadium in 2018 (2592x1944 JPEG).",
       "credit": "NaBUru38 / Wikimedia Commons",
       "rights": "CC BY-SA 4.0",
-      "relevance": "Illustrative photograph of Canadian Football League play, where Rule 1, Section 7, Article 9 mandates a three-minute warning near the end of each half."
+      "relevance": "A 2018 Canadian Football League game illustrates the sport. The 2005 rulebook documents the warning."
     },
     {
       "page": "https://commons.wikimedia.org/wiki/File:CFL_Hamilton.JPG",
       "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/CFL_Hamilton.JPG",
-      "description": "Canadian Football League stadium field view in Hamilton, Ontario showing Canadian yardage markings (1704x2272 JPEG).",
+      "description": "Canadian Football Hall of Fame and Museum sign in Hamilton, Ontario.",
       "credit": "Nhl4hamilton / Wikimedia Commons",
       "rights": "Public domain",
-      "relevance": "Illustrative view of a 110-yard Canadian Football League field contrasting with the shorter NFL and arena fields compared in the 2009 Mental Floss column."
+      "relevance": "Football museum sign for geographic context."
     }
   ]
 }

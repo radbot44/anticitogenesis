@@ -42,7 +42,7 @@
         "timestamp": "2026-12-22T15:43:05Z"
       },
       "state": "LIVE",
-      "review_note": "Historic Mysteries remains on the account of Gao\u2019s specialized river hunters. The wording has changed."
+      "review_note": "Historic Mysteries remains on the account of Gao’s specialized river hunters. The wording has changed."
     },
     "CASE-0004": {
       "fingerprint": "bc341a53d862981d91351316bc0fe41d57066d865850685c35a0401c5679ee98",
@@ -604,7 +604,7 @@
         "timestamp": "2026-06-10T10:08:35Z"
       },
       "state": "LIVE",
-      "review_note": "The reference named :0 on the husband\u2019s correct guess points to Cheat Sheet."
+      "review_note": "The reference named :0 on the husband’s correct guess points to Cheat Sheet."
     },
     "CASE-0049": {
       "fingerprint": "7d526271c07c5231b7ad54e1a12f2fcdc5b737d610a4f3b15a25a0f6542c4a77",
@@ -822,7 +822,7 @@
         "timestamp": "2026-12-27T08:52:08Z"
       },
       "state": "TAGGED",
-      "review_note": "The VarietyObit reference on the producer\u2019s award has a Circular reporting? warning."
+      "review_note": "The VarietyObit reference on the producer’s award has a Circular reporting? warning."
     },
     "CASE-0070": {
       "fingerprint": "355b51788f56db83b20247af914e0bfb8a47925ef534711208d2c950e534e6ce",
@@ -864,7 +864,7 @@
         "timestamp": "2026-10-05T09:10:59Z"
       },
       "state": "PRE_FIXED",
-      "review_note": "The birth date in 777778799 has 1950 and La Opini\u00f3n. Revision 777813017 restored 1959. The source remained for other details.",
+      "review_note": "The birth date in 777778799 has 1950 and La Opinión. Revision 777813017 restored 1959. The source remained for other details.",
       "removal": {
         "revid": 777813017,
         "timestamp": "2017-04-29T12:39:18Z",
@@ -1000,7 +1000,7 @@
         "timestamp": "2026-12-29T19:54:28Z"
       },
       "state": "LIVE",
-      "review_note": "Early life retains Pringle\u2019s Independent article with the birth name. The infobox also includes James."
+      "review_note": "Early life retains Pringle’s Independent article with the birth name. The infobox also includes James."
     },
     "CASE-0081": {
       "fingerprint": "655a3526aaaa0120ede039d6e09c6f78bc31d2c4cc40aeb37248380c66a4d46c",
@@ -1292,7 +1292,7 @@
         "timestamp": "2026-09-21T08:56:54Z"
       },
       "state": "PRE_FIXED",
-      "review_note": "The phrase about the king\u2019s spirits was removed from the cited passage.",
+      "review_note": "The phrase about the king’s spirits was removed from the cited passage.",
       "removal": {
         "revid": 1375990629,
         "timestamp": "2026-09-21T08:56:54Z",
@@ -1343,7 +1343,7 @@
         "timestamp": "2026-12-13T09:35:02Z"
       },
       "state": "TAGGED",
-      "review_note": "Revision 1391273695 places the faculty PDF after the H\u00e4nsler statement, then a circularity warning dated June 2026."
+      "review_note": "Revision 1391273695 places the faculty PDF after the Hänsler statement, then a circularity warning dated June 2026."
     },
     "CASE-0099": {
       "fingerprint": "0a7907fddeac8382da2802644ac758d1dda7218f7672683698494a1d06019ae6",
@@ -1873,7 +1873,7 @@
         "timestamp": "2026-09-29T02:01:41Z"
       },
       "state": "LIVE",
-      "review_note": "Game Rant follows the vehicle description in 1377356288. The reference\u2019s scope over the planet name remains unclear."
+      "review_note": "Game Rant follows the vehicle description in 1377356288. The reference’s scope over the planet name remains unclear."
     },
     "CASE-0155": {
       "fingerprint": "82eed82bf8c699a348b4236e65c3e8a778ac2e40cf1ff5bb7df0c223557f32c1",
@@ -2022,7 +2022,7 @@
         "timestamp": "2026-10-28T00:20:00Z"
       },
       "state": "LIVE",
-      "review_note": "Today I Found Out closes the paragraph on the boy, the kite at Morro and the next day\u2019s recovery."
+      "review_note": "Today I Found Out closes the paragraph on the boy, the kite at Morro and the next day’s recovery."
     },
     "CASE-0171": {
       "fingerprint": "6f14d01c78ad0f5d4a2edfb43d18551fe9828028a615e3d5280875a91f48300f",
@@ -2170,6 +2170,56 @@
         "timestamp": "2026-11-30T09:00:41Z"
       },
       "state": "LIVE"
+    },
+    "CASE-0187": {
+      "fingerprint": "55f589ba0f7258c6f197af5ae4700e4558e417e4d96898518f396d5a966f7e2d",
+      "head": {
+        "revid": 1391159985,
+        "parentid": 1391100827,
+        "timestamp": "2026-12-12T18:48:41Z"
+      },
+      "state": "TAGGED",
+      "review_note": "The page 99 Google Books citation to Aldawoodi follows the GE sentence, with a January 2021 circular reference warning."
+    },
+    "CASE-0188": {
+      "fingerprint": "016e964bd63d1651a4afd8446338ab34d752d78c2716a3c61d4f5e4e916610ce",
+      "head": {
+        "revid": 1393955725,
+        "parentid": 1393848516,
+        "timestamp": "2026-12-30T01:03:20Z"
+      },
+      "state": "TAGGED",
+      "review_note": "The YukonInfo reference on the Emmonak airstrip sentence carries a February 2026 circular reference warning."
+    },
+    "CASE-0189": {
+      "fingerprint": "7d85242f42eac1cb4cc5d6668333ee85ab98b4f7de04186f35797e5911f60aa4",
+      "head": {
+        "revid": 1308057242,
+        "parentid": 1268703516,
+        "timestamp": "2025-08-27T07:24:07Z"
+      },
+      "state": "TAGGED",
+      "review_note": "The citation after Queslett Road points to the original Lunar Society URL and has a May 2023 circular reference warning."
+    },
+    "CASE-0190": {
+      "fingerprint": "ff3ce969cf0e58b0096ab03ca2de7a2eeea8cdbacdafcf5e161b8623c7a2fbbc",
+      "head": {
+        "revid": 1393144729,
+        "parentid": 1382266287,
+        "timestamp": "2026-12-24T15:28:03Z"
+      },
+      "state": "LIVE",
+      "review_note": "The Factinate reference follows the sentence about kissing the miniature."
+    },
+    "CASE-0191": {
+      "fingerprint": "de4bd85180c892a1a4904c03b77fa0119b18d4d2f3ebb302541559b958b1876b",
+      "head": {
+        "revid": 1393135434,
+        "parentid": 1339285460,
+        "timestamp": "2026-12-24T13:33:59Z"
+      },
+      "state": "LIVE",
+      "review_note": "The CFL sentence cites the older Mental Floss article URL. The citation alone does not establish circularity."
     }
   }
 }

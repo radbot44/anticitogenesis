@@ -4,7 +4,7 @@
   "slug": "two-minute-warning-cfl-mental-floss",
   "wikipedia_article": "Two-minute warning",
   "pageid": 3736373,
-  "cohort": "Wave 34 — Vector C: Adjacent CFL and Arena Football timing comparisons echoed in Mental Floss and cited back inline",
+  "cohort": "Wave 34 — Vector C: Canadian and arena football timing comparisons",
   "claim_text": "The Canadian Football League has a three-minute warning instead of a two-minute warning, while arena football leagues use a one-minute warning.",
   "core_anchor": "The [[Canadian Football League|CFL]] has a [[three-minute warning]]",
   "timeline": {
@@ -32,7 +32,7 @@
       "title": "Why Does the NFL Have a Two-Minute Warning?",
       "publisher_or_work": "Mental Floss",
       "verbatim_echo_quote": "Thanks to their short fields and frenetic pacing, arena football leagues only use a one-minute warning, and the Canadian Football League opts to use a three-minute warning instead of its shorter American cousin.",
-      "lexical_echo_level": "MEDIUM"
+      "lexical_echo_level": "LOW"
     },
     "t2_launder_attachment": {
       "revid": 481931525,
@@ -48,7 +48,7 @@
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "NEEDS_REVIEW",
   "red_team_audit": {
     "review_id": "RT-W34-02",
     "auditor_role": "Independent Blind Red-Team Auditor 3",
@@ -57,13 +57,24 @@
     "earliest_prior_art_date": "2005",
     "prior_art_citations": [
       {
-        "title": "The Official Playing Rules for the Canadian Football League (Rule 1, Section 7, Article 9: Time Count — Three-Minute Warning), corroborated via Football Canada Tackle Rulebook",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1170837621",
         "date": "2005",
-        "note": "Official Canadian gridiron rules mandate a referee warning when three minutes remain in the second and fourth quarters (cited directly to Rule 1, Section 7, Article 9, pp. 18-19 on sister Wikipedia article Three-minute warning, oldid 1170837621)."
+        "title": "CFL Official Playing Rules (2005), Rule 1, Section 7, Article 3, p. 13",
+        "url": "https://www.lkdsb.net/school/BDHS/StudentServices/subject/Physical%20Education%20Rules/2005%20CFL%20Football%20Rules.pdf#page=13",
+        "note": "The time-out provision specifies a clock stoppage when the ball becomes dead after the three-minute warning in either half. It establishes use of the warning before the 2006 edits."
       }
     ],
-    "summary": "Both underlying rules are authentic: Canadian football stops the clock for a three-minute warning near the end of each half (CFL Official Playing Rules, Rule 1, Section 7, Article 9), and Arena Football used a one-minute warning. On English Wikipedia's Two-minute warning article, revision 35633435 (January 18, 2006) added the uncited CFL note ('The \"CFL\" has a 3 minute warning.', formatted on February 6, 2006 in revision 38513851), and revision 60241208 (June 23, 2006) placed Arena Football's one-minute warning immediately beside it. Revision 327782205 (November 25, 2009) carried an article-wide Unreferenced banner from January 2007 while displaying those two uncited sentences back-to-back under Other football leagues. One day later, on November 26, 2009, Ethan Trex's Mental Floss explainer paired arena football's one-minute warning and the CFL's three-minute warning in a single sentence without naming a rulebook. Although Trex's consulted sources remain unknown, revision 481931525 (March 14, 2012) attached Mental Floss inline on Two-minute warning to authenticate both sentences, where it remains live at revision 1393135434."
+    "summary": "Wikipedia and Mental Floss both compared Canadian and arena football. Wikipedia cited the column in 2012. The shared facts and differing wording leave the direction of influence unresolved. A citation to a related article’s discussion of time-count penalties cannot date these rules to 2005. Page 13 of the 2005 CFL rulebook independently documents the Canadian warning."
   },
-  "sha256_fingerprint": "de4bd85180c892a1a4904c03b77fa0119b18d4d2f3ebb302541559b958b1876b"
+  "sha256_fingerprint": "96a60702cf3eaf6061e7fa00b51077d90d02d28c2b9c1db7649f5dd7f074d18c",
+  "review_history": [
+    {
+      "date": "2026-12-31",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "The 2006 comparisons predate the 2009 column by years. The November 25 revision is simply a snapshot.",
+        "The column reverses the order and supplies its own explanation. No distinctive shared language, shared error or explicit attribution connects the column to Wikipedia.",
+        "The original source description conflated a 2015 penalty citation with the 2005 rules. The 2005 rulebook independently documents the three-minute warning on page 13."
+      ]
+    }
+  ]
 }

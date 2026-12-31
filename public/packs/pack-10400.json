@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10400",
   "block_start": 10400,
-  "updated_at": "2026-12-31T02:51:34Z",
+  "updated_at": "2026-12-31T04:54:12Z",
   "entries": [
     {
       "cito_id": "CITO-10400",
@@ -1986,15 +1986,15 @@
       "lexical_echo_level": "MEDIUM",
       "verification_status": "independently_agent_reviewed",
       "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "An uncited September 9, 2007 edit to Hortense Mancini recast a 1677 report of the Countess of Sussex kissing Madam Mazarin's portrait into a claim that she refused to do anything in the country but lie in bed kissing a miniature of Hortense. Factinate echoed the scene in February 2019, cleared a citation-needed tag on Hortense Mancini in August 2024, and reached Anne Lennard, Countess of Sussex in June 2025.",
-      "sha256_fingerprint": "07204dc25ea976785455f904a74ba3f85629308cc4147e90c0414594b17120ee"
+      "summary": "An uncited September 9, 2007 edit to Hortense Mancini said the Countess of Sussex refused to do anything in the country but lie in bed kissing a miniature of Hortense. Factinate echoed the scene in February 2019, cleared a citation-needed tag on Hortense Mancini in August 2024, and reached Anne Lennard, Countess of Sussex in June 2025.",
+      "sha256_fingerprint": "a675696fb79999c78f54e4344b7667bb5d29abf2e7da0eaaca6a60bec74f3ecf"
     },
     {
       "cito_id": "CITO-10484",
       "monograph_slug": "two-minute-warning-cfl-mental-floss",
       "wikipedia_article": "Two-minute warning",
       "pageid": 3736373,
-      "cohort": "Wave 34 — Vector C: Adjacent CFL and Arena Football timing comparisons echoed in Mental Floss and cited back inline",
+      "cohort": "Wave 34 — Vector C: Canadian and arena football timing comparisons",
       "claim_text": "The Canadian Football League has a three-minute warning instead of a two-minute warning, while arena football leagues use a one-minute warning.",
       "t0_date": "2006-01-18",
       "t0_revid": 35633435,
@@ -2006,11 +2006,11 @@
       "t2_revid": 481931525,
       "lag_years": 3.85,
       "had_cn_tag": false,
-      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_level": "LOW",
       "verification_status": "independently_agent_reviewed",
-      "verdict": "CIRCULAR_TEXTUAL_ECHO",
-      "summary": "Uncited 2006 edits to Two-minute warning placed the Canadian Football League's three-minute warning beside Arena Football's one-minute warning. One day after a November 25, 2009 snapshot preserved that exact pairing, Mental Floss coupled the same two leagues in one sentence and was cited back on Wikipedia in March 2012.",
-      "sha256_fingerprint": "e5fe27e398a29fff9f662b69114f376cf93833b6f08a6dfcfc0ff9954db853db"
+      "verdict": "NEEDS_REVIEW",
+      "summary": "Wikipedia and Mental Floss both compared Canadian and arena football. Wikipedia cited the column in 2012. The shared facts and differing wording leave the direction of influence unresolved.",
+      "sha256_fingerprint": "aded6db3b0f3c9db8c53506fda8af56edc95a52a2e17d478f54f5489be12d657"
     },
     {
       "wikipedia_article": "David Martínez (racing driver)",

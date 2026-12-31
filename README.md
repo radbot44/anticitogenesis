@@ -22,7 +22,7 @@ The [investigation browser](/src/pages/cases/index.astro) and [audit log](/src/p
 
 - Add one entry per permanent case ID in [src/editorial](src/editorial). Use plain text for `headline` (up to 85 characters) and `teaser` (up to 210). Choose a `subject`, a `pattern` and optional `collections` from the lists in [editorial.mjs](src/utils/editorial.mjs).
 - A new import immediately uses its Markdown title and summary until edited. The homepage, case pages, RSS and JSON feeds share the same display copy. Editing this copy leaves the research fingerprint and observation history intact.
-- To nominate a homepage feature, add its ID to `features` in [editorial.mjs](src/utils/editorial.mjs). Each build selects only edited cases whose current verdict is `CERTIFIED_CITOGENESIS`. The starting story is randomized on each visit.
+- Nominate with `suggestFeature`. Editors pair a selected case ID with its current verdict in `selections` in [editorial.mjs](src/utils/editorial.mjs). An exceptional circular echo can qualify when distinctive evidence makes the transmission clear, even if the underlying fact is older. Certification and echo remain distinct. Changing the verdict or removing the display copy retires the slot and its discovery boost. The starting story is randomized on each visit.
 - Run `npm run build` to validate the copy and compile the site, then `python scripts/check_rendered.py` to check the published evidence trails and prior sources.
 
 ### Reading and discovery

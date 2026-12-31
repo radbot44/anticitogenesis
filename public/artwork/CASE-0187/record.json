@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "caseId": "CASE-0187",
+  "copy": {
+    "alt": "An archival postcard of General Electric in Schenectady with a path from dissertation page 99 to Wikipedia via reference 68.",
+    "caption": "A historical view of the GE works illustrates the company. The labels trace the dissertation’s reference. The postcard does not document a software sale.",
+    "authentic": true,
+    "evidence": [
+      {
+        "label": "Aldawoodi’s dissertation, pp. 99 and 193",
+        "url": "https://digitalcommons.usf.edu/etd/114/"
+      },
+      {
+        "label": "Wikipedia cites page 99",
+        "url": "https://en.wikipedia.org/w/index.php?diff=762298905&oldid=758463642"
+      }
+    ],
+    "sources": [
+      {
+        "file": "1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Electric,_Schenectady,_N._Y.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/General_Electric%2C_Schenectady%2C_N._Y.jpg",
+        "credit": "Boston Public Library / Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "1.jpg": "5276966c191d66a6f89a6a2dd38323070a47d086049f55434c57fde3d7f66425"
+  },
+  "outputs": {
+    "small": "684ef74149ab21a9e436172c4051f3b3d59981d2f83b777250f41595ef2e6bec",
+    "card": "606b67c5fa06dbc044a01e4b33e5d7fde753183ad829c40999c3721354b3c409",
+    "large": "e16891d9321781ea163a1c6fb3cf53489635bc78ae3d74cf1bbad236d469cea7"
+  }
+}

@@ -2,10 +2,10 @@
   "byline": "Anticitogenesis",
   "paragraphs": [
     {
-      "text": "On January 27, 2017, someone joined Wikipedia’s annual library citation drive with a helpful footnote and a one-letter typo in the edit summary: #1Lib1Red."
+      "text": "Someone answering a call for better references on Wikipedia found a promising one. It was a doctoral dissertation, and the footnote even gave a page number."
     },
     {
-      "text": "The edit answered a year-old request for a source on a sentence about General Electric. According to Wikipedia’s History section for genetic algorithms, the company had begun selling “the world’s first genetic algorithm product, a mainframe-based toolkit designed for industrial processes” in the late 1980s. The new footnote sent readers to a 2008 doctoral dissertation issued in book form through ProQuest, complete with a publisher number and a page reference: page 99.",
+      "text": "The edit on January 27, 2017 answered a year-old request for a source on a sentence about General Electric. According to Wikipedia’s History section for genetic algorithms, the company had begun selling “the world’s first genetic algorithm product, a mainframe-based toolkit designed for industrial processes” in the late 1980s. The new footnote sent readers to a 2008 doctoral dissertation issued in book form through ProQuest, complete with a publisher number and a page reference: page 99.",
       "links": [
         {
           "phrase": "The edit",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "text": "Nearly nine years later, the #1Lib1Red edit swapped out the citation request for a Google Books link to the ProQuest printing of page 99. On January 14, 2021, another editor appended a circular-reference warning beside the footnote. Both the sentence and the warning remain in place, while the sentence about Evolver has been revised to call it the first commercial genetic-algorithm product for desktop computers."
+      "text": "Nearly nine years later, the edit marked #1Lib1Red swapped out the citation request for a Google Books link to the ProQuest printing of page 99. On January 14, 2021, another editor appended a circular-reference warning beside the footnote. Both the sentence and the warning remain in place, while the sentence about Evolver has been revised to call it the first commercial genetic-algorithm product for desktop computers."
     },
     {
       "heading": "What GE actually presented",

@@ -10,12 +10,17 @@ const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const cases=fs.readdirSync('public/ledgers').filter(f=>f.endsWith('.json')).map(f=>read('public/ledgers/'+f));
 const snapshot=read('public/observations.json');
 
-test('features require current certification and an edited headline',()=>{
+test('features require the selected verdict and an edited headline',()=>{
   assert.equal(features.length,new Set(features).size);
   const copy=editorial('.',new Set(cases.map(c=>c.case_id)));
   const stories=cases.map(ledger=>({ledger,edited:copy.has(ledger.case_id)}));
   const [first]=eligible(stories);
   assert.ok(first);
+  const echo=eligible(stories).find(s=>s.ledger.verdict==='CIRCULAR_TEXTUAL_ECHO');
+  assert.ok(echo);
+  assert.deepEqual(eligible([{...echo,ledger:{...echo.ledger,verdict:'CERTIFIED_CITOGENESIS'}}]),[]);
+  assert.deepEqual(eligible([{...echo,ledger:{...echo.ledger,case_id:'CASE-9999'},suggestFeature:true}]),[]);
+  assert.deepEqual(eligible([{...echo,edited:false}]),[]);
   assert.deepEqual(eligible([{...first,edited:false}]),[]);
   for (const verdict of ['NEEDS_REVIEW','TRAP_F_PARTIAL_OR_DRIFTED_REF','CIRCULAR_TEXTUAL_ECHO']) {
     assert.deepEqual(eligible([{...first,ledger:{...first.ledger,verdict}}]),[]);

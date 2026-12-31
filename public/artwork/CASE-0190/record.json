@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "caseId": "CASE-0190",
+  "copy": {
+    "alt": "A portrait of Hortense Mancini beside two accounts of Lady Sussex, one mentioning a picture, the other a refusal to leave bed.",
+    "caption": "Jacob Ferdinand Voet’s portrait of Hortense illustrates the sitter. It is not the miniature in the story. The labels compare a reported daily kiss with the stronger claim added in 2007.",
+    "authentic": true,
+    "evidence": [
+      {
+        "label": "The Ancestor, April 1903, p. 15",
+        "url": "https://archive.org/details/ancestorquarterl05unse/page/15/mode/1up"
+      },
+      {
+        "label": "The September 2007 addition",
+        "url": "https://en.wikipedia.org/w/index.php?diff=156802009&oldid=138866154"
+      }
+    ],
+    "sources": [
+      {
+        "file": "0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HortenseManciniJacob_FerdinandVoet.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/HortenseManciniJacob_FerdinandVoet.jpg",
+        "credit": "Jacob Ferdinand Voet / Wikimedia Commons",
+        "rights": "Public domain",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "0.jpg": "7e887357517361baa286e73e95335bd20a128e5ace6a4afa8e84b0b3dafa4008"
+  },
+  "outputs": {
+    "small": "2cbca699cd899f28072648eedb1851846e99feaab39668533e5bdb28c24c57be",
+    "card": "641b1b4b40b00cf74b6f7faf94e3c563b0fdd4aaaac32fc1ab0f8ebcfa8ba226",
+    "large": "01b5fb924b7276b9c3d9b6f5f9270ce2c48aa9a5e051cc4e25b7460aa7aaa636"
+  }
+}

@@ -1,12 +1,11 @@
 {
   "CASE-0187": {
-    "headline": "A library drive cited a 2008 dissertation. Reference 68 led back to Wikipedia.",
-    "teaser": "A #1Lib1Red edit gave General Electric’s late-1980s mainframe genetic algorithm toolkit a scholarly book footnote. Page 193 of the dissertation cited Wikipedia itself.",
+    "headline": "Wikipedia needed a source. The dissertation cited Wikipedia.",
+    "teaser": "A citation drive sent readers to page 99 of a doctoral dissertation. Follow reference 68 to the bibliography and you land back on the very article the footnote was meant to support.",
     "subject": "Technology",
     "pattern": "Origins",
     "collections": [
       "Organizations & groups"
-    ],
-    "suggestFeature": true
+    ]
   }
 }

@@ -1,5 +1,5 @@
 import connections from './connections.json' with {type:'json'};
-import {features,isLoop} from '../utils/editorial.mjs';
+import {selectedFor,isLoop} from '../utils/editorial.mjs';
 
 const themes=new Map();
 for(const [label,group] of Object.entries(connections)){
@@ -27,7 +27,7 @@ export function recommend(story,all){
 }
 export function discoveryPool(stories){
   return stories.map(s=>({id:s.caseId,href:s.href,
-    aliases:s.records.slice(1).map(r=>r.caseId),weight:features.includes(s.caseId)&&isLoop(s.verdict)?3:isLoop(s.verdict)?2:1}));
+    aliases:s.records.slice(1).map(r=>r.caseId),weight:s.edited&&selectedFor(s.caseId,s.verdict)?3:isLoop(s.verdict)?2:1}));
 }
 export function minutes(text){
   return Math.max(1,Math.ceil(text.replace(/\]\([^)]*\)/g,']').split(/\s+/).filter(Boolean).length/225));

@@ -42,14 +42,18 @@ export function editorial(root, ids) {
   return entries;
 }
 
-// Each slot names the finding that justified inclusion. A new verdict retires it.
-export const features = [
-  'CASE-0003','CASE-0075','CASE-0019','CASE-0072','CASE-0090',
-  'CASE-0094','CASE-0032','CASE-0146','CASE-0182','CASE-0114','CASE-0184'
-];
+// Selection is editorial. Bind each slot to the finding the editor saw.
+const selections = new Map([
+  ...['CASE-0003','CASE-0075','CASE-0019','CASE-0072','CASE-0090',
+      'CASE-0094','CASE-0032','CASE-0146','CASE-0182','CASE-0114','CASE-0184',
+      'CASE-0187'].map(id=>[id,'CERTIFIED_CITOGENESIS']),
+  ['CASE-0189','CIRCULAR_TEXTUAL_ECHO']
+]);
+export const features = [...selections.keys()];
+export const selectedFor = (id, verdict) => isLoop(verdict) && selections.get(id) === verdict;
 export function eligible(stories) {
   return features.map(id => stories.find(s => s.ledger.case_id === id))
-    .filter(s => s?.ledger.verdict === 'CERTIFIED_CITOGENESIS' && s.edited);
+    .filter(s => s?.edited && selectedFor(s.ledger.case_id, s.ledger.verdict));
 }
 
 export function sourceDomain(url) {

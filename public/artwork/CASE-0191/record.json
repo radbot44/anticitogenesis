@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "caseId": "CASE-0191",
+  "copy": {
+    "alt": "A Canadian football game with two annotated warning times, three minutes in Canada and one minute in arena football.",
+    "caption": "Toronto at Edmonton in July 2018. The clock labels compare the rules discussed in the 2009 column. A match in the numbers alone cannot establish how the writer found them.",
+    "authentic": true,
+    "evidence": [
+      {
+        "label": "Canadian timing rules, p. 13",
+        "url": "https://www.lkdsb.net/school/BDHS/StudentServices/subject/Physical%20Education%20Rules/2005%20CFL%20Football%20Rules.pdf#page=13"
+      },
+      {
+        "label": "The Mental Floss comparison",
+        "url": "https://www.mentalfloss.com/sports/football/why-does-nfl-have-two-minute-warning"
+      }
+    ],
+    "sources": [
+      {
+        "file": "0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2018_Canadian_Football_League_week_5_-_Toronto_Argonauts_at_Edmonton_Eskimos_-_02.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/2018_Canadian_Football_League_week_5_-_Toronto_Argonauts_at_Edmonton_Eskimos_-_02.jpg",
+        "credit": "NaBUru38 / Wikimedia Commons",
+        "rights": "CC BY-SA 4.0. Cropped and annotated composition shared under the same license.",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "0.jpg": "bf10d28926f9c7c74d83a1dca5bc37fffa75346f25d93240dd333cf7c89393bc"
+  },
+  "outputs": {
+    "small": "d3bc55bfd58c467800c4bb207df8f9a30eba4a4baac59ed39eb70fc887af1bb6",
+    "card": "97780050c4f1780997585ef6aad2c72b63c5bfe1f78f6708e14ef1d8f406691b",
+    "large": "d1073354daff019a860447a96ddaa418d3a87ad475aceac9bd524803fbc251ea"
+  }
+}
