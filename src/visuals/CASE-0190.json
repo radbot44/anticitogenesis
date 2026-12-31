@@ -1,0 +1,29 @@
+{
+  "clue": "Seventeenth-century letters printed in 1903 placed Lady Sussex fox-hunting at Herstmonceux while kissing Madam Mazarin's picture daily; Wikipedia's uncited 2007 bedridden version returned via Factinate in 2024 and spread to Anne Lennard's biography in 2025.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:HortenseManciniJacob_FerdinandVoet.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/HortenseManciniJacob_FerdinandVoet.jpg",
+      "description": "Seventeenth-century oil portrait of Hortense Mancini, Duchess Mazarin, attributed to Jacob Ferdinand Voet (681x893 JPEG).",
+      "credit": "Jacob Ferdinand Voet / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Illustrative contemporary portrait of Hortense Mancini around the period of her 1675 arrival at the Restoration court (illustrative subject portrait, not the historical miniature carried to Herstmonceux)."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Ladyannefitzroy1.PNG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ladyannefitzroy1.PNG",
+      "description": "Seventeenth-century portrait of Anne Palmer (later Anne Lennard, Countess of Sussex) by Sir Peter Lely (425x640 PNG).",
+      "credit": "Sir Peter Lely / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Illustrative Restoration portrait of Anne Lennard, Countess of Sussex, whose Wikipedia biography acquired the copied sentence and Factinate citation in June 2025."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:HortenseManciniGodfreyKneller.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/HortenseManciniGodfreyKneller.jpg",
+      "description": "Portrait of Hortense Mancini, Duchess Mazarin, painted by Sir Godfrey Kneller in 1693 (650x816 JPEG).",
+      "credit": "Sir Godfrey Kneller / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Illustrative late-life English portrait of Hortense Mancini displayed in the lead of her English Wikipedia biography."
+    }
+  ]
+}

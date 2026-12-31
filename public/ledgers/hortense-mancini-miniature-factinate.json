@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0190",
+  "slug": "hortense-mancini-miniature-factinate",
+  "wikipedia_article": "Hortense Mancini",
+  "pageid": 1428419,
+  "cohort": "Wave 34 — Vector A: Two-article Restoration portrait story cited back through CMS-redated Factinate listicle",
+  "claim_text": "After the Earl of Sussex ordered his wife Anne to the country following her St. James's Park fencing match with Hortense Mancini, she refused to do anything there but lie in bed, repeatedly kissing a miniature of Hortense.",
+  "core_anchor": "repeatedly kissing a miniature of Hortense",
+  "timeline": {
+    "t0_origin": {
+      "revid": 156802009,
+      "parentid": 138866154,
+      "timestamp": "2007-09-09T22:55:12Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=156802009&oldid=138866154",
+      "edit_comment": "Huge amounts of text and facts added - most of Hortense Mancini's life mapped out, only bits about her beauty and patronage missing. Cleanup flag removed.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Here she refused to do anything but lie in bed, repeatedly kissing a miniature painting of Hortense."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2010-06-08",
+        "source": "Two Nerdy History Girls ('Intrepid Ladies With Swords: Hortense Mancini & Anne Palmer, 1676')",
+        "url": "https://twonerdyhistorygirls.blogspot.com/2010/06/intrepid-ladies-with-swords-hortense.html",
+        "verbatim_quote": "Lord Sussex kept his word, and hauled his wife off to the country with him, where it was reported Anne took to her bed and wept bitterly, kissing a miniature portrait of Hortense.",
+        "note": "Uncited history blog post combining the country removal, bedridden weeping, and miniature portrait nearly three years after Wikipedia's September 2007 edit (republished February 20, 2014)."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 872298136,
+      "timestamp": "2018-12-06T13:48:02Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "There she refused to do anything but lie in bed, repeatedly kissing a miniature of Hortense."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2026-08-28",
+      "verified_true_pub_date_iso": "2019-02-21",
+      "url": "https://www.factinate.com/people/facts-hortense-mancini",
+      "title": "Scandalous Facts About Hortense Mancini, The Runaway Duchess",
+      "publisher_or_work": "Factinate",
+      "verbatim_echo_quote": "After this display of lust, Anne’s husband finally stepped in and sent her off to the country, where she reportedly locked herself in her room, cried uncontrollably, and kissed a miniature portrait of Hortense at all hours of the day.",
+      "lexical_echo_level": "MEDIUM"
+    },
+    "t2_launder_attachment": {
+      "revid": 1240819426,
+      "parentid": 1221586705,
+      "timestamp": "2024-08-17T16:42:17Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1240819426&oldid=1221586705",
+      "edit_comment": "add references, format references",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Cleared an October 2023 citation-needed tag on Hortense Mancini. Ten months later, revision 1294923876 (2025-06-10T16:35:01Z) copied the identical sentence and Factinate footnote onto sister article Anne Lennard, Countess of Sussex (pageid 547918). Both citations remain present in the audited revisions (Hortense Mancini revid 1393144729; Anne Lennard, Countess of Sussex revid 1354444197)."
+    },
+    "lag_years_t0_to_t1": 11.45,
+    "launder_delay_days_t1_to_t2": 2004,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W34-01",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-31T02:00:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1903-04",
+    "prior_art_citations": [
+      {
+        "title": "The Ancestor: A Quarterly Review of County and Family History, Heraldry and Antiquities, No. V (April 1903), 'Family Pictures at Belhus', p. 15",
+        "url": "https://archive.org/details/ancestorquarterl05unse",
+        "date": "1903-04",
+        "note": "Prints contemporary 1676-1677 letters (including Lady Chaworth from the Belvoir Castle Rutland manuscripts) reporting that after retiring to Herstmonceux in January 1676/7, Lady Sussex briefly fell ill, soon became 'mighty pleased with fox and hare hunting', and 'she kisses Madam Mazarine's picture every day.'"
+      },
+      {
+        "title": "H. Noel Williams, Rival Sultanas: Nell Gwyn, Louise de Kéroualle, and Hortense Mancini (Dodd, Mead and Company, New York, 1915), p. 210",
+        "url": "https://archive.org/details/rivalsultanasne00willgoog",
+        "date": "1915",
+        "note": "Describes Lord Sussex carrying his wife off to Hurstmonceaux Castle, where 'the young countess had to derive what consolation she could for her separation from Madame de Mazarin by kissing a miniature of that lady which she had brought with her', without any claim that she refused to leave her bed."
+      }
+    ],
+    "summary": "Primary 17th-century correspondence printed in The Ancestor (No. V, April 1903, p. 15) and H. Noel Williams's Rival Sultanas (1915, p. 210) establishes an authentic historical core: after the December 1676 St. James's Park fencing episode, Anne Lennard was taken to Herstmonceux, where a correspondent reported that she kissed Madam Mazarin's picture every day—though the same account notes she recovered quickly from a brief illness and delighted in fox and hare hunting. Full text of Eleanor Herman's Sex with Kings (2004, pp. 208-209) was unavailable for page inspection. On September 9, 2007, revision 156802009 introduced the uncited Wikipedia wording that she 'refused to do anything but lie in bed, repeatedly kissing a miniature painting of Hortense.' Factinate published a close uncited version on February 21, 2019 (preserved in a September 21, 2020 archive capture before a later rewrite and August 28, 2026 CMS redate). Wikipedia cited Factinate to clear an October 2023 citation-needed tag on August 17, 2024 and copied the sentence and Factinate footnote onto Anne Lennard, Countess of Sussex on June 10, 2025."
+  },
+  "sha256_fingerprint": "ff3ce969cf0e58b0096ab03ca2de7a2eeea8cdbacdafcf5e161b8623c7a2fbbc"
+}

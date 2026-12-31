@@ -1,0 +1,74 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "If you want to know how long before the end of a half a football referee has to call a timeout, you don’t usually start with a holiday trivia column. You start with the rulebook."
+    },
+    {
+      "text": "In Canadian professional football, Rule 1, Section 7, Article 9 of the CFL’s official playing rules sets the mark at three minutes in the second and fourth quarters—a provision cited directly on Wikipedia’s own Three-minute warning article. Arena Football used a brisker one-minute warning. Both rules are genuine parts of North American gridiron football.",
+      "links": [
+        {
+          "phrase": "Three-minute warning",
+          "reference": "Three-minute warning"
+        }
+      ]
+    },
+    {
+      "text": "On Wikipedia’s Two-minute warning page, though, those two facts ended up verified by a November 2009 holiday-week explainer from Mental Floss. Tracing how that footnote got there reveals a neat echo between the encyclopedia and the column."
+    },
+    {
+      "heading": "Two edits, one pair of leagues",
+      "text": "The comparison entered the page in two small, unreferenced steps in 2006. On January 18, an edit tacked seven words onto the end of the article: “The \"CFL\" has a 3 minute warning.” Three weeks later another contributor smoothed out the spelling and punctuation.",
+      "links": [
+        {
+          "phrase": "an edit tacked seven words",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Four and a half months later, on June 23, a second uncited edit placed Arena Football’s one-minute warning immediately beside the Canadian sentence. By the following January the entire article carried a banner asking for references.",
+      "links": [
+        {
+          "phrase": "a second uncited edit",
+          "reference": "the June 2006 Arena Football edit"
+        }
+      ]
+    },
+    {
+      "text": "Look at the page on November 25, 2009. Beneath that maintenance banner, the “Other football leagues” section ran three sentences in a row: NFL Europa’s two-minute warning, the CFL’s three-minute warning and Arena Football’s one-minute warning—still without a single footnote.",
+      "links": [
+        {
+          "phrase": "November 25, 2009",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Twenty-five hours later",
+      "text": "At 03:10 UTC on November 26, 2009 (late Thanksgiving Eve in New York), Ethan Trex published a Mental Floss column asking why the NFL has a two-minute warning. After walking through the league’s 1960s shift from stadium watches to the official scoreboard clock, he closed with a single comparative sentence: “Thanks to their short fields and frenetic pacing, arena football leagues only use a one-minute warning, and the Canadian Football League opts to use a three-minute warning instead of its shorter American cousin.”",
+      "links": [
+        {
+          "phrase": "a Mental Floss column",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Which pages Trex had open when writing that column isn’t recorded, and the column names no league rulebook. Because both timing rules are real facts, the overlap alone can’t tell us where he found them—only that the exact pair he joined in one sentence had stood uncited and back-to-back on Wikipedia twenty-five hours earlier."
+    },
+    {
+      "heading": "Fourteen years as the source",
+      "text": "What happened next is right there in the edit history. On March 14, 2012, with the three-word summary “cite other leagues,” an editor added Trex’s column as an inline reference on Two-minute warning.",
+      "links": [
+        {
+          "phrase": "added Trex’s column",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Fourteen years later, the audited December 2026 revision still cites Mental Floss twice in the same paragraph—once after the CFL’s three-minute warning, and again after Arena Football’s one-minute warning. A real rule sits in the CFL’s rulebook, and another Wikipedia article even quotes the article and section. On Two-minute warning, readers checking either league are still sent back to a holiday-week column published the day after the uncited pair waited on the page."
+    }
+  ]
+}
