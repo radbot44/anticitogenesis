@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0194",
+  "slug": "mark-tewksbury-hero-to-zero-banner-factinate",
+  "wikipedia_article": "Mark Tewksbury",
+  "pageid": 905950,
+  "cohort": "Wave 35 — Vector C: Cross-Article Seoul 1988 Bedsheet Claim Echoed via Factinate Source [1] Bibliography Entry onto Mark Tewksbury",
+  "claim_text": "At the 1988 Summer Olympics, Mark Tewksbury hung a bed sheet outside his window in the Athletes' Village reading 'Hero to Zero in 9.79' directed at compatriot sprinter Ben Johnson after Johnson failed a doping test and was disqualified.",
+  "core_anchor": "Hero to Zero in 9.79",
+  "timeline": {
+    "t0_origin": {
+      "revid": 516123531,
+      "parentid": 513543691,
+      "timestamp": "2012-10-05T09:54:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=516123531&oldid=513543691",
+      "edit_comment": "/* The Canadian reaction to 9.79 seconds */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Mark Tewksbury, a Canadian Olympic swimmer hung a bed sheet banner out of his Olympic Village apartment window expressing `Hero to Zero in 9.79'",
+      "wikipedia_article": "Ben Johnson (Canadian sprinter)",
+      "pageid": 4231
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2013-01-15",
+        "source": "Zoomer ('Nobody Loves A Cheater' by Peter Muggeridge)",
+        "url": "https://zoomer.com/sports/2013/01/15/nobody-loves-a-cheater/",
+        "verbatim_quote": "even teammates, including Mark Tewksbury, a member of the '88 swim team and eventual chef de mission of our 2012 Olympic team, who unfurled a bedsheet from his window in the athletes' village spray-painted with the words “Hero to Zero in 9.79.”",
+        "note": "Published three months after Wikipedia's October 5, 2012 uncited addition to Ben Johnson (Canadian sprinter)."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1347375497,
+      "timestamp": "2026-04-06T09:38:34Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "[[Mark Tewksbury]], a [[Canadians|Canadian]] Olympic swimmer hung a bed sheet banner out of his Olympic Village apartment window expressing 'Hero to Zero in 9.79'.",
+      "wikipedia_article": "Ben Johnson (Canadian sprinter)",
+      "pageid": 4231
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2026-05-05",
+      "verified_true_pub_date_iso": "2026-05-05",
+      "url": "https://www.factinate.com/people/facts-ben-johnson",
+      "title": "Disgraced Facts About Ben Johnson, Canada’s Lightning Bolt",
+      "publisher_or_work": "Factinate",
+      "verbatim_echo_quote": "Fellow Canadian Olympian and swimmer Mark Tewksbury hung a banner from his Olympic Village window which read “Hero to Zero in 9.79”, which reflected the overall mood of the nation.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1367001596,
+      "parentid": 1363247991,
+      "timestamp": "2026-07-31T09:42:57Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1367001596&oldid=1363247991",
+      "edit_comment": "/* Competitive swimming */ added criticism of Ben Johnson at 1988 Olympics",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Added the 1988 Athletes' Village banner story to Mark Tewksbury for the first time (absent at pre-Factinate revision 1350984168 on 2026-04-25), restoring the 'bed sheet' wording from Ben Johnson (Canadian sprinter) while citing Factinate—whose own Sources footer lists en.wikipedia.org/wiki/Ben_Johnson_(Canadian_sprinter) as Source [1]—as sole reference. Remains live at audited HEAD revision 1367001596."
+    },
+    "lag_years_t0_to_t1": 13.58,
+    "launder_delay_days_t1_to_t2": 87,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W35-03",
+    "auditor_role": "Independent Blind Red-Team Auditor 3",
+    "reviewed_at": "2026-12-31T11:30:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1988-09-25",
+    "prior_art_citations": [
+      {
+        "title": "The Independent, 'Fool's gold, paradise lost' (September 20, 1998)",
+        "url": "https://www.independent.co.uk/sport/fool-s-gold-paradise-lost-1199308.html",
+        "date": "1998-09-20",
+        "note": "Tenth-anniversary retrospective documenting the 1988 Seoul doping aftermath slogan 'From hero to zero in 9.79 secs' without attributing an Olympic Village bedsheet to Mark Tewksbury."
+      },
+      {
+        "title": "Inside the Games, 'The return of Ryan Lochte and a short history of sporting comebacks' (July 2, 2017), documenting the September 25, 1988 Toronto Star 'Benfastic' headline",
+        "url": "https://www.cbc.ca/archives/entry/toronto-celebrates-johnsons-fastest-man-title",
+        "date": "1988-09-25",
+        "note": "Corroborates the pre-2012 September 25, 1988 Toronto Star 'Benfastic' newspaper coinage that precedes the uncited Tewksbury bedsheet sentence in Wikipedia's Canadian reaction subsection and in Factinate Item 41."
+      }
+    ],
+    "summary": "Pre-2012 coverage documents both the 'From hero to zero in 9.79 secs' slogan around Ben Johnson's 1988 Seoul disqualification and the September 25, 1988 'Benfastic' headline, while digitized searches located no pre-October 2012 record attributing an Olympic Village bedsheet banner specifically to Mark Tewksbury (full print microfiche and Tewksbury's 2006 print memoir were not accessible to rule out an offline mention, so the case is conservatively classified CIRCULAR_TEXTUAL_ECHO rather than CERTIFIED_CITOGENESIS). Documentary transmission from Wikipedia to Factinate is explicit: the May 15, 2026 Wayback capture of Factinate's article (dateModified 2026-05-04, datePublished 2026-05-05) lists en.wikipedia.org/wiki/Ben_Johnson_(Canadian_sprinter) as Source [1] in its Sources footer, shares 90 seven-word sequences with that Wikipedia article, and mirrors the four-beat 'Canadian reaction' paragraph in Item 41 before revision 1367001596 (July 31, 2026) cited Factinate on Mark Tewksbury."
+  },
+  "sha256_fingerprint": "457e4d2573a9945b0c4939728ace6269f193604860454036e71dcd1c441e7836"
+}

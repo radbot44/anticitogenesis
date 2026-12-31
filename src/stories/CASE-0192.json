@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Buried in a September 2022 travel listicle about a breakaway Maldivian leader are a few phrases that sound like they were run through a broken thesaurus. The United Suvadive Republic becomes the “Assembled Suvadive Republic.” Militiamen turn into “minutemen.” And The Times of London appears as “The Hours of London.”"
+    },
+    {
+      "text": "More telling than the odd synonyms is a tiny string of punctuation left standing inside a sentence about the 1958 Addu Atoll riots: “[1]: 1958.” That is what Wikipedia’s inline page-reference template looks like after it is rendered on the screen and lifted straight into plain text."
+    },
+    {
+      "text": "The claim at the center of the trail lives on English Wikipedia’s biography of Abdullah Afeef, who led the southern rebellion from 1959 to 1963. In April 2007, two uncited additions shaped the Exile section. On April 5, 2007, a new passage described Afeef as honest, kind, and secular, unlike typical corrupt politicians. Thirteen days later, an April 18, 2007 edit slipped in a sharper accusation: owing to his secularism and admiration for the British, he was “abjectly ridiculed and mocked as a ‘Kaffir’ or infidel by the press in Male’.”",
+      "links": [
+        {
+          "phrase": "April 5, 2007",
+          "step": "bridge-0"
+        },
+        {
+          "phrase": "April 18, 2007 edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "For fifteen years, both sentences stood without a footnote. Through the April 19, 2022 revision, readers saw the exact same pairing, with only a 2011 disambiguation tweak adjusting “Kaffir” to “Kafir.”",
+      "links": [
+        {
+          "phrase": "April 19, 2022 revision",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "What the pre-2007 record shows",
+      "text": "Earlier records do document the tug-of-war between Malé and the southern atolls, the British air base at RAF Gan, and Afeef’s 1963 evacuation to the Seychelles aboard HMS Loch Lomond. None of those checked sources record a Malé newspaper campaign calling him an infidel. A 2006 Maldives timeline published in Dhivehi Observer mentions Afeef twenty-nine times—including his amnesty withdrawal in 1964—with zero uses of “Kafir,” “Kaffir,” “infidel,” or “unbeliever.” His own May 25, 1959 letter to The Times, a December 5, 1963 House of Commons exchange, and the official Maldivian account of the southern rebellion are equally silent on any “Kafir” press mocking.",
+      "links": [
+        {
+          "phrase": "2006 Maldives timeline",
+          "reference": "Fahuge Tareek and Michael O'Shea's 2006 Maldives timeline"
+        },
+        {
+          "phrase": "May 25, 1959 letter to The Times",
+          "reference": "May 25, 1959 letter to The Times"
+        }
+      ]
+    },
+    {
+      "heading": "Four fingerprints in the rewrite",
+      "text": "On September 29, 2022, Discover Walks Blog posted “Top 10 Remarkable Facts about Abdullah Afeef.” Its text keeps four distinct artifacts from Wikipedia: an image credit linking to Wikipedia’s file page, the raw “[1]: 1958” marker, automated synonym substitutions across proper nouns and idioms, and a scraped April 5, 2007 talk-page note whose trailing commenter signature was fused onto the island name Hitadū as part of his wife’s birthplace.",
+      "links": [
+        {
+          "phrase": "Discover Walks Blog",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Item 7 gives the uncited press claim the same synonym treatment: “Inferable from his secularism and his reverence for the English, he was miserably disparaged and ridiculed as a ‘Kafir’ or unbeliever by the press in Malé.” It closes by calling Afeef “a legit and kind individual.”"
+    },
+    {
+      "text": "Four months later, a January 20, 2023 edit placed Discover Walks at the end of the “honest and kind person” sentence. In May 2023, another edit softened the rhetoric and merged the “Kafir” press clause and the integrity clause into one compound sentence—leaving a synonym-spun echo of Wikipedia as the sole footnote supporting the claim.",
+      "links": [
+        {
+          "phrase": "January 20, 2023 edit",
+          "step": "return"
+        }
+      ]
+    }
+  ]
+}

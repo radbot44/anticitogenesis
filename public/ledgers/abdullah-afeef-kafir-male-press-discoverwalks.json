@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0192",
+  "slug": "abdullah-afeef-kafir-male-press-discoverwalks",
+  "wikipedia_article": "Abdullah Afeef",
+  "pageid": 10450832,
+  "cohort": "Wave 35 — Vector A: Automated Synonym-Spinner & Leaked '[1]: 1958' Footnote Marker Cited Back onto Maldivian Secession Biography",
+  "claim_text": "Owing to his secularism and his admiration for the British, Abdullah Afeef was abjectly ridiculed and mocked as a 'Kafir' or infidel by the press in Malé, but among many Southern Maldivians he is esteemed for his forward thinking and personal integrity.",
+  "core_anchor": "ridiculed and mocked as a",
+  "timeline": {
+    "t0_origin": {
+      "revid": 123729094,
+      "parentid": 123728388,
+      "timestamp": "2007-04-18T04:34:55Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=123729094&oldid=123728388",
+      "edit_comment": "/* Exile */",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "Owing to his secularism and his admiration for the British, he was abjectly ridiculed and mocked as a \"Kaffir\" or infidel by the press in Male'. But Afeef was an honest and kind prson and was not like the typical corrupt, devious and self-righteous present-day politician."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2007-04-05",
+        "source": "Earlier uncited Exile section draft on Abdullah Afeef (diff=120473209)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=120473209&oldid=120473112",
+        "verbatim_quote": "Despite having studied in Egypt, Afeef had a secular and progressive outlook. He was honest and kind and was not like the typical corrupt politician.",
+        "note": "Introduced thirteen days before the April 18, 2007 'Kaffir' press clause; both uncited sentences remained paired through April 2022."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1083491993,
+      "timestamp": "2022-04-19T03:14:20Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Owing to his [[secularism]] and his admiration for the British, he was abjectly ridiculed and mocked as a \"[[Kafir]]\" or infidel by the press in [[Malé]]. But Afeef was an honest and kind person and was not like the typical corrupt, devious and self-righteous present-day politician."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-09-29",
+      "verified_true_pub_date_iso": "2022-09-29",
+      "url": "https://www.discoverwalks.com/blog/maldives/top-10-remarkable-facts-about-abdullah-afeef/",
+      "title": "Top 10 Remarkable Facts about Abdullah Afeef",
+      "publisher_or_work": "Discover Walks Blog",
+      "verbatim_echo_quote": "Inferable from his secularism and his reverence for the English, he was miserably disparaged and ridiculed as a “Kafir” or unbeliever by the press in Malé. However, Afeef was a legit and kind individual and disliked the common evil, insidious, and affected present-day government officials.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1134755838,
+      "parentid": 1134754474,
+      "timestamp": "2023-01-20T13:01:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1134755838&oldid=1134754474",
+      "edit_comment": "",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached the September 29, 2022 Discover Walks post to the 'honest and kind person' sentence immediately following the 'Kafir' press sentence. Revision 1154206874 (2023-05-10T23:31:04Z) merged both sentences into a single compound sentence ('Owing to his secularism and his admiration for the British, he was abjectly ridiculed and mocked as a \"Kafir\" or infidel by the press in Malé, but among many Southern Maldivians, he is esteemed for his forward thinking and personal integrity'), leaving Discover Walks as the sole inline footnote through audited HEAD revision 1387625571."
+    },
+    "lag_years_t0_to_t1": 15.45,
+    "launder_delay_days_t1_to_t2": 113,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W35-01",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-31T11:30:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [],
+    "summary": "Direct inspection of Fahuge Tareek and Michael O'Shea's February 2, 2006 Maldives History Timeline 1900–2006 (29 mentions of Afeef in the archived February 21, 2006 capture), Abdullah Afif Didi's May 25, 1959 letter to The Times of London (p. 11), UK House of Commons Hansard for December 5, 1963 (vol. 685, cols. 1340–1341), and official Maldivian accounts of the southern rebellion turned up zero pre-2007 attestations that Malé newspapers ridiculed Afeef as a 'Kafir' or infidel. Discover Walks' September 29, 2022 article exhibits four independent documentary traces of scraping English Wikipedia: an embedded link to en.wikipedia.org/wiki/File:Abdullah_Afeef.png, a raw rendered '[1]: 1958' page-reference marker from Wikipedia's {{rp|at=1958}} template, automated synonym substitutions ('The Hours of London' for The Times of London; 'Assembled Suvadive Republic' and 'Joined Suvadive Islands' for United Suvadive Republic/Islands; 'minutemen' for militiamen), and a scraped April 5, 2007 Talk:Abdullah Afeef comment whose trailing editor handle was concatenated onto Hitadū Island."
+  },
+  "sha256_fingerprint": "51467514a946beee637ac6f94bdb5ef67de8392cd1649a69e1940f787cf4a189"
+}

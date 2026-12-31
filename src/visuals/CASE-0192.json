@@ -1,0 +1,21 @@
+{
+  "clue": "Discover Walks renamed The Times of London 'The Hours of London,' left Wikipedia's rendered '[1]: 1958' footnote marker inside a sentence, and returned four months later as the footnote on Abdullah Afeef's biography.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Addu_Atoll_%28Landsat%29.JPG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Addu_Atoll_%28Landsat%29.JPG",
+      "description": "Natural-color NASA Landsat 7 satellite photograph of Addu Atoll in the southern Maldives, showing Hithadhoo along the western rim and the Gan Island runway at the south (779x609 JPEG).",
+      "credit": "NASA / Wikimedia Commons",
+      "rights": "Public domain (NASA)",
+      "relevance": "Authentic satellite view of Addu Atoll, home of Abdullah Afeef's Hithadhoo administration and the British air base at Gan."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:HMS_Loch_Lomond_1944_IWM_FL_14792.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HMS_Loch_Lomond_1944_IWM_FL_14792.jpg",
+      "description": "Royal Navy photograph of the British Loch-class frigate HMS Loch Lomond displaying hull pennant K437 on her port bow, from the Imperial War Museums collection (800x624 JPEG).",
+      "credit": "Royal Navy official photographer / Imperial War Museums / Wikimedia Commons",
+      "rights": "Public domain (UK Crown copyright expired / IWM FL 14792)",
+      "relevance": "Shows HMS Loch Lomond (K437), the British warship that carried Abdullah Afeef and his family from Addu Atoll into exile in the Seychelles in September 1963."
+    }
+  ]
+}

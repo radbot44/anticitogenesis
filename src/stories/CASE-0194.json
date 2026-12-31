@@ -1,0 +1,71 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Two days after Ben Johnson ran 9.79 seconds in the 100-metre final at the 1988 Seoul Olympics, his positive test for stanozolol turned a national celebration upside down. Retrospective sportswriting soon captured the reversal in a neat line: “From hero to zero in 9.79 secs,” documented in The Independent a decade later in September 1998. Earlier headlines like the Toronto Star’s September 25, 1988 “Benfastic” were already sitting on Wikipedia by 2008.",
+      "links": [
+        {
+          "phrase": "The Independent",
+          "reference": "The Independent's tenth-anniversary retrospective"
+        }
+      ]
+    },
+    {
+      "text": "On October 5, 2012, an unreferenced edit added a more vivid scene to the Canadian reaction section of Ben Johnson’s Wikipedia article. Right after mentioning celebratory “Benfastic” headlines and Johnson’s downfall, it claimed that Canadian Olympic swimmer Mark Tewksbury “hung a bed sheet banner out of his Olympic Village apartment window expressing ‘Hero to Zero in 9.79’.”",
+      "links": [
+        {
+          "phrase": "an unreferenced edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "No digitized pre-2012 newspaper, broadcast transcript, or book turned up attributing that bedsheet specifically to Tewksbury. Because 1988 print microfiche and Tewksbury’s 2006 print memoir Inside Out could not be searched in full, an earlier offline origin cannot be ruled out—so this case is classified as a circular textual echo rather than pure invention. Within three months, though, the claim began appearing elsewhere, including a January 2013 Zoomer column.",
+      "links": [
+        {
+          "phrase": "January 2013 Zoomer column",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "On Ben Johnson’s Wikipedia page, the sentence sat without a footnote for more than thirteen years, still unsourced on April 6, 2026. Over on Mark Tewksbury’s own biography, the banner did not appear at all as late as April 25, 2026.",
+      "links": [
+        {
+          "phrase": "April 6, 2026",
+          "step": "snapshot"
+        },
+        {
+          "phrase": "April 25, 2026",
+          "reference": "its April 25, 2026 revision"
+        }
+      ]
+    },
+    {
+      "heading": "Source [1] in plain sight",
+      "text": "In early May 2026, Factinate published “Disgraced Facts About Ben Johnson, Canada’s Lightning Bolt,” with archive metadata showing a May 4 modification date and a May 5 publication date. The page leaves no guesswork about one of its main sources: at the bottom, its Sources footer lists Ben Johnson’s Wikipedia article as Source [1] and coach Charlie Francis’s article as Source [3].",
+      "links": [
+        {
+          "phrase": "Factinate published",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Across its 50 entries, Factinate shares ninety seven-word sequences with that Wikipedia article. Item 41 follows the exact four-beat order of Wikipedia’s Canadian reaction section—the Prime Minister’s call, the “Benfastic” headline, Johnson’s downfall, and Tewksbury hanging a window banner reading “Hero to Zero in 9.79.”"
+    },
+    {
+      "heading": "A cross-article return",
+      "text": "On July 31, 2026, the story finally jumped onto Mark Tewksbury’s biography, citing Factinate as its only reference. One small word tells an extra part of the tale: Factinate called the sign only “a banner,” while the new sentence on Tewksbury’s page restored “a bed sheet”—matching the uncited wording that had waited on Ben Johnson’s page since 2012.",
+      "links": [
+        {
+          "phrase": "jumped onto Mark Tewksbury’s biography",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "Whether an offline 1988 source ever mentioned a bedsheet remains open. What the digital timeline settles cleanly is the circular route onto Tewksbury’s biography: an unsourced 2012 Wikipedia sentence returned fourteen years later through a listicle that listed that very Wikipedia page as Source [1]."
+    }
+  ]
+}

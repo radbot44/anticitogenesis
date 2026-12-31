@@ -1,0 +1,21 @@
+{
+  "clue": "Factinate's May 2026 Ben Johnson article explicitly lists Wikipedia's Ben Johnson biography as Source [1]. Two months later, Mark Tewksbury's Wikipedia biography cited Factinate for the 1988 'Hero to Zero in 9.79' bedsheet story.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Fireworks_at_the_closing_ceremonies_of_the_1988_Summer_Games.JPEG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Fireworks_at_the_closing_ceremonies_of_the_1988_Summer_Games.JPEG",
+      "description": "Photograph inside Seoul Olympic Stadium during the 1988 Summer Olympics (XXIVth Olympiad) showing the running track, Seoul 1988 Olympic banners, and closing-ceremony fireworks (1900x2830 JPEG).",
+      "credit": "Steve McGill / U.S. Armed Forces / Wikimedia Commons",
+      "rights": "Public domain (U.S. federal government military work)",
+      "relevance": "Authentic contemporaneous photograph of Seoul Olympic Stadium at the 1988 Summer Games where Ben Johnson ran the 100-metre final and Mark Tewksbury competed on Canada's swim team."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Navra_Tewks_Outg.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Navra_Tewks_Outg.jpg",
+      "description": "Wide ceremony photograph of Mark Tewksbury (far right on stadium screen) alongside Martina Navratilova reading the Declaration of Montreal at Montreal's Olympic Stadium on July 29, 2006 (2930x1706 JPEG).",
+      "credit": "Atilin / Wikimedia Commons",
+      "rights": "CC BY 1.0",
+      "relevance": "Verified free-license photograph depicting Canadian Olympic swimmer Mark Tewksbury, whose biography acquired the Factinate citation in July 2026."
+    }
+  ]
+}

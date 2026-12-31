@@ -1,0 +1,21 @@
+{
+  "clue": "Between 2013 and 2020, Wikipedia's Burning Giraffe article contained the typo 'Both humanures.' DailyArt Magazine's April 2018 version preserved both 'Both humanures' and Wikipedia's 21-word English rendering of Dalí before a 2023 proofread fixed only the typo.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Salvador_Dalí_1939.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Salvador_Dal%C3%AD_1939.jpg",
+      "description": "Studio portrait photograph of Salvador Dalí taken November 29, 1939 by Carl Van Vechten, from the Library of Congress Van Vechten Collection (2885x3706 JPEG).",
+      "credit": "Carl Van Vechten / Library of Congress / Wikimedia Commons",
+      "rights": "Public domain (Library of Congress, Van Vechten Collection)",
+      "relevance": "Authentic 1939 portrait of Salvador Dalí taken two years after he painted The Burning Giraffe (1937)."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Basel_-_2017_-_Kunstmuseum_Basel_-_Altbau.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Basel_-_2017_-_Kunstmuseum_Basel_-_Altbau.jpg",
+      "description": "Exterior architectural photograph of the Kunstmuseum Basel main building (Altbau) in Basel, Switzerland, photographed in 2017 (4039x2993 JPEG).",
+      "credit": "Wladyslaw Sojka / Wikimedia Commons",
+      "rights": "Free Art License (FAL)",
+      "relevance": "Shows the Kunstmuseum Basel, where Dalí's 1937 oil-on-panel painting The Burning Giraffe is housed."
+    }
+  ]
+}

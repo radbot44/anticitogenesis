@@ -1,0 +1,13 @@
+{
+  "CASE-0192": {
+    "headline": "Who renamed The Times of London 'The Hours of London'?",
+    "teaser": "A Discover Walks listicle turned Maldivian history into synonym soup and kept a raw Wikipedia footnote marker. Four months later, it became the sole footnote on Abdullah Afeef’s biography.",
+    "subject": "History",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ],
+    "suggestFeature": true,
+    "explanation": "Pre-2007 records—including a 2006 Maldives timeline, Abdullah Afeef’s 1959 letter to The Times, a 1963 Hansard exchange, and Maldivian historical accounts—do not report that Malé newspapers mocked him as a “Kafir” or infidel. Discover Walks’ September 2022 post preserves four mechanical traces of English Wikipedia’s article and talk page before returning as the sole footnote in January 2023 and surviving a May 2023 sentence merge."
+  }
+}
