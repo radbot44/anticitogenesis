@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "pack_id": "pack-10400",
   "block_start": 10400,
-  "updated_at": "2026-12-31T17:50:49Z",
+  "updated_at": "2027-01-01T03:44:40Z",
   "entries": [
     {
       "cito_id": "CITO-10400",
@@ -2319,6 +2319,54 @@
       "monograph_slug": null,
       "lag_years": -1.69,
       "sha256_fingerprint": "9e84869b96a00477bfad532323f20361ecae47ec4a5b741c0be08a39f428364c"
+    },
+    {
+      "cito_id": "CITO-10498",
+      "monograph_slug": "persian-coup-1921-british-direction-discoverwalks",
+      "wikipedia_article": "1921 Persian coup d'état",
+      "pageid": 29393874,
+      "cohort": "Wave 36 — Vector A: Six-Year [citation needed] Clearance via Cross-Article 36-Word Verbatim Scrape",
+      "claim_text": "About a month later, under British direction, Reza Khan's 3,000-4,000 strong detachment of the Cossack Brigade reached Tehran.",
+      "t0_date": "2015-06-25",
+      "t0_revid": 668683583,
+      "t1_stated_date": "2022-09-21",
+      "t1_verified_date": "2022-09-21",
+      "t1_publisher": "Discover Walks Blog",
+      "t1_url": "https://www.discoverwalks.com/blog/iran/top-10-amazing-facts-about-reza-shah/",
+      "t2_date": "2023-04-11",
+      "t2_revid": 1149281494,
+      "lag_years": 7.24,
+      "had_cn_tag": true,
+      "lexical_echo_level": "HIGH",
+      "verification_status": "independently_agent_reviewed",
+      "verdict": "CERTIFIED_CITOGENESIS",
+      "summary": "Twin June 25, 2015 edits to 1921 Persian coup d'état and Reza Shah added an uncited sentence stating that under British direction Reza Khan led a 3,000-4,000 strong detachment of the Cossack Brigade to Tehran. Tagged [citation needed] on 1921 Persian coup d'état in February 2017, the passage was scraped in a 36-word verbatim span from Reza Shah by a September 21, 2022 Discover Walks listicle and cited back on April 11, 2023 to clear the six-year-old tag, flattening historical scholarship showing the Foreign Office in London did not direct the march and Qazvin's marching force numbered roughly 2,200 Cossacks and 100 gendarmes.",
+      "sha256_fingerprint": "8ad52f66223bfdc1c71ddb9d907a3fde2806ba7f1ab1166fb514d6283378ff15",
+      "lexical_echo_detail": "36-word contiguous verbatim lift from pre-T1 Reza Shah revision 1111381067 (2022-09-20T18:13:36Z), alongside separate 66-word and 45-word verbatim spans from the same Wikipedia biography."
+    },
+    {
+      "cito_id": "CITO-10499",
+      "monograph_slug": "la-paz-highest-capital-amusing-planet",
+      "wikipedia_article": "La Paz",
+      "pageid": 42821,
+      "cohort": "Wave 36 — Vector A: Explicit Wikipedia-Credited Travel Blog Echo Cited Back onto National Capital Lead",
+      "claim_text": "At an elevation of roughly 3,650 m (11,980 ft) above sea level, La Paz is the highest administrative capital city in the world.",
+      "t0_date": "2006-03-17",
+      "t0_revid": 44224901,
+      "t1_stated_date": "2012-07-25",
+      "t1_verified_date": "2012-07-25",
+      "t1_publisher": "Kaushik Patowary, Amusing Planet",
+      "t1_url": "http://www.amusingplanet.com/2012/07/the-incredible-mountain-city-of-la-paz.html",
+      "t2_date": "2016-08-14",
+      "t2_revid": 734520675,
+      "lag_years": 6.36,
+      "had_cn_tag": false,
+      "lexical_echo_level": "HIGH",
+      "verification_status": "independently_agent_reviewed",
+      "verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "summary": "An uncited March 17, 2006 edit to La Paz called the city the highest capital in the world, evolving through June 2010 and December 2011 edits into prose contrasting Bolivia's official capital Sucre ('seat of Justice') with La Paz at 'roughly 3,650 m' as the 'highest de facto capital city in the world.' On July 25, 2012, Amusing Planet explicitly listed Wikipedia as a source while reproducing those clauses—introducing the typo 'Laz Paz'—and was cited back onto La Paz on August 14, 2016.",
+      "sha256_fingerprint": "940623d4aa4641cf927a382123824157dce456c506602b1a2c2e0bc6e59736b2",
+      "lexical_echo_detail": "Explicit HTML footer attribution ('Sources: Wikipedia, Wikitravel') linking https://en.wikipedia.org/wiki/La_Paz, plus near-verbatim reproduction of Wikipedia's 'seat of Justice', 'more government departments', and 'elevation of roughly 3,650 m above sea level... highest de facto capital city in the world' clauses (with typo 'Laz Paz')."
     }
   ]
 }

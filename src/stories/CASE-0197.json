@@ -1,0 +1,61 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "Until March 2007, English Wikipedia's biography of novelist Nelson Algren closed its Chicago years without explaining why he moved to New Jersey in 1975. On March 25, 2007, an edit added an unreferenced paragraph saying he was commissioned to write a magazine article on Rubin “Hurricane” Carter, grew fascinated with Carter's hometown of Paterson, and “sold off most of his belongings, left Chicago, and moved into an apartment.” The original edit misspelled both Carter's first name and Paterson and described the 1966 Lafayette Grill triple homicide as a “double murder.”",
+      "links": [
+        {
+          "phrase": "March 25, 2007, an edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Later copyedits fixed the spellings to “Rubin” and “Paterson,” leaving the paragraph otherwise uncited in the May 25, 2011 snapshot.",
+      "links": [
+        {
+          "phrase": "May 25, 2011 snapshot",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "What Algren told Studs Terkel",
+      "text": "Primary records confirm that Algren genuinely left Chicago for Paterson in 1975, while showing a more tangled chronology than Wikipedia's summary. In Algren's June 23, 1977 WFMT radio interview with Studs Terkel and Fred Hogan, Algren explained that Esquire had actually sent him to New Jersey in spring 1974—paying a $250 kill fee after rejecting his 35-page draft on the triple-murder conviction of Carter and John Artis. He then held a household sale in Chicago and returned to Paterson to write a book, The Devil's Stocking, from Hogan's 440-page trial transcripts.",
+      "links": [
+        {
+          "phrase": "Algren's June 23, 1977 WFMT radio interview with Studs Terkel and Fred Hogan",
+          "reference": "Algren's June 23, 1977 WFMT radio interview with Studs Terkel and Fred Hogan"
+        }
+      ]
+    },
+    {
+      "text": "In the same broadcast, Algren noted that his Paterson stay ended after his landlady objected to anyone working on Carter's behalf. He relocated across the Passaic River to Hackensack, New Jersey—an address also recorded in Ohio State University Libraries' Nelson Algren Collection finding aid—before moving to Sag Harbor, New York in 1980.",
+      "links": [
+        {
+          "phrase": "Ohio State University Libraries' Nelson Algren Collection finding aid",
+          "reference": "Ohio State University Libraries' Nelson Algren Collection finding aid"
+        }
+      ]
+    },
+    {
+      "heading": "Two links and ninety-six days",
+      "text": "On June 3, 2011, Mike Springer published “Nelson Algren, the Exiled King” on Open Culture to introduce a 1975 television clip of Terkel interviewing Algren about leaving Chicago. Inside the opening two sentences summarizing the move from Chicago to Paterson on a magazine assignment, the HTML embeds two direct hyperlinks back to English Wikipedia: one to Nelson Algren and one to the murders section of Rubin Carter. The post does not mention selling off belongings or moving into a Paterson apartment, and it does not repeat the 2007 “double murder” error.",
+      "links": [
+        {
+          "phrase": "June 3, 2011",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Ninety-six days later, on September 7, 2011, an edit attached Springer's Open Culture post at the end of “In the summer of 1975, Algren sold off most of his belongings, left Chicago, and moved into an apartment in Paterson.” The citation remains the sole footnote on that sentence in the audited December 21, 2026 revision, leaving a post that linked back to Wikipedia supporting details the post never included.",
+      "links": [
+        {
+          "phrase": "September 7, 2011, an edit",
+          "step": "return"
+        }
+      ]
+    }
+  ]
+}

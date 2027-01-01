@@ -1,0 +1,65 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On the night of June 25, 2015, two closely related English Wikipedia articles gained the same unsourced account of the February 1921 march on Tehran within six minutes and twenty-five seconds. At 22:46:22 UTC, an edit to 1921 Persian coup d'état cited the preceding line on Major General Edmund Ironside promoting Reza Khan and added a closing sentence with no footnote: “About a month later, under British direction, Reza Khan's 3,000-4,000 strong detachment of the Cossack Brigade reached Tehran.”",
+      "links": [
+        {
+          "phrase": "an edit to 1921 Persian coup d'état",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Six minutes and twenty-five seconds later, at 22:52:47 UTC, a twin edit on the biography Reza Shah inserted an expanded version of the same uncited clause, specifying forces “based in Qazvin and Hamadan” that “seized the capital” and “forced the dissolution of the previous government.” Neither article cited a source for that sentence.",
+      "links": [
+        {
+          "phrase": "a twin edit on the biography Reza Shah",
+          "step": "bridge-0"
+        }
+      ]
+    },
+    {
+      "text": "On 1921 Persian coup d'état, a February 20, 2017 edit attached a citation-needed tag to the sentence. That tag remained standing in the August 9, 2022 snapshot, more than five years later. Meanwhile, the untagged Reza Shah biography had grown slightly more specific, listing the detachment as “based in Niyarak, Qazvin, and Hamadan” by September 20, 2022.",
+      "links": [
+        {
+          "phrase": "February 20, 2017 edit",
+          "step": "bridge-1"
+        },
+        {
+          "phrase": "August 9, 2022 snapshot",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "What the scholarship shows",
+      "text": "Specialist histories draw sharper lines on both British involvement and troop strength. In Niloofar Shambayati's Encyclopædia Iranica entry on the 1921 coup (Vol. VI, Fasc. 4, pp. 351–354), Ironside encouraged Reza Khan locally at Qazvin, yet “British involvement was apparently not directed from the Foreign Office,” and British Minister Herman Norman in Tehran appears to have been unaware of the march's real purpose until days before the coup. The same entry counts the column leaving Qazvin on February 18, 1921 as 2,200 Cossacks and 100 gendarmes. Cyrus Ghani's 1998 study Iran and the Rise of Reza Shah likewise distinguishes total provincial detachments across Qazvin and Hamadan from the roughly 2,200 to 2,500 troops who marched on Tehran; Wikipedia's 2015 prose pulled the 3,000-4,000 figure from the coup article's infobox strength field.",
+      "links": [
+        {
+          "phrase": "Niloofar Shambayati's Encyclopædia Iranica entry on the 1921 coup",
+          "reference": "Niloofar Shambayati's Encyclopædia Iranica entry on the 1921 coup"
+        }
+      ]
+    },
+    {
+      "heading": "A cross-page return",
+      "text": "On September 21, 2022—one day after the September 20 Reza Shah snapshot—Discover Walks Blog published “Top 10 Amazing Facts about Rezā Shāh.” Its text matches that Wikipedia biography across three separate verbatim passages: a 66-word span on the 1933 Anglo-Persian Oil Company concession, a 45-word span on Reza's childhood in the household of Amir Tuman Kazim Khan, and a 36-word contiguous span on the 1921 march: “On February 21, 1921, under British direction, Reza Khan led his 3,000-4,000 strong detachment of the Cossack Brigade, based in Niyarak, Qazvin, and Hamadan, to Tehran and seized the capital. He forced the dissolution of the previous government.”",
+      "links": [
+        {
+          "phrase": "Discover Walks Blog published",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Two hundred and two days later, on April 11, 2023, an edit summarized as “cited missing source” removed the six-year-old citation-needed tag on 1921 Persian coup d'état and substituted the Discover Walks listicle in its place. Because the listicle's coup sentence matches the twin Reza Shah entry created six minutes after the coup article's sentence in 2015, the two pages closed a cross-article loop that remains attached in the audited December 12, 2026 revision.",
+      "links": [
+        {
+          "phrase": "April 11, 2023, an edit",
+          "step": "return"
+        }
+      ]
+    }
+  ]
+}

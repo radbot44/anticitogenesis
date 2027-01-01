@@ -1,0 +1,12 @@
+{
+  "CASE-0195": {
+    "headline": "A 2015 twin edit cleared its own six-year citation-needed tag",
+    "teaser": "A sentence added to two Iranian history pages six minutes apart returned in 2023 via a travel blog that repeated the biography’s wording verbatim—clearing a tag from 2017.",
+    "subject": "History",
+    "pattern": "Wording",
+    "collections": [
+      "Public figures"
+    ],
+    "suggestFeature": true
+  }
+}

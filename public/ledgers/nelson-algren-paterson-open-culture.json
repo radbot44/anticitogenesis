@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0197",
+  "slug": "nelson-algren-paterson-open-culture",
+  "wikipedia_article": "Nelson Algren",
+  "pageid": 182240,
+  "cohort": "Wave 36 — Vector B: Embedded HTML Wikipedia Backlink Cited Back as Sole Footnote on Expanded Biographical Paragraph",
+  "claim_text": "In the summer of 1975, Algren sold off most of his belongings, left Chicago, and moved into an apartment in Paterson.",
+  "core_anchor": "left Chicago, and moved into an apartment in Paterson",
+  "timeline": {
+    "t0_origin": {
+      "revid": 117679804,
+      "parentid": 112974344,
+      "timestamp": "2007-03-25T03:58:13Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=117679804&oldid=112974344",
+      "edit_comment": "Explained what Algren was doing between 1975 and his death in 1981.",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In 1975, Algren was commissioned to write a magazine article about the trial of Rueben \"Hurricane\" Carter, the prize fighter who had been found guilty of double murder. While researching the article Algren visited Carter's hometown of Patterson, New Jersey. Algren was instantly fascinated by the city of Patterson and he immediately decided to move there. In the summer of 1975 Algren sold off most of his belongings, left Chicago, and moved into an apartment in Patterson."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 430915030,
+      "timestamp": "2011-05-25T21:46:51Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "In 1975, Algren was commissioned to write a magazine article about the trial of [[Rubin \"Hurricane\" Carter]], the prize fighter who had been found guilty of double murder. While researching the article, Algren visited Carter's hometown of [[Paterson, New Jersey]]. Algren was instantly fascinated by the city of Paterson and he immediately decided to move there. In the summer of 1975 Algren sold off most of his belongings, left Chicago, and moved into an apartment in Paterson."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2011-06-03",
+      "verified_true_pub_date_iso": "2011-06-03",
+      "url": "https://www.openculture.com/2011/06/nelson_algren_the_exiled_king.html",
+      "title": "Nelson Algren, the Exiled King",
+      "publisher_or_work": "Mike Springer, Open Culture",
+      "verbatim_echo_quote": "In 1975 Nelson Algren left Chicago for good. The famed writer had gone to Paterson, New Jersey on a magazine assignment to cover the Rubin “Hurricane” Carter murder case and decided to stay.",
+      "lexical_echo_level": "MEDIUM",
+      "lexical_echo_detail": "Embeds explicit HTML links to http://en.wikipedia.org/wiki/Nelson_Algren and http://en.wikipedia.org/wiki/Rubin_Carter#Murders directly inside the opening two-sentence summary of Algren's 1975 move from Chicago to Paterson on a magazine assignment, while omitting Wikipedia's 'sold off most of his belongings' and 'apartment' details."
+    },
+    "t2_launder_attachment": {
+      "revid": 448862883,
+      "parentid": 448704992,
+      "timestamp": "2011-09-07T02:37:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=448862883&oldid=448704992",
+      "edit_comment": "/* Career */ Adding info on A WALK ON THE WILD SIDE and splitting material into sections for better organization",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached Mike Springer's June 3, 2011 Open Culture post at the end of 'In the summer of 1975, Algren sold off most of his belongings, left Chicago, and moved into an apartment in Paterson'—leaving a post that links back to en.wikipedia.org/wiki/Nelson_Algren and never mentions belongings or an apartment as the sole citation through audited HEAD revision 1392653922 (2026-12-21T07:58:45Z)."
+    },
+    "lag_years_t0_to_t1": 4.19,
+    "launder_delay_days_t1_to_t2": 96,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W36-03",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-31T20:33:50Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1977-06-23",
+    "prior_art_citations": [
+      "Terkel, Studs; Algren, Nelson; Hogan, Fred (1977-06-23). 'Interviewing Nelson Algren and Fred Hogan.' WFMT Studs Terkel Radio Archive.",
+      "Ohio State University Libraries, Rare Books and Manuscripts Library. 'Nelson Algren Collection (SPEC.CMS.60)' Finding Aid (recording Algren's subsequent Hackensack, New Jersey residence)."
+    ],
+    "summary": "Primary audio from Algren's June 23, 1977 WFMT broadcast with Studs Terkel and investigator Fred Hogan confirms that Algren genuinely left Chicago and moved to Paterson, New Jersey in 1975 to work on a book about Rubin 'Hurricane' Carter (after Esquire rejected his spring 1974 35-page magazine draft for a $250 kill fee) before later moving to Hackensack, New Jersey when his Paterson landlady objected to anyone working on Carter's behalf. Because the core 1975 Chicago-to-Paterson move is historically authentic, the case is CIRCULAR_TEXTUAL_ECHO rather than CERTIFIED_CITOGENESIS. Positive documentary transmission is anchored by Open Culture's direct HTML hyperlinks to http://en.wikipedia.org/wiki/Nelson_Algren and http://en.wikipedia.org/wiki/Rubin_Carter#Murders inside the echoed opening summary, paired with partial-coverage citation bloat at T2 (Open Culture never mentions selling off belongings or moving into an apartment, and does not repeat T0's 'double murder' error for Carter's triple-murder conviction)."
+  },
+  "sha256_fingerprint": "11ec1df27ce957cd8fc6abbb8bbc8ebf63b457a399bc1b794b016e1cff544116"
+}

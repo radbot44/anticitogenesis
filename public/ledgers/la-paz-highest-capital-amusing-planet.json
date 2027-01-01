@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0196",
+  "slug": "la-paz-highest-capital-amusing-planet",
+  "wikipedia_article": "La Paz",
+  "pageid": 42821,
+  "cohort": "Wave 36 — Vector A: Explicit Wikipedia-Credited Travel Blog Echo Cited Back onto National Capital Lead",
+  "claim_text": "At an elevation of roughly 3,650 m (11,980 ft) above sea level, La Paz is the highest administrative capital city in the world.",
+  "core_anchor": "elevation of roughly 3,650 m",
+  "timeline": {
+    "t0_origin": {
+      "revid": 44224901,
+      "parentid": 43668197,
+      "timestamp": "2006-03-17T15:59:20Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=44224901&oldid=43668197",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "La Paz is the [[List of highest towns by country|highest capital city]] in the world."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2010-06-22",
+        "source": "Uncited 'highest de facto capital city' & 'seat of Justice' expansion on La Paz (diff=369470693)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=369470693&oldid=369466862",
+        "verbatim_quote": "It is located at an elevation of 3,660 meters [[above sea level]], making it the [[list of highest towns by country|world's highest]] \"de facto\" capital city, or administrative capital. The official capital of Bolivia is Sucre and it is the seat of Justice, La Paz has more government departments, hence the \"de facto\" qualifier.",
+        "note": "Introduced the specific 'highest de facto capital city', 'seat of Justice', and 'more government departments' phrasing later lifted by Amusing Planet."
+      },
+      {
+        "date": "2011-12-10",
+        "source": "Uncited 'elevation of roughly 3,650 m' phrasing introduced on La Paz (diff=465163195)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=465163195&oldid=464201228",
+        "verbatim_quote": "at an elevation of roughly {{convert|3650|m|0|abbr=on}} (the city is built on steep hills)",
+        "note": "Adjusted the uncited lead figure from 3,660 meters to 'roughly 3,650 m', matching the exact wording observed two days before T1."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 503816312,
+      "timestamp": "2012-07-23T19:16:04Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "at an elevation of roughly {{convert|3650|m|0|abbr=on}} (the city is built on steep hills) [[Above mean sea level|above sea level]], making it the [[list of highest towns by country|world's highest]] [[de facto]] capital city, or administrative capital, with [[Quito]] being the highest legal capital."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2012-07-25",
+      "verified_true_pub_date_iso": "2012-07-25",
+      "url": "http://www.amusingplanet.com/2012/07/the-incredible-mountain-city-of-la-paz.html",
+      "title": "The Incredible Mountain City of La Paz",
+      "publisher_or_work": "Kaushik Patowary, Amusing Planet",
+      "verbatim_echo_quote": "Bolivia has two capitals - while the official capital of Bolivia is Sucre and it is the seat of Justice, La Paz has more government departments, hence the \"de facto\" capital of the country. At a elevation of roughly 3,650 m above sea level, Laz Paz is also the highest de facto capital city in the world.",
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "Explicit HTML footer attribution ('Sources: Wikipedia, Wikitravel') linking https://en.wikipedia.org/wiki/La_Paz, plus near-verbatim reproduction of Wikipedia's 'seat of Justice', 'more government departments', and 'elevation of roughly 3,650 m above sea level... highest de facto capital city in the world' clauses (with typo 'Laz Paz')."
+    },
+    "t2_launder_attachment": {
+      "revid": 734520675,
+      "parentid": 734416795,
+      "timestamp": "2016-08-14T22:07:53Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=734520675&oldid=734416795",
+      "edit_comment": "New Information",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached Amusing Planet (alongside a National Geographic travel page) directly to 'At an elevation of roughly 3,650 m above sea level, La Paz is the highest capital city in the world'; remains live at audited HEAD revision 1392891379 (2026-12-22T20:47:59Z) on 'highest administrative capital city in the world.'"
+    },
+    "lag_years_t0_to_t1": 6.36,
+    "launder_delay_days_t1_to_t2": 1481,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W36-02",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2026-12-31T20:33:50Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1899-04-10",
+    "prior_art_citations": [
+      "Political Constitution of the State of Bolivia (2009), Article 6(I) (designating Sucre as constitutional capital while executive and legislative organs sit in La Paz).",
+      "Encyclopædia Britannica (pre-2006 editions), 'La Paz' (documenting La Paz at ~3,650 m / 11,975 ft as the world's highest administrative capital and Sucre as constitutional/judicial capital)."
+    ],
+    "summary": "Underlying constitutional and geographic facts are accurate and predate 2006: Sucre is Bolivia's constitutional capital and seat of the Supreme Court, while La Paz sits at roughly 3,640–3,650 m as the world's highest administrative seat of government. Positive documentary transmission from English Wikipedia to Amusing Planet is established doubly: Amusing Planet's July 25, 2012 post explicitly links https://en.wikipedia.org/wiki/La_Paz under 'Sources: Wikipedia, Wikitravel', and side-by-side comparison against Wikitravel confirms that the 'seat of Justice', 'more government departments', 'elevation of roughly 3,650 m above sea level', and 'highest de facto capital city in the world' clauses originated in Wikipedia revisions 369470693 (2010-06-22) and 465163195 (2011-12-10) rather than Wikitravel."
+  },
+  "sha256_fingerprint": "2c81300054ac1145872de5f282b99b4588637d9b7b719c640dfb66e2f4821f5b"
+}

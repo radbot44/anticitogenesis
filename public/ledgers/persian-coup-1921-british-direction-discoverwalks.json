@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0195",
+  "slug": "persian-coup-1921-british-direction-discoverwalks",
+  "wikipedia_article": "1921 Persian coup d'état",
+  "pageid": 29393874,
+  "cohort": "Wave 36 — Vector A: Six-Year [citation needed] Clearance via Cross-Article 36-Word Verbatim Scrape",
+  "claim_text": "About a month later, under British direction, Reza Khan's 3,000-4,000 strong detachment of the Cossack Brigade reached Tehran.",
+  "core_anchor": "3,000-4,000 strong detachment of the Cossack Brigade",
+  "timeline": {
+    "t0_origin": {
+      "revid": 668683583,
+      "parentid": 667755499,
+      "timestamp": "2015-06-25T22:46:22Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=668683583&oldid=667755499",
+      "edit_comment": "source and clarifying",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "About a month later, under British direction, Reza Khan's 3,000-4,000 strong detachment of the Cossack Brigade reached Tehran."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2015-06-25",
+        "source": "Twin uncited expansion on Reza Shah six minutes after T0 (diff=668684250)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=668684250&oldid=668171791",
+        "verbatim_quote": "About a month later, under British direction, Reza Khan led his 3,000-4,000 strong detachment of the Cossack Brigade based in Qazvin and Hamadan to Tehran and [[1921 Persian coup d'état|seized the capital]]. He forced the dissolution of the previous government",
+        "note": "Propagated the exact uncited clause onto Reza Shah six minutes and twenty-five seconds after T0; later added Niyarak to the garrison list prior to September 2022."
+      },
+      {
+        "date": "2017-02-20",
+        "source": "Inline {{citation needed}} tag added on 1921 Persian coup d'état (diff=766453300)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=766453300&oldid=755504855",
+        "verbatim_quote": "About a month later, under British direction, Reza Khan's 3,000-4,000 strong detachment of the Cossack Brigade reached Tehran.{{citation needed|date=February 2017}}",
+        "note": "Flagged the uncited sentence on 1921 Persian coup d'état, where the tag stood unresolved for more than six years."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 1103253852,
+      "timestamp": "2022-08-09T01:17:57Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "About a month later, under British direction, Reza Khan's 3,000-4,000 strong detachment of the Cossack Brigade reached Tehran.{{citation needed|date=February 2017}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2022-09-21",
+      "verified_true_pub_date_iso": "2022-09-21",
+      "url": "https://www.discoverwalks.com/blog/iran/top-10-amazing-facts-about-reza-shah/",
+      "title": "Top 10 Amazing Facts about Rezā Shāh",
+      "publisher_or_work": "Discover Walks Blog",
+      "verbatim_echo_quote": "On February 21, 1921, under British direction, Reza Khan led his 3,000-4,000 strong detachment of the Cossack Brigade, based in Niyarak, Qazvin, and Hamadan, to Tehran and seized the capital. He forced the dissolution of the previous government.",
+      "lexical_echo_level": "HIGH",
+      "lexical_echo_detail": "36-word contiguous verbatim lift from pre-T1 Reza Shah revision 1111381067 (2022-09-20T18:13:36Z), alongside separate 66-word and 45-word verbatim spans from the same Wikipedia biography."
+    },
+    "t2_launder_attachment": {
+      "revid": 1149281494,
+      "parentid": 1146381705,
+      "timestamp": "2023-04-11T07:33:44Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1149281494&oldid=1146381705",
+      "edit_comment": "cited missing source",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Removed {{citation needed|date=February 2017}} on 1921 Persian coup d'état and substituted the September 21, 2022 Discover Walks listicle scraped from Reza Shah; remains attached at audited HEAD revision 1391081151 (2026-12-12T06:29:55Z)."
+    },
+    "lag_years_t0_to_t1": 7.24,
+    "launder_delay_days_t1_to_t2": 202,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W36-01",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2026-12-31T20:34:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      "Shambayati, Niloofar (1993; updated 2015-10-26). 'COUP D'ETAT OF 1299/1921.' Encyclopædia Iranica, Vol. VI, Fasc. 4, pp. 351-354.",
+      "Ghani, Cyrus (1998). Iran and the Rise of Reza Shah: From Qajar Collapse to Pahlavi Power. London: I.B. Tauris."
+    ],
+    "summary": "No pre-Wikipedia text contains the phrase 'under British direction, Reza Khan led his 3,000-4,000 strong detachment of the Cossack Brigade'. Discover Walks' September 21, 2022 post matches Reza Shah revision 1111381067 (2022-09-20) across a 36-word verbatim coup sentence plus separate 66-word and 45-word verbatim biographical passages. Encyclopædia Iranica ('COUP D'ETAT OF 1299/1921') and Cyrus Ghani (1998) establish that Major General Edmund Ironside acted locally without direction from the Foreign Office in London—even British Minister Herman Norman in Tehran was unaware of the march's real purpose until days before the coup—and that the marching column from Qazvin comprised roughly 2,200 Cossacks and 100 gendarmes rather than a 3,000-4,000 strong marching detachment."
+  },
+  "sha256_fingerprint": "1b7a1367a8772e9dfd9057fc2491dca76e01e56e11ff9dc7ee6b054edca6d4c9"
+}

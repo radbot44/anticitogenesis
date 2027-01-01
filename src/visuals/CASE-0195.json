@@ -1,0 +1,29 @@
+{
+  "clue": "Two June 25, 2015 edits placed 'under British direction' and a '3,000-4,000 strong detachment' onto twin Iranian history articles; seven years later a Discover Walks post scraped Reza Shah word-for-word and returned to clear the six-year citation-needed tag on 1921 Persian coup d'état.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:YaranKudeta3Esfand1299.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/YaranKudeta3Esfand1299.jpg",
+      "description": "Archival group photograph dated February 21, 1921 (3 Esfand 1299) showing Prime Minister Seyyed Zia'eddin Tabataba'i, Cossack commander Reza Khan, and fellow coup officers with handwritten Persian identifications along the lower margin (750x478 JPEG).",
+      "credit": "Institute for Iranian Contemporary Historical Studies / Mashruteh Archive / Wikimedia Commons",
+      "rights": "Public domain (Iran, pre-1925 historical photograph)",
+      "relevance": "Contemporary February 1921 group portrait of the commanders and political leaders of the Tehran coup d'état at the center of the claim."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:RezaKhanWarMinister.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/RezaKhanWarMinister.jpg",
+      "description": "Studio portrait of Reza Khan in Cossack uniform and astrakhan cap with hand resting on his saber hilt during his tenure as War Minister (Sardar Sepah), c. 1921–1923 (1521x2105 JPEG).",
+      "credit": "Mashruteh Historical Archive / Wikimedia Commons",
+      "rights": "Public domain (Iran, pre-1925 photograph)",
+      "relevance": "Shows Reza Khan in the immediate aftermath of the February 1921 Qazvin-to-Tehran march."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Persian_Cossack_Brigade.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Persian_Cossack_Brigade.jpg",
+      "description": "Early twentieth-century archival group portrait of uniformed officers of the Persian Cossack Brigade wearing cartridge bandoliers and tall lambskin caps (1822x1025 JPEG).",
+      "credit": "Rozaneh Magazine historical archive / Wikimedia Commons",
+      "rights": "Public domain (Iran, 1909 archival photograph)",
+      "relevance": "Depicts the Persian Cossack Brigade whose Qazvin detachment marched on Tehran in February 1921."
+    }
+  ]
+}

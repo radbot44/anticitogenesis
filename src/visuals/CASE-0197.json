@@ -1,0 +1,29 @@
+{
+  "clue": "Open Culture opened its June 3, 2011 post on Nelson Algren's 1975 departure from Chicago to Paterson by hyperlinking en.wikipedia.org/wiki/Nelson_Algren, and ninety-six days later that same post became Wikipedia's footnote for the move.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Nelson_Algren_NYWTS.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Nelson_Algren_NYWTS.jpg",
+      "description": "Half-length 1956 New York World-Telegram and the Sun press photograph by Walter Albertin showing novelist Nelson Algren seated in a suit and patterned tie holding a copy of A Walk on the Wild Side (2353x3000 JPEG).",
+      "credit": "Walter Albertin, New York World-Telegram and the Sun / Library of Congress Prints and Photographs Division / Wikimedia Commons",
+      "rights": "Public domain (Library of Congress cph.3c17525; no copyright renewal)",
+      "relevance": "Authentic archival portrait of Nelson Algren, whose biography carries the circular Open Culture footnote on his 1975 move from Chicago to Paterson."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Studs_Terkel,_1970.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Studs_Terkel%2C_1970.jpg",
+      "description": "August 9, 1970 Los Angeles Times photograph by Kathleen Ballard showing Chicago broadcaster and oral historian Studs Terkel seated at a table holding a brandy snifter (4463x4440 JPEG).",
+      "credit": "Kathleen Ballard, Los Angeles Times Photographic Archive / UCLA Library Special Collections / Wikimedia Commons",
+      "rights": "CC BY 4.0",
+      "relevance": "Shows Studs Terkel, whose 1975 television exchange with Algren was featured in Open Culture's post and whose June 23, 1977 WFMT radio interview records Algren's actual Paterson-to-Hackensack chronology."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Paterson_City_Hall_2008_jeh.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Paterson_City_Hall_2008_jeh.jpg",
+      "description": "Exterior photograph of Paterson, New Jersey City Hall and its clock tower (with temporary restoration scaffolding around the upper tower) viewed across Market Street (2202x2973 JPEG).",
+      "credit": "Jim.henderson / Wikimedia Commons",
+      "rights": "Public domain (CC0 / PD-self)",
+      "relevance": "Depicts the civic center of Paterson, New Jersey, where Algren relocated in 1975 while researching the Rubin 'Hurricane' Carter case."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On March 17, 2006, an edit to English Wikipedia's article on La Paz added a bold geographic claim: “La Paz is the highest capital city in the world.” At the time, the entire article carried zero footnotes.",
+      "links": [
+        {
+          "phrase": "March 17, 2006, an edit",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Two uncited refinements shaped that claim over the next five years. A June 22, 2010 edit described La Paz at 3,660 meters as the “world's highest 'de facto' capital city, or administrative capital,” adding that “The official capital of Bolivia is Sucre and it is the seat of Justice, La Paz has more government departments, hence the 'de facto' qualifier.” On December 10, 2011, another uncited edit adjusted the elevation figure to “roughly 3,650 m.”",
+      "links": [
+        {
+          "phrase": "June 22, 2010 edit",
+          "step": "bridge-0"
+        },
+        {
+          "phrase": "December 10, 2011",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "text": "Both uncited passages stood in the opening paragraphs of the July 23, 2012 snapshot. The underlying constitutional and geographic facts are well established and predate Wikipedia: under Article 6(I) of Bolivia's constitution—reflecting the settlement after the 1898–1899 Federal War—Sucre is the constitutional capital and seat of the judiciary, while La Paz houses the executive and legislative branches at roughly 3,640 to 3,650 meters above sea level, above Quito's roughly 2,850 meters.",
+      "links": [
+        {
+          "phrase": "July 23, 2012 snapshot",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Wikipedia in the footer",
+      "text": "Two days after that snapshot, on July 25, 2012, Kaushik Patowary published “The Incredible Mountain City of La Paz” on Amusing Planet. A footer line at the bottom of the post transparently lists “Sources: Wikipedia, Wikitravel,” with a direct HTML link to English Wikipedia's La Paz article.",
+      "links": [
+        {
+          "phrase": "July 25, 2012",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Comparing the two named sources isolates the opening paragraph's exact verbal match to Wikipedia. Where Wikitravel described Sucre as the “seat of the Supreme Court” and gave elevations of “3,600 meters” or “4,058 m ... to 3,100 m,” Amusing Planet reproduced Wikipedia's distinctive “seat of Justice,” “more government departments,” and “elevation of roughly 3,650 m above sea level” clauses—along with a typographical slip spelling the city “Laz Paz.” Those phrases remain preserved in the October 10, 2016 Wayback capture.",
+      "links": [
+        {
+          "phrase": "the October 10, 2016 Wayback capture",
+          "reference": "the October 10, 2016 Wayback capture"
+        }
+      ]
+    },
+    {
+      "heading": "Back into Geography",
+      "text": "Four years later, an August 14, 2016 edit with the summary “New Information” copied the lead's “At an elevation of roughly 3,650 m above sea level” sentence into the Geography section and attached Amusing Planet alongside a National Geographic travel page. The footnote remains live in the audited December 22, 2026 revision of La Paz, supporting “highest administrative capital city in the world”—more than a decade after the blog post linked straight back to Wikipedia in its own sources line.",
+      "links": [
+        {
+          "phrase": "August 14, 2016 edit",
+          "step": "return"
+        }
+      ]
+    }
+  ]
+}

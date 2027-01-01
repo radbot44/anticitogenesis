@@ -1,0 +1,29 @@
+{
+  "clue": "Amusing Planet transparently credited 'Sources: Wikipedia, Wikitravel' in July 2012 while echoing La Paz's 'seat of Justice' and 'elevation of roughly 3,650 m' wording (plus a 'Laz Paz' typo), then returned in August 2016 as a footnote on the same elevation sentence.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_de_La_Paz_y_el_Illimani_al_fondo.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Centro_de_La_Paz_y_el_Illimani_al_fondo.jpg",
+      "description": "High-altitude daytime panorama of central La Paz and its steep brick hillsides rising out of the Choqueyapu canyon toward snow-capped Mount Illimani on the horizon (1024x768 JPEG).",
+      "credit": "Matteo Leoni / Flickr / Wikimedia Commons",
+      "rights": "CC BY 2.0",
+      "relevance": "Illustrates the steep ~3,650-meter canyon topography of La Paz described in both the Wikipedia lead and Amusing Planet's 2012 photo feature."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:El_Palacio_Quemado_en_La_Paz_Bolivia.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/El_Palacio_Quemado_en_La_Paz_Bolivia.jpg",
+      "description": "Street-level architectural view of the neoclassical Palacio Quemado presidential palace facing Plaza Murillo in central La Paz (4096x2872 JPEG).",
+      "credit": "Parallelepiped09 / Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "relevance": "Shows Bolivia's executive palace on Plaza Murillo in La Paz, the seat of government underlying its status as the world's highest administrative capital."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Tribunal_Supremo_de_Justicia,_Sucre.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tribunal_Supremo_de_Justicia%2C_Sucre.jpg",
+      "description": "Exterior photograph of the white neoclassical Tribunal Supremo de Justicia building and ceremonial archway flying the Bolivian flag in Sucre (4096x3044 JPEG).",
+      "credit": "Parallelepiped09 / Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "relevance": "Depicts Bolivia's Supreme Court of Justice in Sucre—the judicial institution referred to in Wikipedia's and Amusing Planet's shared 'seat of Justice' clause."
+    }
+  ]
+}
