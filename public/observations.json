@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-31T14:53:58Z",
+  "checked_at": "2027-01-01T15:22:31Z",
   "cases": {
     "CASE-0001": {
       "fingerprint": "da06391f40ff42406796378e423e4a69014c2506a3ce7bd50c08a20d76678b5d",
@@ -881,26 +881,20 @@
     "CASE-0073": {
       "fingerprint": "3be471c5275796017b3d290135952e9fe139924a71618280980fa72b172007c6",
       "head": {
-        "revid": 1394118827,
-        "parentid": 1393322674,
-        "timestamp": "2026-12-30T21:35:31Z"
+        "revid": 1394271054,
+        "parentid": 1394118827,
+        "timestamp": "2026-12-31T20:57:30Z"
       },
       "state": "LIVE"
     },
     "CASE-0074": {
       "fingerprint": "47de8a47c5154f12254f6859f914c10d4cf25c76a1f6b2a51510cf634180886e",
       "head": {
-        "revid": 1393141377,
-        "parentid": 1390869429,
-        "timestamp": "2026-12-24T14:44:05Z"
+        "revid": 1394312099,
+        "parentid": 1393141377,
+        "timestamp": "2027-01-01T03:18:38Z"
       },
-      "state": "PRE_FIXED",
-      "review_note": "The ancestry claim and its Panay reference disappeared in 1089244832. The birth date still has a separate Panay citation.",
-      "removal": {
-        "revid": 1089244832,
-        "timestamp": "2022-05-22T18:23:33Z",
-        "parentid": 1089223417
-      },
+      "state": "UNCERTAIN",
       "events": [
         {
           "removed": {
@@ -1036,11 +1030,11 @@
     "CASE-0083": {
       "fingerprint": "7424ac18bce82862b78fffa2ec1b46e192b0b6f53cc08efca18fb6d8df7e1d66",
       "head": {
-        "revid": 1393907112,
-        "parentid": 1392485354,
-        "timestamp": "2026-12-29T19:56:40Z"
+        "revid": 1394278153,
+        "parentid": 1393907112,
+        "timestamp": "2026-12-31T22:06:45Z"
       },
-      "state": "PRE_FIXED",
+      "state": "UNCERTAIN",
       "events": [
         {
           "removed": {
@@ -1049,28 +1043,16 @@
             "parentid": 1057840363
           }
         }
-      ],
-      "review_note": "Revision 1057841367 removed the disputed name and citation. Revision 1393907112 still cites Billboard for languages.",
-      "removal": {
-        "revid": 1057841367,
-        "timestamp": "2021-11-30T00:21:57Z",
-        "parentid": 1057840363
-      }
+      ]
     },
     "CASE-0084": {
       "fingerprint": "3428b30a2f68aa899cb84474859ee475d23e8f9cf25126ae65b624d44738d005",
       "head": {
-        "revid": 1393544594,
-        "parentid": 1393265270,
-        "timestamp": "2026-12-27T15:13:37Z"
+        "revid": 1394302184,
+        "parentid": 1393544594,
+        "timestamp": "2027-01-01T01:34:13Z"
       },
-      "state": "PRE_FIXED",
-      "review_note": "Revision 1362193327 removed the Yulee references. The school does not appear in the checked revision.",
-      "removal": {
-        "revid": 1362193327,
-        "timestamp": "2026-07-02T12:39:20Z",
-        "parentid": 1361899465
-      },
+      "state": "UNCERTAIN",
       "events": [
         {
           "removed": {
@@ -1326,9 +1308,9 @@
     "CASE-0097": {
       "fingerprint": "9669254287ffe33c4c7ad2e53e830689bd8b8068099e5adc1cadc6440041bee0",
       "head": {
-        "revid": 1394117369,
-        "parentid": 1394081834,
-        "timestamp": "2026-12-30T21:24:56Z"
+        "revid": 1394311997,
+        "parentid": 1394117369,
+        "timestamp": "2027-01-01T03:17:12Z"
       },
       "state": "TAGGED"
     },
@@ -1619,9 +1601,9 @@
     "CASE-0127": {
       "fingerprint": "a1068680555c358da075a33e605a6eef063d6274e4c7ef667f5712c1361f93d6",
       "head": {
-        "revid": 1393964922,
-        "parentid": 1393623414,
-        "timestamp": "2026-12-30T02:01:36Z"
+        "revid": 1394385711,
+        "parentid": 1394385663,
+        "timestamp": "2027-01-01T15:11:35Z"
       },
       "state": "LIVE"
     },
@@ -1746,9 +1728,9 @@
     "CASE-0141": {
       "fingerprint": "7fc716b9b5c82f696b5724679b14fd3cb295889a6b5905802c08a61db75c9d1a",
       "head": {
-        "revid": 1388142077,
-        "parentid": 1387860539,
-        "timestamp": "2026-11-26T19:56:11Z"
+        "revid": 1394383137,
+        "parentid": 1394240769,
+        "timestamp": "2027-01-01T14:45:16Z"
       },
       "state": "LIVE"
     },
@@ -1784,9 +1766,9 @@
     "CASE-0145": {
       "fingerprint": "41aed94f3812288431afaf2d2fbba72eeef9f8c3ec3037ac30e8272a4ff62faa",
       "head": {
-        "revid": 1392659590,
-        "parentid": 1388497711,
-        "timestamp": "2026-12-21T09:06:23Z"
+        "revid": 1394277539,
+        "parentid": 1392659590,
+        "timestamp": "2026-12-31T22:00:08Z"
       },
       "state": "LIVE"
     },
@@ -1940,9 +1922,9 @@
     "CASE-0162": {
       "fingerprint": "c0926af9f566aba9cfc3e0955945d396f27ea465e230f576f4e773b776f77cba",
       "head": {
-        "revid": 1394105441,
-        "parentid": 1393773520,
-        "timestamp": "2026-12-30T19:37:27Z"
+        "revid": 1394301770,
+        "parentid": 1394105441,
+        "timestamp": "2027-01-01T01:30:14Z"
       },
       "state": "UNCERTAIN"
     },
@@ -1958,9 +1940,9 @@
     "CASE-0164": {
       "fingerprint": "e789d8375fc9a28d2e341ea19154d43ffb3b78e96a64d62b2dcf6eaee4f44ce2",
       "head": {
-        "revid": 1394123959,
-        "parentid": 1394059248,
-        "timestamp": "2026-12-30T22:16:05Z"
+        "revid": 1394298714,
+        "parentid": 1394123959,
+        "timestamp": "2027-01-01T01:08:27Z"
       },
       "state": "LIVE"
     },
@@ -2214,6 +2196,78 @@
         "timestamp": "2026-12-24T13:33:59Z"
       },
       "state": "UNCERTAIN"
+    },
+    "CASE-0192": {
+      "fingerprint": "51467514a946beee637ac6f94bdb5ef67de8392cd1649a69e1940f787cf4a189",
+      "head": {
+        "revid": 1387625571,
+        "parentid": 1346487147,
+        "timestamp": "2026-11-24T21:59:10Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0193": {
+      "fingerprint": "85246d0176c81a1d73524281fa8cdafa2ec56fbd058efc455da07a86086f26b3",
+      "head": {
+        "revid": 1384193706,
+        "parentid": 1361442146,
+        "timestamp": "2026-11-07T02:14:12Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0194": {
+      "fingerprint": "457e4d2573a9945b0c4939728ace6269f193604860454036e71dcd1c441e7836",
+      "head": {
+        "revid": 1367001596,
+        "parentid": 1363247991,
+        "timestamp": "2026-07-31T09:42:57Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0195": {
+      "fingerprint": "1b7a1367a8772e9dfd9057fc2491dca76e01e56e11ff9dc7ee6b054edca6d4c9",
+      "head": {
+        "revid": 1391081151,
+        "parentid": 1387396245,
+        "timestamp": "2026-12-12T06:29:55Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0196": {
+      "fingerprint": "2c81300054ac1145872de5f282b99b4588637d9b7b719c640dfb66e2f4821f5b",
+      "head": {
+        "revid": 1392891379,
+        "parentid": 1392330539,
+        "timestamp": "2026-12-22T20:47:59Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0197": {
+      "fingerprint": "11ec1df27ce957cd8fc6abbb8bbc8ebf63b457a399bc1b794b016e1cff544116",
+      "head": {
+        "revid": 1392653922,
+        "parentid": 1371377403,
+        "timestamp": "2026-12-21T07:58:45Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0198": {
+      "fingerprint": "bb4cba8ef03336573defd7bfea28964ecf742386c9d854a4fbff2053dd7f75c1",
+      "head": {
+        "revid": 1391775982,
+        "parentid": 1391723541,
+        "timestamp": "2026-12-15T23:54:12Z"
+      },
+      "state": "LIVE"
+    },
+    "CASE-0199": {
+      "fingerprint": "ae48ee8ef9dfd95533d27a029e46af602975b551302afa2b89bb9662f5e7f47b",
+      "head": {
+        "revid": 1374762241,
+        "parentid": 1353919635,
+        "timestamp": "2026-09-14T00:03:30Z"
+      },
+      "state": "LIVE"
     }
   }
 }
