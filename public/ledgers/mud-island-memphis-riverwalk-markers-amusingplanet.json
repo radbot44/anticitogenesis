@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0199",
+  "slug": "mud-island-memphis-riverwalk-markers-amusingplanet",
+  "wikipedia_article": "Mud Island, Memphis",
+  "pageid": 3770285,
+  "cohort": "Wave 37 — Vector C: Verbatim 24-word Riverwalk markers sentence echoed by Amusing Planet with embedded Wikipedia link",
+  "claim_text": "Mud Island River Park's 2,000-foot cement hydraulic scale model of the lower Mississippi River from Cairo, Illinois to New Orleans (the Riverwalk) marks towns along the river and includes plaques/markers explaining details of the river's history throughout.",
+  "core_anchor": "plaques with details about the river's history throughout",
+  "timeline": {
+    "t0_origin": {
+      "revid": 70493917,
+      "parentid": 69808596,
+      "timestamp": "2006-08-18T23:14:40Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=70493917&oldid=69808596",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The park located on Mud Island includes bike trails, pedal boats, and rafts, as well as a [[hydraulic]] scale model of the lower Mississippi River from [[Cairo, Illinois]] to [[New Orleans]]. The model marks major cities and small towns located on the river, and markers explain history and facts about the river."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2007-04-12",
+        "source": "English Wikipedia (Mud Island, Memphis passive-voice rewrite)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=122310530&oldid=122287561",
+        "verbatim_quote": "Major cities and small towns located on the river are marked in the scale model, and markers explain history and facts about the river.",
+        "note": "Introduced the exact 24-word passive-voice formulation subsequently reproduced character for character in Amusing Planet's May 22, 2013 article."
+      },
+      {
+        "date": "2013-06-08",
+        "source": "Amusing Planet (earliest Wayback capture seventeen days after publication)",
+        "url": "https://web.archive.org/web/20130608001233/http://www.amusingplanet.com:80/2013/05/scale-model-of-mississippi-river-on-mud.html",
+        "verbatim_quote": "Major cities and small towns located on the river are marked in the scale model, and markers explain history and facts about the river. ... Sources: Wikipedia, Roadside America, Moon Travel Guides, USAToday",
+        "note": "Confirms that both the verbatim 24-word Wikipedia sentence and the embedded hyperlink to en.wikipedia.org/wiki/Mud_Island,_Memphis were present at original publication."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 551706078,
+      "timestamp": "2013-04-22T22:42:50Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "Major cities and small towns located on the river are marked in the scale model, and markers explain history and facts about the river."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-05-22",
+      "verified_true_pub_date_iso": "2013-05-22",
+      "url": "https://www.amusingplanet.com/2013/05/scale-model-of-mississippi-river-on-mud.html",
+      "title": "Scale Model of the Mississippi River on Mud Island",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "Mud Island is not actually an island, it is a small peninsula, in downtown Memphis on the Mississippi River. ... A thousand miles of the lower Mississippi River from Cairo, Illinois to New Orleans and finally to the Gulf of Mexico, where the river empties, is replicated in a section of the park called the Riverwalk. Built at the scale of 30 inches to a mile, the replica spans 2,000 feet of riverfront space where every sandbar, oxbow, and topographic contour is faithfully reproduced in cement. ... Major cities and small towns located on the river are marked in the scale model, and markers explain history and facts about the river. ... Sources: Wikipedia, Roadside America, Moon Travel Guides, USAToday",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 1007625712,
+      "parentid": 1006476733,
+      "timestamp": "2021-02-19T02:39:10Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=1007625712&oldid=1006476733",
+      "edit_comment": "Added information about the Riverwalk attraction, as well as citations.",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "Attached Amusing Planet (<ref name=':0'>) across three Riverwalk sentences, including 'The model is 2,000 feet long and includes plaques with details about the river's history throughout.' In live revision 1374762241 (September 14, 2026), <ref name=':0'> remains attached to 'The cement model is 2,000 ft (610 m) long and includes plaques with details about the river's history throughout.'"
+    },
+    "lag_years_t0_to_t1": 6.76,
+    "launder_delay_days_t1_to_t2": 2830,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W37-02",
+    "auditor_role": "Independent Blind Red-Team Auditor B",
+    "reviewed_at": "2027-01-01T11:38:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1982",
+    "prior_art_citations": [
+      {
+        "date": "2012",
+        "title": "Center for Land Use Interpretation, 'Mud Island', Lay of the Land Newsletter, Winter 2012",
+        "url": "https://clui.org/newsletter/winter-2012/mud-island",
+        "note": "Documents the physical 2,000-foot concrete hydraulic scale model of the lower Mississippi River from Cairo, Illinois to the Gulf of Mexico (opened July 1982) and its labeled city street maps and historical markers."
+      }
+    ],
+    "summary": "Mud Island River Park's physical 2,000-foot concrete Riverwalk scale model opened in July 1982 with engraved city street grids and historical plaques along the channel, and Amusing Planet drew dimensional details ('Riverwalk', '30 inches to a mile', '2,000 feet', 'cement') from the travel guides co-listed in its footer (Roadside America, Moon Travel Guides, USA Today). At the same time, Amusing Planet's May 22, 2013 post (verified in its June 8, 2013 Wayback capture) linked directly to en.wikipedia.org/wiki/Mud_Island,_Memphis and reproduced character for character the uncited 24-word Wikipedia sentence introduced on April 12, 2007 (revid 122310530, rewriting revid 70493917 of August 18, 2006): 'Major cities and small towns located on the river are marked in the scale model, and markers explain history and facts about the river,' alongside 'Mud Island is not actually an island, it is a small peninsula.' On February 19, 2021 (revid 1007625712), Wikipedia cited Amusing Planet back for 'The model is 2,000 feet long and includes plaques with details about the river's history throughout,' returning the historical-markers detail through the same blog post that had reproduced it."
+  },
+  "sha256_fingerprint": "ae48ee8ef9dfd95533d27a029e46af602975b551302afa2b89bb9662f5e7f47b"
+}

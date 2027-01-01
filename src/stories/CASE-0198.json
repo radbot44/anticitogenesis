@@ -1,0 +1,72 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On September 6, 2007, Wikipedia’s article on Namibia’s Skeleton Coast gave a bleak explanation for the shoreline’s name: offshore shipwrecks and “the skeletons of those who died in the remote desert.” Twelve days later, an edit changed the castaways to whales.",
+      "links": [
+        {
+          "phrase": "September 6, 2007",
+          "reference": "the September 6, 2007 revision"
+        }
+      ]
+    },
+    {
+      "text": "The September 18, 2007 edit—carrying the summary “corrected the source of the name to include reference to whale skeletons,” with no source attached—described “the bleached whalebones which covered the shore when the whaling industry was still active.” On October 25, 2007, a follow-up edit widened that phrase to “bleached whale and seal bones.” Six years on, in the November 14, 2013 snapshot, the sentence sat under its own Etymology heading beneath a citation-needed tag dated August 2013.",
+      "links": [
+        {
+          "phrase": "September 18, 2007 edit",
+          "step": "origin"
+        },
+        {
+          "phrase": "October 25, 2007",
+          "step": "bridge-0"
+        },
+        {
+          "phrase": "November 14, 2013 snapshot",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Forty words and a footer link",
+      "text": "Sixteen days later, on November 30, 2013, Kaushik Patowary published “The Shipwrecks of Skeleton Coast, Namibia” on Amusing Planet. Its opening sentence shared forty consecutive words with Wikipedia’s lead, defining the coast “from the Kunene River south to the Swakop River,” followed later by matching Benguela Current prose, the fog term cassimbo, and the paired “Land God Made in Anger” and “Gates of Hell” nicknames.",
+      "links": [
+        {
+          "phrase": "Amusing Planet",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Near the top of the post, Amusing Planet echoed the tagged naming claim alongside the older human-skeleton image: “The name came from the bones that lined the beaches from whaling operations and seal hunts, but more than a few of the skeletons were human.” The footer listed “Source: Namibian.org, Wikipedia,” with the word Wikipedia linked directly to the Skeleton Coast article—a hyperlink preserved in the December 3, 2013 Wayback capture taken three days after publication.",
+      "links": [
+        {
+          "phrase": "December 3, 2013 Wayback capture",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "text": "On September 14, 2016, an edit removed the three-year-old citation-needed tag and attached Amusing Planet’s November 2013 post to that Etymology sentence. That footnote, along with an infobox line mentioning “whale and seal bones that used to litter the coast, partly due to whaling,” remains live in the December 15, 2026 revision, and matching wording has since appeared in a Namibia Tourism Board travel brochure.",
+      "links": [
+        {
+          "phrase": "September 14, 2016",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "heading": "Ships and men, 1933",
+      "text": "Older historical accounts point elsewhere. In a 1979 South West Africa Annual memoir quoted by Padlangs Namibia, Windhoek journalist Sam Davis recalled filing August 1933 dispatches after Swiss aviator Carl Nauer vanished up the coast, writing “that one day his bones would be found, for this was Skeleton Coast, the graveyard of ships and men.”",
+      "links": [
+        {
+          "phrase": "Padlangs Namibia",
+          "reference": "Padlangs Namibia's historical feature"
+        }
+      ]
+    },
+    {
+      "text": "Eleven years later, maritime correspondent John Henry Marsh popularized the name as the title of his 1944 book on the Dunedin Star shipwreck, and Encyclopaedia Britannica likewise ties the name to offshore reefs and wrecks rather than whaling. Pre-2007 records do not support the whaling-bones origin, yet an unsourced 2007 Wikipedia rewrite still rides a round-trip footnote from a 2013 blog post that linked back to Wikipedia itself."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0198",
+  "slug": "skeleton-coast-whale-seal-bones-amusingplanet",
+  "wikipedia_article": "Skeleton Coast",
+  "pageid": 808585,
+  "cohort": "Wave 37 — Vector C: Unsourced whaling-and-seal-bones toponym origin echoed by Amusing Planet with embedded Wikipedia link",
+  "claim_text": "The Skeleton Coast's name derives from the whale and seal bones that once littered the shore from the whaling industry, while in modern times the coast also harbours the skeletal remains of shipwrecks caused by offshore rocks and fog.",
+  "core_anchor": "whale and seal bones that once littered the shore",
+  "timeline": {
+    "t0_origin": {
+      "revid": 158719849,
+      "parentid": 156020731,
+      "timestamp": "2007-09-18T13:25:11Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=158719849&oldid=156020731",
+      "edit_comment": "corrected the source of the name to include reference to whale skeletons",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "The coast is named for the bleached whalebones which covered the shore when the [[whaling]] industry was still active, as well as the skeletal [[shipwreck]]s caused by rocks offshore in the fog."
+    },
+    "intermediate_bridges": [
+      {
+        "date": "2007-10-25",
+        "source": "English Wikipedia (Skeleton Coast wording expansion)",
+        "url": "https://en.wikipedia.org/w/index.php?diff=167048384&oldid=167047925",
+        "verbatim_quote": "The coast is named for the bleached whale and seal bones which covered the shore when the [[whaling]] industry was still active, as well as the skeletal [[shipwreck]]s caused by rocks offshore in the fog.",
+        "note": "Unsourced expansion adding 'and seal bones' to the September 18, 2007 whalebone etymology."
+      },
+      {
+        "date": "2013-12-03",
+        "source": "Amusing Planet (Wayback capture three days after publication)",
+        "url": "https://web.archive.org/web/20131203061614/http://www.amusingplanet.com:80/2013/11/the-shipwrecks-of-skeleton-coast-namibia.html",
+        "verbatim_quote": "The name came from the bones that lined the beaches from whaling operations and seal hunts, but more than a few of the skeletons were human. ... Source: Namibian.org, Wikipedia",
+        "note": "Earliest archived snapshot confirming both the whaling-and-seal-hunts naming passage, 40 consecutive words from Wikipedia's opening geography sentence, and the direct hyperlink to en.wikipedia.org/wiki/Skeleton_Coast."
+      }
+    ],
+    "t1_minus_1d_snapshot": {
+      "revid": 581556886,
+      "timestamp": "2013-11-14T00:27:12Z",
+      "had_citation_needed_tag": true,
+      "unsourced": true,
+      "verbatim_clause": "The area's name derives from the whale and seal bones that once littered the shore from the [[whaling]] industry, although in modern times the coast harbours the skeletal remains of the [[shipwreck]]s caught by offshore rocks and fog.{{cn|date=August 2013}}"
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2013-11-30",
+      "verified_true_pub_date_iso": "2013-11-30",
+      "url": "https://www.amusingplanet.com/2013/11/the-shipwrecks-of-skeleton-coast-namibia.html",
+      "title": "The Shipwrecks of Skeleton Coast, Namibia",
+      "publisher_or_work": "Amusing Planet",
+      "verbatim_echo_quote": "The Skeleton Coast is the northern part of the Atlantic Ocean coast of Namibia and south of Angola from the Kunene River south to the Swakop River, although the name is sometimes used to describe the entire Namib Desert coast. ... The name came from the bones that lined the beaches from whaling operations and seal hunts, but more than a few of the skeletons were human. ... Source: Namibian.org, Wikipedia",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 739399633,
+      "parentid": 702623125,
+      "timestamp": "2016-09-14T13:15:00Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=739399633&oldid=702623125",
+      "edit_comment": "/* Etymology */ Add ref to fog",
+      "cleared_citation_needed_tag": true,
+      "secondary_propagation_note": "Replaced {{cn|date=August 2013}} on the single Etymology sentence with Amusing Planet's November 30, 2013 post. Both the cited Etymology sentence and an infobox summary ('Named for whale and seal bones that used to litter the coast, partly due to whaling, and for the thousands of shipwrecks') remain live in revision 1391775982 (December 15, 2026), and official Namibia Tourism Board and safari brochures now repeat Wikipedia's sentence word for word."
+    },
+    "lag_years_t0_to_t1": 6.2,
+    "launder_delay_days_t1_to_t2": 1019,
+    "t3_remediation": null
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CERTIFIED_CITOGENESIS",
+  "red_team_audit": {
+    "review_id": "RT-W37-01",
+    "auditor_role": "Independent Blind Red-Team Auditor A",
+    "reviewed_at": "2027-01-01T11:38:00Z",
+    "pre_t0_prior_art_found": false,
+    "earliest_prior_art_date": null,
+    "prior_art_citations": [
+      {
+        "date": "1979",
+        "title": "Sam Davis, 'The Naming of Skeleton Coast', SWA Jaarboek (South West Africa Annual), 1979 (quoted in Padlangs Namibia, 'What's in a name? – The Skeleton Coast', January 29, 2024)",
+        "url": "https://padlangsnamibia.com/padlangs-namibia/whats-in-a-name-the-skeleton-coast",
+        "note": "Primary memoir by Windhoek Reuters/Cape Argus correspondent Sam Davis documenting that he coined 'Skeleton Coast' in August 1933 during the search for missing Swiss aviator Carl Nauer ('that one day his bones would be found, for this was Skeleton Coast, the graveyard of ships and men')."
+      },
+      {
+        "date": "1944",
+        "title": "John Henry Marsh, Skeleton Coast (Hodder & Stoughton, 1944; Namibia Scientific Society / Kuiseb Publishers author archive)",
+        "url": "https://www.namscience.com/kuiseb-publishers/authors/john-marsh",
+        "note": "Maritime journalist John Henry Marsh popularized 'Skeleton Coast' internationally as the title of his 1944 book chronicling the November 1942 wreck and rescue of the Blue Star liner Dunedin Star."
+      },
+      {
+        "date": "2024",
+        "title": "Encyclopaedia Britannica, 'Why is Namibia's coastline called the Skeleton Coast?'",
+        "url": "https://www.britannica.com/place/Why-is-Namibias-coastline-called-the-Skeleton-Coast",
+        "note": "Attributes the name to treacherous offshore reefs and shoals wrecking vessels along the desert shore, without attributing the toponym to whaling or seal bones."
+      }
+    ],
+    "summary": "Pre-September 2007 historical records attribute the name 'Skeleton Coast' to Windhoek journalist Sam Davis—who coined the phrase in August 1933 while filing Reuters and Cape Argus dispatches on missing Swiss pilot Carl Nauer ('the graveyard of ships and men')—and to John Henry Marsh's 1944 book on the Dunedin Star shipwreck. No pre-2007 primary or secondary source was found attributing the toponym to whale and seal bones from the whaling industry. Wikipedia itself stated until September 6, 2007 (revid 156020731) that the coast was named for shipwrecks and 'the skeletons of those who died in the remote desert.' Two unsourced edits on September 18, 2007 (revid 158719849) and October 25, 2007 (revid 167048384) rewrote that origin into 'bleached whale and seal bones' from the whaling industry. Amusing Planet published 'The Shipwrecks of Skeleton Coast, Namibia' on November 30, 2013 (archived December 3, 2013), reproducing 40 consecutive words from Wikipedia's lead, ~100 words of Wikipedia's Benguela Current and San/Portuguese nickname prose, the whaling-and-seal-hunts naming claim, and a direct HTML hyperlink to en.wikipedia.org/wiki/Skeleton_Coast. On September 14, 2016 (revid 739399633), Wikipedia cited Amusing Planet to clear {{cn|date=August 2013}} on that same sentence."
+  },
+  "sha256_fingerprint": "bb4cba8ef03336573defd7bfea28964ecf742386c9d854a4fbff2053dd7f75c1"
+}

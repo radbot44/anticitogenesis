@@ -1,0 +1,68 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "When an editor expanded Wikipedia’s stub on Mud Island, Memphis on August 18, 2006, the new paragraph began with a geographic quirk: “Mud Island is not actually an island but a small peninsula.” It went on to describe the park’s hydraulic scale model of the lower Mississippi River from Cairo, Illinois to New Orleans, ending with an uncited line about river towns and historical markers.",
+      "links": [
+        {
+          "phrase": "August 18, 2006",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Eight months later, an April 12, 2007 copyedit recast that closing thought in the passive voice and set it on a line of its own: “Major cities and small towns located on the river are marked in the scale model, and markers explain history and facts about the river.” Although a 2009 guidebook citation later arrived on a neighboring sentence about bike trails and pedal boats, those twenty-four words still lacked a source in the April 22, 2013 snapshot.",
+      "links": [
+        {
+          "phrase": "April 12, 2007 copyedit",
+          "step": "bridge-0"
+        },
+        {
+          "phrase": "April 22, 2013 snapshot",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "One sentence, character for character",
+      "text": "On May 22, 2013, Kaushik Patowary published “Scale Model of the Mississippi River on Mud Island” on Amusing Planet. Alongside measurements from travel guides—a scale of thirty inches to a mile across 2,000 feet of riverfront cement—the post opened with “Mud Island is not actually an island, it is a small peninsula” and reproduced Wikipedia’s twenty-four-word sentence without altering a single character.",
+      "links": [
+        {
+          "phrase": "Amusing Planet",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "The credit line at the bottom of the page read “Sources: Wikipedia, Roadside America, Moon Travel Guides, USAToday,” with Wikipedia hyperlinked directly to the Mud Island, Memphis article. Both the exact twenty-four-word sentence and the embedded Wikipedia link are preserved in the June 8, 2013 Wayback capture, saved seventeen days after publication.",
+      "links": [
+        {
+          "phrase": "June 8, 2013 Wayback capture",
+          "step": "bridge-1"
+        }
+      ]
+    },
+    {
+      "text": "Nearly eight years later, on February 19, 2021, an edit replaced the older uncited sentence on Wikipedia with three sentences citing Amusing Planet, concluding: “The model is 2,000 feet long and includes plaques with details about the river’s history throughout.” In the September 14, 2026 revision, that citation remains attached to the cement model and its historical plaques.",
+      "links": [
+        {
+          "phrase": "February 19, 2021",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "heading": "Real concrete, echoing prose",
+      "text": "Unlike a fabricated origin story, the park attraction itself is well documented. Opened in July 1982 along the Memphis riverfront from U.S. Army Corps of Engineers hydrographic charts, the concrete Riverwalk spans roughly 2,000 feet across 1,746 cast sections and features inlaid city street maps and freestanding interpretive plaques, as recorded by the Center for Land Use Interpretation in its Winter 2012 newsletter.",
+      "links": [
+        {
+          "phrase": "Center for Land Use Interpretation",
+          "reference": "the Center for Land Use Interpretation's Winter 2012 report"
+        }
+      ]
+    },
+    {
+      "text": "Those physical records and the co-listed travel guides keep this case firmly in circular-echo territory rather than invention: the plaques and the 2,000-foot span are real, yet Wikipedia now cites a blog post whose footer links back to Wikipedia and whose text reproduces the encyclopedia’s own uncited twenty-four-word sentence."
+    }
+  ]
+}

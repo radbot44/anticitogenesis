@@ -1,0 +1,29 @@
+{
+  "clue": "Amusing Planet's November 30, 2013 footer credits 'Source: Namibian.org, Wikipedia' with an embedded hyperlink to en.wikipedia.org/wiki/Skeleton_Coast, where the whaling-and-seal-bones etymology sat tagged citation-needed sixteen days earlier.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Schiffswrack_Zeila,_Namibia_2014.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Schiffswrack_Zeila%2C_Namibia_2014.jpg",
+      "description": "Photograph of the stranded fishing trawler Zeila in the Atlantic surf south of Henties Bay on Namibia's Skeleton Coast, taken in 2014 (4928x3264 JPEG).",
+      "credit": "Olga Ernst / Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "relevance": "Illustrates the shipwreck hulls along the fog-bound Namibian surf currently paired with the Etymology section on Wikipedia."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Costa_Esqueletos_%282006%29_23.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Costa_Esqueletos_%282006%29_23.jpg",
+      "description": "Close-up photograph of bleached bones lying on dark desert sand between Torra Bay and Terrace Bay in Skeleton Coast National Park, Namibia, taken in 2006 (1025x678 JPEG).",
+      "credit": "LBM1948 / Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "relevance": "Documents physical animal bones scattered on the park's beaches, which inspired later tourist imagery even though Sam Davis coined the name in 1933 for 'the graveyard of ships and men.'"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Seals_on_the_Skeleton_Coast_%285832914651%29.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Seals_on_the_Skeleton_Coast_%285832914651%29.jpg",
+      "description": "Cape fur seals resting on coastal rocks along Namibia's Skeleton Coast, photographed June 12, 2011 (1632x1088 JPEG).",
+      "credit": "Katie Hunt / Wikimedia Commons",
+      "rights": "CC BY 2.0",
+      "relevance": "Shows the Cape fur seal colonies inhabiting the Skeleton Coast shoreline referenced in the October 2007 Wikipedia expansion."
+    }
+  ]
+}

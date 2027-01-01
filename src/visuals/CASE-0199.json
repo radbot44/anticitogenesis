@@ -1,0 +1,29 @@
+{
+  "clue": "Amusing Planet's May 22, 2013 post reproduces Wikipedia's 24-word sentence on city maps and historical markers character for character and links directly to en.wikipedia.org/wiki/Mud_Island,_Memphis in its Sources line.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mud_Island_Riverwalk.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mud_Island_Riverwalk.jpg",
+      "description": "Photograph of the carved concrete hydraulic scale model of the lower Mississippi River (the Riverwalk) at Mud Island River Park in Memphis, with angled historical plaques beside the channel and the Hernando de Soto Bridge behind (4032x3024 JPEG).",
+      "credit": "AlexisRosendahl / Wikimedia Commons",
+      "rights": "CC BY-SA 4.0",
+      "relevance": "Shows both the contoured cement Riverwalk channel and the physical interpretive plaques described in the circular sentence."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mud_island_river_park.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mud_island_river_park.jpg",
+      "description": "Elevated view of the inlaid stone street-grid map of Memphis alongside the flowing Riverwalk scale model and freestanding historical marker stanchions at Mud Island River Park, taken in 2006 (1024x768 JPEG).",
+      "credit": "Thomas R. Machnitzki / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Directly depicts how major cities are marked in the scale model beside the T-post historical markers described in the August 2006 edit."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mississippi_River_Park_and_Museum_Memphis_TN_Bridges.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mississippi_River_Park_and_Museum_Memphis_TN_Bridges.jpg",
+      "description": "Close-up of miniature steel highway and rail bridges spanning the stepped concrete Mississippi River channel beside the engraved Memphis street grid at Mud Island River Park (1024x768 JPEG).",
+      "credit": "Thomas R. Machnitzki / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Illustrates the concrete topographic contours, steel bridge models, and inlaid river markers along the Memphis section of the Riverwalk."
+    }
+  ]
+}
