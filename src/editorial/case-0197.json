@@ -1,11 +1,12 @@
 {
   "CASE-0197": {
-    "headline": "A hyperlink back to Nelson Algren became his biography’s footnote",
-    "teaser": "Open Culture linked directly to Wikipedia while introducing Algren’s 1975 move to Paterson. Ninety-six days later, Wikipedia cited it for belongings and apartment details it left out.",
+    "headline": "What did Nelson Algren leave behind in Chicago?",
+    "teaser": "Algren told Studs Terkel about selling his belongings. The source Wikipedia cited for the sale and a Paterson apartment mentions neither.",
     "subject": "People",
     "pattern": "Attribution",
     "collections": [
       "Public figures"
-    ]
+    ],
+    "suggestFeature": false
   }
 }

@@ -50,7 +50,7 @@
       "diff_url": "https://en.wikipedia.org/w/index.php?diff=907758802&oldid=897333762",
       "edit_comment": "Refs",
       "cleared_citation_needed_tag": true,
-      "secondary_propagation_note": "Replaced the February 2011 citation-needed tag with the April 7, 2018 DailyArt Magazine article. A subsequent November 16, 2023 CMS revision on DailyArt Magazine retitled the piece 'Salvador Dalí and His Burning Giraffes' and fixed 'Both humanures' to 'Both humans' while keeping the 21-word Wikipedia-specific quotation and its double period intact; the footnote remains sole citation on the quote at audited HEAD revision 1384193706."
+      "secondary_propagation_note": "Replaced the February 2011 citation-needed tag with the April 7, 2018 DailyArt Magazine article. A subsequent November 16, 2023 CMS revision on DailyArt Magazine retitled the piece 'Salvador Dalí and His Burning Giraffes' and fixed 'Both humanures' to 'Both humans' while keeping the 24-word Wikipedia-specific quotation and the magazine’s extra period intact; the footnote remains sole citation on the quote at audited HEAD revision 1384193706."
     },
     "lag_years_t0_to_t1": 8.82,
     "launder_delay_days_t1_to_t2": 474,
@@ -84,7 +84,7 @@
         "note": "Independent French scholarly printing of Dalí's comment on his drawer-sculpted Venuses ('des espèces d'allégories destinées à illustrer une certaine complaisance, à flairer les innombrables odeurs narcissiques qui émanent de chacun de nos tiroirs')."
       }
     ],
-    "summary": "Dalí's underlying remark on drawer-figures existed in French before 2009 ('des espèces d'allégories destinées à illustrer une certaine complaisance à flairer les innombrables odeurs narcissiques qui émanent de chacun de nos tiroirs'), normally rendered in English exhibitions as 'kinds of allegories destined to illustrate a certain complacency, to smell the innumerable narcissistic odors emanating from each one of our drawers.' Revision 295533588 (June 10, 2009) introduced an uncited English version turning 'complaisance' into 'insight' and 'flairer' into 'to follow.' The October 17, 2019 Wayback capture of DailyArt Magazine's April 7, 2018 article preserves both that exact 21-word English phrasing and English Wikipedia's 2013–2020 non-word 'Both humanures,' establishing transmission from Wikipedia before revision 907758802 (July 25, 2019) cited DailyArt Magazine back to clear the February 2011 citation-needed tag."
+    "summary": "Dalí's underlying remark on drawer-figures existed in French before 2009 ('des espèces d'allégories destinées à illustrer une certaine complaisance à flairer les innombrables odeurs narcissiques qui émanent de chacun de nos tiroirs'), normally rendered in English exhibitions as 'kinds of allegories destined to illustrate a certain complacency, to smell the innumerable narcissistic odors emanating from each one of our drawers.' Revision 295533588 (June 10, 2009) introduced an uncited English version turning 'complaisance' into 'insight' and 'flairer' into 'to follow.' The October 17, 2019 Wayback capture of DailyArt Magazine's April 7, 2018 article preserves both that exact 24-word English phrasing and English Wikipedia's 2013–2020 non-word 'Both humanures,' establishing transmission from Wikipedia before revision 907758802 (July 25, 2019) cited DailyArt Magazine back to clear the February 2011 citation-needed tag."
   },
-  "sha256_fingerprint": "85246d0176c81a1d73524281fa8cdafa2ec56fbd058efc455da07a86086f26b3"
+  "sha256_fingerprint": "dbe35b5f355d2127ff82dad36cd93db694b4a505ec24b60536b4a517e0e26579"
 }

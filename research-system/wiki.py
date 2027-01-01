@@ -184,19 +184,42 @@ CN = re.compile(r"\{\{\s*(?:citation[ _]+needed|cn|fact)\s*(?:\||\})", re.I)
 URL = re.compile(r"(?:https?:)?//[^\s|{}\[\]<>\"']+", re.I)
 
 
+def measurement_text(text):
+    """Expose the source value of simple MediaWiki measurements without expanding untrusted templates."""
+    code = mwparserfromhell.parse(text)
+    for template in code.filter_templates(recursive=False):
+        if not any(template.name.matches(name) for name in ("convert", "cvt")):
+            continue
+        if template.has(1) and template.has(2):
+            value, unit = (str(template.get(i).value).strip() for i in (1, 2))
+            if re.fullmatch(r"[+-]?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?", value) and re.fullmatch(r"[A-Za-z°/²³]+", unit):
+                code.replace(template, f"{value} {unit}")
+    return re.sub(r"(?<=\d),(?=\d{3}\b)", "", code.strip_code())
+
+
+def continues_claim(sentence, claim_words):
+    # A topic change, a bare pronoun or a shared date alone is insufficient.
+    if not re.match(r"^(?:this|that|these|those|it)\b", sentence):
+        return False
+    common = set("this that these those their after which about there before while with from were when also been into".split())
+    return len({w for w in sentence.split() if len(w) >= 4 and w in claim_words and w not in common}) >= 2
+
+
 def inspect_text(text, anchor, url, claim="", *, monitoring=False):
-    """Only an inline reference attached to the target sentence counts.
+    """Origin checks require a same-sentence reference. Monitoring also recognizes
+    a tightly linked continuation in the same paragraph.
     A target elsewhere, conflicting definitions and uncertain markup stay open.
     """
     target = canonical(url) if url else None
     if monitoring and target and target[0] not in text.lower():
         return {"state": "ABSENT"}
-    anchor = normalize_plain(anchor)
+    anchor = normalize_plain(measurement_text(anchor) if monitoring else anchor)
     code = mwparserfromhell.parse(text)
     definitions_by_name = definitions(code)
     sourced = attached = tagged = cn = ambiguous = after_target = False
     claim_words = set(normalize_plain(claim).split()) - set(anchor.split())
     context = ""
+    since_ref = ""
     # Top-level nodes exclude reference lists, comments, templates and nowiki.
     for node in code.nodes:
         if str(getattr(node, "tag", "")).lower() != "ref":
@@ -204,8 +227,10 @@ def inspect_text(text, anchor, url, claim="", *, monitoring=False):
                 tagged |= bool(FLAG.match(str(node).lstrip()))
                 after_target = False
             context = (context + str(node))[-1600:]
+            since_ref = (since_ref + str(node))[-1600:]
             continue
         after_target = False
+        span, since_ref = since_ref.split("\n")[-1], ""
         key = ref_key(node)
         body = definitions_by_name.get(key) if key[1] else str(node.contents)
         matched_url = bool(body and target and any(canonical(u) == target for u in URL.findall(body)))
@@ -213,9 +238,15 @@ def inspect_text(text, anchor, url, claim="", *, monitoring=False):
             continue
         # Strip wiki links before splitting sentences so initials inside links
         # do not break the attachment. Keep the final sentence's punctuation.
-        local = mwparserfromhell.parse(context.split("\n")[-1]).strip_code()
-        sentence = re.split(r"(?<=[!?])\s+|(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bMrs\.)(?<!\bDr\.)(?<=\.)\s+(?=[A-Z0-9])", local.strip())[-1]
+        paragraph = context.split("\n")[-1]
+        local = measurement_text(paragraph) if monitoring else mwparserfromhell.parse(paragraph).strip_code()
+        boundary = r"(?<=[!?])\s+|(?<!\b[A-Z]\.)(?<!\bMr\.)(?<!\bMrs\.)(?<!\bDr\.)(?<=\.)\s+(?=[A-Z0-9])"
+        sentence = re.split(boundary, local.strip())[-1]
         words = " ".join(re.findall(r"\w+", sentence.casefold()))
+        if monitoring and len(anchor.split()) >= 3 and continues_claim(words, claim_words):
+            parts = re.split(boundary, measurement_text(span).strip())
+            if len(parts) >= 2 and parts[-1] == sentence:
+                words = " ".join(re.findall(r"\w+", parts[-2].casefold())) + " " + words
         if not anchor or " " + anchor + " " not in " " + words + " ":
             continue
         sourced = True

@@ -44,6 +44,10 @@ export function editorial(root, ids) {
 
 // Selection is editorial. Bind each slot to the finding the editor saw.
 const selections = new Map([
+  ['CASE-0192','CERTIFIED_CITOGENESIS'],
+  ['CASE-0193','CIRCULAR_TEXTUAL_ECHO'],
+  ['CASE-0194','CIRCULAR_TEXTUAL_ECHO'],
+  ['CASE-0198','CERTIFIED_CITOGENESIS'],
   ...['CASE-0003','CASE-0075','CASE-0019','CASE-0072','CASE-0090',
       'CASE-0094','CASE-0032','CASE-0146','CASE-0182','CASE-0114','CASE-0184',
       'CASE-0187'].map(id=>[id,'CERTIFIED_CITOGENESIS']),

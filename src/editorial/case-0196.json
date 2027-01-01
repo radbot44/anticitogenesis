@@ -1,8 +1,9 @@
 {
   "CASE-0196": {
-    "headline": "‘Laz Paz,’ ‘seat of Justice,’ and a blog that credited Wikipedia",
-    "teaser": "Amusing Planet transparently listed Wikipedia as a source in 2012 while echoing La Paz’s lead—typo included. Four years later, the blog post became a footnote on that same line.",
+    "headline": "How La Paz got a second opinion on its altitude",
+    "teaser": "Amusing Planet put the city roughly 3,650 metres above sea level and credited Wikipedia. Four years later, Wikipedia cited the blog for the same figure.",
     "subject": "Places",
-    "pattern": "Wording"
+    "pattern": "Wording",
+    "suggestFeature": false
   }
 }

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0199",
+  "copy": {
+    "authentic": true,
+    "alt": "The Riverwalk model in Memphis with a paper label reading “24 words” and a looping arrow.",
+    "caption": "The model Mississippi at Mud Island. Amusing Planet reproduced an entire sentence about the maps and markers along this walk.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=551706078"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2013/05/scale-model-of-mississippi-river-on-mud.html"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1007625712&oldid=1006476733"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mud_island_river_park.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mud_island_river_park.jpg",
+        "credit": "Thomas R. Machnitzki / Wikimedia Commons",
+        "rights": "CC BY-SA 3.0 · cropped and adapted for this montage under the same license",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "originals": {
+    "s1.jpg": "b972c7cce9421b9e1bf2ce98651fa89774ce9c5253ff515108dfd60666194bbd"
+  },
+  "outputs": {
+    "small": "a476d579855206629a1ab6b0d822f8448b40eafa6c5b4b0ed967c22cb3523c7f",
+    "card": "4aea0a5b286386938d99b345be28e8a51cc82b0a7a7d2ea3da309436bf456697",
+    "large": "578c8be6a8673874988296dc1682006625455d90b884eb841410ee56d69e1c91"
+  }
+}

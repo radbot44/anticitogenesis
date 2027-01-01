@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0192",
+  "copy": {
+    "authentic": true,
+    "alt": "A coral line connects The Times and The Hours over a satellite view of Addu Atoll and a Royal Navy ship.",
+    "caption": "Addu Atoll and HMS Loch Lomond give the setting for Afeef’s story. Discover Walks renamed The Times of London while rewriting his biography.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1083491993"
+      },
+      {
+        "label": "Discover Walks Blog",
+        "url": "https://www.discoverwalks.com/blog/maldives/top-10-remarkable-facts-about-abdullah-afeef/"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1134755838&oldid=1134754474"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Addu_Atoll_%28Landsat%29.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Addu_Atoll_%28Landsat%29.JPG",
+        "credit": "NASA / Wikimedia Commons",
+        "rights": "Public domain (NASA)",
+        "role": "subject"
+      },
+      {
+        "file": "s1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HMS_Loch_Lomond_1944_IWM_FL_14792.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HMS_Loch_Lomond_1944_IWM_FL_14792.jpg",
+        "credit": "Royal Navy official photographer / Imperial War Museums / Wikimedia Commons",
+        "rights": "Public domain (UK Crown copyright expired / IWM FL 14792)",
+        "role": "context"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "6cf7fcd553636ea8c1bae1002bfb30485eb7f8a9d2d98a007648f8a0683ab626",
+    "s1.jpg": "65a58e17ec8ae1afedbd71cdadae1dd8a5351e96202e695549292f7d30a90730"
+  },
+  "outputs": {
+    "small": "49432b0ce9b4596124aca980fea437ed0218c403d8b5e1a2ca99138be99b35a5",
+    "card": "d7d743dbbd2627b03da0ea2da0db6eeda46a45b7b89f85ae9250bbe03e490c1d",
+    "large": "eda9d5ddc22681ab140d369dca4ddf3ed6aa72bb51e78be108deb56aed94acdd"
+  }
+}

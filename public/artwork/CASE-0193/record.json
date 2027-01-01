@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0193",
+  "copy": {
+    "authentic": true,
+    "alt": "A portrait of Salvador Dalí beside a marked-up change from “Both human figures” to “Both humanures.”",
+    "caption": "Carl Van Vechten photographed Dalí in 1939. The broken word that accompanied an English rendering of his remarks appears in an archived edition of DailyArt Magazine.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=830902017"
+      },
+      {
+        "label": "DailyArt Magazine",
+        "url": "https://www.dailyartmagazine.com/salvador-dali-the-burning-giraffe/"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=907758802&oldid=897333762"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Salvador_Dalí_1939.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Salvador_Dal%C3%AD_1939.jpg",
+        "credit": "Carl Van Vechten / Library of Congress / Wikimedia Commons",
+        "rights": "Public domain (Library of Congress, Van Vechten Collection)",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "33daf2c4075f97778847e0bd76a32ba65c72b4c92d9d223e88a5280eb51cc841"
+  },
+  "outputs": {
+    "small": "c215917e5abefc54fbc1da2759fdde79937be6231682753535eb8fc8d177584b",
+    "card": "118b9abaa4f700e3773dee52a2b76921d75e19d23836943bf622c2618fddb9c7",
+    "large": "5fffa4cbea7f48c43c15c59278c7a983a636402bbcb303a591b98b8b28d59ce0"
+  }
+}

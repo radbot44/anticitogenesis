@@ -28,6 +28,27 @@ def rev(n, text):
 
 
 class Monitor(unittest.TestCase):
+    def test_measurements_and_adjacent_citations(self):
+        anchor = "elevation of roughly 3,650 m"
+        for template in ("cvt", "convert"):
+            text = "At an elevation of roughly {{" + template + "|3650|m|0}} above sea level."
+            refs = "<ref>https://elsewhere.example</ref>" + LINK
+            self.assertEqual(inspect_text(text + refs, anchor, URL, monitoring=True)["state"], "LIVE")
+            self.assertEqual(inspect_text(text + refs, anchor + "iles", URL, monitoring=True)["state"], "UNCERTAIN")
+            self.assertEqual(inspect_text(text.replace("3650", "3651") + refs, anchor, URL, monitoring=True)["state"], "UNCERTAIN")
+
+    def test_adjacent_sentence_requires_continuity_and_shared_detail(self):
+        first = 'The banner read "Hero to Zero in 9.79".'
+        second = 'This was directed at a runner after a doping test.'
+        def check(text):
+            return inspect_text(text + LINK, "Hero to Zero in 9.79", URL,
+                                "Hero to Zero in 9.79 after a doping test", monitoring=True)["state"]
+        self.assertEqual(check(first + " " + second), "LIVE")
+        for text in (first + "\n" + second, first + "<ref>Other</ref> " + second,
+                     first + " This was also reported elsewhere.", first + " A doping test occurred.",
+                     first + " Another sentence. " + second):
+            self.assertEqual(check(text), "UNCERTAIN")
+
     def test_url_and_attachment(self):
         self.assertEqual(inspect_text(LIVE, CLAIM, URL)["state"], "LIVE")
         self.assertNotEqual(canonical(URL), canonical(URL.replace("x=3", "x=5")))

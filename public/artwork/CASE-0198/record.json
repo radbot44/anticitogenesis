@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "caseId": "CASE-0198",
+  "copy": {
+    "authentic": true,
+    "alt": "The wreck of the Zeila beside bones on the Skeleton Coast, with the question “Whose bones?”",
+    "caption": "Bones photographed on Namibia’s coast and the wreck of the Zeila. Neither photograph identifies the source of the name. Wikipedia’s explanation changed twice in 2007.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=581556886"
+      },
+      {
+        "label": "Amusing Planet",
+        "url": "https://www.amusingplanet.com/2013/11/the-shipwrecks-of-skeleton-coast-namibia.html"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=739399633&oldid=702623125"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Schiffswrack_Zeila,_Namibia_2014.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Schiffswrack_Zeila%2C_Namibia_2014.jpg",
+        "credit": "Olga Ernst / Wikimedia Commons",
+        "rights": "CC BY-SA 4.0 · cropped and adapted for this montage under the same license",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "file": "s1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Costa_Esqueletos_%282006%29_23.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Costa_Esqueletos_%282006%29_23.jpg",
+        "credit": "LBM1948 / Wikimedia Commons",
+        "rights": "CC BY-SA 4.0 · cropped and adapted for this montage under the same license",
+        "role": "context",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "4a88d0c30aa6b8b5758a01d4e1b0e5fa0f55f1a5f92c4a84a817ef75550ddb44",
+    "s1.jpg": "8bb344efd25ed76fc99d64c6b71e4da438e822870ffb55e3bb92db5d66caa85c"
+  },
+  "outputs": {
+    "small": "7f0fdee55fbc017993ec1e1d8a8886cbcb8f83eca6fb56cb6fb338dcea1e0026",
+    "card": "e07900d84273bb1448ccbbf8c13fbbf0532407f6972517eac3f7a9615511af15",
+    "large": "65aac1cea51a3a4b532575309bda69ff2ef4cfbf0e19467c1306fa3935f8c2af"
+  }
+}

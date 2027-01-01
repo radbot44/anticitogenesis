@@ -49,7 +49,7 @@
       "publisher_or_work": "Kaushik Patowary, Amusing Planet",
       "verbatim_echo_quote": "Bolivia has two capitals - while the official capital of Bolivia is Sucre and it is the seat of Justice, La Paz has more government departments, hence the \"de facto\" capital of the country. At a elevation of roughly 3,650 m above sea level, Laz Paz is also the highest de facto capital city in the world.",
       "lexical_echo_level": "HIGH",
-      "lexical_echo_detail": "Explicit HTML footer attribution ('Sources: Wikipedia, Wikitravel') linking https://en.wikipedia.org/wiki/La_Paz, plus near-verbatim reproduction of Wikipedia's 'seat of Justice', 'more government departments', and 'elevation of roughly 3,650 m above sea level... highest de facto capital city in the world' clauses (with typo 'Laz Paz')."
+      "lexical_echo_detail": "Explicit HTML footer attribution ('Sources: Wikipedia, Wikitravel') linking https://en.wikipedia.org/wiki/La_Paz, plus near-verbatim reproduction of Wikipedia's 'seat of Justice', 'more government departments', and 'elevation of roughly 3,650 m above sea level... highest de facto capital city in the world' clauses. The blog introduces its own typo, 'Laz Paz'."
     },
     "t2_launder_attachment": {
       "revid": 734520675,
@@ -78,5 +78,5 @@
     ],
     "summary": "Underlying constitutional and geographic facts are accurate and predate 2006: Sucre is Bolivia's constitutional capital and seat of the Supreme Court, while La Paz sits at roughly 3,640–3,650 m as the world's highest administrative seat of government. Positive documentary transmission from English Wikipedia to Amusing Planet is established doubly: Amusing Planet's July 25, 2012 post explicitly links https://en.wikipedia.org/wiki/La_Paz under 'Sources: Wikipedia, Wikitravel', and side-by-side comparison against Wikitravel confirms that the 'seat of Justice', 'more government departments', 'elevation of roughly 3,650 m above sea level', and 'highest de facto capital city in the world' clauses originated in Wikipedia revisions 369470693 (2010-06-22) and 465163195 (2011-12-10) rather than Wikitravel."
   },
-  "sha256_fingerprint": "2c81300054ac1145872de5f282b99b4588637d9b7b719c640dfb66e2f4821f5b"
+  "sha256_fingerprint": "522f1222b92cc43b285c58aa8637578ef8c0b98ad5369aaa2c6b2ac51f451626"
 }

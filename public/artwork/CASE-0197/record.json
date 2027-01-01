@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0197",
+  "copy": {
+    "authentic": true,
+    "alt": "Nelson Algren and Paterson City Hall, with Chicago and Paterson joined by an arrow.",
+    "caption": "Algren in 1956 and Paterson City Hall. Open Culture described the move east. The sentence carrying the footnote goes further, adding a sale and an apartment.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=430915030"
+      },
+      {
+        "label": "Mike Springer, Open Culture",
+        "url": "https://www.openculture.com/2011/06/nelson_algren_the_exiled_king.html"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=448862883&oldid=448704992"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nelson_Algren_NYWTS.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Nelson_Algren_NYWTS.jpg",
+        "credit": "Walter Albertin, New York World-Telegram and the Sun / Library of Congress Prints and Photographs Division / Wikimedia Commons",
+        "rights": "Public domain (Library of Congress cph.3c17525; no copyright renewal)",
+        "role": "subject"
+      },
+      {
+        "file": "s2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Paterson_City_Hall_2008_jeh.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Paterson_City_Hall_2008_jeh.jpg",
+        "credit": "Jim.henderson / Wikimedia Commons",
+        "rights": "Public domain (CC0 / PD-self)",
+        "role": "context"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "a10592b40fadbee7ca9f4e557e55f9fbd70fc5d3b992267cd5b4bc3d4ae8f0b6",
+    "s2.jpg": "b5f64902504f3777575ec14d358d6b24d093ce4c271749966cd32119eeade779"
+  },
+  "outputs": {
+    "small": "fe5cdb2fbf6b872996ec080c80148c92ad79e7d8e83e5d498a5c92ae5dd16720",
+    "card": "ee91b3677f8e767eeef3e73c12adf465089e996332d0b19ab24cfbb52f01d42f",
+    "large": "93ae07da1b572af551e5fd8375ff7b533eefd789a77e80e1866af531edab3eb4"
+  }
+}

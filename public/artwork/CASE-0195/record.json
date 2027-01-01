@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "caseId": "CASE-0195",
+  "copy": {
+    "authentic": true,
+    "alt": "Reza Khan and a group portrait of the coup’s participants with two edit times six minutes apart.",
+    "caption": "A group portrait from 1921 and Reza Khan as war minister. On June 25, 2015, the coup article and his biography gained versions of the same account six minutes and 25 seconds apart. Times are UTC.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1103253852"
+      },
+      {
+        "label": "Discover Walks Blog",
+        "url": "https://www.discoverwalks.com/blog/iran/top-10-amazing-facts-about-reza-shah/"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1149281494&oldid=1146381705"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:YaranKudeta3Esfand1299.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/YaranKudeta3Esfand1299.jpg",
+        "credit": "Institute for Iranian Contemporary Historical Studies / Mashruteh Archive / Wikimedia Commons",
+        "rights": "Public domain (Iran, pre-1925 historical photograph)",
+        "role": "subject"
+      },
+      {
+        "file": "s1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RezaKhanWarMinister.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/RezaKhanWarMinister.jpg",
+        "credit": "Mashruteh Historical Archive / Wikimedia Commons",
+        "rights": "Public domain (Iran, pre-1925 photograph)",
+        "role": "context"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "41b7bc3330a35911e5184457ca7a2eccc689ea25dbb75b2ccf99a09977980375",
+    "s1.jpg": "f8408cefb71774826deb53bfcf64ef683bee62196c49a7bd840d4dc550bd75dd"
+  },
+  "outputs": {
+    "small": "58d1da0fb23ce2fdfe9b4c04463712ba372d048db56a61efcc6daeeaf3b667a6",
+    "card": "dc8ace01d3b4cf75683cf2abb3bc47599dd0b4d405544e313212f8c2c44abd39",
+    "large": "0317d345eb2a856ec12588736ba96cacd14989e369e03d24e2bda4107f849ea6"
+  }
+}

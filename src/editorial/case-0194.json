@@ -1,12 +1,13 @@
 {
   "CASE-0194": {
-    "headline": "The Olympic bedsheet quote that hopped from Ben Johnson to Mark Tewksbury",
-    "teaser": "An uncited 2012 line on Ben Johnson’s page placed a “Hero to Zero in 9.79” bedsheet in Mark Tewksbury’s window. In 2026, a Factinate listicle citing Wikipedia as Source [1] carried it to Tewksbury’s biography.",
+    "headline": "Who hung “Hero to Zero in 9.79” out the window?",
+    "teaser": "An uncited story on Ben Johnson’s Wikipedia page put a bedsheet in swimmer Mark Tewksbury’s window. Factinate called it a banner. When Wikipedia cited Factinate, the sheet was back.",
     "subject": "Sport",
     "pattern": "Attribution",
     "collections": [
       "Public figures"
     ],
-    "explanation": "The slogan “From hero to zero in 9.79 secs” predates Wikipedia in 1998 coverage of Ben Johnson’s Seoul disqualification, and digitized searches found no pre-October 2012 record tying an Olympic Village bedsheet to Mark Tewksbury (offline 1988 microfiche and Tewksbury’s 2006 print memoir were not fully searchable). Factinate’s May 2026 listicle cites Ben Johnson’s Wikipedia page as Source [1] before being cited on Tewksbury’s biography in July 2026."
+    "explanation": "The slogan “From hero to zero in 9.79 secs” predates Wikipedia in 1998 coverage of Ben Johnson’s Seoul disqualification, and digitized searches found no pre-October 2012 record tying an Olympic Village bedsheet to Mark Tewksbury (offline 1988 microfiche and Tewksbury’s 2006 print memoir were not fully searchable). Factinate’s May 2026 listicle cites Ben Johnson’s Wikipedia page as Source [1] before being cited on Tewksbury’s biography in July 2026.",
+    "suggestFeature": true
   }
 }

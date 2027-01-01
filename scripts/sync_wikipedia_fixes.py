@@ -23,7 +23,8 @@ def observe(client, case, head, previous, limit):
         return inspect_text(rev["text"], case["core_anchor"], tl["t1_external_source"]["url"],
                             case["claim_text"], monitoring=True)["state"]
 
-    if previous and previous["fingerprint"] == fingerprint and previous["head"] == result["head"]:
+    if (previous and previous["fingerprint"] == fingerprint and previous["head"] == result["head"]
+            and (previous.get("review_note") or previous["state"] != "UNCERTAIN")):
         return previous
     if attachment is None:
         result["state"] = "NO_RETURN"

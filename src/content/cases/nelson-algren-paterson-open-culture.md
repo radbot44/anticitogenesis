@@ -1,14 +1,14 @@
 ---
-title: "Nelson Algren's 1975 exit to Paterson and the Open Culture hyperlink loop"
+title: "What Open Culture documented about Nelson Algren’s move to Paterson"
 subtitle: "How a blog post linking back to Algren's Wikipedia biography became the sole footnote for details the post never mentioned"
 caseId: "CASE-0197"
 citoId: "CITO-10500"
 ledgerSlug: "nelson-algren-paterson-open-culture"
 wikipediaArticle: "Nelson Algren"
-verdict: "CIRCULAR_TEXTUAL_ECHO"
+verdict: "TRAP_F_PARTIAL_OR_DRIFTED_REF"
 pubDate: "2026-12-31"
 author: "Anticitogenesis Forensic Pipeline (Wave 36)"
-summary: "An uncited March 25, 2007 edit to Nelson Algren stated that in 1975 Algren went to Paterson, New Jersey on a magazine assignment covering Rubin 'Hurricane' Carter, decided to stay, sold off most of his belongings, and moved into a Paterson apartment. On June 3, 2011, Open Culture hyperlinked en.wikipedia.org/wiki/Nelson_Algren directly inside its opening paraphrase of that move, and on September 7, 2011 Wikipedia cited Open Culture back as the sole footnote for the entire 2007 paragraph—including apartment and belongings details Open Culture never mentioned."
+summary: "On September 7, 2011, Wikipedia cited a June 3 Open Culture post for a sentence about Nelson Algren selling most of his belongings and moving into an apartment in Paterson. The post mentions the move and links to Wikipedia, but omits both details. Algren described a household sale in a 1977 interview."
 ---
 
 ## An uncited 2007 paragraph on Algren's departure from Chicago
@@ -32,4 +32,8 @@ On June 3, 2011, Mike Springer published [Open Culture's June 3, 2011 video post
 
 > In 1975 Nelson Algren left Chicago for good. The famed writer had gone to Paterson, New Jersey on a magazine assignment to cover the Rubin “Hurricane” Carter murder case and decided to stay.
 
-Ninety-six days later, [the September 7, 2011 citation edit](https://en.wikipedia.org/w/index.php?diff=448862883&oldid=448704992) attached Springer's *Open Culture* post at the end of `"In the summer of 1975, Algren sold off most of his belongings, left Chicago, and moved into an apartment in Paterson."` Because *Open Culture* hyperlinked `en.wikipedia.org/wiki/Nelson_Algren` for its opening biographical framing and never mentioned selling off belongings or renting a Paterson apartment, the footnote both closed an attribution round-trip and overstated what the external post covered—an arrangement still live in [the December 21, 2026 revision of Nelson Algren](https://en.wikipedia.org/w/index.php?oldid=1392653922).
+Ninety-six days later, [the September 7, 2011 citation edit](https://en.wikipedia.org/w/index.php?diff=448862883&oldid=448704992) attached Springer's *Open Culture* post at the end of `"In the summer of 1975, Algren sold off most of his belongings, left Chicago, and moved into an apartment in Paterson."` The citation was still there in [the December 21, 2026 revision of Nelson Algren](https://en.wikipedia.org/w/index.php?oldid=1392653922).
+
+## What the footnote covers
+
+Open Culture links to both biographies and covers the move to Paterson. The shared facts appear in earlier reporting, and the links alone do not establish that the post borrowed Wikipedia’s wording. Neither the sale nor the apartment appears in the post. Algren’s account of a household sale gives us a better source for that part of the sentence. It does not tell us what proportion of his belongings he sold.

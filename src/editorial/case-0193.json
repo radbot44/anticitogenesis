@@ -1,10 +1,10 @@
 {
   "CASE-0193": {
-    "headline": "How 'Both humanures' exposed a Salvador Dalí quote loop",
-    "teaser": "A 2009 Wikipedia edit turned Dalí’s French remark about drawers into unusual English. DailyArt Magazine echoed that phrasing—and a seven-year Wikipedia typo—before clearing an eight-year tag.",
+    "headline": "The missing letters that gave away a Dalí quotation",
+    "teaser": "Two human figures became “Both humanures” on Wikipedia. The same slip turned up beside a peculiar English translation in the magazine later cited for Dalí’s words.",
     "subject": "Culture",
     "pattern": "Translation",
     "suggestFeature": true,
-    "explanation": "Dalí’s underlying French remark on drawer-figures predates Wikipedia, appearing in a 2006 French essay and later scholarly printings tied to Descharnes and Néret’s Taschen monograph. What originated on Wikipedia in June 2009 is the non-standard 21-word English rendering turning complaisance into “insight” and flairer into “to follow.” DailyArt Magazine’s April 2018 version kept both that quote and Wikipedia’s 2013–2020 “Both humanures” typo; a 2023 update fixed only the typo."
+    "explanation": "Dalí’s underlying French remark on drawer-figures predates Wikipedia, appearing in a 2006 French essay and later scholarly printings tied to Descharnes and Néret’s Taschen monograph. What originated on Wikipedia in June 2009 is the non-standard 24-word English rendering turning complaisance into “insight” and flairer into “to follow.” DailyArt Magazine’s April 2018 version kept both that quote and Wikipedia’s 2013–2020 “Both humanures” typo; a 2023 update fixed only the typo."
   }
 }

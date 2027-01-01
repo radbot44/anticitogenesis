@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "caseId": "CASE-0194",
+  "copy": {
+    "authentic": true,
+    "alt": "A clipped paper slogan, “Hero to Zero in 9.79,” against fireworks above the 1988 Seoul Olympics.",
+    "caption": "The closing ceremony in Seoul. The slogan predates Wikipedia. Its association with a sheet in Mark Tewksbury’s window is the part that needs a source.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1347375497"
+      },
+      {
+        "label": "Factinate",
+        "url": "https://www.factinate.com/people/facts-ben-johnson"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=1367001596&oldid=1363247991"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fireworks_at_the_closing_ceremonies_of_the_1988_Summer_Games.JPEG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Fireworks_at_the_closing_ceremonies_of_the_1988_Summer_Games.JPEG",
+        "credit": "Steve McGill / U.S. Armed Forces / Wikimedia Commons",
+        "rights": "Public domain (U.S. federal government military work)",
+        "role": "subject"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "99472db2fcbfb62d48a7d765b554bf2ebef3bb565758ecce9340cd99eba9e446"
+  },
+  "outputs": {
+    "small": "94ad547e6802fe43404d2c86140b00031b58c2c88e27b878eea8bce703b51830",
+    "card": "f3ba215ce9dba0283cbd06eb8b7d003ff9a87575e943487457fd70b443d265a7",
+    "large": "2d655cd3c4230b1c2e3a17d55c587cf3f6aceb63b81e1c8768b3ed5c3df5f1b3"
+  }
+}

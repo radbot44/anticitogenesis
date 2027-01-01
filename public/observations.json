@@ -2207,7 +2207,7 @@
       "state": "LIVE"
     },
     "CASE-0193": {
-      "fingerprint": "85246d0176c81a1d73524281fa8cdafa2ec56fbd058efc455da07a86086f26b3",
+      "fingerprint": "dbe35b5f355d2127ff82dad36cd93db694b4a505ec24b60536b4a517e0e26579",
       "head": {
         "revid": 1384193706,
         "parentid": 1361442146,
@@ -2222,7 +2222,7 @@
         "parentid": 1363247991,
         "timestamp": "2026-07-31T09:42:57Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE"
     },
     "CASE-0195": {
       "fingerprint": "1b7a1367a8772e9dfd9057fc2491dca76e01e56e11ff9dc7ee6b054edca6d4c9",
@@ -2234,16 +2234,16 @@
       "state": "LIVE"
     },
     "CASE-0196": {
-      "fingerprint": "2c81300054ac1145872de5f282b99b4588637d9b7b719c640dfb66e2f4821f5b",
+      "fingerprint": "522f1222b92cc43b285c58aa8637578ef8c0b98ad5369aaa2c6b2ac51f451626",
       "head": {
         "revid": 1392891379,
         "parentid": 1392330539,
         "timestamp": "2026-12-22T20:47:59Z"
       },
-      "state": "UNCERTAIN"
+      "state": "LIVE"
     },
     "CASE-0197": {
-      "fingerprint": "11ec1df27ce957cd8fc6abbb8bbc8ebf63b457a399bc1b794b016e1cff544116",
+      "fingerprint": "29fa8b0c26e4e9cc6e88cb143a776ce86f29b21236c5098bc0ccdf97702e2cd2",
       "head": {
         "revid": 1392653922,
         "parentid": 1371377403,

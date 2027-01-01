@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "caseId": "CASE-0196",
+  "copy": {
+    "authentic": true,
+    "alt": "Illimani above La Paz, with a coral marker and a highlighted elevation of 3,650 metres.",
+    "caption": "The view from Miraflores in La Paz. The travel article repeated Wikipedia’s approximate elevation and linked back to the page.",
+    "evidence": [
+      {
+        "label": "Wikipedia before publication",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=503816312"
+      },
+      {
+        "label": "Kaushik Patowary, Amusing Planet",
+        "url": "http://www.amusingplanet.com/2012/07/the-incredible-mountain-city-of-la-paz.html"
+      },
+      {
+        "label": "The citation edit",
+        "url": "https://en.wikipedia.org/w/index.php?diff=734520675&oldid=734416795"
+      }
+    ],
+    "sources": [
+      {
+        "file": "s0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Centro_de_La_Paz_y_el_Illimani_al_fondo.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Centro_de_La_Paz_y_el_Illimani_al_fondo.jpg",
+        "credit": "Matteo Leoni / Flickr / Wikimedia Commons",
+        "rights": "CC BY 2.0 · cropped and adapted for this montage under the same license",
+        "role": "subject",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ]
+  },
+  "originals": {
+    "s0.jpg": "98ce9953e9fdec69e6979f5162c7d59b397ccad46a3a40992959020d51f51dfa"
+  },
+  "outputs": {
+    "small": "5c84507bdee58e89e656e9d75b3548fa72d8134849541407d12393da36af1856",
+    "card": "0305ec43c5a064e645b95f7d5f526e454755a258fd33fc4970e929bb67fc289e",
+    "large": "ad1d4b98ea26f44b1c1f5b0ae28c79d51d566a6a77aab422238976baa8393b62"
+  }
+}

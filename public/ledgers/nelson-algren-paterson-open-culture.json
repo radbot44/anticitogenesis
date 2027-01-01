@@ -32,8 +32,8 @@
       "title": "Nelson Algren, the Exiled King",
       "publisher_or_work": "Mike Springer, Open Culture",
       "verbatim_echo_quote": "In 1975 Nelson Algren left Chicago for good. The famed writer had gone to Paterson, New Jersey on a magazine assignment to cover the Rubin “Hurricane” Carter murder case and decided to stay.",
-      "lexical_echo_level": "MEDIUM",
-      "lexical_echo_detail": "Embeds explicit HTML links to http://en.wikipedia.org/wiki/Nelson_Algren and http://en.wikipedia.org/wiki/Rubin_Carter#Murders directly inside the opening two-sentence summary of Algren's 1975 move from Chicago to Paterson on a magazine assignment, while omitting Wikipedia's 'sold off most of his belongings' and 'apartment' details."
+      "lexical_echo_level": "LOW",
+      "lexical_echo_detail": "Open Culture links to both biographies and covers the move to Paterson. The shared facts appear in earlier reporting, and the links alone do not establish that the post borrowed Wikipedia’s wording. Neither the sale nor the apartment appears in the post."
     },
     "t2_launder_attachment": {
       "revid": 448862883,
@@ -49,7 +49,7 @@
     "t3_remediation": null
   },
   "verification_status": "independently_agent_reviewed",
-  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "verdict": "TRAP_F_PARTIAL_OR_DRIFTED_REF",
   "red_team_audit": {
     "review_id": "RT-W36-03",
     "auditor_role": "Independent Blind Red-Team Auditor 2",
@@ -60,7 +60,17 @@
       "Terkel, Studs; Algren, Nelson; Hogan, Fred (1977-06-23). 'Interviewing Nelson Algren and Fred Hogan.' WFMT Studs Terkel Radio Archive.",
       "Ohio State University Libraries, Rare Books and Manuscripts Library. 'Nelson Algren Collection (SPEC.CMS.60)' Finding Aid (recording Algren's subsequent Hackensack, New Jersey residence)."
     ],
-    "summary": "Primary audio from Algren's June 23, 1977 WFMT broadcast with Studs Terkel and investigator Fred Hogan confirms that Algren genuinely left Chicago and moved to Paterson, New Jersey in 1975 to work on a book about Rubin 'Hurricane' Carter (after Esquire rejected his spring 1974 35-page magazine draft for a $250 kill fee) before later moving to Hackensack, New Jersey when his Paterson landlady objected to anyone working on Carter's behalf. Because the core 1975 Chicago-to-Paterson move is historically authentic, the case is CIRCULAR_TEXTUAL_ECHO rather than CERTIFIED_CITOGENESIS. Positive documentary transmission is anchored by Open Culture's direct HTML hyperlinks to http://en.wikipedia.org/wiki/Nelson_Algren and http://en.wikipedia.org/wiki/Rubin_Carter#Murders inside the echoed opening summary, paired with partial-coverage citation bloat at T2 (Open Culture never mentions selling off belongings or moving into an apartment, and does not repeat T0's 'double murder' error for Carter's triple-murder conviction)."
+    "summary": "Primary audio from Algren's June 23, 1977 WFMT broadcast with Studs Terkel and investigator Fred Hogan confirms that Algren genuinely left Chicago and moved to Paterson, New Jersey in 1975 to work on a book about Rubin 'Hurricane' Carter (after Esquire rejected his spring 1974 35-page magazine draft for a $250 kill fee) before later moving to Hackensack, New Jersey when his Paterson landlady objected to anyone working on Carter's behalf. The original audit treated the hyperlinks to Wikipedia as evidence of a textual echo. The source covers the move but leaves out the apartment and the sale."
   },
-  "sha256_fingerprint": "11ec1df27ce957cd8fc6abbb8bbc8ebf63b457a399bc1b794b016e1cff544116"
+  "sha256_fingerprint": "29fa8b0c26e4e9cc6e88cb143a776ce86f29b21236c5098bc0ccdf97702e2cd2",
+  "review_history": [
+    {
+      "date": "2027-01-01",
+      "previous_verdict": "CIRCULAR_TEXTUAL_ECHO",
+      "findings": [
+        "Open Culture links to both biographies and covers the move to Paterson. The shared facts appear in earlier reporting, and the links alone do not establish that the post borrowed Wikipedia’s wording. Neither the sale nor the apartment appears in the post.",
+        "Algren described a household sale on WFMT in 1977. His account does not specify that he sold most of his belongings. The September 2011 citation covers only part of the sentence."
+      ]
+    }
+  ]
 }
