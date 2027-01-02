@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2027-01-01T15:22:31Z",
+  "checked_at": "2027-01-02T14:02:54Z",
   "cases": {
     "CASE-0001": {
       "fingerprint": "da06391f40ff42406796378e423e4a69014c2506a3ce7bd50c08a20d76678b5d",
@@ -56,17 +56,11 @@
     "CASE-0005": {
       "fingerprint": "d7525f7e223697f7111c2556156b94d75aed5e16cc52a65502deece624329ac4",
       "head": {
-        "revid": 1391900362,
-        "parentid": 1391539804,
-        "timestamp": "2026-12-16T16:00:01Z"
+        "revid": 1394467815,
+        "parentid": 1391900362,
+        "timestamp": "2027-01-02T01:29:27Z"
       },
-      "state": "FIXED",
-      "review_note": "The Tim Burton account and Den of Geek footnote were removed together.",
-      "removal": {
-        "revid": 1391539804,
-        "timestamp": "2026-12-14T22:18:59Z",
-        "parentid": 1381007833
-      },
+      "state": "UNCERTAIN",
       "events": [
         {
           "removed": {
@@ -149,17 +143,11 @@
     "CASE-0012": {
       "fingerprint": "deaf90ad36065f15c657bc6b9c95871e9254d17b613d6cfa6676bc6dba5c7828",
       "head": {
-        "revid": 1393563010,
-        "parentid": 1393080536,
-        "timestamp": "2026-12-27T18:00:43Z"
+        "revid": 1394425731,
+        "parentid": 1393563010,
+        "timestamp": "2027-01-01T20:24:04Z"
       },
-      "state": "FIXED",
-      "review_note": "The edit deletes the Mitch Buchannon casting anecdote and its reference.",
-      "removal": {
-        "revid": 1391539716,
-        "timestamp": "2026-12-14T22:17:59Z",
-        "parentid": 1389985357
-      },
+      "state": "UNCERTAIN",
       "events": [
         {
           "removed": {
@@ -216,9 +204,9 @@
     "CASE-0016": {
       "fingerprint": "11f33def1b6d42260fc080ac059b25c530a7f140020527cf5bd436c3951902d1",
       "head": {
-        "revid": 1392989386,
-        "parentid": 1390137522,
-        "timestamp": "2026-12-23T14:09:14Z"
+        "revid": 1394392925,
+        "parentid": 1392989386,
+        "timestamp": "2027-01-01T16:23:27Z"
       },
       "state": "LIVE"
     },
@@ -422,18 +410,18 @@
     "CASE-0029": {
       "fingerprint": "f60a39a29d068b8f8be0030279f08c76f14e6ee2596cd40c6e7d204a4df59bbc",
       "head": {
-        "revid": 1394079006,
-        "parentid": 1392774891,
-        "timestamp": "2026-12-30T15:54:34Z"
+        "revid": 1394498558,
+        "parentid": 1394498336,
+        "timestamp": "2027-01-02T05:45:37Z"
       },
       "state": "LIVE"
     },
     "CASE-0030": {
       "fingerprint": "04ef19ed2167fe7e008eb6ebf157571705d936696b1b04ba727b126e7168bade",
       "head": {
-        "revid": 1387936257,
-        "parentid": 1386224573,
-        "timestamp": "2026-11-26T02:25:25Z"
+        "revid": 1394530299,
+        "parentid": 1394530274,
+        "timestamp": "2027-01-02T12:15:40Z"
       },
       "state": "LIVE"
     },
@@ -647,9 +635,9 @@
     "CASE-0053": {
       "fingerprint": "8fc114f31de800425496948a871fb13daf73c65a60fea0eda687b22b3f8cffd4",
       "head": {
-        "revid": 1394130162,
-        "parentid": 1393914430,
-        "timestamp": "2026-12-30T23:13:49Z"
+        "revid": 1394396737,
+        "parentid": 1394130162,
+        "timestamp": "2027-01-01T16:59:55Z"
       },
       "state": "UNCERTAIN"
     },
@@ -1337,12 +1325,11 @@
     "CASE-0100": {
       "fingerprint": "0e0422209a0c3054abbec216712f0da68844fc8b9832cb9565bd9bb89cbb59aa",
       "head": {
-        "revid": 1362089578,
-        "parentid": 1360337982,
-        "timestamp": "2026-07-01T21:33:25Z"
+        "revid": 1394406408,
+        "parentid": 1362089578,
+        "timestamp": "2027-01-01T18:24:42Z"
       },
-      "state": "LIVE",
-      "review_note": "American Songwriter closes the two-sentence passage on New Weird America."
+      "state": "UNCERTAIN"
     },
     "CASE-0101": {
       "fingerprint": "c2680bf8a5051e74c32c6fcc8a793ab8973a67284fa48c7fa5a4057bc7f87594",
@@ -1565,9 +1552,9 @@
     "CASE-0123": {
       "fingerprint": "b3938d3bef6555effea907fe023e3897489708433fff61660a7416bfde3bd201",
       "head": {
-        "revid": 1374724270,
-        "parentid": 1374723678,
-        "timestamp": "2026-09-13T19:34:37Z"
+        "revid": 1394512192,
+        "parentid": 1374724270,
+        "timestamp": "2027-01-02T08:34:52Z"
       },
       "state": "LIVE"
     },
@@ -1802,9 +1789,9 @@
     "CASE-0149": {
       "fingerprint": "2d845f78ce7ea950479305cf2d8953a288da34308b9e503aae77514c00de82dc",
       "head": {
-        "revid": 1391690000,
-        "parentid": 1382368851,
-        "timestamp": "2026-12-15T15:14:12Z"
+        "revid": 1394511886,
+        "parentid": 1394511795,
+        "timestamp": "2027-01-02T08:30:17Z"
       },
       "state": "LIVE"
     },
@@ -2087,9 +2074,9 @@
     "CASE-0180": {
       "fingerprint": "4a5f9bec7e0ed5cd6abefea3730f05aff9f05591a126f733ba2d74e155f692cf",
       "head": {
-        "revid": 1393190008,
-        "parentid": 1392432831,
-        "timestamp": "2026-12-24T23:10:14Z"
+        "revid": 1394513993,
+        "parentid": 1393190008,
+        "timestamp": "2027-01-02T09:00:27Z"
       },
       "state": "LIVE"
     },
@@ -2268,6 +2255,24 @@
         "timestamp": "2026-09-14T00:03:30Z"
       },
       "state": "LIVE"
+    },
+    "CASE-0200": {
+      "fingerprint": "24b6c4a58e142e5aca088121ed79c264f1a323ee08329523af25a2ea2a50b889",
+      "head": {
+        "revid": 1363903089,
+        "parentid": 1254204192,
+        "timestamp": "2026-07-13T05:36:12Z"
+      },
+      "state": "UNCERTAIN"
+    },
+    "CASE-0201": {
+      "fingerprint": "8ed5ad08d3a71a27c8e5ae37bf021b304cf208716d79b979d3d1f0f9968094d0",
+      "head": {
+        "revid": 1392384541,
+        "parentid": 1390100456,
+        "timestamp": "2026-12-19T13:52:06Z"
+      },
+      "state": "UNCERTAIN"
     }
   }
 }
