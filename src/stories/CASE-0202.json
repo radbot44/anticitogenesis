@@ -1,0 +1,69 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "In November 2012, two edits arrived on English Wikipedia’s article for the French city of Compiègne less than four minutes apart. At 14:53 UTC, an editor added an external link to the Berlin Foundation Memorial to the Murdered Jews of Europe’s Information Portal to European Sites of Remembrance entry for Royallieu, the wartime internment and deportation camp established there in 1941. That portal summary estimated: “About 40,000 people were deported from the Royallieu-Compiègne camp to Auschwitz and other camps on German territory.”",
+      "links": [
+        {
+          "phrase": "Information Portal to European Sites of Remembrance entry for Royallieu",
+          "reference": "Information Portal to European Sites of Remembrance entry for Royallieu"
+        }
+      ]
+    },
+    {
+      "text": "Three minutes and forty-six seconds later, a new timeline entry entered Compiègne’s History section without an inline citation, closely adapting the portal’s line to read: “About 40,000 people were deported from the Royallieu-Compiègne camp to Auschwitz and other camps in German territory.”",
+      "links": [
+        {
+          "phrase": "a new timeline entry",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "heading": "Severed in a split",
+      "text": "On December 30, 2012, the standalone split revision moved those lines into a brand-new article titled Royallieu-Compiègne internment camp. The link to Berlin’s portal did not travel with them. The new 52-word stub opened immediately with a banner marking it as unreferenced, and its 38-word lead paragraph sat unchanged through April 2013 and November 2016.",
+      "links": [
+        {
+          "phrase": "the standalone split revision",
+          "reference": "the standalone split revision"
+        }
+      ]
+    },
+    {
+      "heading": "Imported once, cited back, imported again",
+      "text": "Meanwhile, on September 28, 2013, the travel and mapping platform RouteYou created an English point-of-interest page for the camp. Live RouteYou pages show no visible publication date, but archived HTML from an April 27, 2017 Wayback capture preserves RouteYou’s internal database timestamps showing both creation and update on September 28, 2013. That archived page renders a breadcrumb reading “RouteYou » wikipedia.org » POIs,” credits “Made by wikipedia.org,” includes an embedded link back to the English Wikipedia article’s numeric page address, and reproduces the exact 38-word December 2012 Wikipedia lead—down to the missing comma after “among others” and “in German territory.”",
+      "links": [
+        {
+          "phrase": "an English point-of-interest page for the camp",
+          "step": "source"
+        },
+        {
+          "phrase": "an April 27, 2017 Wayback capture",
+          "reference": "the April 27, 2017 Wayback capture"
+        }
+      ]
+    },
+    {
+      "text": "On April 27, 2017, an expansion edit removed the unreferenced banner on Wikipedia. It cited the Berlin portal elsewhere in the article for the camp’s former barracks and memorial garden—yet attached RouteYou as Footnote 1 on the lightly paraphrased sentence: “It is estimated that around 40,000 people were deported from the Royallieu-Compiègne camp to other camps in the German territory of the time.”",
+      "links": [
+        {
+          "phrase": "an expansion edit",
+          "step": "return"
+        }
+      ]
+    },
+    {
+      "text": "The loop then completed a second turn. After a May 2020 edit added “open from June 1941 to August 1944” to Wikipedia’s opening sentence, RouteYou re-imported the article before an August 11, 2021 capture. The live RouteYou footnote now mirrors Wikipedia’s own 2017–2020 rewrite back to Wikipedia."
+    },
+    {
+      "heading": "What the registers record",
+      "text": "The “40,000” figure itself predates Wikipedia on the Berlin memorial portal, though French archival records tell a larger story. Pre-2012 transport registers compiled by the Fondation pour la Mémoire de la Déportation in its 2004 Livre-Mémorial, together with the Royallieu memorial inaugurated in February 2008, document roughly 45,000 to nearly 50,000 deportees. The stone stele at the Compiègne railway platform is carved “48.000 PATRIOTES,” while the outdoor monument at Camp Royallieu records “53.000” victims alongside the memorial’s Wall of Names. On Wikipedia itself, an infobox added in July 2022 lists 54,000 inmates and 50,000 killed—standing beside a lead sentence whose “around 40,000” footnote still points to a page that reflects Wikipedia back at itself.",
+      "links": [
+        {
+          "phrase": "Royallieu memorial inaugurated in February 2008",
+          "reference": "Mémorial de l'internement et de la déportation at Royallieu-Compiègne"
+        }
+      ]
+    }
+  ]
+}

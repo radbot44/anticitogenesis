@@ -1,0 +1,12 @@
+{
+  "CASE-0202": {
+    "headline": "When a French camp entry cited its own mirror",
+    "teaser": "Split from its 2012 link, an uncited summary of Royallieu-Compiègne was scraped by RouteYou in September 2013, cited back on Wikipedia in 2017 for “around 40,000” deportees, and later re-scraped.",
+    "subject": "History",
+    "pattern": "Numbers",
+    "collections": [
+      "Organizations & groups"
+    ],
+    "explanation": "Pre-2012 records give fuller context: the 2004 Livre-Mémorial and 2008 Compiègne memorial document roughly 45,000 to 50,000 deportees, while Berlin’s Memorial Museums portal rounded the figure to “about 40,000.” That phrasing entered Wikipedia’s Compiègne article in November 2012, lost its link in a December 2012 split, was imported verbatim by RouteYou in September 2013, returned as a Wikipedia footnote in April 2017, and was later re-scraped by RouteYou."
+  }
+}

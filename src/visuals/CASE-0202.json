@@ -1,0 +1,37 @@
+{
+  "clue": "Carved monuments at Compiègne record 48,000 deportees at the railway platform and 53,000 victims at Camp Royallieu, while Wikipedia's lead cites RouteYou POI 47842202—a page stamped 'Source: Wikipedia.org' linking back to curid=38067748—for 'around 40,000 people were deported.'",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Margny-l%C3%A8s-Compi%C3%A8gne_%2860%29,_m%C3%A9morial_du_quai_des_d%C3%A9port%C3%A9s_2.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Margny-l%C3%A8s-Compi%C3%A8gne_%2860%29,_m%C3%A9morial_du_quai_des_d%C3%A9port%C3%A9s_2.jpg",
+      "description": "Photograph of the Mémorial du quai des Déportés at Compiègne railway station in Margny-lès-Compiègne, taken April 7, 2013, showing two preserved red wooden deportation boxcars beside a stone stele carved 'ICI 48.000 PATRIOTES PARTIS DU CAMP DE ROYALLIEU ONT ETE DEPORTES' (3648x2736 JPEG).",
+      "credit": "P.poschadel / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Documentary photograph of the Compiègne railway deportation platform and its carved 48,000-deportee monument inscription."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Compi%C3%A8gne_%2860%29,_monument_pour_le_camp_de_Royallieu_5.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Compi%C3%A8gne_%2860%29,_monument_pour_le_camp_de_Royallieu_5.jpg",
+      "description": "Photograph of the outdoor limestone memorial stele and bronze sculpture at Camp de Royallieu in Compiègne, taken April 7, 2013, carved 'ICI A ROYALLIEU 53.000 HOMMES FEMMES ET ENFANTS VICTIMES DE L'ALLEMAGNE NAZIE FURENT INTERNES DEPORTES OU FUSILLES / JUIN 1941 - AOUT 1944' (3648x2736 JPEG).",
+      "credit": "P.poschadel / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Shows the primary Camp Royallieu monument stele—and is the exact Commons image mirrored alongside the text on RouteYou POI 47842202."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Compi%C3%A8gne_%2860%29,_ancien_camp_de_Royallieu_2.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Compi%C3%A8gne_%2860%29,_ancien_camp_de_Royallieu_2.jpg",
+      "description": "Photograph of three preserved white-stuccoed, red-tile-roofed barracks buildings at the former Frontstalag 122 / Camp de Royallieu internment camp in Compiègne, taken April 7, 2013 (3648x2736 JPEG).",
+      "credit": "P.poschadel / Wikimedia Commons",
+      "rights": "CC BY-SA 3.0",
+      "relevance": "Shows the surviving former barracks pavilions of the 1941-1944 internment and transit camp now housing the 2008 memorial museum."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Mur_des_noms_royallieu.JPG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Mur_des_noms_royallieu.JPG",
+      "description": "Close-up photograph of a frosted glass panel on the Wall of Names (Mur des Noms) at the Camp de Royallieu memorial in Compiègne, taken July 2009, listing detainees alphabetically from Lafleur to Landais (1600x1067 JPEG).",
+      "credit": "Régis Sierra (Regissierra) / Wikimedia Commons",
+      "rights": "Public domain (released by author)",
+      "relevance": "Illustrates the individual archival detainee roster maintained at the Royallieu memorial."
+    }
+  ]
+}
