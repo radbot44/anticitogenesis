@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0201",
+  "slug": "whitehall-mystery-scotland-yard-thevintagenews",
+  "wikipedia_article": "Whitehall Mystery",
+  "pageid": 876657,
+  "cohort": "Wave 38 — Vector C: 30-word 'trivia and irony' echo, two embedded Wikipedia file links, and a twin August 12 return",
+  "claim_text": "In the 1888 Whitehall Mystery, a woman's dismembered remains were found at three central London sites including the construction site of New Scotland Yard, making it 'a point of trivia and irony' that Scotland Yard was built on a crime scene related to an unsolved murder.",
+  "core_anchor": "crime scene related to an unsolved murder",
+  "timeline": {
+    "t0_origin": {
+      "revid": 69154813,
+      "parentid": 16673999,
+      "timestamp": "2006-08-12T04:43:21Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=69154813&oldid=16673999",
+      "edit_comment": "",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "In October 1888, during construction of the [[Scotland Yard]] headquarters on [[Whitehall]] in [[Westminster]], a body was discovered. ... Never solved, it has become a point of trivia and irony that Scotland Yard, one of the world's best-known police agencies, is built overtop the crime scene of an unsolved murder."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 742065709,
+      "timestamp": "2016-10-01T13:51:09Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "The '''Whitehall Mystery''' is an [[List of unsolved deaths|unsolved murder]] that took place in [[London]] in 1888. The dismembered remains of a woman were discovered at three different sites in the centre of the city, including the future site of [[Scotland Yard]], the police's headquarters. ... It has become a point of trivia and irony that [[Scotland Yard]], one of the world's best-known police agencies, is built on a crime scene related to an unsolved murder."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-10-29",
+      "verified_true_pub_date_iso": "2016-10-29",
+      "url": "https://web.archive.org/web/20161105015347/https://www.thevintagenews.com/2016/10/29/scotland-yard-is-built-on-a-crime-scene-related-to-an-unsolved-murder-the-whitehall-mystery/",
+      "title": "Scotland Yard is built on a crime scene related to an unsolved murder - the Whitehall Mystery",
+      "publisher_or_work": "The Vintage News",
+      "verbatim_echo_quote": "It has become a point of trivia and irony that Scotland Yard, one of the world’s best-known police agencies, is built on a crime scene related to an unsolved murder.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 854591282,
+      "parentid": 854590923,
+      "timestamp": "2018-08-12T12:51:11Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=854591282&oldid=854590923",
+      "edit_comment": "Added ref",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "On August 12, 2018—twelve years to the day after revision 69154813—revision 854591282 (12:51:11 UTC) cited The Vintage News (<ref name=\"vintage\">) on the uncited lede clause 'including the future site of [[Scotland Yard]], the police's headquarters.' Forty-four minutes later, revision 854595717 (13:35:12 UTC, parent 854595490) attached a second circular citation—https://www.routeyou.com/en-gb/location/view/48688495/norman-shaw-buildings, which reproduces Wikipedia's Whitehall Mystery text verbatim and prints 'Source: Wikipedia'—directly onto the 'point of trivia and irony' sentence in Further discovery. Both circular footnotes (plus an External links bullet to the 2016 Vintage News post) remain live in audited revision 1392384541 (December 19, 2026)."
+    },
+    "t3_remediation": null,
+    "lag_years_t0_to_t1": 10.22,
+    "launder_delay_days_t1_to_t2": 652
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W38-02",
+    "auditor_role": "Independent Blind Red-Team Auditor 2",
+    "reviewed_at": "2027-01-02T01:43:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "1888-10-13",
+    "prior_art_citations": [
+      {
+        "date": "1888-10-13",
+        "title": "'The Whitehall Mystery' (front-page engravings of Millbank Street Mortuary, Discovering the Mutilated Trunk, and Exterior of Works, Cannon Row), The Illustrated Police News, October 13, 1888",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Illustrated_Police_News_-_13_October_1888_-_Jack_the_Ripper.jpg",
+        "note": "Contemporary London weekly front-page engraving documenting the October 2, 1888 discovery of the headless female trunk inside the brick vault of the New Scotland Yard building works on Victoria Embankment / Cannon Row."
+      },
+      {
+        "date": "1888-10-20",
+        "title": "'Sketches of the Whitehall Mystery' (Discovering the Body, Identifying a Missing Limb, Taking the Remains to the Mortuary), The Illustrated Police News, No. 1,288, October 20, 1888",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Illustrated_Police_News_-_20_October_1888_-_Jack_the_Ripper.jpg",
+        "note": "Follow-up contemporary front-page engravings illustrating the vault discovery, medical examination of the matching limb, and removal of the remains."
+      }
+    ],
+    "summary": "The October 2, 1888 discovery of a woman's headless torso inside a cellar vault of the Metropolitan Police's new Victoria Embankment headquarters (Richard Norman Shaw's New Scotland Yard) is well-documented Victorian crime history, illustrated in The Illustrated Police News on October 13 and October 20, 1888 and reported in The Times on October 23, 1888. When revision 69154813 (August 12, 2006) replaced a Jack the Ripper redirect with a standalone uncited Whitehall Mystery article, it closed with a 31-word remark calling it 'a point of trivia and irony that Scotland Yard, one of the world's best-known police agencies, is built overtop the crime scene of an unsolved murder.' Revision 381157312 (August 26, 2010) added an uncited lede summary ('including the future site of Scotland Yard'), and revision 573823965 (September 20, 2013) recast the closing line into the 30-word sentence 'It has become a point of trivia and irony that Scotland Yard, one of the world's best-known police agencies, is built on a crime scene related to an unsolved murder.' Both passages remained uncited in revision 742065709 (October 1, 2016). Archived November 5, 2016 with article:published_time 2016-10-29T09:05:08+00:00 (now HTTP 404 live), The Vintage News took its headline from the second half of that sentence, reproduced all 30 words verbatim at the end of the post, echoed body phrases ('uterus had been removed from the body', 'The body had been wrapped in cloth', 'With the permission of the police'), and retained two embedded en.wikipedia.org/wiki/File:... photo-credit hyperlinks. On August 12, 2018, revision 854591282 cited The Vintage News on the lede sentence, and 44 minutes later revision 854595717 cited an explicit 'Source: Wikipedia' RouteYou mirror onto the 'trivia and irony' sentence; both remain live in revision 1392384541."
+  },
+  "sha256_fingerprint": "8ed5ad08d3a71a27c8e5ae37bf021b304cf208716d79b979d3d1f0f9968094d0"
+}

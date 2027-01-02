@@ -1,0 +1,9 @@
+{
+  "CASE-0200": {
+    "headline": "One island, two spellings, and 140 words in a circle",
+    "teaser": "A blog post spelled Bolshoy Tyuters with a y in its headline but switched to Wikipedia’s i twice in its opening paragraphs. A year later, that post became the article’s only footnote.",
+    "subject": "Places",
+    "pattern": "Wording",
+    "explanation": "Bolshoy Tyuters’s unexploded wartime minefields and Russian “mined island” nickname predate Wikipedia in a 2005 Novaya Gazeta report from St. Petersburg, which was linked under External links on July 2, 2007. What traveled in a circle was not the history of the mines, but 140 words of uncited English Wikipedia prose—including “Bolshoi” and “to the south-east from Hogland”—reappearing in The Vintage News in August 2016 and returning as the article’s sole inline footnote in August 2017."
+  }
+}

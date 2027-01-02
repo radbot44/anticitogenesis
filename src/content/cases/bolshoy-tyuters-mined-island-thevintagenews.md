@@ -1,0 +1,34 @@
+---
+title: "Bolshoy Tyuters and the 140-word 'mined island' preamble"
+subtitle: "An uncited Gulf of Finland stub supplied four paragraphs' worth of prose to the blog post that became its only footnote"
+caseId: "CASE-0200"
+citoId: "CITO-10511"
+ledgerSlug: "bolshoy-tyuters-mined-island-thevintagenews"
+wikipediaArticle: "Bolshoy Tyuters"
+verdict: "CIRCULAR_TEXTUAL_ECHO"
+pubDate: "2027-01-01"
+author: "Anticitogenesis Forensic Pipeline (Wave 38)"
+summary: "In August 2016 The Vintage News opened a post on Bolshoy Tyuters with 140 verbatim words from Wikipedia's uncited article, keeping 'Bolshoi' and 'to the south-east from Hogland.' An August 2017 edit made that post the article's sole inline footnote."
+---
+
+## From 'Kolari' to 'to the south-east from Hogland'
+
+When *Bolshoy Tyuters* opened on English Wikipedia in [the October 26, 2006 founding revision](https://en.wikipedia.org/w/index.php?oldid=83902321), the stub misnamed the Gulf of Finland island “Kolari” in bold type while giving Hogland’s Russian name in parentheses. On July 2, 2007, a sequence of four uncited edits rebuilt the article in thirteen minutes: [the 09:24 UTC rewrite](https://en.wikipedia.org/w/index.php?diff=141974966&oldid=129627756) introduced the body spelling “Bolshoi Tyuters” (with *-i*, beneath the page title *Bolshoy Tyuters* with *-y*) and placed the island “75 km away from the coast of Finland, to the west from Hogland”; [the 09:36 UTC compass edit](https://en.wikipedia.org/w/index.php?diff=141976310&oldid=141976013) switched “west” to “east” and noted “no permanent inhabitants, apart from a lighthouse keeper”; [the 09:37 UTC 'mined island' edit](https://en.wikipedia.org/w/index.php?diff=141976429&oldid=141976310) appended `Bolshoi Tyuters has been known as the "mined island" because its minefields have not been cleared since [[WWII]].` alongside an external-links bullet to a Russian newspaper article; and [the 09:38 UTC phrasing tweak](https://en.wikipedia.org/w/index.php?diff=141976538&oldid=141976429) turned “apart from” into “save for a lighthouse keeper.”
+
+Three later uncited edits finished assembling the distinctive prose. [The July 6, 2007 history expansion](https://en.wikipedia.org/w/index.php?diff=142946339&oldid=141976538) and [the August 18, 2007 copyedit](https://en.wikipedia.org/w/index.php?diff=151979020&oldid=144643809) shaped a 71-word paragraph on Finnish settlement from the 16th century to 1939, the Winter War, the Moscow Peace Treaty of 1940, and the post-war ban on returning evacuees (while expanding `[[WWII]]` to `[[World War II]]`). Then [the February 18, 2009 directional edit](https://en.wikipedia.org/w/index.php?diff=271682514&oldid=271042402) altered “to the east from Hogland” into the non-idiomatic prepositional phrase “to the south-east from Hogland.” Every sentence of the article still lacked inline footnotes in [the March 22, 2016 snapshot](https://en.wikipedia.org/w/index.php?oldid=711450237).
+
+## Three introductory paragraphs on The Vintage News
+
+In [the August 4, 2016 Wayback capture of The Vintage News](https://web.archive.org/web/20160804205418/http://www.thevintagenews.com/2016/08/01/bolshoy-tyuters-abandoned-island-full-wwii-relics-left-german-army) (`thevintagenews.com/2016/08/01/bolshoy-tyuters-abandoned-island-full-wwii-relics-left-german-army/`, now returning HTTP 404 live), Open Graph metadata records `article:published_time` as `2016-08-01T14:59:50+01:00` under the headline *“Battlefield Relics: Bolshoy Tyuters an abandoned island – full of WWII relics left by the German army (image heavy)”*.
+
+Before introducing a first-person metal-detecting dispatch attributed to “Ivan Krause from hobby-detecting.com,” the post opens with `"A collectors dream."` followed by 144 words across three paragraphs. Apart from abbreviating `"World War II"` back to `"WWII"` and converting `"8.3 km²"` into `"3.2 square miles"`, 140 of those 144 words match Wikipedia’s March 2016 text word-for-word across four runs—moving Wikipedia’s closing `"mined island"` sentence to the top (`"Bolshoi Tyuters has been known as the “mined island” because its minefields have not been cleared since WWII."`), keeping the `"Bolshoi Tyuters"` body spelling twice despite `"Bolshoy Tyuters"` in the post’s own headline and URL, preserving `"located 75 km away from the coast of Finland, to the south-east from Hogland"`, retaining `"save for a lighthouse keeper"`, and reproducing the entire 71-word Winter War and Moscow Peace Treaty paragraph verbatim.
+
+## Becoming the article's sole footnote
+
+On June 4, 2017, [the June 2017 unreferenced tag](https://en.wikipedia.org/w/index.php?diff=783733074&oldid=760072003) flagged *Bolshoy Tyuters* for lacking inline citations (while archiving the dead 2005 Russian external link). Two months later, on August 6, 2017, [the 11:37 UTC rewrite](https://en.wikipedia.org/w/index.php?diff=794183486&oldid=783733074) recast the final paragraph to read `"Bolshoi Tyuters is sometimes referred to as the "mined island" because its World War II minefields have not been cleared. Thousands of rusting pieces of German equipment and weaponry, including artillery and ammunition, are scattered on the island."` Seven minutes later, [the 11:44 UTC citation edit](https://en.wikipedia.org/w/index.php?diff=794184208&oldid=794183616) attached *The Vintage News* at the end of that paragraph as the page’s only inline reference.
+
+On November 17, 2018, [the single-source maintenance edit](https://en.wikipedia.org/w/index.php?diff=869310132&oldid=850850852) swapped the unreferenced banner for `{{onesource|date=November 2018}}` with the edit summary `"now has a source"`. Both that banner and the lone footnote to *The Vintage News* remain in [the July 13, 2026 audited revision](https://en.wikipedia.org/w/index.php?oldid=1363903089).
+
+## The 2005 St. Petersburg report in External links
+
+The island’s unexploded ordnance and Russian nickname are genuine pre-Wikipedia facts. [The archived 2005 Novaya Gazeta report](https://web.archive.org/web/20110716202843/http://www.novayagazeta.spb.ru/2005/56/7) (*Novaya Gazeta v Sankt-Peterburge*, 2005, No. 56, titled *«Заминированный остров»*, “The Mined Island”) describes a Kronstadt military garrison prosecutor’s inspection of Bolshoy Tyuters near Hogland, reporting that post-war and 1950s demining efforts on the “mined island” (*заминированного острова*) were abandoned after multiple sappers were killed, leaving thousands of wartime mines, shells, and pieces of German equipment across the island—wreckage still visible during [the June 20, 2016 Russian Geographical Society expedition](https://commons.wikimedia.org/wiki/File:Bolshoy_Tyuters_expedition_%282016-06-20%29_03.jpg). What traveled in a circle was not the existence of the minefields, but 140 words of uncited English Wikipedia prose—complete with `"Bolshoi"` and `"to the south-east from Hogland"`—returning as the article’s sole inline source.

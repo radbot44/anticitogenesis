@@ -1,0 +1,29 @@
+{
+  "clue": "The Vintage News lifted half of Wikipedia's 30-word 'point of trivia and irony' sentence for its headline, copied all 30 words at the close, and kept two en.wikipedia.org/wiki/File: links—while a second footnote 44 minutes later cited a RouteYou page marked 'Source: Wikipedia.'",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Norman_Shaw_Buildings_%28New_Scotland_Yard%29_2012_11.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Norman_Shaw_Buildings_%28New_Scotland_Yard%29_2012_11.jpg",
+      "description": "Unwatermarked exterior photograph of the Norman Shaw Buildings (original New Scotland Yard, built 1887–1890) in Westminster, London, showing the granite lower storey and red-brick and Portland-stone-banded corner turrets photographed December 26, 2012 (3871x2987 JPEG).",
+      "credit": "Man vyi / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Shows the physical Victoria Embankment building whose unfinished cellar vault was the October 2, 1888 crime scene described in the echoed sentence."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Illustrated_Police_News_-_13_October_1888_-_Jack_the_Ripper.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Illustrated_Police_News_-_13_October_1888_-_Jack_the_Ripper.jpg",
+      "description": "Scanned front page of The Illustrated Police News for October 13, 1888 whose bottom three-panel engraving 'THE WHITEHALL MYSTERY.' depicts Millbank Street Mortuary, Discovering the Mutilated Trunk inside the vault, and Exterior of Works, Cannon Row (1431x1948 JPEG).",
+      "credit": "The Illustrated Police News (October 13, 1888) / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Primary October 1888 London press illustration documenting the vault discovery and J. Grover and Sons builders' hoarding at the New Scotland Yard construction site."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Illustrated_Police_News_-_20_October_1888_-_Jack_the_Ripper.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/The_Illustrated_Police_News_-_20_October_1888_-_Jack_the_Ripper.jpg",
+      "description": "Scanned front page of The Illustrated Police News, No. 1,288, Saturday, October 20, 1888, featuring bottom-panel engravings titled 'SKETCHES OF THE WHITEHALL MYSTERY.' showing Identifying a Missing Limb and Taking the Remains to the Mortuary (1438x1942 JPEG).",
+      "credit": "The Illustrated Police News (October 20, 1888) / Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Contemporary 1888 press record of police surgeon Thomas Bond's limb matching and mortuary transfer prior to the modern Wikipedia framing."
+    }
+  ]
+}

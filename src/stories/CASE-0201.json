@@ -1,0 +1,68 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "On October 2, 1888, workmen building the brick cellar vault of New Scotland Yard on London’s Victoria Embankment uncovered a woman’s headless torso. Eleven days later, The Illustrated Police News put the scene on its front page beneath the builders’ hoarding on Cannon Row. That crime is documented Victorian history. The modern circle began with a single reflective sentence added to Wikipedia more than a century later.",
+      "links": [
+        {
+          "phrase": "put the scene on its front page",
+          "reference": "the October 13, 1888 Illustrated Police News front page"
+        }
+      ]
+    },
+    {
+      "text": "For two years after August 2004, Wikipedia’s Whitehall Mystery page was a one-line redirect to Jack the Ripper. On August 12, 2006, a standalone article replaced it with four uncited paragraphs closing on a 31-word remark: “Never solved, it has become a point of trivia and irony that Scotland Yard, one of the world's best-known police agencies, is built overtop the crime scene of an unsolved murder.”",
+      "links": [
+        {
+          "phrase": "a standalone article replaced it",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Later editors added Victorian newspaper and true-crime references to the forensic narrative, yet two framing lines stayed bare. An August 2010 edit added a lead summary noting “the future site of Scotland Yard,” and a September 20, 2013 copyedit smoothed the closing line to 30 words: “It has become a point of trivia and irony that Scotland Yard, one of the world's best-known police agencies, is built on a crime scene related to an unsolved murder.” Both remained uncited in the October 1, 2016 snapshot.",
+      "links": [
+        {
+          "phrase": "the October 1, 2016 snapshot",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "What stayed inside the HTML",
+      "text": "Twenty-eight days later, The Vintage News published an article titled “Scotland Yard is built on a crime scene related to an unsolved murder - the Whitehall Mystery.” The live URL now returns an error, but a November 5, 2016 Wayback capture preserves the page and records a publication timestamp of October 29, 2016. Its headline lifts the second half of Wikipedia’s sentence verbatim, and its closing paragraph reproduces all 30 words intact.",
+      "links": [
+        {
+          "phrase": "a November 5, 2016 Wayback capture",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Between headline and ending, the HTML preserves further traces of the same sequence: matching body phrases (“The body had been wrapped in cloth,” “uterus had been removed from the body,” “With the permission of the police”), a stray “Themes shore” for the River Thames, and two embedded photo-credit hyperlinks pointing directly to English Wikipedia file pages."
+    },
+    {
+      "heading": "Forty-four minutes on August 12, 2018",
+      "text": "On August 12, 2018—twelve years to the calendar day after the August 12, 2006 edit—the loop closed twice in under an hour. At 12:51 UTC, an edit attached The Vintage News as a footnote on the uncited lead clause about the future site of Scotland Yard. Forty-four minutes later, at 13:35 UTC, a second edit attached a RouteYou page for Norman Shaw Buildings directly to the “point of trivia and irony” sentence.",
+      "links": [
+        {
+          "phrase": "attached The Vintage News",
+          "step": "return"
+        },
+        {
+          "phrase": "a RouteYou page for Norman Shaw Buildings",
+          "reference": "the RouteYou location page for Norman Shaw Buildings"
+        }
+      ]
+    },
+    {
+      "text": "No Wayback capture of that RouteYou address predates August 12, 2018, so its exact creation date remains unbracketed. What the live RouteYou page does show is unmistakable: it repeats Wikipedia’s Whitehall Mystery text word for word and explicitly prints “Source: Wikipedia” at the bottom. Both footnotes—alongside an External links entry to the 2016 blog post—remain live in the December 19, 2026 audited revision.",
+      "links": [
+        {
+          "phrase": "the December 19, 2026 audited revision",
+          "reference": "the December 19, 2026 audited revision"
+        }
+      ]
+    }
+  ]
+}

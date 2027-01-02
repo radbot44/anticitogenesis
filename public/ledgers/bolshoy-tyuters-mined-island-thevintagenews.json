@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-0200",
+  "slug": "bolshoy-tyuters-mined-island-thevintagenews",
+  "wikipedia_article": "Bolshoy Tyuters",
+  "pageid": 7635955,
+  "cohort": "Wave 38 — Vector C: 140-word lead echo and sole inline footnote on Bolshoy Tyuters",
+  "claim_text": "Bolshoi Tyuters (located 75 km away from the coast of Finland, to the south-east from Hogland, with no permanent inhabitants save for a lighthouse keeper) is known as the 'mined island' because its World War II minefields have not been cleared, leaving thousands of rusting pieces of German equipment and weaponry scattered on the island.",
+  "core_anchor": "mined island",
+  "timeline": {
+    "t0_origin": {
+      "revid": 141976429,
+      "parentid": 141976310,
+      "timestamp": "2007-07-02T09:37:06Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=141976429&oldid=141976310",
+      "edit_comment": "\"mined island\"",
+      "created_with_article": false,
+      "unsourced_at_birth": true,
+      "verbatim_clause": "'''Bolshoi Tyuters''' ([[Russian language|Russian]]: Большой Тютерс; [[Finnish language|Finnish]]: ''Tytärsaari''; [[Swedish language|Swedish]]: ''Tytterskär'') is an [[island]] in the [[Gulf of Finland]] of the [[Baltic Sea]], located 75 km away from the coast of [[Finland]], to the east from [[Hogland]]. The island is a part of the [[Leningrad Oblast]], [[Russia]]. The area is approximately 8.3 [[sq km]]. There are no permanent inhabitants, apart from a lighthouse keeper. Bolshoi Tyuters has been known as the \"mined island\" because its minefields have not been cleared since [[WWII]]."
+    },
+    "t1_minus_1d_snapshot": {
+      "revid": 711450237,
+      "timestamp": "2016-03-22T23:30:46Z",
+      "had_citation_needed_tag": false,
+      "unsourced": true,
+      "verbatim_clause": "'''Bolshoi Tyuters''' ({{lang-ru|Большой Тютерс}}; {{lang-fi|Tytärsaari}}; {{lang-et|Suur Tütarsaar}}; {{lang-sv|Tyterskär}}) is an [[island]] in the [[Gulf of Finland]] of the [[Baltic Sea]], located 75&nbsp;km away from the coast of [[Finland]], to the south-east from [[Hogland]]. The island is a part of the [[Leningrad Oblast]], [[Russia]]. The area is approximately 8.3&nbsp;km². There are no permanent inhabitants, save for a lighthouse keeper. ... Bolshoi Tyuters has been known as the \"mined island\" because its minefields have not been cleared since [[World War II]]."
+    },
+    "t1_external_source": {
+      "stated_pub_date_iso": "2016-08-01",
+      "verified_true_pub_date_iso": "2016-08-01",
+      "url": "https://web.archive.org/web/20160804205418/http://www.thevintagenews.com/2016/08/01/bolshoy-tyuters-abandoned-island-full-wwii-relics-left-german-army",
+      "title": "Battlefield Relics: Bolshoy Tyuters an abandoned island – full of WWII relics left by the German army (image heavy)",
+      "publisher_or_work": "The Vintage News",
+      "verbatim_echo_quote": "Bolshoi Tyuters has been known as the “mined island” because its minefields have not been cleared since WWII.  Bolshoi Tyuters is an island in the Gulf of Finland of the Baltic Sea, located 75 km away from the coast of Finland, to the south-east from Hogland. The island is a part of the Leningrad Oblast, Russia. The area is approximately 3.2 square miles. There are no permanent inhabitants, save for a lighthouse keeper. The island was populated by Finns from the 16th century to 1939. After the Soviet Union attacked Finland in the Winter War, the island, along with other Finnish islands in the Gulf of Finland and communities in Finnish Karelia, was ceded to the Soviet Union under the Moscow Peace Treaty of 1940. Islanders were among the Finnish evacuees, and after the war they were not permitted to return to their homes.",
+      "lexical_echo_level": "HIGH"
+    },
+    "t2_launder_attachment": {
+      "revid": 794184208,
+      "parentid": 794183616,
+      "timestamp": "2017-08-06T11:44:34Z",
+      "diff_url": "https://en.wikipedia.org/w/index.php?diff=794184208&oldid=794183616",
+      "edit_comment": "/* History */",
+      "cleared_citation_needed_tag": false,
+      "secondary_propagation_note": "On June 4, 2017, revision 783733074 tagged the article {{References|date=June 2017}} for lacking inline citations. On August 6, 2017, revision 794183486 (11:37:21 UTC) rephrased the 'mined island' sentence and added 'Thousands of rusting pieces of German equipment and weaponry, including artillery and ammunition, are scattered on the island'; revision 794183616 (11:38:34 UTC) changed 'fisher' to 'fishing'; and revision 794184208 (11:44:34 UTC) attached the August 1, 2016 The Vintage News URL as the article's only inline footnote. Revision 869310132 (November 17, 2018) replaced the unreferenced tag with {{onesource|date=November 2018}}, and The Vintage News remains the sole inline footnote in audited revision 1363903089 (July 13, 2026)."
+    },
+    "t3_remediation": null,
+    "lag_years_t0_to_t1": 9.08,
+    "launder_delay_days_t1_to_t2": 370
+  },
+  "verification_status": "independently_agent_reviewed",
+  "verdict": "CIRCULAR_TEXTUAL_ECHO",
+  "red_team_audit": {
+    "review_id": "RT-W38-01",
+    "auditor_role": "Independent Blind Red-Team Auditor 1",
+    "reviewed_at": "2027-01-02T01:42:00Z",
+    "pre_t0_prior_art_found": true,
+    "earliest_prior_art_date": "2005",
+    "prior_art_citations": [
+      {
+        "date": "2005",
+        "title": "«Заминированный остров» ('The Mined Island'), Novaya Gazeta v Sankt-Peterburge, 2005, No. 56 (archived July 16, 2011)",
+        "url": "https://web.archive.org/web/20110716202843/http://www.novayagazeta.spb.ru/2005/56/7",
+        "note": "Russian newspaper report on a Kronstadt military prosecutor's inspection of Bolshoy Tyuters in the Gulf of Finland, describing post-war and 1950s attempts to clear the 'заминированного острова' ('mined island') that halted after sapper fatalities and left wartime shells, mines, and German equipment on the island."
+      }
+    ],
+    "summary": "The underlying wartime minefield history and Russian epithet «Заминированный остров» ('The Mined Island') predate English Wikipedia in a 2005 Novaya Gazeta (St. Petersburg, No. 56) report, which was added under External links (without inline citations) in the same July 2, 2007 edit (revision 141976429) that introduced the English sentence 'Bolshoi Tyuters has been known as the \"mined island\" because its minefields have not been cleared since WWII.' Subsequent uncited Wikipedia edits between July 2007 and February 2009 shaped the surrounding prose, producing 'save for a lighthouse keeper' (revision 141976538), a 71-word Winter War and Moscow Peace Treaty paragraph (revisions 142946339 and 151979020), and the non-idiomatic phrase 'to the south-east from Hogland' (revision 271682514), while retaining the body spelling 'Bolshoi Tyuters' beneath the article title 'Bolshoy Tyuters.' Archived on August 4, 2016 with Open Graph article:published_time 2016-08-01T14:59:50+01:00 (now HTTP 404 live), The Vintage News prefaced a metal-detecting account from hobby-detecting.com with three paragraphs of 147 words (144 after 'A collectors dream.'), 140 of which match Wikipedia's March 22, 2016 snapshot (revision 711450237) word-for-word across four runs (17, 42, 10, and 71 words, using 'WWII' for 'World War II' and converting 8.3 km² to 3.2 square miles), preserving both 'Bolshoi Tyuters' against its own 'Bolshoy Tyuters' headline and 'to the south-east from Hogland.' On August 6, 2017 (revision 794184208), that post was cited back as the article's sole inline footnote, where it remains live in revision 1363903089."
+  },
+  "sha256_fingerprint": "24b6c4a58e142e5aca088121ed79c264f1a323ee08329523af25a2ea2a50b889"
+}

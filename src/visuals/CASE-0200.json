@@ -1,0 +1,21 @@
+{
+  "clue": "The Vintage News spelled Bolshoy Tyuters with -y in its headline and URL, yet its opening paragraphs twice switch to Wikipedia's body spelling Bolshoi Tyuters and keep the phrase to the south-east from Hogland across 140 shared words.",
+  "candidates": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Bolshoy_Tyuters_expedition_%282016-06-20%29_03.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bolshoy_Tyuters_expedition_%282016-06-20%29_03.jpg",
+      "description": "Unwatermarked color photograph from the June 20, 2016 Russian Geographical Society and Russian Ministry of Defence expedition on Bolshoy Tyuters showing expedition members inspecting corroded World War II metal wreckage in the island's pine forest (3000x2000 JPEG).",
+      "credit": "Vadim Grishankin / Ministry of Defence of the Russian Federation via Wikimedia Commons",
+      "rights": "CC BY 4.0",
+      "relevance": "Context photograph taken on Bolshoy Tyuters six weeks before the August 1, 2016 blog post, illustrating the unexploded wartime relics and forest terrain described in the article."
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Gulf_of_Finland_NLT_Landsat7.png",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gulf_of_Finland_NLT_Landsat7.png",
+      "description": "Unwatermarked NASA World Wind Landsat 7 true-color satellite mosaic of the Gulf of Finland showing elongated Hogland in the central gulf and round Bolshoy Tyuters directly to its south-east (2500x1159 PNG).",
+      "credit": "NASA World Wind / Landsat 7 via Wikimedia Commons",
+      "rights": "Public domain",
+      "relevance": "Geographic context view showing Bolshoy Tyuters relative to the Finnish coast and Hogland, matching the echoed geographic lead."
+    }
+  ]
+}

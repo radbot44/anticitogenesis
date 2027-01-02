@@ -1,0 +1,13 @@
+{
+  "CASE-0201": {
+    "headline": "Scotland Yard’s “trivia and irony” line came full circle",
+    "teaser": "An uncited 2006 Wikipedia remark resurfaced verbatim in a 2016 blog post alongside two Wikipedia file links. Twelve years to the day later, two edits 44 minutes apart cited the echoes back.",
+    "subject": "History",
+    "pattern": "Wording",
+    "collections": [
+      "Organizations & groups"
+    ],
+    "suggestFeature": true,
+    "explanation": "The October 1888 discovery of a woman’s torso inside the rising New Scotland Yard cellar vault is genuine Victorian crime history, illustrated in The Illustrated Police News on October 13 and 20, 1888 and reported in The Times on October 23, 1888. What circled back was the 30-word “point of trivia and irony” framing written on Wikipedia in August 2006, echoed in The Vintage News in October 2016, and cited in August 2018 via both that post and a RouteYou page marked “Source: Wikipedia.”"
+  }
+}

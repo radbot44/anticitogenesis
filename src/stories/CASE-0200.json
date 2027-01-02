@@ -1,0 +1,63 @@
+{
+  "byline": "Anticitogenesis",
+  "paragraphs": [
+    {
+      "text": "The island’s name sits at the top of the headline with a y: Bolshoy Tyuters. Read two lines down into the opening paragraphs of the August 2016 blog post, and the letter flips to an i—twice. It calls the Gulf of Finland outpost “Bolshoi Tyuters” and places it “75 km away from the coast of Finland, to the south-east from Hogland.”"
+    },
+    {
+      "text": "That small spelling seam opens onto a longer trail inside English Wikipedia. When the article began in October 2006, it misnamed the island “Kolari.” On July 2, 2007, four uncited edits in thirteen minutes rebuilt the stub: introducing the body spelling “Bolshoi Tyuters” beneath the “Bolshoy Tyuters” page title, changing “west” to “east,” adding the line that it was known as the “mined island” because its minefields had not been cleared since WWII, and polishing “apart from” into “save for a lighthouse keeper.”",
+      "links": [
+        {
+          "phrase": "the line that it was known as the “mined island”",
+          "step": "origin"
+        }
+      ]
+    },
+    {
+      "text": "Three later uncited edits finished shaping the wording. Summer 2007 revisions assembled a 71-word paragraph covering Finnish settlement, the Winter War, the 1940 Moscow Peace Treaty, and the ban on returning evacuees. In February 2009, another edit turned “to the east from Hogland” into the awkward phrase “to the south-east from Hogland.” By March 22, 2016, every sentence on the page still lacked an inline footnote.",
+      "links": [
+        {
+          "phrase": "March 22, 2016",
+          "step": "snapshot"
+        }
+      ]
+    },
+    {
+      "heading": "Three paragraphs before the relics",
+      "text": "Four months later, The Vintage News published a photo-heavy post under the headline “Battlefield Relics: Bolshoy Tyuters an abandoned island – full of WWII relics left by the German army (image heavy).” The live page now returns an error, but an August 4, 2016 Wayback capture preserves the full text alongside metadata recording a publication timestamp of August 1, 2016.",
+      "links": [
+        {
+          "phrase": "an August 4, 2016 Wayback capture",
+          "step": "source"
+        }
+      ]
+    },
+    {
+      "text": "Before introducing a metal-detecting dispatch from hobby-detecting.com, the post opens with “A collectors dream.” and 144 words across three paragraphs. Apart from shortening “World War II” back to “WWII” and converting “8.3 km²” into “3.2 square miles,” 140 of those 144 words match Wikipedia’s March 2016 snapshot across four runs of 17, 42, 10, and 71 words—keeping both instances of “Bolshoi Tyuters,” “save for a lighthouse keeper,” and “to the south-east from Hogland.”"
+    },
+    {
+      "heading": "The only footnote on the page",
+      "text": "On June 4, 2017, a banner flagged Bolshoy Tyuters for lacking inline citations. Two months later, on August 6, an edit added that thousands of rusting pieces of German equipment and weaponry lay scattered on the island. Seven minutes after that rewrite, another edit attached The Vintage News as the article’s sole inline footnote. In November 2018, a maintenance edit replaced the unreferenced banner with a single-source notice (“now has a source”). Both that notice and the lone blog footnote remained in the July 13, 2026 audited revision.",
+      "links": [
+        {
+          "phrase": "attached The Vintage News",
+          "step": "return"
+        },
+        {
+          "phrase": "the July 13, 2026 audited revision",
+          "reference": "the July 13, 2026 audited revision"
+        }
+      ]
+    },
+    {
+      "heading": "What stood in the record before 2007",
+      "text": "The minefields themselves are real, pre-Wikipedia history. An archived 2005 report in Novaya Gazeta v Sankt-Peterburge—titled “The Mined Island” and linked under External links on July 2, 2007—described a military prosecutor’s inspection of unexploded wartime shells, mines, and abandoned 1950s demining efforts that halted after sapper fatalities. What circled back into Wikipedia as its only footnote was not the history of the ordnance, but 140 words of its own uncited prose.",
+      "links": [
+        {
+          "phrase": "An archived 2005 report in Novaya Gazeta",
+          "reference": "The archived 2005 Novaya Gazeta report"
+        }
+      ]
+    }
+  ]
+}
